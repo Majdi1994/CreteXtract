@@ -1,51 +1,67 @@
+# =========================
 # Secrets
+# =========================
 .env
 .env.*
 !.env.example
 
-# Node
+# =========================
+# Node / Frontend
+# =========================
 node_modules/
 dist/
 build/
 .next/
 out/
 
-# Python
+# =========================
+# Python / Backend
+# =========================
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 .venv/
 venv/
 
+# =========================
 # IDE / OS
+# =========================
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# App runtime uploads + artifacts (DO NOT COMMIT)
+# =========================
+# Runtime artifacts (DO NOT COMMIT)
+# =========================
 minimal_modular/uploads/
-minimal_modular/paper/benchmarks/
-minimal_modular/**/_recomputed*/
-minimal_modular/**/_report/
-
-# Data/artifacts
-*.pdf
-*.xlsx
-*.csv
-*.json
-*.png
-*.zip
-*.log
-
-# Runtime outputs / traces (DO NOT COMMIT)
 minimal_modular/exports/
 minimal_modular/ipc/
 
-# Local databases
+# Temporary analysis outputs
+minimal_modular/**/_recomputed*/
+minimal_modular/**/_report/
+
+# Benchmark outputs
+minimal_modular/paper/benchmarks/
+
+# =========================
+# Databases / local state
+# =========================
 *.db
 *.sqlite
 *.sqlite3
 
-# Accidental nested git folders
+# =========================
+# Logs / temporary files
+# =========================
+*.log
+*.tmp
+*.cache
+
+# =========================
+# Nested git repos (accidental)
+# =========================
 **/.git/
 **/-.git/
