@@ -1,0 +1,501 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+Contents lists available at ScienceDirect
+
+###### Journal of Building Engineering
+
+journal homepage: [www.elsevier.com/locate/jobe](http://www.elsevier.com/locate/jobe)![Journal of Building Engineering cover image with yellow and green geometric patterns](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Journal of Building Engineering cover image with yellow and green geometric patterns
+
+![Check for updates button](0538daaa5583c23e17db3a12f2281a55_img.jpg)
+
+Check for updates button
+
+# Thermodynamic and experimental study on chloride binding of limestone containing concrete in sulfate-chloride solution
+
+Farnaz Bahman-Zadeh<sup>\*</sup>, Arash Zolfagharnasab, Mohammadreza Pourebrahim, Mahdi Mirabrihami, Ali Akbar Ramezanianpour*Civil and Environmental Engineering Department of Amirkabir University of Technology, Tehran, Iran*
+
+### ARTICLE INFO
+
+#### Keywords:
+
+Chloride ions ingress  
+Combined sulfate and chloride ions attack  
+Chloride binding capacity  
+Limestone powder  
+Thermodynamic modelling
+
+## ABSTRACT
+
+Concrete's durability where sulfate and chloride ions coexist is a challenging issue. In addition, utilization of limestone powder (LS) in blended cements tended to result in physically and chemically different hydration processes compared with other cements. The present study aims to evaluate  $\text{Cl}^-$  ingress into concrete samples containing LS in the presence of sulfates in exposure environment. In this regard, 3 different exposure conditions of 165 g/l NaCl, 27.5 g/l  $\text{Na}_2\text{SO}_4$  + 165 g/l NaCl, and 55 g/l  $\text{Na}_2\text{SO}_4$  + 165 g/l NaCl solutions have been designated. Compressive strength, capillary water absorption, surface electrical resistivity, and rapid chloride ions migration tests have been carried out and the total and water-soluble  $\text{Cl}^-$  penetration profiles were determined. Besides these experimental studies, thermodynamic modelling was conducted to simulate the phase assemblage of samples before and after exposure to NaCl and  $\text{Na}_2\text{SO}_4$  solutions. According to the results, using LS in concretes is followed by an increase in permeability and a decrease in compressive strength, which agree well with the outcomes of thermodynamic modelling. In the case of single  $\text{Cl}^-$  attack, adding LS results in up to 60.7% and 36.0% increase in apparent and non-steady state  $\text{Cl}^-$  diffusion coefficients, respectively. In addition, both thermodynamic modelling and experimental studies show that the presence of sulfate ions decreases the chemical  $\text{Cl}^-$  binding ability of binders, and the  $\text{Cl}^-$  diffusion coefficient of samples exposed to the combined condition increases. However, by increasing the sulfate ions concentration, the  $\text{Cl}^-$  ingress may be retarded.
+
+## 1. Introduction
+
+For several years, concrete has been widely used in the construction industry. What affects this material's durability adversely and causes considerable monetary damage is the deterioration caused by different physical and chemical attacks. Sulfate-induced degradation of concrete is of particular concern to many researchers due to its significant associated damages. A series of physicochemical reactions concerning the effect of cation type is responsible for the concrete deterioration due to the sulfate attack [1–3]. The attacking sulfate ions could have an internal origin (which is known as an internal sulfate attack) [4] or influence the cementing matrix by penetrating from exposing environment (which is called an external sulfate attack). In the external sulfate attack, the migration of sulfate ions in concrete is accompanied by reactions between sulfate ions and cement hydration products, among which calcium hydroxide and alumina-bearing phases are the most susceptible. As a result of these reactions and alteration of the binder's chemical compo-
+
+<sup>\*</sup> Corresponding author.E-mail address: [farnaz1991@aut.ac.ir](mailto:farnaz1991@aut.ac.ir) (F. Bahman-Zadeh).
+
+![Fig. 1. The grading curve of gravel-sand mix. The graph shows the percentage of material passing through different sieve sizes on a logarithmic scale. The y-axis is 'Passing (wt.%)' from 0 to 100. The x-axis is 'Sieve size (cm)' on a log scale with markers at 0.01, 0.1, 1, and 10. The curve starts at approximately 1% passing at 0.01 cm, rises to about 5% at 0.1 cm, then increases more steeply to about 25% at 1 cm, and finally reaches 100% passing at 10 cm.](e05232e09f8d0a603eef5812f7313d4b_img.jpg)
+
+Fig. 1. The grading curve of gravel-sand mix. The graph shows the percentage of material passing through different sieve sizes on a logarithmic scale. The y-axis is 'Passing (wt.%)' from 0 to 100. The x-axis is 'Sieve size (cm)' on a log scale with markers at 0.01, 0.1, 1, and 10. The curve starts at approximately 1% passing at 0.01 cm, rises to about 5% at 0.1 cm, then increases more steeply to about 25% at 1 cm, and finally reaches 100% passing at 10 cm.
+
+Fig. 1. The grading curve of gravel-sand mix.
+
+Table 1
+
+Chemical and physical properties of binder constituents.
+
+| Properties                   |                                | PC    | LS    |
+|------------------------------|--------------------------------|-------|-------|
+| Chemical composition (%)     | SiO <sub>2</sub>               | 21.55 | 3.31  |
+|                              | CaO                            | 63.78 | 49.10 |
+|                              | Al <sub>2</sub> O <sub>3</sub> | 5.89  | 0.73  |
+|                              | Fe <sub>2</sub> O <sub>3</sub> | 3.72  | 0.24  |
+|                              | MgO                            | 1.35  | 2.83  |
+|                              | Na <sub>2</sub> O              | 0.53  | –     |
+|                              | K <sub>2</sub> O               | 0.30  | 0.08  |
+|                              | SO <sub>3</sub>                | 1.89  | 0.10  |
+|                              | LOI                            | 0.94  | 43.41 |
+| Density (g/cm <sup>3</sup> ) |                                | 3.02  | 2.62  |
+| Retaining on 45 µm sieve (%) |                                | 13.72 | 10.10 |
+
+sition, a notable reduction in concrete's strength and mass, as well as its expansion followed by cracking, may be observed attributed to the formation of gypsum and ettringite (Ett) [1,5,6].
+
+Steel corrosion induced by chloride ions is another primary reason for concrete structures' deterioration, resulting in a considerable reduction in concrete structures' service life [7,8]. Chloride ions ingress into concrete through various mechanisms, among which diffusion is predominant [9]. Moreover, the migration of chloride ions into concrete may be followed by not only physical absorption but also chemical reactions resulting in the formation of Friedel's salt (FS). The portion of chloride ions absorbed on hydration products or reacting with them is an indicator of the chloride binding capacity [10,11]. It should be noted that only the rest of the chloride ions, named free chloride ions, are responsible for the corrosion of steel embedded in concrete [12]. The destruction of the passive layer on rebars occurs if free chloride ions concentration around rebars exceeds the critical value [13,14]. As a result, Rusting products are generated, causing a considerable volume expansion, resulting in steel cover cracking [15].
+
+It should be noted that the concrete structure may experience a combined attack of aggressive species during its lifespan, which is a challenging issue in durability studies. The coexistence of sulfate and chloride ions and the interaction between these attacks is a controversial topic in the field of concrete durability. In this regard, studies have been divided into the effect of sulfate ions on chloride ions' attack and vice versa. The inhibitory mechanism of chloride ions' presence on sulfate attack is reported by researchers [16–18]. However, some studies indicated that chloride ions might adversely affect concrete's resistance against sulfate attack [19,20]. The influence of sulfate ions on chloride ions attack is also controversial. According to Xu et al. [21] and Cheng et al. [22], the presence of sulfate ions results in impeding chloride ions diffusion in cement-based materials. Similarly, Sun et al. [23] have reported the lower corrosion rate in samples exposed to combined NaCl and Na<sub>2</sub>SO<sub>4</sub> solution than those in NaCl solution. In fact, they concluded that the existence of sulfate ions could hinder the steel corrosion caused by chloride ions attack. On the other hand, Zhang et al. [11] argued that chloride binding capacity is decreased by 18% in the presence of sulfate ions, thereby accelerating rebar corrosion, which, in turn, will reduce concrete structures' durability. Moreover, Sun et al. [24] found that as sulfate attack in concrete is followed by expansion due to the Ett formation, chloride-induced corrosion is accelerated when sulfate ions coexist with chloride ions. It should be mentioned that the controversial reports about the effect of chloride and sulfate ions on the severity of attack by these species seem to be mainly due to the differences in the chemistry of studied binders, experimental methods, solutions' concentration and cation types, and exposure conditions.
+
+The use of limestone powder (LS) could positively affect the mechanical properties, permeability, and durability aspects of cement-based materials [25]. In this regard, the fineness of LS particles and the incorporation quantity are two determinative factors [26]. According to the investigations, the lower permeability of LS-containing mixtures could inhibit the penetration of aggressive species, e.g., chloride ions [27]. However, some studies concluded that mixtures prepared with LS could have increased permeability due to the dilution effect and reduction of the Portland cement (PC) [28]. Regardless of whether the permeability has been increased
+
+![Figure 2: Particle size distribution of binder constituents. A log-log plot showing cumulative distribution (%) on the y-axis (0 to 100) versus particle size (μm) on the x-axis (1 to 100). Two curves are shown: PC (Portland Cement) represented by a solid line with black circles, and LS (Limestone) represented by a solid line with grey circles. The PC curve shows a higher cumulative distribution at smaller particle sizes, indicating a finer distribution compared to LS.](3cab54230d8ae3b786ddda81346602cc_img.jpg)
+
+Figure 2: Particle size distribution of binder constituents. A log-log plot showing cumulative distribution (%) on the y-axis (0 to 100) versus particle size (μm) on the x-axis (1 to 100). Two curves are shown: PC (Portland Cement) represented by a solid line with black circles, and LS (Limestone) represented by a solid line with grey circles. The PC curve shows a higher cumulative distribution at smaller particle sizes, indicating a finer distribution compared to LS.
+
+Fig. 2. Particle size distribution of binder constituents.
+
+![Figure 3: XRD patterns of PC and LS. The top pattern is for PC (Portland Cement) and the bottom pattern is for LS (Limestone). Both patterns show intensity versus 2θ° (degrees) from 5 to 60. The PC pattern has numerous peaks labeled with letters A through T, corresponding to various cement phases. The LS pattern has fewer peaks, with the most prominent ones labeled C (Calcite) and D (Dolomite).](a854aa286b14d26d27047ee5893ffaa7_img.jpg)
+
+Legend for PC pattern peaks (from left to right):  
+A: Alite  
+B: Belite  
+T: C<sub>3</sub>A  
+F: C<sub>4</sub>AF  
+G: Gypsum (CaSO<sub>4</sub>)  
+C: Calcite (CaCO<sub>3</sub>)
+
+Legend for LS pattern peaks (from left to right):  
+C: Calcite (CaCO<sub>3</sub>)  
+D: Dolomite (MgCO<sub>3</sub>)
+
+Figure 3: XRD patterns of PC and LS. The top pattern is for PC (Portland Cement) and the bottom pattern is for LS (Limestone). Both patterns show intensity versus 2θ° (degrees) from 5 to 60. The PC pattern has numerous peaks labeled with letters A through T, corresponding to various cement phases. The LS pattern has fewer peaks, with the most prominent ones labeled C (Calcite) and D (Dolomite).
+
+Fig. 3. XRD patterns of PC and LS.
+
+or decreased, the free chloride ions contents have been reported to be increased in LS-containing mixtures. The lack of chloride-bearing Afm phases and C–S–H content would result in lower chemical and physical chloride binding capacity in these mixtures. In fact, hemicarboaluminate (Hc) and monocarboaluminate (Mc) precipitated during the chemical reaction of calcium carbonate and calcium hydroxide with alumina-containing phases of cement [28]. Regarding the formation of Hc and Mc in LS-containing blends and considering the lower Gibbs free energy of Hc and Mc than FS, it has been concluded that these compounds are more stable than FS, which results in lower chloride binding capacity [29].
+
+LS is an economically beneficial material used not only as supplementary cementitious materials (SCM) but also as a filler in concrete. The differences in the phase composition of the LS-Portland cement system in comparison with ordinary cements or other SCM-containing blends brings complication in the prediction of its performance in various environmental conditions. Although the pure effects of chloride and sulfate attacks have been previously studied [30–38], the complexity of the nature of combined chloride and sulfate ions attack still requires further investigation. Considering the above-mentioned effects of LS on concrete's performance, this issue becomes even more complicated. Besides, in spite of the recent experimental investigations concerning the durability against combined chloride-sulfate attack, the studies did not clearly link the performance of mixtures and phase assemblage of binders. In order to fill the mentioned gaps in the literature, this paper deals with evaluating the performance of LS-PC binders in combined chloride-sulfate exposure conditions. In this regard, in addition to experimental studies, the thermodynamic modelling was used as a novel technique to investigate the role of phase assemblage of binder on the performance of here-studied concretes. The main purpose of the present investigation is to clarify the role of sulfate presence and its concentration changes on the chloride ions ingress and chloride binding behavior of LS-containing concretes. The findings of this study could significantly be used in performance assessment of marine concrete structures prepared with Portland-LS cement in comparison with ordinary PC.
+
+## 2. Experimental program
+
+### 2.1. Materials and mixture proportions
+
+Concrete mixtures were prepared using sand with saturated surface dry (SSD) water absorption and density of 2.89 wt% and 2.56 g/cm<sup>3</sup>, respectively. Besides, the utilized gravel had a maximum size of 19 mm, and SSD water absorption and density of 2.29 wt% and 2.57 g/cm<sup>3</sup>, respectively. The sand and gravel were used with the wt. ratio of 3:2 and the grading curve of the gravel-sand mix is shown in Fig. 1. The using ratio of sand and gravel was chosen in a way that the aggregate mix grading curve lies between the suggested boundaries of Iran's national concrete mixture design [39].
+
+ASTM C150 [40] type II Portland cement (PC) and limestone powder (provided from the source located in Saveh province, Iran; LS) were used as binder constituents. The chemical and physical properties and particle size distribution of these materials are mentioned in Table 1 and Fig. 2. The particle size distributions were determined using HELOS (H1681) & RODOS laser diffraction particle size analyzer. Besides, the X-ray diffraction (XRD) patterns of PC and LS are illustrated in Fig. 3. XRD test was carried out using an Inel Inc EQUINOX 3000 device with CuK $\alpha$  radiation (generated at 40 kV and 30 mA) within scanning range of 5–60  $2\theta$  at the rate of 1 step (0.03° 2 $\theta$ ) per second. It is worth mentioning that the traces of dolomite could be detected in both chemical analysis and the XRD pattern of LS.
+
+In this investigation, the concrete mixtures were prepared by using 350 kg/m<sup>3</sup> of cementing materials and a water to binder ratio of 0.5. The PC was partially replaced by LS in LS10 and LS15 mixtures. 10 wt% and 15 wt% replacement levels of PC by LS were chosen based on the LS dosage used in conventional Portland-limestone cements (e.g., EN 197-1 type CEM II/A-L). A modified<sup>1</sup> polycarboxylate ether-based high-range water reducing admixture (HRWRA) with the specifications presented in Table 2 (supplied by Shimi Sakhteman co.) was utilized to adjust the slump of mixtures in the range of 100–150 mm. Table 3 presents the here-studied concrete mixture proportions.
+
+### 2.2. Methods
+
+#### 2.2.1. Thermodynamic calculation
+
+The Gibbs free energy minimization software GEMS v.3.9 [41–44] and CEM-DATA 18.1 [45] database were used for thermodynamic calculation. The accuracy of thermodynamic calculation is strongly related to the quality of data used in this process that are usually provided from thermodynamic databases. CEM-DATA 18.1 is an accurate and reliable thermodynamic database which has been developed by Lothenbach et al. [45] (2019). Data gathered in this database are comparable, carefully selected and evaluated by methods e.g. sensitivity analysis. It is worth mentioning that the CEM-DATA 18.1 is properly compatible with PSI/Nagra 12/07 database [46], available in GEMS v.3.9 [45].
+
+The calcium silicate hydrate as a quaternary solid solution (CSHQ) model proposed by Kulik [47] was adopted for C-S-H modelling, and the activity coefficients for aqueous species were calculated using the extended Debye-Hueckel equation (Helgeson) [48] by assuming the common ion size ( $\bar{a}$ ) and short-range interaction ( $B_y$ ) parameters equal to 3.67 Å and 1.23 kg/mol, respectively, treating KOH as the background electrolyte for hydration modelling systems. In order to simulate the ingress of ions, the  $\bar{a}$  and  $B_y$  parameters were considered equal to 3.72 Å and 0.64 kg/mol, respectively, and the background electrolyte for hydration systems was assumed as NaCl.
+
+#### 2.2.2. Experimental test procedures
+
+The compressive strengths of three 10 cm  $\times$  10 cm  $\times$  10 cm cubic specimens were measured after 7, 28, and 90 days of curing according to the ASTM C39 method [49]. In order to evaluate the permeability of concrete mixtures, the capillary water absorption test was carried out after 28 and 90 days of curing based on the ASTM C1585 [50]. This method has been used by researchers to study the durability of mixtures and evaluate the ingress of ions into samples through capillary forces [51–57]. Besides, the surface electrical resistivity and non-steady state chloride migration coefficient of 28 and 90-day cured concrete specimens were measured through AASHTO T 358-15 [58] and NT BUILD 492 (rapid chloride migration test – RCMT) [59] test methods, respectively.
+
+<sup>1</sup> This admixture has been modified to have high slump retaining performance.
+
+**Table 2**  
+Chemical and physical specifications of HRWRA.
+
+| Specification    | Description                          |
+|------------------|--------------------------------------|
+| Ionic nature     | Anionic                              |
+| Physical state   | Liquid                               |
+| pH               | 7                                    |
+| Specific gravity | $1.1 \pm 0.02$ at $20^\circ\text{C}$ |
+| Chlorides (PPM)  | max 500                              |
+
+**Table 3**  
+Mixture proportions.
+
+| Mixture ID | PC ( $\text{kg}/\text{m}^3$ ) | LS ( $\text{kg}/\text{m}^3$ ) | Water ( $\text{kg}/\text{m}^3$ ) | Sand ( $\text{kg}/\text{m}^3$ , SSD) | Gravel ( $\text{kg}/\text{m}^3$ , SSD) | HRWRA (wt.% of binder) |
+|------------|-------------------------------|-------------------------------|----------------------------------|--------------------------------------|----------------------------------------|------------------------|
+| CTRL       | 350                           | –                             | 175                              | 1072                                 | 715                                    | 0.49                   |
+| LS10       | 315                           | 35                            | 175                              | 1069                                 | 713                                    | 0.53                   |
+| LS15       | 297.5                         | 52.5                          | 175                              | 1067                                 | 711                                    | 0.56                   |
+
+![Bar chart showing Compressive strength (MPa) at 7, 28, and 90 days for CTRL, LS10, and LS15 mixtures. CTRL shows the highest strength at 90 days (41.8 MPa). LS10 and LS15 show lower strengths, with LS15 having the lowest at 31.4 MPa at 90 days.](6f1efa91fb9b476380af7a35db4f14bf_img.jpg)
+
+| Mixture | 7 Days (MPa) | 28 Days (MPa) | 90 Days (MPa) |
+|---------|--------------|---------------|---------------|
+| CTRL    | 25.5         | 38.1          | 41.8          |
+| LS10    | 21.6         | 32.2          | 36.2          |
+| LS15    | 18.0         | 27.7          | 31.4          |
+
+Bar chart showing Compressive strength (MPa) at 7, 28, and 90 days for CTRL, LS10, and LS15 mixtures. CTRL shows the highest strength at 90 days (41.8 MPa). LS10 and LS15 show lower strengths, with LS15 having the lowest at 31.4 MPa at 90 days.
+
+Fig. 4. The results of compressive strength test.
+
+![Scatter plot showing the relationship between 90-day compressive strength (MPa) and binder's porosity (v.%). The plot shows a downward trend, with CTRL having the highest strength (41 MPa) and lowest porosity (20.5 v.%), and LS15 having the lowest strength (31 MPa) and highest porosity (23.5 v.%).](bc04d002fc79e8a3637b1552ac3361e6_img.jpg)
+
+| Mixture | 90-day compressive strength (MPa) | Porosity (v.%) |
+|---------|-----------------------------------|----------------|
+| CTRL    | 41                                | 20.5           |
+| LS10    | 36.2                              | 21.5           |
+| LS15    | 31.4                              | 23.5           |
+
+Scatter plot showing the relationship between 90-day compressive strength (MPa) and binder's porosity (v.%). The plot shows a downward trend, with CTRL having the highest strength (41 MPa) and lowest porosity (20.5 v.%), and LS15 having the lowest strength (31 MPa) and highest porosity (23.5 v.%).
+
+Fig. 5. The relation between the results of compressive strength and binder's porosity.
+
+All but one surface of three  $15\text{ cm} \times 15\text{ cm} \times 15\text{ cm}$  specimens for each mixture were coated by epoxy resin after 28 days of curing, and the prepared samples were submerged in chloride and chloride-sulfate ions solution for 42 days (solutions are detailed in Section 2.3). Afterward, the powder samples were obtained from specimens, and the free and total chloride ions penetration profiles were determined by measuring the water and acid soluble chloride ions concentrations according to the ASTM C1152 [60] and Rilem TC 178-TMC [61] recommendations, respectively. The potentiometric titration was carried out against  $0.1\text{ M AgNO}_3$  solution using a KEM AT-500 N apparatus. Ultimately, the chloride ions' diffusion coefficients were calculated using Fick's second law of diffusion [62].
+
+### 2.3. Exposure conditions
+
+In order to evaluate the effect of sulfate ions on the chloride ions penetration and chloride ions binding ability of concrete mixtures, three different exposure conditions were considered as follows:
+
+![Figure 6: Effect of LS content's alteration on a) predicted mass of phases in binder, and b) calculated porosity of binder. Graph (a) shows the mass of various phases (Hydrotalcite, Aqua, Calcite, Ettmögite, Hydrogarnet, Portlandite, C-S-H) in g/100 g unhydrated cement as a function of LS replacement level (wt.%) from 0 to 20. Graph (b) shows the calculated porosity (v.%) as a function of LS replacement level (wt.%) from 0 to 20, with a vertical dashed red line at 2 wt.% labeled 'Precipitation threshold of calcite'.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 6(a) is a stacked area chart showing the predicted mass of various phases in binder (in g/100 g unhydrated cement) as a function of the LS replacement level (wt.%) from 0 to 20. The phases are: Hydrotalcite (top, light blue), Aqua (light blue), Calcite (purple), Ettmögite (yellow), Hydrogarnet (green), Portlandite (grey), and C-S-H (bottom, orange). The total mass of these phases decreases from approximately 145 g/100 g at 0 wt.% to approximately 60 g/100 g at 20 wt.%. Labels Hc, Mc, and Ms are present on the left side of the chart.
+
+Figure 6(b) is a line graph showing the calculated porosity (v.%) as a function of the LS replacement level (wt.%) from 0 to 20. The porosity starts at approximately 20.5% at 0 wt.%, drops to a minimum of about 17.5% at 2 wt.%, and then increases linearly to approximately 26% at 20 wt.%. A vertical dashed red line is drawn at 2 wt.%, labeled 'Precipitation threshold of calcite'.
+
+Figure 6: Effect of LS content's alteration on a) predicted mass of phases in binder, and b) calculated porosity of binder. Graph (a) shows the mass of various phases (Hydrotalcite, Aqua, Calcite, Ettmögite, Hydrogarnet, Portlandite, C-S-H) in g/100 g unhydrated cement as a function of LS replacement level (wt.%) from 0 to 20. Graph (b) shows the calculated porosity (v.%) as a function of LS replacement level (wt.%) from 0 to 20, with a vertical dashed red line at 2 wt.% labeled 'Precipitation threshold of calcite'.
+
+Fig. 6. Effect of LS content's alteration on a) predicted mass of phases in binder, and b) calculated porosity of binder.
+
+Table 4
+
+Initial and secondary rates of capillary water absorption.
+
+| Mixtures | 28-days cured samples            |                                  | 90-days cured samples            |                                  |
+|----------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|
+|          | $S_i$ (mm/ $\sqrt{\text{min}}$ ) | $S_s$ (mm/ $\sqrt{\text{min}}$ ) | $S_i$ (mm/ $\sqrt{\text{min}}$ ) | $S_s$ (mm/ $\sqrt{\text{min}}$ ) |
+| CTRL     | 0.1964                           | 0.0672                           | 0.1821                           | 0.0435                           |
+| LS10     | 0.2527                           | 0.1034                           | 0.2294                           | 0.0998                           |
+| LS15     | 0.3152                           | 0.1124                           | 0.2866                           | 0.1058                           |
+
+- 1) 165 g/l NaCl solution (saline solution – SS; the concentration of NaCl solution has been considered based on the recommendation of NT Build 443 [63]).
+- 2) 165 g/l NaCl + 27.5 g/l  $\text{Na}_2\text{SO}_4$  Solution (saline low sulfate solution - SLS).
+- 3) 165 g/l NaCl + 55 g/l  $\text{Na}_2\text{SO}_4$  Solution (saline high sulfate solution - SHS).
+
+The storage tanks were appropriately covered to prevent evaporation, and thus unwanted concentration changes in exposure conditions and solutions were substituted after 21 days. It should be noted that in order to diminish the effect of hydroxide ion leaching, after the preparation of solutions in storage tanks, they were saturated with lime. It should be mentioned that the saturation of solution by lime in case of SLS and SHS conditions would lead to unwanted decrement in the concentration of  $\text{SO}_4^{2-}$  (due to reaction of  $\text{Na}_2\text{SO}_4$  and  $\text{Ca}(\text{OH})_2$  which results in precipitation of  $\text{CaSO}_4$ ). While it is common to use saturate lime solution to prevent leaching of specimens, using NaOH for this purpose could help to prevent both hydroxide ion leaching and unwanted decrease of sulfate ions [64]. Besides, although the leaching of materials (e.g. calcium hydroxide) is inevitable phenomena in concretes exposed to real environments, the saturation of here-studied solutions with lime was done to investigate mere and combined effects of chloride and sulfate attacks and prevent the alterations in microstructure due to leaching of calcium hydroxide.
+
+![Bar chart showing Surface electrical resistivity (kΩ.cm) for CTRL, LS10, and LS15 mixtures at 28 Days and 90 Days. CTRL has the lowest resistivity (~10.5 kΩ.cm at 28 Days, ~12.8 kΩ.cm at 90 Days). LS10 and LS15 have higher resistivity (~11.0 kΩ.cm at 28 Days, ~13.0 kΩ.cm at 90 Days).](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+| Mixture | 28 Days (kΩ.cm) | 90 Days (kΩ.cm) |
+|---------|-----------------|-----------------|
+| CTRL    | ~10.5           | ~12.8           |
+| LS10    | ~11.0           | ~13.0           |
+| LS15    | ~10.8           | ~12.5           |
+
+Bar chart showing Surface electrical resistivity (kΩ.cm) for CTRL, LS10, and LS15 mixtures at 28 Days and 90 Days. CTRL has the lowest resistivity (~10.5 kΩ.cm at 28 Days, ~12.8 kΩ.cm at 90 Days). LS10 and LS15 have higher resistivity (~11.0 kΩ.cm at 28 Days, ~13.0 kΩ.cm at 90 Days).
+
+Fig. 7. Surface electrical resistivity of mixtures.
+
+Table 5
+
+IS values for thermodynamic modelling systems.
+
+| Mixtures   | CTRL   | LS10   | LS15   |
+|------------|--------|--------|--------|
+| IS (molal) | 0.2452 | 0.2389 | 0.2308 |
+
+## 3. Results and discussion
+
+### 3.1. Compressive strength
+
+The results of the compressive strength test are indicated in Fig. 4, which illustrate the superior compressive strengths of CTRL than those of LS10 and LS15 concretes. It should be mentioned that this conclusion is not in contradiction with the positive role of Hc and Mc precipitation or filler and nucleation effects of LS particles in the mixtures containing this material. Yet, the dilution effect overcame other positive effects and determined the compressive strength of LS10 and LS15 mixtures. The compressive strengths were decreased between 13.4% and 15.5% in LS10 and between 24.9% and 29.4% in LS15 mixture in comparison with CTRL concrete. The lower compressive strength of mixtures containing LS has also been reported by other researchers [65,66].
+
+It is worth mentioning that there is a good relation between the results of binder's porosity that is obtained by thermodynamic calculation and compressive strength test. The binder's porosity calculated by thermodynamic modelling was assumed to be the ratio of aqueous phase volume to the total volume of the system in equilibrium condition. In the thermodynamic calculations the complete hydration of cement is considered which results in differences between predicted and actual values of porosity. In fact, the hydration of cement is time dependent and generally incomplete process. Therefore, some particles remain unhydrated and by progress of hydration, the porosity of matrix decreases. Consequently, it should be considered that the calculated porosity is an ideal value, and the porosity of a 90-day cured binder would be obviously more than this content. In this regard, based on Fig. 5, the lower the binder's porosity is, the greater the 90-day compressive strength achieved.
+
+The higher porosity of LS-containing binders is related to the less amounts of hydration products. Based on the prediction of thermodynamic modelling, Fig. 6 a demonstrates the phase assemblage and porosity (v.%) changes of binders as a result of alterations in the LS content of cement. According to these results, the C-S-H compounds constitute 43.7, 39.7, and 36.0 wt% of CTRL, LS10 and LS15 binders, respectively. Besides, thermodynamic modelling indicates the stability of Ett and the gradual diminishing of monosulfate (Ms) as the result of LS addition and higher relative stability of Mc than Ms [67]. In this regard, Fig. 6 b shows the alteration of calculated porosity based on the LS addition to the binder. Based on the thermodynamic modelling results, by the addition of 0–1 wt% of LS, the content of the Ms phase with the molar volume of 332 cm<sup>3</sup>/mol gradually reduces, and Hc and Ett phases with molar volumes of 285 cm<sup>3</sup>/mol and 710 cm<sup>3</sup>/mol begin to form. These changes bring about the increase of solid volume and, therefore, reduction of porosity. After total depletion of Ms at 1 wt% addition of LS, by replacing higher amounts of PC (up to 1.8 wt%), the Hc and Ett contents slightly reduce (Hc diminishes at 1.8 wt% LS content), and precipitation of Mc initiates. Considering the molar volume of Mc (262 cm<sup>3</sup>/mol), the variation of phases by using LS in the range of 1–1.8 wt% of binder brings about the increment of porosity. Then by incorporating more LS in the binder, the Mc and Ett contents increase, and the maximum amounts of these phases are formed by using 2.4 wt% of LS in binder. At this point, the lowest porosity is achieved. Ultimately, the replacement of PC by LS beyond 2.4 wt% led to a relative reduction of Mc and Ett phases contents, the increase of porosity (due to dilution effect), and precipitation of unreacted calcite as an inert filler. The 2.4 wt% threshold value for LS incorporation is a function of the alumina content of the system and would be changed by using different cements or the addition of different SCMs. In this regard, Ramezaniapour and Hooton [65] have reported that the optimal replacement level of PC by LS is related to the alumina content of system and by increasing the amount of alumina, more LS particles would participate in hydration reactions.
+
+![Figure 8: A line graph showing the relationship between the initial rate of water absorption (S_i) in mm/min (y-axis, 0.20 to 0.30) and the ionic strength (IS) in molal (x-axis, 0.232 to 0.244). Multiple lines represent different surface electrical resistivity values, ranging from 10.68 to 13.13 kΩ·cm, as indicated by the color bar on the right. The lines show a decreasing trend of S_i as IS increases, with higher resistivity values corresponding to higher S_i values.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 8: A line graph showing the relationship between the initial rate of water absorption (S\_i) in mm/min (y-axis, 0.20 to 0.30) and the ionic strength (IS) in molal (x-axis, 0.232 to 0.244). Multiple lines represent different surface electrical resistivity values, ranging from 10.68 to 13.13 kΩ·cm, as indicated by the color bar on the right. The lines show a decreasing trend of S\_i as IS increases, with higher resistivity values corresponding to higher S\_i values.
+
+Fig. 8. The relation between  $S_i$ , IS and surface electrical resistivity.
+
+![Figure 9: A bar chart showing the D_nsm (m²/s) for three mixtures (CTRL, LS10, LS15) at two curing times (28 Days and 90 Days). The y-axis is D_nsm × 10¹² (m²/s), ranging from 0 to 28. For CTRL, 28 Days is ~20 and 90 Days is ~16. For LS10, 28 Days is ~24 and 90 Days is ~22. For LS15, 28 Days is ~27 and 90 Days is ~24. Error bars are shown for each bar.](ecb25d766719ce041cf4cc390791a098_img.jpg)
+
+| Mixture | 28 Days | 90 Days |
+|---------|---------|---------|
+| CTRL    | ~20     | ~16     |
+| LS10    | ~24     | ~22     |
+| LS15    | ~27     | ~24     |
+
+Figure 9: A bar chart showing the D\_nsm (m²/s) for three mixtures (CTRL, LS10, LS15) at two curing times (28 Days and 90 Days). The y-axis is D\_nsm × 10¹² (m²/s), ranging from 0 to 28. For CTRL, 28 Days is ~20 and 90 Days is ~16. For LS10, 28 Days is ~24 and 90 Days is ~22. For LS15, 28 Days is ~27 and 90 Days is ~24. Error bars are shown for each bar.
+
+Fig. 9. The  $D_{nsm}$  of mixtures.
+
+### 3.2. Capillary water absorption and electrical resistivity
+
+Based on ASTM C1585 [50], the initial and secondary rates of capillary water absorption ( $S_i$  and  $S_s$ ) are calculated. The results are presented in Table 4. The  $S_i$  and  $S_s$  values have been increased in LS-containing concretes. After 28 days of curing, LS10 mixture had 22.3% and 35.0% higher  $S_i$  and  $S_s$  than CTRL mixture. These differences reached 37.7% and 40.2% in LS15 concrete. According to these results, the permeability of CTRL concrete is lower than LS10 and LS15 concretes, which is in agreement with the discussed thermodynamic modelling results presented in Fig. 6. Although many researches stated that using LS could reduce the permeability of mixtures [27]; however, similar to this study, other investigations indicated that incorporating LS may increase the permeability (e.g. Refs. [66,68]). These contradictory reports in literature arise from the important role of the replacing level of PC by LS and effect of chemical composition of cement on the hydration degree of LS, as reported in Ref. [65].
+
+The electrical resistivity of cement-based materials is an appropriate indicator of their permeability and durability against the ingress of species [57,69]. In fact, the higher connectivity of pores and permeability of mixtures could result in the lower electrical resistivity of samples. Nevertheless, it should be mentioned that this parameter could be affected by electrical conductivity of pore solution [69].
+
+The surface electrical resistivity of samples has been compared in Fig. 7. The greatest electrical resistivity values were attributed to LS10 concrete samples. Although the rates of capillary water absorption as an indicator of concrete permeability are increased in LS10 and LS15 samples, the decrease of effective ionic strength of aqueous electrolyte (IS) has an opposing effect on the electrical resistance of hardened mixtures. The IS values were calculated using thermodynamic modelling, and the results are stated in Table 5. The decrease in cement content results in lower ionic concentration, which increases the surface electrical resistivity. The contradiction between the LS incorporation impacts on IS values and permeability, affects the surface electrical resistivity results. Comparing LS10 with CTRL, the lower IS (i.e. lower conductivity of pore solution) of LS10 increased the electrical resistance of this mixture and the IS parameter is predominant rather than permeability. On the other hand, comparison of LS10 and LS15 demonstrates that the higher permeability of LS15 mixture resulted in lower electrical resistivity. In this case, the effect of permeability prevailed on that of IS. In order to clarify this issue, Fig. 8 shows a graphical presentation of the relation between IS values from thermodynamic calculation, initial rate of water absorption ( $S_i$ ) and surface electrical resistivity of samples after 28 and 90 days of curing. According to Fig. 8, as expected, decrement of both  $S_i$  and IS parameters would lead to the higher electrical resistance of concrete. It should be noted
+
+![Figure 10: Chloride ions penetration profiles. The figure consists of two line graphs. The top graph, titled 'Total chloride ions', shows the chloride concentration (wt.% of concrete) on the y-axis (0 to 3) versus depth (mm) on the x-axis (0 to 25). It includes three data series: CTRL (red line with triangles), LS10 (green line with squares), and LS15 (black line with circles). The bottom graph, titled 'Free chloride ions', shows the same axes but focuses on the free chloride ions. It also includes the same three data series: CTRL (red line with triangles), LS10 (green line with squares), and LS15 (black line with circles).](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+Figure 10: Chloride ions penetration profiles. The figure consists of two line graphs. The top graph, titled 'Total chloride ions', shows the chloride concentration (wt.% of concrete) on the y-axis (0 to 3) versus depth (mm) on the x-axis (0 to 25). It includes three data series: CTRL (red line with triangles), LS10 (green line with squares), and LS15 (black line with circles). The bottom graph, titled 'Free chloride ions', shows the same axes but focuses on the free chloride ions. It also includes the same three data series: CTRL (red line with triangles), LS10 (green line with squares), and LS15 (black line with circles).
+
+Fig. 10. Chloride ions penetration profiles, diffusion coefficients (D) and surface chloride ions concentrations ( $C_s$ ) for samples in SS exposure condition.
+
+![Figure 11: Relation between bound and free chloride ions contents. This is a scatter plot with a fitted curve. The x-axis is labeled 'C_f (wt.% of concrete)' and ranges from 0.25 to 2.0. The y-axis is labeled 'C_b (wt.% of concrete)' and ranges from 0.1 to 0.24. Three data series are shown: CTRL (red line), LS10 (green line), and LS15 (black line). Each series has its own regression equation and R-squared value displayed on the plot.](891ff9b651838b7f59e9a1612a739e15_img.jpg)
+
+Figure 11: Relation between bound and free chloride ions contents. This is a scatter plot with a fitted curve. The x-axis is labeled 'C\_f (wt.% of concrete)' and ranges from 0.25 to 2.0. The y-axis is labeled 'C\_b (wt.% of concrete)' and ranges from 0.1 to 0.24. Three data series are shown: CTRL (red line), LS10 (green line), and LS15 (black line). Each series has its own regression equation and R-squared value displayed on the plot.
+
+Fig. 11. Relation between bound and free chloride ions contents.
+
+that this graphical presentation covers the range of here-evaluated parameters and the type and content of binder materials effects on IS and electrical resistivity should not be neglected.
+
+### 3.3. RCMT results, chloride ions penetration profile and diffusion coefficient
+
+Based on RCMT results, the calculated  $D_{nssm}$  of concrete samples are shown in Fig. 9. It can be concluded that CTRL concrete had 17.3% and 26.3% lower  $D_{nssm}$  than LS10 mixture after 28 and 90 days of curing, respectively. These contents reached 26.5% and 32.0% in LS15 concrete samples. The effect of LS addition to the binder on the permeability of mixtures is the main reason for these results (see Section 3.2). As mentioned by Yadak Yaraghi et al. [57], the capillary water absorption test results are generally well agreed with the results of  $D_{nssm}$  values obtained by RCMT method for different mixtures.
+
+![Figure 12: Thermodynamic models for binders exposed to SS condition. The figure consists of three vertically stacked bar charts for CTRL-SS, LS10-SS, and LS15-SS. The y-axis for all charts is 'g/100 g unhydrated cement' ranging from 0 to 160. The x-axis for all charts is 'NaCl (mol/l)' ranging from 0 to 3. Each chart shows the concentration of various phases: Aqua (top, light blue), KS (dark blue), Ms (dark blue), Hydrotalcite (dark green), Hydrogarnet (dark green), Portlandite (grey), C-S-H (orange), Calcite (purple), Mc (light purple), Ett (yellow), and FS (green). Arrows indicate the direction of increasing NaCl concentration from left to right. The charts show how the relative amounts of these phases change with increasing NaCl concentration for each binder type.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 12: Thermodynamic models for binders exposed to SS condition. The figure consists of three vertically stacked bar charts for CTRL-SS, LS10-SS, and LS15-SS. The y-axis for all charts is 'g/100 g unhydrated cement' ranging from 0 to 160. The x-axis for all charts is 'NaCl (mol/l)' ranging from 0 to 3. Each chart shows the concentration of various phases: Aqua (top, light blue), KS (dark blue), Ms (dark blue), Hydrotalcite (dark green), Hydrogarnet (dark green), Portlandite (grey), C-S-H (orange), Calcite (purple), Mc (light purple), Ett (yellow), and FS (green). Arrows indicate the direction of increasing NaCl concentration from left to right. The charts show how the relative amounts of these phases change with increasing NaCl concentration for each binder type.
+
+Fig. 12. Thermodynamic models for binders exposed to SS condition.
+
+The total and free chloride ions penetration profiles for samples exposed to SS condition are illustrated in Fig. 10. It can be generally concluded that the profiles related to CTRL mixture lay below the profiles of LS10 and LS15 mixtures, esp. in deeper evaluated points. In addition, the  $D_{app}$  of CTRL mixture was 32.0% and 37.8% less than LS10 and LS15, respectively. This result is consistent with CTRL's lower permeability according to capillary water absorption test results (see Section 3.2). Besides, the lower alumina content of LS10 and LS15 binders and the inferior chloride binding ability of hydration products in them (as reported in Ref. [68]) resulted in increased chloride ions transport rate in the here-studied LS-containing concretes. At the equilibrium condition between binder and pore solution, the relation between free and bound chloride ions could be properly expressed by Freundlich isotherm [68]. These isotherms indicate the chloride binding capacity of binders. Although it is well known that the here-investigated concrete speci-
+
+![Bar chart showing Chemical bound chloride ions (g / 100 g unhydrated cement) for CTRL, LS10, and LS15 binders. CTRL has the highest value at approximately 1.1 g/100g, with a shaded portion labeled 'KS' representing Kuzel's salt. LS10 and LS15 have lower values around 0.85 g/100g and 0.8 g/100g respectively, both with a shaded portion labeled 'FS'.](10c82dcc5f2c237961329dd29d65859c_img.jpg)
+
+| Binder | Total (g / 100 g unhydrated cement) | Bound (g / 100 g unhydrated cement) | Phase |
+|--------|-------------------------------------|-------------------------------------|-------|
+| CTRL   | ~1.1                                | ~0.65                               | FS    |
+| CTRL   | ~1.1                                | ~0.45                               | KS    |
+| LS10   | ~0.85                               | ~0.45                               | FS    |
+| LS15   | ~0.8                                | ~0.4                                | FS    |
+
+Bar chart showing Chemical bound chloride ions (g / 100 g unhydrated cement) for CTRL, LS10, and LS15 binders. CTRL has the highest value at approximately 1.1 g/100g, with a shaded portion labeled 'KS' representing Kuzel's salt. LS10 and LS15 have lower values around 0.85 g/100g and 0.8 g/100g respectively, both with a shaded portion labeled 'FS'.
+
+Fig. 13. Chemical bound chloride ions in binders exposed to  $40.1 \times 10^{-3}$  mol NaCl/100 g unhydrated cement.
+
+![Two line graphs showing chloride ion penetration profiles. The top graph is for 'Total chloride ions' and the bottom graph is for 'Free chloride ions'. Both graphs plot Chloride Concentration (wt.%, of concrete) on the y-axis (0 to 3) against Depth (mm) on the x-axis (0 to 25). Three series are shown: CTRL-SS (red line with triangles), CTRL-SLS (green line with squares), and CTRL-SHS (black line with circles). In both cases, CTRL-SS shows the highest concentration at the surface, followed by CTRL-SLS, and then CTRL-SHS. All profiles show a decrease in concentration with depth.](86089bb74e9c313a8c62cd0cb41c3e66_img.jpg)
+
+| Depth (mm) | Total chloride ions |          |          | Free chloride ions |          |          |
+|------------|---------------------|----------|----------|--------------------|----------|----------|
+|            | CTRL-SS             | CTRL-SLS | CTRL-SHS | CTRL-SS            | CTRL-SLS | CTRL-SHS |
+| 0          | ~2.2                | ~2.3     | ~1.5     | ~2.0               | ~1.9     | ~1.3     |
+| 2          | ~1.2                | ~0.9     | ~0.7     | ~1.0               | ~0.7     | ~0.6     |
+| 4          | ~1.1                | ~0.7     | ~0.5     | ~0.9               | ~0.5     | ~0.4     |
+| 6          | ~0.9                | ~0.5     | ~0.4     | ~0.7               | ~0.4     | ~0.3     |
+| 8          | ~0.7                | ~0.4     | ~0.3     | ~0.5               | ~0.3     | ~0.2     |
+| 10         | ~0.5                | ~0.3     | ~0.2     | ~0.4               | ~0.2     | ~0.15    |
+| 12         | ~0.4                | ~0.2     | ~0.15    | ~0.3               | ~0.15    | ~0.1     |
+| 14         | ~0.3                | ~0.15    | ~0.1     | ~0.2               | ~0.1     | ~0.05    |
+| 16         | ~0.2                | ~0.1     | ~0.05    | ~0.15              | ~0.05    | ~0.02    |
+| 18         | ~0.15               | ~0.05    | ~0.02    | ~0.1               | ~0.02    | ~0.01    |
+
+Two line graphs showing chloride ion penetration profiles. The top graph is for 'Total chloride ions' and the bottom graph is for 'Free chloride ions'. Both graphs plot Chloride Concentration (wt.%, of concrete) on the y-axis (0 to 3) against Depth (mm) on the x-axis (0 to 25). Three series are shown: CTRL-SS (red line with triangles), CTRL-SLS (green line with squares), and CTRL-SHS (black line with circles). In both cases, CTRL-SS shows the highest concentration at the surface, followed by CTRL-SLS, and then CTRL-SHS. All profiles show a decrease in concentration with depth.
+
+Fig. 14. Chloride ions penetration profiles, diffusion coefficients (D) and surface chloride ions concentrations ( $C_s$ ) for CTRL samples in different exposure conditions.
+
+mens do not reach to the equilibrium with  $\text{Cl}^-$ -containing pore solution, the data of penetration profiles have been fitted to Freundlich isotherm to evaluate the chloride binding capacity of concrete mixtures. According to Fig. 11, the fitted isotherm corresponding with LS10 and LS15 lay below that of CTRL. Thus, it can be confirmed that the chloride binding capacity of CTRL is higher than those of LS-containing concretes.
+
+In this investigation, thermodynamic studies indicate the formation of less C-S-H amounts in LS-containing mixtures (see Section 3.1). Thereby, the physical chloride ions binding abilities of LS10 and LS15 reduce compared to CTRL mixture. Fig. 12 demonstrates thermodynamic models of samples exposed to SS condition. In these models, the x-axis represents the NaCl concentration in the pore solution of binders before achieving the equilibrium, and the phase contents illustrated in the y-axis are the amounts at the equilibrium state. According to the thermodynamic calculation, the formation of chloride-bearing AFMs in LS-containing binders initiates at higher NaCl concentrations in pore solution. It is worth mentioning that the Kuzel's salt ( $3\text{CaO}\cdot\text{Al}_2\text{O}_3\cdot 0.5\text{CaSO}_4\cdot 0.5\text{CaCl}_2\cdot 11\text{H}_2\text{O}$ , KS) precipitation is inhibited by the formation of Mc in LS10 and LS15 binders.
+
+![Figure 15: Chloride ions penetration profiles, diffusion coefficients (D) and surface chloride ions concentrations (Cs) for LS10 samples in different exposure conditions. The figure consists of two line graphs. The top graph, titled 'Total chloride ions', shows the chloride concentration (wt.% of concrete) on the y-axis (0 to 3) versus depth (mm) on the x-axis (0 to 25). Three data series are plotted: LS10-SS (red triangles), LS10-SLS (green squares), and LS10-SHS (black circles). The bottom graph, titled 'Free chloride ions', shows the same axes and three data series: LS10-SS (red triangles), LS10-SLS (green squares), and LS10-SHS (black circles). Both graphs show a decreasing trend in chloride concentration with depth, with the LS10-SHS sample consistently having the highest chloride concentration across most depths.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+Figure 15: Chloride ions penetration profiles, diffusion coefficients (D) and surface chloride ions concentrations (Cs) for LS10 samples in different exposure conditions. The figure consists of two line graphs. The top graph, titled 'Total chloride ions', shows the chloride concentration (wt.% of concrete) on the y-axis (0 to 3) versus depth (mm) on the x-axis (0 to 25). Three data series are plotted: LS10-SS (red triangles), LS10-SLS (green squares), and LS10-SHS (black circles). The bottom graph, titled 'Free chloride ions', shows the same axes and three data series: LS10-SS (red triangles), LS10-SLS (green squares), and LS10-SHS (black circles). Both graphs show a decreasing trend in chloride concentration with depth, with the LS10-SHS sample consistently having the highest chloride concentration across most depths.
+
+Fig. 15. Chloride ions penetration profiles, diffusion coefficients ( $D$ ) and surface chloride ions concentrations ( $C_s$ ) for LS10 samples in different exposure conditions.
+
+Consequently, since the formation of FS and KS is not predicted by thermodynamic calculation of LS-containing systems up to  $\sim 0.4$  mol/l of NaCl (see Fig. 12), it could be concluded that the bound chloride ions in low concentrations of NaCl are merely related to the physical absorption  $\text{Cl}^-$  on the hydration products of these binders. By increasing the concentration of NaCl in pore solution, the precipitation of FS plays a more important role in chloride binding. In order to detailed investigating the chemical chloride binding ability of binders, the contents of  $\text{Cl}^-$  bound in FS (and KS for CTRL) are compared in Fig. 13. In this comparison, the systems have been exposed to similar amounts of NaCl ( $40.1 \times 10^{-3}$  mol/100 g unhydrated cement). This amount has been selected based on the calculated porosity of CTRL (the lowest among all mixtures) and the concentration of NaCl in exposure solution (165 g/l or 2.82 mol/l). By assuming equilibrium condition, the concentration of NaCl in surface layers' pores reaches the boundary value equal to that of exposure solution. At this stage, the NaCl amount in pore solution could be calculated by multiplying the pore volumes (l/100 g of unhydrated cement) by the concentration of NaCl which the result would be  $40.1 \times 10^{-3}$  mol/100 g unhydrated cement for CTRL mixture. Whilst, considering higher porosity of LS10 and LS15, this assumed content of NaCl would be accumulated at pore solution in the deeper layers of samples at equilibrium condition. In this regard, the presence of  $40.1 \times 10^{-3}$  mol NaCl/100 g unhydrated cement in the vicinity of here-studied binders, by replacing 10 wt% and 15 wt% of PC with LS, the chemical bound chloride ions contents reduce 15.6% and 18.5%, respectively. These conclusions are in agreement with experimental results of fitted isotherms presented in Fig. 11.
+
+Ultimately, there is an agreement between the interpretations of chloride ions ingress in concretes by rapid evaluation (NT Build 492) and salt ponding test.
+
+In Figs. 14–16, the chloride ions penetration profiles for samples in different exposure conditions have been compared. Based on the results, by comparing the chloride ions profiles,  $D_{app}$  and  $D_{eff}$  values of CTRL, LS10 and LS15 mixtures exposed to SLS and SHS environments, similar trends to SS exposure condition could be concluded for the effect of binder's variation on the durability of mixtures against chloride ions ingress. On the other hand, it could be concluded that relatively low sulfate concentration in SLS condition would lead to higher  $\text{Cl}^-$  diffusion coefficient for all studied mixtures. This is mainly related to the weakened chloride binding ability of binders in the presence of sulfate ions caused by the thermodynamically preferred formation of Et<sub>2</sub> through the reaction of  $\text{SO}_4^{2-}$  with alumina-containing compounds of blends [70–73]. In this regard, the  $D_{app}$  of CTRL, LS10 and LS15 samples exposed to SLS are 12.8%, 19.8% and 21.8% higher than those exposed to SS solution, respectively. Similarly, the  $D_{eff}$  values of samples exposed to SLS condition were 10.1%, 16.1% and 18.2% higher than those exposed to SS environment. As can be seen, these increments are propor-
+
+![Figure 16: Chloride ions penetration profiles. Two line graphs showing chloride concentration (wt.% of concrete) vs. depth (mm) for LS15 samples under different exposure conditions. The top graph shows 'Total chloride ions' and the bottom graph shows 'Free chloride ions'. Both graphs include data for LS15-SS, LS15-SLS, and LS15-SHS.](b05a8a3551db31147979064952179990_img.jpg)
+
+**Total chloride ions**
+
+| Depth (mm) | LS15-SS : $D_{app} = 18.8 \times 10^{-12} \text{ m}^2/\text{s}$ , $C_s = 1.557 \text{ wt.\%}$ | LS15-SLS : $D_{app} = 22.9 \times 10^{-12} \text{ m}^2/\text{s}$ , $C_s = 1.174 \text{ wt.\%}$ | LS15-SHS : $D_{app} = 18.1 \times 10^{-12} \text{ m}^2/\text{s}$ , $C_s = 0.82 \text{ wt.\%}$ |
+|------------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| 0          | 2.5                                                                                           | 2.2                                                                                            | 2.5                                                                                           |
+| 2          | 1.5                                                                                           | 1.1                                                                                            | 1.1                                                                                           |
+| 4          | 1.0                                                                                           | 0.8                                                                                            | 0.6                                                                                           |
+| 6          | 0.8                                                                                           | 0.6                                                                                            | 0.5                                                                                           |
+| 8          | 0.7                                                                                           | 0.4                                                                                            | 0.3                                                                                           |
+| 10         | 0.6                                                                                           | 0.3                                                                                            | 0.2                                                                                           |
+| 12         | 0.5                                                                                           | 0.2                                                                                            | 0.1                                                                                           |
+| 14         | 0.4                                                                                           | 0.1                                                                                            | 0.05                                                                                          |
+| 16         | 0.3                                                                                           | 0.05                                                                                           | 0.02                                                                                          |
+| 18         | 0.2                                                                                           | 0.02                                                                                           | 0.01                                                                                          |
+| 20         | 0.1                                                                                           | 0.01                                                                                           | 0.005                                                                                         |
+| 22         | 0.05                                                                                          | 0.005                                                                                          | 0.002                                                                                         |
+
+  
+
+**Free chloride ions**
+
+| Depth (mm) | LS15-SS : $D_{eff} = 13.7 \times 10^{-12} \text{ m}^2/\text{s}$ , $C_s = 1.346 \text{ wt.\%}$ | LS15-SLS : $D_{eff} = 16.2 \times 10^{-12} \text{ m}^2/\text{s}$ , $C_s = 0.738 \text{ wt.\%}$ | LS15-SHS : $D_{eff} = 9.9 \times 10^{-12} \text{ m}^2/\text{s}$ , $C_s = 0.769 \text{ wt.\%}$ |
+|------------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| 0          | 2.4                                                                                           | 2.0                                                                                            | 2.4                                                                                           |
+| 2          | 1.1                                                                                           | 1.0                                                                                            | 0.6                                                                                           |
+| 4          | 0.9                                                                                           | 0.5                                                                                            | 0.4                                                                                           |
+| 6          | 0.7                                                                                           | 0.4                                                                                            | 0.2                                                                                           |
+| 8          | 0.6                                                                                           | 0.3                                                                                            | 0.1                                                                                           |
+| 10         | 0.5                                                                                           | 0.2                                                                                            | 0.05                                                                                          |
+| 12         | 0.3                                                                                           | 0.1                                                                                            | 0.02                                                                                          |
+| 14         | 0.2                                                                                           | 0.05                                                                                           | 0.01                                                                                          |
+| 16         | 0.1                                                                                           | 0.02                                                                                           | 0.005                                                                                         |
+| 18         | 0.05                                                                                          | 0.01                                                                                           | 0.002                                                                                         |
+| 20         | 0.02                                                                                          | 0.005                                                                                          | 0.001                                                                                         |
+| 22         | 0.01                                                                                          | 0.002                                                                                          | 0.0005                                                                                        |
+
+Figure 16: Chloride ions penetration profiles. Two line graphs showing chloride concentration (wt.% of concrete) vs. depth (mm) for LS15 samples under different exposure conditions. The top graph shows 'Total chloride ions' and the bottom graph shows 'Free chloride ions'. Both graphs include data for LS15-SS, LS15-SLS, and LS15-SHS.
+
+Fig. 16. Chloride ions penetration profiles, diffusion coefficients ( $D$ ) and surface chloride ions concentrations ( $C_s$ ) for LS15 samples in different exposure conditions.
+
+tionally related to the LS content of binders. Similar to SS condition, the relations between free and bound chloride ions contents have been investigated using Freundlich isotherm. However, considering the low  $R^2$  values ( $< 0.2$ ) of fitted isotherms, it was not possible to accurately compare the chloride binding capacity of binders exposed to combined sulfate and chloride environments. Therefore, the thermodynamic simulation was carried out for better evaluating the chloride binding ability of mixtures in SLS and SHS conditions.
+
+Based on the thermodynamic calculation presented in Fig. 17, in the presence of sulfate ions, the FS in the CRTL binder is almost stable; however, this phase is significantly unstable in LS-containing mixtures exposed to sulfate. Additionally, as the concentration of  $\text{SO}_4^{2-}$  in the pore solution increases, the amount of precipitated FS decreases dramatically.
+
+By increasing the sulfate content of the exposure condition (from 27.5 g/l in SLS to 55 g/l in SHS), the apparent and effective chloride ions diffusion coefficients have been reduced compared to SS (and evidently SLS). It should be mentioned that the decrement of  $D_{eff}$  is more significant than  $D_{app}$ . According to the literature [74–76], presence of sulfate ions may reduce or retard the ingress of chloride ions. In this regard, the production of compounds due to the reaction of sulfate ions with hydration products and unreacted cement particles fills the pores and capillaries in the cement matrix which leads to lower permeability of concrete [23,77]. It should be noted that the sulfate attack in advanced stages may accompany by cracking and an increment of permeability. However, considering the 42-day exposure period for specimens, the occurrence of cracks in concrete by the formation of sulfate reaction products is not probable. As it was expected, the thermodynamic calculations confirm the reduction of porosity as a result of Ett precipitation (see Fig. 17).
+
+According to the investigated concentrations of  $\text{Na}_2\text{SO}_4$  in Fig. 17, it is worth mentioning that thermodynamic modelling represents the early stages of sulfate attack. In this regard, the absence of severe sulfate attack evidences e.g. gypsum precipitation, decalcification of C-S-H, and depletion of portlandite, is attributed to the mentioned thermodynamic modelling assumptions. Thereby, these models could properly simulate the experimental conditions of this research.
+
+In this study and according to the chemical properties of here-investigated materials, it should be considered that the increase in  $D$  values of specimens exposed to SLS condition does not negate the effects of sulfate ions presence on the reduction of permeability and retardation of chloride ions penetration. The increasing formation of Ett, even at low  $\text{SO}_4^{2-}$  concentrations, confirms this fact (see Fig. 17). Likewise, although the chloride ions diffusion coefficients in samples kept in SHS environment have been decreased, the descending trend in the amounts of FS by increasing in the  $\text{SO}_4^{2-}$  concentration implies the lowering of  $\text{Cl}^-$  binding capacity of binders.
+
+![Figure 17: Thermodynamic models for Cl- contaminated binders exposed to Na2SO4. The figure consists of three vertically stacked plots labeled CTRL, LS10, and LS15. Each plot shows the concentration of various phases in g/100 g unhydrated cement on the y-axis (0 to 160) against the concentration of Na2SO4 in mol/l on the x-axis (0 to 3). The phases include Aqua, KS, Ett, FS, Hydrogarnet, Hydrotalcite, Portlandite, and C-S-H. In the CTRL plot, the phases are relatively stable. In the LS10 and LS15 plots, the addition of Na2SO4 leads to the precipitation of new phases: Mc (Magnesium chloride) and Calcite, which are not present in the CTRL plot. The concentration of these new phases increases with the concentration of Na2SO4.](c2b98986bdf45e15707f6b2bd7ade2bd_img.jpg)
+
+Figure 17: Thermodynamic models for Cl- contaminated binders exposed to Na2SO4. The figure consists of three vertically stacked plots labeled CTRL, LS10, and LS15. Each plot shows the concentration of various phases in g/100 g unhydrated cement on the y-axis (0 to 160) against the concentration of Na2SO4 in mol/l on the x-axis (0 to 3). The phases include Aqua, KS, Ett, FS, Hydrogarnet, Hydrotalcite, Portlandite, and C-S-H. In the CTRL plot, the phases are relatively stable. In the LS10 and LS15 plots, the addition of Na2SO4 leads to the precipitation of new phases: Mc (Magnesium chloride) and Calcite, which are not present in the CTRL plot. The concentration of these new phases increases with the concentration of Na2SO4.
+
+Fig. 17. Thermodynamic models for  $\text{Cl}^-$  contaminated binders exposed to  $\text{Na}_2\text{SO}_4$ .
+
+Ultimately, it is worth mentioning that in order to properly understand the combined attack of chloride and sulfate ions, further investigations focusing on simulation modelling of the phenomena concerning the diffusion of species, reactions, thermodynamic equilibrium, leaching, etc. are required. Besides, the laboratory simulation of sea water with solutions containing  $\text{Cl}^-$  and  $\text{SO}_4^{2-}$  could help the researchers to evaluate the durability of mixtures against mentioned attacks. Furthermore, one of the major priorities in the field of durability studies against combined  $\text{Cl}^-$  and  $\text{SO}_4^{2-}$  attacks could be formulation of appropriate blended cement with consideration of the different compounds' roles (esp. alumina-containing phases) on the performance of mixtures.
+
+## 4. Conclusion
+
+In this study, the performance of LS-containing cements was assessed and compared to ordinary PC when exposed to combined sulfate and chloride ions attacks. The findings of this investigation could be used for better evaluation of concrete structures' durability in marine environments. On the basis of thermodynamic modelling and experimental studies, the following conclusions can be drawn:
+
+- Based on the thermodynamic calculation, the lowest porosity of binder would achieve at a replacement level of PC by LS in which the maximum amounts of Mc and Ett are formed. This replacement level is a function of alumina content in the system.
+- In this investigation, the electrical resistivity results were not only related to the permeability properties, but also affected by IS parameter measured through thermodynamic modelling.
+- Based on the experimental study of this research, the LS utilization and increment in the PC replacing level resulted in inferior compressive strength (down to 29.4%), higher rates of capillary water absorption, and higher  $D_{nsm}$  and  $D_{app}$  values.
+- Thermodynamic modelling appropriately confirms the higher chloride binding ability of CTRL binder and highlights the role of KS formation beside the FS precipitation in chemical chloride binding of this mixture. Besides, the thermodynamic models of this study show that KS would not be formed in the binders containing LS.
+- In general, thermodynamic modelling shows that the presence of  $SO_4^{2-}$  decreases the chemical chloride binding ability of binders. It is worth mentioning that FS is more unstable in LS-containing mixtures exposed to sulfate than CTRL. Additionally, as the concentration of  $SO_4^{2-}$  increases, the amount of precipitated FS decreases dramatically.
+- According to the results, chloride ions diffusion coefficients were increased by the presence of relatively low concentrations of  $SO_4^{2-}$ ; while, by increasing the concentration of sulfate ions the chloride ions ingress was observed to be retarded due to the formation of Ett and refinement of pores' structure.
+- Freundlich isotherm could properly express the effect of binders on chloride binding capacity for samples exposed to SS condition. However, this isotherm can not correctly evaluate the  $Cl^-$  binding ability of concretes in combined sulfate and chloride solutions.
+
+## CRediT author statement
+
+Farnaz Bahman-Zadeh: Conceptualization, Methodology, Validation, Formal analysis, Investigation, Data Curation, Writing, Review & Editing, Visualization, Thermodynamic modelling., Arash Zolfagharnasab: Conceptualization, Methodology, Validation, Formal analysis, Investigation, Data Curation, Writing, Review & Editing, Visualization, Thermodynamic modelling., Mohammadreza Pourbrahimi: Conceptualization, Methodology, Investigation, Data Curation, Review & Editing., Mahdi Mirabrihshami: Investigation, Data Curation, Writing, Review & Editing, Visualization., Ali Akbar Ramezaniapour: Conceptualization, Resources, Supervision, Project administration.
+
+## Declaration of competing interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+### Data availability
+
+No data was used for the research described in the article.
+
+## References
+
+- [1] C. Jiang, L. Jiang, S. Li, X. Tang, L. Zhang, Impact of cation type and fly ash on deterioration process of high belite cement pastes exposed to sulfate attack, *Construct. Build. Mater.* 286 (2021), 122961 <https://doi.org/10.1016/J.CONBUILDMAT.2021.122961>, Jun.
+- [2] W. Chen, B. Huang, Y. Yuan, M. Deng, Deterioration process of concrete exposed to internal sulfate attack, *Materials* 13 (6) (2020) 1336 <https://doi.org/10.3390/ma13061336>, Mar.
+- [3] J. Wu, J. Wei, H. Huang, J. Hu, Q. Yu, Effect of multiple ions on the degradation in concrete subjected to sulfate attack, *Construct. Build. Mater.* 259 (2020), 119846 <https://doi.org/10.1016/J.CONBUILDMAT.2020.119846>, Oct.
+- [4] G. Zhao, J. Li, M. Shi, H. Fan, J. Cui, F. Xie, Degradation mechanisms of cast-in-situ concrete subjected to internal-external combined sulfate attack, *Construct. Build. Mater.* 248 (2020), 118683 <https://doi.org/10.1016/J.CONBUILDMAT.2020.118683>, Jul.
+- [5] A. Bonakdar, B. Mobasher, Multi-parameter study of external sulfate attack in blended cement materials, *Construct. Build. Mater.* 24 (1) (Jan. 2010) 61–70, <https://doi.org/10.1016/J.CONBUILDMAT.2009.08.009>.
+- [6] M. Santhanam, M.D. Cohen, J. Olek, Sulfate attack research — whither now? *Cement Concr. Res.* 31 (6) (May 2001) 845–851, [https://doi.org/10.1016/S0008-8846\(01\)00510-5](https://doi.org/10.1016/S0008-8846(01)00510-5).
+- [7] G.K. Glass, N.R. Buenfeld, The influence of chloride binding on the chloride induced corrosion risk in reinforced concrete, *Corrosion Sci.* 42 (2) (Feb. 2000) 329–344, [https://doi.org/10.1016/S0010-938X\(99\)00083-9](https://doi.org/10.1016/S0010-938X(99)00083-9).
+- [8] J. Peng, S. Hu, J. Zhang, C.S. Cai, L. Yuan Li, Influence of cracks on chloride diffusivity in concrete: a five-phase mesoscale model approach, *Construct. Build. Mater.* 197 (Feb. 2019) 587–596, <https://doi.org/10.1016/J.CONBUILDMAT.2018.11.208>.
+- [9] A. Noushini, A. Castel, J. Aldred, A. Rawal, Chloride diffusion resistance and chloride binding capacity of fly ash-based geopolymer concrete, *Cem. Concr. Compos.* 105 (2020), 103290 <https://doi.org/10.1016/J.CEMCONCOMP.2019.04.006>, Jan.
+- [10] D. Li, L. Yuan Li, X. Wang, Chloride diffusion model for concrete in marine environment with considering binding effect, *Mar. Struct.* 66 (Jul. 2019) 44–51, <https://doi.org/10.1016/J.MARSTRUC.2019.03.004>.
+- [11] C. lin Zhang, W. kang Chen, S. Mu, B. Šavija, Q. feng Liu, Numerical investigation of external sulfate attack and its effect on chloride binding and diffusion in concrete, *Construct. Build. Mater.* 285 (May 2021) 122806, <https://doi.org/10.1016/J.CONBUILDMAT.2021.122806>.
+- [12] C. Arya, N.R. Buenfeld, J.B. Newman, Factors influencing chloride-binding in concrete, *Cement Concr. Res.* 20 (2) (Mar. 1990) 291–300, <https://doi.org/>
+
+- 10.1016/0008-8846(90)90083-A.
+- [13] J. Liu, J. Liu, Z. Huang, J. Zhu, W. Liu, W. Zhang, Effect of fly ash as cement replacement on chloride diffusion, chloride binding capacity, and micro-properties of concrete in a water soaking environment, Appl. Sci. 10 (18) (2020) 6271 <https://doi.org/10.3390/app10186271>, Sep.
+- [14] J. Liu, G. Ou, Q. Qiu, X. Chen, J. Hong, F. Xing, Chloride transport and microstructure of concrete with/without fly ash under atmospheric chloride condition, Construct. Build. Mater. 146 (Aug. 2017) 493–501, <https://doi.org/10.1016/J.CONBUILDMAT.2017.04.018>.
+- [15] Y. Wang, Z. Shui, X. Gao, R. Yu, Y. Huang, S. Cheng, Understanding the chloride binding and diffusion behaviors of marine concrete based on Portland limestone cement-alumina enriched pozzolans, Construct. Build. Mater. 198 (Feb. 2019) 207–217, <https://doi.org/10.1016/J.CONBUILDMAT.2018.11.270>.
+- [16] J. Du, Z. Tang, G. Li, H. Yang, L. Li, Key inhibitory mechanism of external chloride ions on concrete sulfate attack, Construct. Build. Mater. 225 (Nov. 2019) 611–619, <https://doi.org/10.1016/J.CONBUILDMAT.2019.07.263>.
+- [17] F. Shaheen, B. Pradhan, Role of chloride ion and cation type accompanied by sulfate ion on durability performance of concrete in conjoint chloride-sulfate environment, J. Mater. Civ. Eng. 32 (9) (2020), 04020264 [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0003319](https://doi.org/10.1061/(ASCE)MT.1943-5533.0003319), Sep.
+- [18] H. Sun, C. Jiang, K. Cao, D. Yu, W. Liu, X. Zhang, F. Xing, D. Zhao, Monitoring of steel corrosion and cracking in cement paste exposed to combined sulfate-chloride attack with X-ray microtomography, Construct. Build. Mater. 302 (2021), 124345 <https://doi.org/10.1016/J.CONBUILDMAT.2021.124345>, Oct.
+- [19] G. Zhao, J. Li, W. Shao, Effect of mixed chlorides on the degradation and sulfate diffusion of cast-in-situ concrete due to sulfate attack, Construct. Build. Mater. 181 (Aug. 2018) 49–58, <https://doi.org/10.1016/J.CONBUILDMAT.2018.05.251>.
+- [20] M. Maslehuddin, C.L. Page, A.I. Al-Mana, Effect of temperature on pore solution chemistry and reinforcement corrosion in contaminated concrete, Spec. Publ. Roy. Soc. Chem. 183 (1) (Jan. 1996) 67–75.
+- [21] F. Xu, Z. Yang, W. Liu, S. Wang, H. Zhang, Experimental investigation on the effect of sulfate attack on chloride diffusivity of cracked concrete subjected to composite solution, Construct. Build. Mater. 237 (2020), 117643 <https://doi.org/10.1016/J.CONBUILDMAT.2019.117643>, Mar.
+- [22] S. Cheng, Z. Shui, T. Sun, X. Gao, C. Guo, Effects of sulfate and magnesium ion on the chloride transportation behavior and binding capacity of Portland cement mortar, Construct. Build. Mater. 204 (Apr. 2019) 265–275, <https://doi.org/10.1016/J.CONBUILDMAT.2019.01.132>.
+- [23] H. Sun, H. Zou, X. Li, S.A. Memon, B. Yuan, F. Xing, X. Zhang, J. Ren, Combined effects of sulfate and chloride attack on steel reinforced mortar under drying-immersion cycles, Buildings 12 (8) (2022) 1252 <https://doi.org/10.3390/BUILDINGS12081252>, Aug.
+- [24] D. Sun, Z. Cao, C. Huang, K. Wu, G. De Schutter, L. Zhang, Degradation of concrete in marine environment under coupled chloride and sulfate attack: a numerical and experimental study, Case Stud. Constr. Mater. 17 (2022), e01218 <https://doi.org/10.1016/J.CSCM.2022.E01218>, Dec.
+- [25] A.A. Ramezaniapour, Cement Replacement Materials, Springer, Berlin, 2014.
+- [26] E. Ghiasvand, A.A. Ramezaniapour, A.M. Ramezaniapour, Effect of grinding method and particle size distribution on the properties of Portland-pozzolan cement, Construct. Build. Mater. 53 (Feb. 2014) 547–554, <https://doi.org/10.1016/J.CONBUILDMAT.2013.11.072>.
+- [27] D. Wang, C. Shi, N. Farzadnia, Z. Shi, H. Jia, A review on effects of limestone powder on the properties of concrete, Construct. Build. Mater. 192 (Dec. 2018) 153–166, <https://doi.org/10.1016/J.CONBUILDMAT.2018.10.119>.
+- [28] Z. Zolfagharnasab, A.A. Ramezaniapour, F. Bahman-Zadeh, Investigating the potential of low-grade calcined clays to produce durable LC3 binders against chloride ions attack, Construct. Build. Mater. 303 (2021), 124541 <https://doi.org/10.1016/J.CONBUILDMAT.2021.124541>, Oct.
+- [29] Y. Wang, Z. Shui, X. Gao, Y. Huang, R. Yu, G. Ling, Chloride binding behaviors of metakaolin-lime hydrated blends: influence of gypsum and atmospheric carbonation, Construct. Build. Mater. 201 (Mar. 2019) 380–390, <https://doi.org/10.1016/J.CONBUILDMAT.2018.12.162>.
+- [30] cd, T. Ikumi, I. Segura, Numerical assessment of external sulfate attack in concrete structures, A review", Cem. Concr. Res. 121 (Jul. 2019) 91–105 <https://doi.org/10.1016/J.CEMCONRES.2019.04.010>.
+- [31] M.M.A. Elahi, C.R. Shearer, A.N.R. Reza, A.K. Saha, M.N.N. Khan, M.M. Hossain, P.K. Sarker, Improving the sulfate attack resistance of concrete by using supplementary cementitious materials (SCMs): a review, Construct. Build. Mater. 281 (2021), 122628 <https://doi.org/10.1016/J.CONBUILDMAT.2021.122628>, Apr.
+- [32] D. Zou, S. Qin, T. Liu, A. Jivkov, Experimental and numerical study of the effects of solution concentration and temperature on concrete under external sulfate attack, Cement Concr. Res. 139 (2021), 106284 <https://doi.org/10.1016/J.CEMCONRES.2020.106284>, Jan.
+- [33] A. Rossetti, T. Ikumi, I. Segura, E.F. Irassar, Sulfate performance of blended cements (limestone and illite calcined clay) exposed to aggressive environment after casting, Cement Concr. Res. 147 (2021), 106495 <https://doi.org/10.1016/J.CEMCONRES.2021.106495>, Sep.
+- [34] W. Wilson, F. Georgeot, K. Scrivener, Unravelling chloride transport/microstructure relationships for blended-cement pastes with the mini-migration method, Cement Concr. Res. 140 (2021), 106264 <https://doi.org/10.1016/J.CEMCONRES.2020.106264>, Feb.
+- [35] W. Wilson, J.N. Gonthier, F. Georgeot, K.L. Scrivener, Insights on chemical and physical chloride binding in blended cement pastes, Cement Concr. Res. 156 (2022), 106747 <https://doi.org/10.1016/J.CEMCONRES.2022.106747>.
+- [36] A.A. Ramezaniapour, F. Bahman Zadeh, A. Zolfagharnasab, A.M. Ramezaniapour, Mechanical properties and chloride ion penetration of alkali activated slag concrete, in: High Tech Concrete: where Technology and Engineering Meet, Springer, 2018, pp. 2203–2212, [https://doi.org/10.1007/978-3-319-59471-2\\_252](https://doi.org/10.1007/978-3-319-59471-2_252).
+- [37] M. Zahedi, A.A. Ramezaniapour, A.M. Ramezaniapour, Evaluation of the mechanical properties and durability of cement mortars containing nanosilica and rice husk ash under chloride ion penetration, Construct. Build. Mater. 78 (Mar. 2015) 354–361, <https://doi.org/10.1016/J.CONBUILDMAT.2015.01.045>.
+- [38] J. Zuquan, Z. Xia, Z. Tiejun, L. Jianqing, Chloride ions transportation behavior and binding capacity of concrete exposed to different marine corrosion zones, Construct. Build. Mater. 177 (Jul. 2018) 170–183, <https://doi.org/10.1016/J.CONBUILDMAT.2018.05.120>.
+- [39] Iran's National Concrete Mixture Design, Road Housing, Urban Development Research Center, 2009 Tehran, Iran.
+- [40] ASTM C150/C150M-21: Standard Specification for Portland Cement, ASTM International, West Conshohocken, PA, 2021.
+- [41] D.A. Kulik, et al., GEM-Selektor geochemical modeling package: revised algorithm and GEMS3K numerical kernel for coupled simulation codes, 2012 171. Comput. Geosci. 17 (1) (2012) 1–24 <https://doi.org/10.1007/S10596-012-9310-6>, Aug.
+- [42] T.T. Wagner, D.A. Kulik, F.F. Hingerl, S.V. Dmytrievava, GEM-SELEKTOR geochemical modeling package: TSolMod library and data interface for multicomponent phase models, Can. Mineral. 50 (5) (2012) 1173–1195, Oct. <https://doi.org/10.3749/CANMIN.50.5.1173>.
+- [43] I.K. Karpov, K.V. Chudnenko, D.A. Kulik, O.V. Avchenko, V.A. Bychinskii, Minimization of gibbs free energy in geochemical systems by convex programming, Geochem. Int. 3 (1) (2001).
+- [44] I.K. Karpov, K.V. Chudnenko, D.A. Kulik, Modeling chemical mass transfer in geochemical processes; thermodynamic relations, conditions of equilibria and numerical algorithms, Am. J. Sci. 297 (8) (Oct. 1997) 767–806, <https://doi.org/10.2475/AJS.297.8.767>.
+- [45] B. Lothenbach, et al., Cemdata18: a chemical thermodynamic database for hydrated Portland cements and alkali-activated materials, Cement Concr. Res. 115 (Jan. 2019) 472–506, <https://doi.org/10.1016/J.CEMCONRES.2018.04.018>.
+- [46] T. Thoenen, W. Hummel, U. Bernerand, E. Curti, The PSI/Nagra Chemical Thermodynamic Database, 12/07", 2014.
+- [47] D.A. Kulik, Improving the structural consistency of C-S-H solid solution thermodynamic models, Cement Concr. Res. 41 (5) (May 2011) 477–495, <https://doi.org/10.1016/J.CEMCONRES.2011.01.012>.
+- [48] H. Helgeson, Theoretical prediction of the thermodynamic behavior of aqueous electrolytes by high pressures and temperatures; IV, calculation of activity coefficients, osmotic coefficients, and apparent molal and standard and relative partial molal properties to 600°C and 5kb, Am. J. Sci. 281 (10) (1981) 1249–1516 1981.
+- [49] ASTM C39/C39M-21: Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens, ASTM International, West Conshohocken, PA, 2021.
+- [50] ASTM C1585-20: Standard Test Method for Measurement of Rate of Absorption of Water by Hydraulic-Cement Concretes, ASTM International, West Conshohocken, PA, 2020.
+- [51] J. Ren, L. Zhang, R. San Nicolas, Degradation process of alkali-activated slag/fly ash and Portland cement-based pastes exposed to phosphoric acid, Construct. Build. Mater. 232 (2020), 117209 <https://doi.org/10.1016/J.CONBUILDMAT.2019.117209>, Jan.
+- [52] G.G. Ying, C. Song, J. Ren, S.Y. Guo, R. Nie, L. Zhang, Mechanical and durability-related performance of graphene/epoxy resin and epoxy resin enhanced OPC mortar, Construct. Build. Mater. 282 (May 2021) 122644, <https://doi.org/10.1016/J.CONBUILDMAT.2021.122644>.
+- [53] J. Ren, S.Y. Guo, T.J. Zhao, J.Z. Chen, R. San Nicolas, L. Zhang, Constructing a novel nano-TiO<sub>2</sub>/Epoxy resin composite and its application in alkali-activated
+
+- slag/fly ash pastes, *Construct. Build. Mater.* 232 (2020), 117218 <https://doi.org/10.1016/J.CONBUILDMAT.2019.117218>, Jan.
+- [54] J. Ren, L. Zhang, B. Walkley, J.R. Black, R. San Nicolas, R. Degradation resistance of different cementitious materials to phosphoric acid attack at early stage, *Cement Concr. Res.* 151 (2022), 106606 <https://doi.org/10.1016/J.CEMCONRES.2021.106606>, Jan.
+- [55] J. Ren, L. Zhang, Y. Zhu, Z. Li, R. San Nicolas, A comparative study on the degradation of alkali-activated slag/fly ash and cement-based mortars in phosphoric acid, *Front. Mater.* 9 (2022), 845349 <https://doi.org/10.3389/FMATS.2022.845349>, Mar.
+- [56] A.A. Ramezanianpour, A. Zolfagharnasab, F. Bahmanzadeh, A.M. Ramezanianpour, Assessment of high performance concrete containing mineral admixtures under sulfuric acid attack, *Amirkabir. J. Civ. Eng.* 50 (1) (Apr. 2018) 121–138, <https://doi.org/10.22060/CEEJ.2016.696>.
+- [57] A.H. Yadak Yaraghi, A.M. Ramezanianpour, A.A. Ramezanianpour, F. Bahman-Zadeh, A. Zolfagharnasab, Evaluation of test procedures for durability and permeability assessment of concretes containing calcined clay, *J. Build. Eng.* 58 (2022), 105016 <https://doi.org/10.1016/J.JOB.E.2022.105016>, Oct.
+- [58] *Standard Method of Test for Surface Resistivity Indication of Concrete's Ability to Resist Chloride Ion Penetration*, AASHTO T 358, American Association of State Highway and Transportation Officials, 2019, p. 10.
+- [59] *Nordtest Method: Concrete, Mortar and Cement-Based Repair Materials: Chloride Migration Coefficient from Non-steady-state Migration Experiments*, NT BUILD, 1999, p. 8 492, NORDTEST.
+- [60] *ASTM C1152/C1152M-20: Standard Test Method for Acid-Soluble Chloride in Mortar and Concrete*, ASTM International, West Conshohocken, PA, 2020.
+- [61] B. Andrade, et al., RILEM TC 178-TMC recommendation on Analysis of water soluble chloride content in concrete, *Mater. Struct.* 35 (253) (2002).
+- [62] *ASTM C1556-11a: Standard Test Method for Determining the Apparent Chloride Diffusion Coefficient of Cementitious Mixtures by Bulk Diffusion*, ASTM International, West Conshohocken, PA, 2016.
+- [63] *Nordtest Method: Concrete, Hardened: Accelerated Chloride Penetration*, NT BUILD, 1995, p. 5 443, NORDTEST.
+- [64] Z. Chen, H. Ye, Understanding the impact of main seawater ions and leaching on the chloride transport in alkali-activated slag and Portland cement, *Cement Concr. Res.* 164 (2023), 107063 <https://doi.org/10.1016/J.CEMCONRES.2022.107063>, Feb.
+- [65] A.M. Ramezanianpour, R.D. Hooton, A study on hydration, compressive strength, and porosity of Portland-limestone cement mixes containing SCMs, *Cem. Concr. Compos.* 51 (Aug. 2014) 1–13, <https://doi.org/10.1016/J.CEMCONCOMP.2014.03.006>.
+- [66] A.A. Ramezanianpour, E. Ghiasvand, I. Nickseresht, M. Mahdikhani, F. Moodi, Influence of various amounts of limestone powder on performance of Portland limestone cement concretes, *Cem. Concr. Compos.* 31 (10) (Nov. 2009) 715–720, <https://doi.org/10.1016/J.CEMCONCOMP.2009.08.003>.
+- [67] M. Antoni, J. Rossen, F. Martirena, K. Scrivener, Cement substitution by a combination of metakaolin and limestone, *Cement Concr. Res.* 42 (12) (2012) 1579–1589, Dec, <https://doi.org/10.1016/J.CEMCONRES.2012.09.006>.
+- [68] F. Bahman-Zadeh, A.A. Ramezanianpour, A. Zolfagharnasab, Effect of carbonation on chloride binding capacity of limestone calcined clay cement (LC3) and binary pastes, *J. Build. Eng.* 52 (2022), 104447 <https://doi.org/10.1016/J.JOB.E.2022.104447>, Jul.
+- [69] A.A. Ramezanianpour, A. Pilvar, M. Mahdikhani, F. Moodi, Practical evaluation of relationship between concrete resistivity, water penetration, rapid chloride penetration and compressive strength, *Construct. Build. Mater.* 25 (5) (May 2011) 2472–2479, <https://doi.org/10.1016/J.CONBUILDMAT.2010.11.069>.
+- [70] P.B. Bamforth, W.F. Price, M. Emerson, *An International Review of Chloride Ingress into Structural Concrete*, Transport Research Laboratory, Edinburgh, 1997.
+- [71] O.R. Ogiirigbo, L. Black, Chloride binding of GGBS concrete: influence of aluminium content, added sulphate and temperature, in: *Ibansil International Conference on Building Materials*, 2015, pp. 1506–1513.
+- [72] M. Otieno, H. Beushausen, M. Alexander, Effect of chemical composition of slag on chloride penetration resistance of concrete, *Cem. Concr. Compos.* 46 (Feb. 2014) 56–64, <https://doi.org/10.1016/J.CEMCONCOMP.2013.11.003>.
+- [73] Y. Xu, The influence of sulphates on chloride binding and pore solution chemistry, *Cement Concr. Res.* 27 (12) (1997) 1841–1850, Dec, [https://doi.org/10.1016/S0008-8846\(97\)00196-8](https://doi.org/10.1016/S0008-8846(97)00196-8).
+- [74] J.O. Ukpta, P.A. Muhammed Basheer, L. Black, Performance of plain and slag-blended cements and mortars exposed to combined chloride–sulfate solution, *Adv. Cement Res.* 30 (8) (Aug. 2018) 371–386, <https://doi.org/10.1680/JADCR.17.00121>.
+- [75] Y. Chen, J. Gao, L. Tang, X. Li, Resistance of concrete against combined attack of chloride and sulfate under drying–wetting cycles, *Construct. Build. Mater.* 106 (Mar. 2016) 650–658, <https://doi.org/10.1016/J.CONBUILDMAT.2015.12.151>.
+- [76] F. Shaheen, B. Pradhan, Influence of sulfate ion and associated cation type on steel reinforcement corrosion in concrete powder aqueous solution in the presence of chloride ions, *Cement Concr. Res.* 91 (Jan. 2017) 73–86, <https://doi.org/10.1016/J.CEMCONRES.2016.10.008>.
+- [77] M. Frias, S. Goñi, R. García, R.V. De La Villa, Seawater effect on durability of ternary cements. Synergy of chloride and sulphate ions, *Compos. B Eng.* 46 (Mar. 2013) 173–178, <https://doi.org/10.1016/J.COMPOSITESB.2012.09.089>.

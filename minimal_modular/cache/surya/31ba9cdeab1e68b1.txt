@@ -1,0 +1,594 @@
+
+
+![Check for updates icon](30a26f2d17ca95672702bf50fb4f0242_img.jpg)
+
+Check for updates icon
+
+# Evaluation of Concrete Bulk Resistivity as the Key Performance Index for Chloride Transport in Concrete and Rate of Hydration
+
+Parviz Ghoddousi<sup>1</sup> ![ORCID icon](c3d993ca47bfe2a953c700506ce31fa0_img.jpg) · Amir Masoud Salehi<sup>2</sup> · Ali Akbar Shirzadi Javid<sup>1</sup> · Mohammad Ali Etebari Ghasbeh<sup>3</sup> · Seyedeh Tina Sajjadi<sup>4</sup>
+
+Received: 28 April 2022 / Revised: 22 October 2022 / Accepted: 9 November 2022 / Published online: 14 December 2022
+
+© Iran University of Science and Technology 2022
+
+## Abstract
+
+In the last decades, various test methods have been developed to evaluate the resistance of concrete against chloride penetration. This study investigated twelve types of concrete to determine which test method is reliable for ranking concretes. The concrete evaluation included different water to binder ratios ( $w/b$ ) of 0.4, 0.45, and 0.50 with and without supplementary cementitious materials (SCMs), zeolite, and silica fume. The test methods used included the rapid chloride permeability test (RCPT), rapid chloride migration test (RCMT), salt ponding test (chloride profile), and bulk electrical resistivity. The test results revealed that all test methods are appropriate for diagnosing chloride penetration resistance grading of concrete and can be used as a performance indicator. This result indicates a proper correlation between the results of the tests. The finding showed that the limitation on the  $w/b$  ratio is inadequate to ensure high chloride penetration resistance, and the lowest chloride penetration was recorded for concrete with binary SCMs zeolite and silica fume. Results revealed that the increase in concrete electrical resistivity due to the replacement of pozzolans is much more significant than the  $w/b$  ratio effect. Also, it was found that electrical resistance is a function of pore structure and chemical composition of concrete pores, which is used as a performance index to save testing time and cost effectiveness.
+
+**Keywords** SCMs · Bulk electrical resistivity · Chloride ion · Ponding · RCMT · RCPT · Thermogravimetric analysis
+
+## 1 Introduction
+
+Determining a highly reliable indicator or test method to predict the performance of concrete in extreme environmental conditions has been a main area of research in the last four decades. Preventing damage to structures due to corrosion of reinforcement in concrete is much less expensive than repair. But it depends on proposing a method of evaluating the performance of concrete that is
+
+simple and reliable with minimum time-consuming without delay in the construction stage.
+
+The chloride ingress into concrete is a complex phenomenon involving multiple mechanisms. As such, a wide array of tests have been developed and used to evaluate the chloride resistance of concrete [1]. However, there is no strict way to categorize the existing methods [2]. Some types of methods that commonly used: the ponding test (or chloride penetration depth or profile) according to ASTM C 1543 [3], AASHTO T259 [4] and NT build 443 [5], rapid chloride permeability test (RCPT) standardized as AASHTO T27 [6] and ASTM C1202 [7], and the rapid migration test according to NT build 492 [8]. All these methods are non-steady-state tests. Regardless of the advantages and disadvantages of each test method, the relationship between the results of the methods has been studied by researchers.
+
+According to the RILEM report [9], experimental testing shows a good correlation between NT build 433, NT
+
+✉ Parviz Ghoddousi  
+Ghoddousi@iust.ac.ir
+
+<sup>1</sup> School of Civil Engineering, Iran University of Science and Technology, P.O. Box 16765-163, Narmak, Tehran, Iran
+
+<sup>2</sup> Faculty of Engineering, Kharazmi University of Tehran, Tehran, Iran
+
+<sup>3</sup> School of Civil Engineering, Iran University of Science and Technology, P.O. Box 16765-163, Narmak, Tehran, Iran
+
+<sup>4</sup> University of Guilan, Rasht, Guilan, Iran
+
+build 492, and ASTM C 1202. But, Obla et al. [10] reported that results from the chloride ponding test had been shown to not always correlate well with ASTM C1202 test results. Hino junior et al. [11] found that the correlation between ASTM C 1543 (ponding test) results were strong with the NT Build 492 test. Also, the two test methods, ASTM C 1202 and NT Build 492, have effects that follow the same trend in concrete quality.
+
+The concrete's mechanical and durability properties can be improved by supplemental cementitious materials (SCMs) such as fly ash, silica fume, metakaolin, blast furnace slag, and ternary blends [9, 12–14]. Silva et al. [14] conducted a literature review to identify the relative importance of the variables in the chloride diffusion coefficient. They concluded that the type of SCMs is the most relevant variable in reducing chloride diffusion and migration. Significant resistance against chloride ion penetration in concrete by incorporation SCMs and reduction water/binder ( $w/b$ ) ratio reported by other researchers such as Park et al. [15]. They demonstrated that the vast majority of concretes with SCMs at the same age and  $w/b$  showed a reduced diffusion coefficient for chloride ions. Riberio et al. [16] reported that the service life of concrete structures could not be associated with simple parameters such as the water/cement ratio. The chemical composition of cement, mineral additions, and the distribution of pore sizes affect the chloride fixation capacity and its ion mobility more significantly.
+
+From about three decades ago until recently, many research efforts have been invested in determining durability indicators based on concrete electrical resistivity [17–20]. Electrical resistivity is a fundamental property that describes the rate of ionic transport in concrete [21] and is related to the corrosion and protection of steel reinforcement [20]. The chloride diffusion of concrete is associated with the electrical resistivity of concrete [21]. Concrete electrical resistivity is a function of total porosity, distribution of pores, and chemical composition of the solution in the pores [22, 23].
+
+Moreover, electrical resistivity can be used in place of thermogravimetric analysis (TGA) to predict concrete properties and durability. Ghoddousi and Adelzade [24] found a correlation between  $\text{Ca}(\text{OH})_2$  content and the electrical resistivity of concrete over time.
+
+This paper is part of an extensive research study that examines the electrical resistivity of concrete as a reliable key performance index (KPI) of concrete. The relationship between the concrete electrical resistivity and three different diffusion and migration test methods is presented.
+
+## 2 Research Method
+
+### 2.1 Materials
+
+This study used an ASTM C150 type II Portland cement, silica fume, and zeolite as supplementary cementitious materials. The chemical compositions and physical properties of cement and SCMs are presented in Table 1.
+
+Crushed limestone aggregate was used as coarse aggregate with a nominal maximum size of 19.5 mm. The specific gravity and water absorption of coarse aggregate 2.55 and 1.8%, respectively, were measured according to ASTM C 127. As a fine aggregate, sand with a nominal size of 4.75 mm was used. The specific gravity and water absorption of sand, 2.60 and 3.9%, respectively, were measured according to ASTM C 128–12 [25]. The particle size distribution of both fine and coarse aggregates falls within the permissible limits based on ASTM C33/C33M-18 [26]. The grading curves of aggregates are presented in Fig. 1.
+
+A third-generation polycarboxylate-based superplasticizer (SP) was used. It was a brown solution with a specific gravity of 1.1. As a third-generation SP, it improves the workability of a concrete mix by electrostatic repulsion and steric hindrance [27].
+
+### 2.2 Mix Proportions
+
+In the present study, Iran's national mix design method has been used to determine the initial mix design of ordinary concretes. After making the test specimens, the proportions of the initial mixtures were determined based on the desired properties of fresh and hardened concrete. Normal concretes were made in three ratios of  $w/b$  0.4, 0.45, and 0.5 with a binder content of  $375 \text{ kg m}^{-3}$ . A mixture of 8% silica fume and 15% zeolite was prepared to evaluate the
+
+**Table 1** Characteristics of cement and SCMs
+
+| Components              | Cement | Silica fume | Zeolite |
+|-------------------------|--------|-------------|---------|
+| $\text{SiO}_2$          | 20.74  | 94          | 74.35   |
+| $\text{Al}_2\text{O}_3$ | 4.90   | 1           | 10.32   |
+| $\text{Fe}_2\text{O}_3$ | 3.50   | 0.1         | 0.81    |
+| $\text{CaO}$            | 62.95  | 1           | 1.37    |
+| $\text{MgO}$            | 1.2    | 0.6         | 0.61    |
+| $\text{SO}_3$           | 3.00   | 1.2         | –       |
+| LOI (%)                 | 1.56   | –           | –       |
+| SG                      | 3.150  | –           | –       |
+| $\text{Na}_2\text{O}$   | –      | –           | 1.22    |
+| $\text{K}_2\text{O}$    | –      | –           | 1.13    |
+
+LOI Loss on ignition, SG Specific gravity
+
+![Figure 1: Particle size distribution of sand and gravel. The graph plots Passing (%) on the y-axis (0 to 100) against Sieve size (mm) on a logarithmic x-axis (0.01 to 100). Three curves are shown: Aggregate (solid line with circles), U-Limit (solid line with squares), and L-Limit (dashed line with triangles). The Aggregate curve shows a peak passing percentage of approximately 95% at a sieve size of 10 mm. The U-Limit curve peaks at approximately 100% passing at 10 mm. The L-Limit curve peaks at approximately 100% passing at 100 mm.](3cab54230d8ae3b786ddda81346602cc_img.jpg)
+
+Figure 1: Particle size distribution of sand and gravel. The graph plots Passing (%) on the y-axis (0 to 100) against Sieve size (mm) on a logarithmic x-axis (0.01 to 100). Three curves are shown: Aggregate (solid line with circles), U-Limit (solid line with squares), and L-Limit (dashed line with triangles). The Aggregate curve shows a peak passing percentage of approximately 95% at a sieve size of 10 mm. The U-Limit curve peaks at approximately 100% passing at 10 mm. The L-Limit curve peaks at approximately 100% passing at 100 mm.
+
+**Fig. 1** Particle size distribution of sand and gravel
+
+effect of supplementary cementitious materials (SCMs). The amount of 8% and 15% for silica fume and zeolite are chosen as the optimal amounts of replacement for cement according to Hassan et al. [28] and Najimi et al. [29]. Concretes were made with a slump target of 80–120 mm. Superplasticizer was used to achieve this workability level. The proportions of the concrete mix design are given in Table 2.
+
+### 2.3 Preparation and Casting of Test Specimens
+
+After the mixing procedure, a slump test is performed on the mixtures. Then the mixture is molded for hardened tests. Specimens were stored until their test ages in three different exposure conditions, including standard curing, water containing 5% NaCl solution, and 20% NaCl solution. 100 mm cubic specimens were prepared for compressive strength test, the density of hardened concrete,
+
+electrical resistivity, and diffusion coefficient, based on the ponding test.
+
+Cylindrical specimens with a diameter of 100 mm and a height of 200 mm were prepared for RCPT and RCMT tests.
+
+### 2.4 Tests Procedure
+
+The workability of concretes was determined by the slump test based on ASTM C143 [30]. According to BS 1881 [31], cubic samples (100 mm) were molded for the compressive strength test. After 24 h of curing specimens in the laboratory with temperature-controlled  $18 \pm 2$  Celsius, these samples were removed from the mold, cured, and exposed to purpose conditions. After 28 days, the samples' compressive strength was measured by the hydraulic jack with a maximum loading capacity of 2000 KN. Also, the tests performed to evaluate the durability of concrete, and the degree of hydration are described below.
+
+#### 2.4.1 Ponding Test
+
+The ponding test was performed according to NT build 443 standards. This Nordtest method specifies a method for determining the penetration parameters to estimate chloride penetration resistance to hardened concrete. All the specimen surfaces except the exposed surface are coated with epoxy resin. A sample of water-saturated concrete is exposed to water containing sodium chloride. After 60 days of exposure, at least six powder samples were obtained by drilled core from the exposed surface to cover the chloride profile between the exposed surface and the depth where the penetrated chloride content has fallen to
+
+**Table 2** Proportioning of concrete mixtures
+
+| Mix Code | w/b  | Water Kg/m <sup>3</sup> | Cement | SF | Ze    | Sand   | Gravel | SP % (of binder content) | Slump cm |
+|----------|------|-------------------------|--------|----|-------|--------|--------|--------------------------|----------|
+| C0.4     | 0.4  | 150                     | 375    | 0  | 0     | 1095.9 | 730.6  | 0.51                     | 9        |
+| SF0.4    | 0.4  | 150                     | 345    | 30 | 0     | 1089.5 | 726.3  | 0.67                     | 12       |
+| ZE0.4    | 0.4  | 150                     | 319    | 0  | 56.25 | 1082.9 | 722    | 0.86                     | 8        |
+| SZ0.4    | 0.4  | 150                     | 289    | 30 | 56.25 | 1076.5 | 717.7  | 1.25                     | 10       |
+| C0.45    | 0.45 | 168.8                   | 375    | 0  | 0     | 1067   | 711.3  | 0.39                     | 11       |
+| SF0.45   | 0.45 | 168.8                   | 345    | 30 | 0     | 1060.6 | 707.1  | 0.52                     | 13       |
+| ZE0.45   | 0.45 | 168.8                   | 319    | 0  | 56.25 | 1054   | 702.6  | 0.73                     | 12       |
+| SZ0.45   | 0.45 | 168.8                   | 289    | 30 | 56.25 | 1047.6 | 698.4  | 0.96                     | 11       |
+| C0.5     | 0.5  | 187.5                   | 375    | 0  | 0     | 1038   | 692    | 0.19                     | 12       |
+| SF0.5    | 0.5  | 187.5                   | 345    | 30 | 0     | 1031.7 | 687.8  | 0.21                     | 9        |
+| ZE0.5    | 0.5  | 187.5                   | 319    | 0  | 56.25 | 1025.1 | 683.4  | 0.22                     | 7        |
+| SZ0.5    | 0.5  | 187.5                   | 289    | 30 | 56.25 | 1018.7 | 679.1  | 0.33                     | 10       |
+
+0.03% of the mass of the sample. The chloride diffusion coefficient,  $D_e$ , is obtained by curve-fitting the chloride penetration profile to Fick's second law:
+
+$$C(x, y) = C_s(C_s - C_i) \cdot \text{erf}\left(\frac{x}{\sqrt{4 \cdot D_e \cdot t}}\right), \quad (1)$$
+
+where  $\text{erf}$  is the error function,  $x$  is the depth below the exposed surface ( $m$ ), and  $t$  is the exposure time ( $t$ ).  $C(x, y)$  is the chloride concentration (mass %), measured at the depth  $x$  at the exposure time  $t$ ,  $C_s$  is the boundary condition at the exposed surface (mass %), and  $C_i$  is the initial chloride concentration measured on the concrete slice (mass %).  $D_e$  is the effective chloride transport coefficient ( $m^2 s^{-1}$ ).
+
+#### 2.4.2 Rapid Chloride Permeability Test (RCPT)
+
+Cylindrical specimens with a diameter of 100 mm and a thickness of 50 mm were tested at 28 days. Placing the sample specimens in a vacuum pump drained the samples' water, which was saturated with deionized water for 24 h. The specimens were subjected to 60 V between two cells containing 3% sodium chloride (NaCl) solution and 0.3 N sodium hydroxide (NaOH) solution for 6 h. The total charge passed through the concrete specimens was determined according to ASTM C1202.
+
+#### 2.4.3 Rapid Chloride Migration Test (RCMT)
+
+Cylindrical specimens with a 100 mm diameter and a 50 mm thickness were removed from the water after 28 days of curing, and excess water was wiped off from the surfaces of the samples. Specimens were placed in silicone cylindrical containers. The catholyte and anolyte reservoirs were filled with 12 L of 10% NaCl and 300 ml sodium hydroxide solution (0.3 M NaOH). The anode and cathode were connected to the power supply positive and negative poles, respectively, with a capacity of 0–60 V. According to NT build 492, the required voltage is set, and the initial current and temperature are recorded. The appropriate time for the test is selected, and the proper voltage is applied during this period. At the end of the trial, the final current and temperature of the specimens are recorded. Then samples were split axially into two pieces, and 0.1 M silver nitrate solution was sprayed on the freshly split section. The chloride penetration depth is measured according to the white silver chloride precipitation. Finally, the chloride ion migration coefficient is calculated using Eq. 2.
+
+$$D_{nssm} = \frac{0.0239(273 + T)L}{(U - 2)t} (X_d - 0.0238) \sqrt{\frac{(273 + T)LX_d}{(U - 2)}}, \quad (2)$$
+
+where  $D_{nssm}$  is the non-steady-state migration coefficient ( $\text{in} \times 10^{-12} m^2 s^{-1}$ ),  $T$  is the average value of the initial and final temperatures in the anolyte solution ( $^{\circ}\text{C}$ ),  $L$  is the thickness of the specimen (mm),  $t$  is the test duration (h),  $X_d$  the average value of the penetration depths (mm) and  $U$  is the absolute value of the applied voltage (V).
+
+#### 2.4.4 Electrical Resistivity
+
+This study utilized the bulk electrical resistivity method. An electrical resistance reading device fitted with a 1 Hz frequency was employed for this purpose. Then, 100 mm saturated cubic specimens with a dry surface were prepared after 28 days. Two brass plates were used to connect the two ends of the samples to the device. A conductive material is required to correctly connect brass plates to the concrete surface. Cement paste was used for this purpose.
+
+Each of the wires of the device connected to one of the brass plates, and the frequency of the device was set to 1 Hz. The specific electrical resistance of concrete is calculated using Eq. 3. In this equation,  $R$  is the electrical resistivity in ohms ( $\Omega$ ),  $\rho$  is the electrical resistivity in ohm meter ( $\Omega \cdot m$ ),  $L$  is the test length in meters (m), and  $A$  is the test cross-section in square meters ( $m^2$ ).
+
+$$\rho = \frac{RA}{L} \quad (3)$$
+
+#### 2.4.5 Thermogravimetric Analysis
+
+The thermal analysis technique investigates the hydration product phases in cement-based materials. In this method, the calcium hydroxide of mixtures is measured over time. The amount of  $\text{Ca}(\text{OH})_2$  shows a fraction volume of unreacted calcium hydroxide. In the cement and water reaction process, hydration is initiated, and different phases are produced. In the pozzolanic reaction, calcium
+
+![Bar chart showing Compressive Strength (MPa) versus Water/Cement ratio (W/C) for four concrete types: C (solid black), SF (diagonal lines), ZE (cross-hatch), and SZ (vertical lines). The chart shows that compressive strength decreases as the W/C ratio increases from 0.40 to 0.50. At W/C 0.40, strengths are approximately 43 MPa (C), 51 MPa (SF), 58 MPa (ZE), and 63 MPa (SZ). At W/C 0.45, strengths are approximately 38 MPa (C), 48 MPa (SF), 48 MPa (ZE), and 50 MPa (SZ). At W/C 0.50, strengths are approximately 34 MPa (C), 41 MPa (SF), 38 MPa (ZE), and 43 MPa (SZ).](06509cc49f3023389a3f15c106907140_img.jpg)
+
+| W/C  | C (MPa) | SF (MPa) | ZE (MPa) | SZ (MPa) |
+|------|---------|----------|----------|----------|
+| 0.40 | 43      | 51       | 58       | 63       |
+| 0.45 | 38      | 48       | 48       | 50       |
+| 0.50 | 34      | 41       | 38       | 43       |
+
+Bar chart showing Compressive Strength (MPa) versus Water/Cement ratio (W/C) for four concrete types: C (solid black), SF (diagonal lines), ZE (cross-hatch), and SZ (vertical lines). The chart shows that compressive strength decreases as the W/C ratio increases from 0.40 to 0.50. At W/C 0.40, strengths are approximately 43 MPa (C), 51 MPa (SF), 58 MPa (ZE), and 63 MPa (SZ). At W/C 0.45, strengths are approximately 38 MPa (C), 48 MPa (SF), 48 MPa (ZE), and 50 MPa (SZ). At W/C 0.50, strengths are approximately 34 MPa (C), 41 MPa (SF), 38 MPa (ZE), and 43 MPa (SZ).
+
+Fig. 2 Results of compressive strength in different concrete
+
+hydroxide (CH), made in the hydration reaction, is required to react with the  $\text{SiO}_2$  of SCMs.
+
+## 3 Results and Discussion
+
+### 3.1 Compressive Strength
+
+Since compressive strength is one of the indicators for evaluating the overall quality of concrete, this test was performed on 100 mm cubic specimens at 28 days.
+
+As expected, in all specimens, the 28-day compressive strength decreased with increasing  $w/b$  ratio. Figure 2 shows that both silica fume and zeolite pozzolans have increased the compressive strength of concrete in all  $w/b$  ratios, whether used alone or together. According to Madhuri et al. [32], by replacing part of the cement with zeolite up to 30%, the compressive strength of the concrete increases.
+
+In all ratios of  $w/b$ , silica fume with zeolite and control specimen (without SCMs) has the highest and lowest compressive strength, respectively. SZ-0.40 with 63 MPa showed the most increase, and C-0.50 with 35 MPa showed the most down compressive strength at 28 days.
+
+According to Fig. 2, one of the notable points that can be mentioned is that the effect of replacing SCMs in the lower ratio of  $w/b$  is more significant. The difference between concrete containing SCMs and control specimens with a  $w/b$  ratio of 0.40 varies between 18 and 45%. However, in samples with the 0.50 ratio, these figures are only between 12 and 27%.
+
+A great point in comparing specimens with silica fume and specimens containing zeolite is the difference in compressive strength between these specimens at different  $w/b$  ratios.
+
+As shown in Fig. 2, in the  $w/b$  ratio of 0.40, the 28-day compressive strength of the ZE-0.40 specimen is 58 MPa and about 12% higher than the specimen containing silica fume (SF-0.40). But when the  $w/b$  ratio increased to 0.50, silica fume performed better than zeolite. SF-0.50 achieved 42 MPa and was about 8% higher than ZE-0.50. At lower  $w/b$  ratios, zeolite performs better than silica fume at 28-day compressive strength and vice versa in higher  $w/b$  ratios. The compressive strength of these specimens in the ratio of 0.45 is approximately equal.
+
+A notable point is in SZ-0.45 specimens; the simultaneous presence of silica fume and zeolite in the  $w/b$  ratio of 0.45 at the age of 28-day did not make much difference compared to when each of these pozzolans was present in concrete alone. For compressive strength in the 0.45 ratio, the simultaneous use of these two pozzolans has no justification for strength.
+
+Comparing C-0.40 specimens with 0.5 ratio specimens containing pozzolans shows that the compressive strength of C-0.40 is higher than SF-0.50 and ZE-0.50 and equal to SZ-0.50. Therefore, it can be concluded that by constructing concretes with a lower  $w/b$  ratio without replacing part of the binder with SCMs, a higher 28-day compressive strength can be achieved compared to concretes containing SCMs but with a higher ratio of  $w/b$ . C-0.40 has 44 MPa, and SF-0.50 and ZE-0.50 have 42 and 39 MPa compressive strength, respectively.
+
+### 3.2 Pording Test
+
+Figure 3 shows diagrams of the amount of diffusion coefficient based on ponding for different  $w/b$  ratios at different depths. The results show that reducing the ratio of  $w/b$  minimizes the amount of chloride penetration in the concrete surface, but in the lower depths of concrete, there are no significant changes. SCMs also have a considerable effect on the penetration of chloride ions. Among SCMs, the replacement of zeolite and silica fume combination causes further improved the quality of concrete against the penetration of chloride ions.
+
+#### 3.2.1 Diffusion Coefficient Based on Pording Test
+
+The ponding test is one of the best and most accurate tests in the field of chloride ion penetration, and the results of the test are in the form of chloride ion profile and diffusion coefficient. The procedure for performing this test based on the ASTM C1152M [33] standard is described in Sect. 2.4.1. The values of the diffusion coefficient in different concrete are shown in Table 3.  $D_p$  is a short form for diffusion based on the ponding test. The results of the diffusion coefficient show that in concrete without cement substitute, reducing the  $w/b$  ratio reduces the diffusion coefficient.
+
+Also, using SCMs reduces the diffusion coefficient in all ratios of  $w/b$ , as mentioned in previous studies [32]. The best alternative is the combination of silica fume and zeolite.
+
+In the study of the effect of SCMs on the diffusion coefficient, it is observed that the silica fume substitution has caused a greater reduction in the diffusion coefficient than the zeolite. Zeolite replacement reduces the diffusion coefficient by 22 to 30%, whereas silica fume replacement raises the diffusion coefficient by 29 to 38%. The combination of silica fume and zeolite has had the most significant decrease in diffusion coefficient, causing diffusion coefficient to increase by 41, 36, and 30% at 0.5, 0.45, and 0.4  $w/b$  ratios. These results show that the most remarkable improvement in concrete quality against corrosion occurs
+
+![Figure 3: Chloride penetration in concrete. Three line graphs (a, b, c) show chloride concentration (mass %) vs depth (mm) for different w/b ratios (0.5, 0.45, 0.4) and SCM replacements (C, SF, ZE, SZ).](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 3 consists of three line graphs (a, b, c) showing chloride concentration (mass %) on the y-axis (0 to 1.4) versus depth (mm) on the x-axis (0 to 50). Each graph compares four concrete mixtures: C-0.5 (blue circles), SF-0.5 (orange crosses), ZE-0.5 (grey squares), and SZ-0.5 (yellow triangles) for graph (a); C-0.45 (blue circles), SF-0.45 (orange crosses), ZE-0.45 (grey squares), and SZ-0.45 (yellow triangles) for graph (b); and C-0.4 (blue circles), SF-0.4 (orange crosses), ZE-0.4 (grey squares), and SZ-0.4 (yellow triangles) for graph (c). In all cases, chloride concentration decreases as depth increases, with higher w/b ratios and the presence of silica fume (SF) and zeolite (ZE) generally resulting in lower chloride concentrations.
+
+| Depth (mm) | w/b = 0.5 (a) |        |        |        | w/b = 0.45 (b) |         |         |         | w/b = 0.4 (c) |        |        |        |
+|------------|---------------|--------|--------|--------|----------------|---------|---------|---------|---------------|--------|--------|--------|
+|            | C-0.5         | SF-0.5 | ZE-0.5 | SZ-0.5 | C-0.45         | SF-0.45 | ZE-0.45 | SZ-0.45 | C-0.4         | SF-0.4 | ZE-0.4 | SZ-0.4 |
+| 5          | 1.3           | 1.0    | 1.0    | 0.8    | 1.2            | 1.0     | 0.9     | 0.8     | 1.0           | 0.8    | 0.8    | 0.7    |
+| 15         | 0.5           | 0.5    | 0.3    | 0.2    | 0.4            | 0.3     | 0.2     | 0.15    | 0.4           | 0.3    | 0.25   | 0.2    |
+| 25         | 0.25          | 0.2    | 0.15   | 0.1    | 0.2            | 0.15    | 0.1     | 0.08    | 0.15          | 0.1    | 0.1    | 0.08   |
+| 35         | 0.15          | 0.1    | 0.08   | 0.05   | 0.1            | 0.08    | 0.05    | 0.04    | 0.08          | 0.05   | 0.05   | 0.04   |
+| 45         | 0.1           | 0.05   | 0.04   | 0.03   | 0.05           | 0.04    | 0.03    | 0.02    | 0.04          | 0.03   | 0.03   | 0.02   |
+
+Figure 3: Chloride penetration in concrete. Three line graphs (a, b, c) show chloride concentration (mass %) vs depth (mm) for different w/b ratios (0.5, 0.45, 0.4) and SCM replacements (C, SF, ZE, SZ).
+
+**Fig. 3** Chloride penetration in concrete with **a**  $w/b = 0.5$ , **b**  $w/b = 0.45$ , **c**  $w/b = 0.4$
+
+in the ratio of  $w/b$  0.4, and the most negligible improvement in the ratio of  $w/b$  occurs at 0.5.
+
+Reducing the  $w/b$  ratio in concrete with different SCMs has had different effects. In concrete without replacement, reducing the  $w/b$  ratio from 0.5 to 0.4 has increased the diffusion coefficient by 25%. On the other hand, in concrete containing different pozzolans, this amount of improvement (by reducing the ratio of  $w/b$ ) decreases. In concrete containing zeolite, reducing the  $w/b$  ratio from 0.5 to 0.4 improved the diffusion coefficient by 17%. In concrete containing silica fume and both silica fume and zeolite, this amount was 15% and 17%, respectively.
+
+### 3.3 Rapid Chloride Migration Test (RCMT)
+
+Rapid chloride migration test (RCMT), according to NT BUILD 492 standard, is a non-steady-state simulation that evaluates concrete's resistance to chloride penetration. The process of performing this test is described in Sect. 2.4.3. The diffusion coefficient based on RCMT results in concretes is presented in Table 3.
+
+As Park et al. and Yu et al. [15, 34] showed, increasing the  $w/b$  ratio increases the diffusion coefficient. An overview of Table 3 shows increasing the  $w/b$  ratio in all concrete (with and without SCMs) reduces the strength of concrete against chloride penetration.
+
+The resistance to chloride ion penetration depends on the binder, and the highest resistance is related to the combination of silica fume and zeolite. Also, silica fume has reduced the diffusion coefficient more than the replacement of zeolite.
+
+In the study of the effect of SCMs replacement on the RCMT test, it is observed that zeolite causes minor improvement by decreasing the  $w/b$  ratio. The amount of reduction of  $D_{RCM}$  by replacement of zeolite in  $w/b$  0.5, 0.45, and 0.4 are 42, 36, and 67%, respectively. But with the silica fume replacement in these three ratios of  $w/b$ , the resistance to chloride ion penetration has increased by 60, 49, and 72%. However, the highest increase in chloride ion permeability is related to the combination of silica fume and zeolite, which caused a 70, 66, and 83% increase in RCMT in three ratios of  $w/b$  0.5, 0.45, and 0.4, respectively. These results show that the most significant
+
+**Table 3** Results of concrete diffusion coefficient based on ponding test, Rapid Chloride Migration Test (RCMT), and Rapid Chloride Permeability Test (RCPT)
+
+| Mix code | Diffusion coefficient based on ponding test<br>$D_p (m^2/s \times 10^{-12})$ | RCMT test result<br>$D_{RCMT} (m^2/s \times 10^{-12})$ | RCPT test result<br>Charge passed (coulomb) |
+|----------|------------------------------------------------------------------------------|--------------------------------------------------------|---------------------------------------------|
+| C-0.4    | 7.84                                                                         | 10.62                                                  | 3449                                        |
+| SF-0.4   | 5.58                                                                         | 3.00                                                   | 791                                         |
+| ZE-0.4   | 6.13                                                                         | 3.56                                                   | 1007                                        |
+| SZ-0.4   | 5.55                                                                         | 1.78                                                   | 359                                         |
+| C-0.45   | 8.94                                                                         | 13.08                                                  | 4743                                        |
+| SF-0.45  | 6.04                                                                         | 6.67                                                   | 1060                                        |
+| ZE-0.45  | 6.53                                                                         | 8.38                                                   | 1296                                        |
+| SZ-0.45  | 5.73                                                                         | 4.44                                                   | 647                                         |
+| C-0.5    | 10.54                                                                        | 18.71                                                  | 6359                                        |
+| SF-0.5   | 6.58                                                                         | 7.44                                                   | 2210                                        |
+| ZE-0.5   | 7.40                                                                         | 10.87                                                  | 2589                                        |
+| SZ-0.5   | 6.22                                                                         | 5.60                                                   | 1348                                        |
+
+improvement in concrete quality against corrosion occurs in the ratio of  $w/b$  0.4 and little progress in the proportion of 0.45.
+
+Reducing the  $w/b$  ratio in concrete with different SCMs has had other effects. In concrete without SCMs, reducing the  $w/b$  ratio from 0.5 to 0.45 increased the chloride ion permeability resistance by about 30%, and reducing the  $w/b$  ratio from 0.5 to 0.4 increased the chloride ion permeability resistance by about 43%. Improving the quality of concrete by lowering the  $w/b$  ratio from 0.5 to 0.45 in concrete containing silica fume has been 10%. This improvement in concrete contains zeolite, and the combination of zeolite and silica fume is above 20%, but reducing the  $w/b$  ratio from 0.5 to 0.4, has improved concrete resistance against chloride ion penetration by more than 60%. These results show that the  $w/b$  ratio of 0.4 significantly enhances the quality of all concretes.
+
+### 3.4 Rapid Chloride Permeability Test (RCPT)
+
+The rapid chloride permeability test is used to evaluate and estimate durability in concrete. The results of the RCPT test are shown in Table 3. According to ASTM C1202 standard, four charge passing ranges of less than 1000, 1000–2000, 2000–4000, and more than 4000 coulombs indicate the very low, low, medium, and high penetration of chloride ions in concrete, respectively. It can be observed obviously in Table 3 that specimens without SCMs had bad performance against corrosion. In mixtures with  $w/b$  ratios of 0.50 and 0.45, the chloride diffusion rate is in the high zone, and the 0.40 ratio has located in the medium zone. As expected, the resistance of concrete to chloride ions increased with decreasing  $w/b$  ratio; at the age
+
+of 28 days, C-0.45 and C-0.40 specimens were corroded 36 and 53% less than C-0.50, respectively, in the presence of chloride ions. C-0.50 with 6350 coulombs passed charge showed the highest penetration rate among all specimens in this study.
+
+According to Table 3, the presence of SCMs has been very effective in preventing chloride penetration into concrete and corrosion of reinforcement. The difference between the passing charge rate in the concrete containing SCMs and control specimens is quite remarkable.
+
+Generally, it seems that the performance of silica fume in preventing the penetration of chloride ions into concrete has been better than zeolite. Specimens containing silica fume in all three  $w/b$  ratios performed 75% better than their control specimens on average. This number was 69% for samples with zeolite.
+
+Also, in  $w/b$  ratios of 0.5, 0.45, and 0.40, specimens with silica fume passed 15, 18, and 21 percent less charge than specimens containing zeolite. It seems that the lower the  $w/b$  ratio, the silica fume has a better resistance against the penetration of chloride in comparison to the zeolite.
+
+The best result in the RCPT test among all specimens was observed in the SZ mixture containing silica fume and zeolite. SZ-0.50, SZ-0.45, and SZ-0.40 had 82%, 86%, and 90% less passing charge than their control specimens, respectively. SZ-0.40 showed the best resistance against chloride ions among all mixtures, with a passing amount of 359 coulombs.
+
+In  $w/b$  ratios of 0.45 and 0.40, the chloride ion penetrability based on charge passed is less than 1000 coulombs (very low penetration zone). In  $w/b$  ratios of 0.50 with less than 2000 coulombs (low penetration zone), this combination performs acceptably against corrosion.
+
+![Bar chart showing Electrical Resistivity (Ω·m) for various mix codes under three curing conditions: Water (blue), 5% NaCl (orange), and 20% NaCl (hatched). The mix codes are C0.4, SF0.4, ZE0.4, SZ0.4, C0.45, SF0.45, ZE0.45, SZ0.45, C0.5, SF0.5, ZE0.5, and SZ0.5. Resistivity generally decreases with higher chloride concentration and increases with the use of SCMs.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+| Mix Code | Water (Ω·m) | 5% NaCl (Ω·m) | 20% NaCl (Ω·m) |
+|----------|-------------|---------------|----------------|
+| C0.4     | ~40         | ~30           | ~25            |
+| SF0.4    | ~300        | ~180          | ~150           |
+| ZE0.4    | ~160        | ~140          | ~120           |
+| SZ0.4    | ~480        | ~420          | ~380           |
+| C0.45    | ~40         | ~30           | ~25            |
+| SF0.45   | ~220        | ~160          | ~140           |
+| ZE0.45   | ~140        | ~120          | ~100           |
+| SZ0.45   | ~460        | ~400          | ~360           |
+| C0.5     | ~40         | ~30           | ~25            |
+| SF0.5    | ~120        | ~100          | ~80            |
+| ZE0.5    | ~100        | ~80           | ~60            |
+| SZ0.5    | ~360        | ~320          | ~280           |
+
+Bar chart showing Electrical Resistivity (Ω·m) for various mix codes under three curing conditions: Water (blue), 5% NaCl (orange), and 20% NaCl (hatched). The mix codes are C0.4, SF0.4, ZE0.4, SZ0.4, C0.45, SF0.45, ZE0.45, SZ0.45, C0.5, SF0.5, ZE0.5, and SZ0.5. Resistivity generally decreases with higher chloride concentration and increases with the use of SCMs.
+
+**Fig. 4** Electrical resistivity of concrete in different curing conditions
+
+The difference in chloride penetration between the specimens containing each silica fume and zeolite, alone or simultaneously, compared with the control sample, is quite apparent. This difference is more significant in the lower  $w/b$  ratio. As seen in Table 3, by replacing part of the binder with each of the SCMs, the resistance of concrete to chloride ion corrosion can be significantly increased. For instance, the passing charge through SF0.50 and ZE0.50 was 70% and 65% lower than C0.50, respectively.
+
+In classifying specimens according to ASTM C1202 standard, it can be concluded that to prevent intensive corrosion of concrete, either the ratio of  $w/b$  should be reduced, or SCMs should be used. As seen from the results, reducing the  $w/b$  ratio can prevent corrosion of the reinforcement to a limited and insufficient extent. Therefore, the better option is to use SCMs.
+
+As shown in Table 3, concrete corrosion was shifted from the “high” to the “medium” penetration zone by replacing part of the cement with silica fume or zeolite pozzolans in a  $w/b$  ratio of 0.5. The penetration zone changed to the “low” zone by replacing the cement by combining these two pozzolans.
+
+In the  $w/b$  ratio of 0.45, the shift was from the “high” to “low” and “very low” zone, and the ratio of 0.4 was from the “medium” to the “very low” penetration zone.
+
+### 3.5 Electrical Resistivity
+
+Figure 4 shows the electrical resistivity of different mixtures in three types of curing conditions. According to the results, the lowest electrical resistivity values are related to concrete without SCMs. In these concretes, reducing the  $w/b$  ratio causes to decrease in the electrical resistivity very little. SCMS replacement significantly increases electrical resistivity. Among the SCMs, silica fume has increased the electrical resistivity more than zeolite. But the combination of silica fume and zeolite causes the greatest increase in electrical resistivity. A noteworthy point in concretes
+
+![Scatter plot comparing RCPT and RCMT test results for all specimens. The x-axis is 'charge passed (coulomb)' and the y-axis is 'DRCMT (m2/s × 10^-12)'. A linear regression line is shown with the equation DRCMT = 0.0025DRCPT + 2.4221 and R^2 = 0.9141.](2396add2849eccefcbcfbe1c7142a253_img.jpg)
+
+Scatter plot comparing RCPT and RCMT test results for all specimens. The x-axis is 'charge passed (coulomb)' and the y-axis is 'DRCMT (m2/s × 10^-12)'. A linear regression line is shown with the equation DRCMT = 0.0025DRCPT + 2.4221 and R^2 = 0.9141.
+
+**Fig. 5** Comparison of RCPT and RCMT test of all specimens
+
+containing SCMs is the significant effect of the  $w/b$  ratio on electrical resistivity. Reducing the  $w/b$  ratio significantly increases the electrical resistivity in concretes containing silica fume or zeolite.
+
+Curing concrete in water containing chloride with different concentrations reduces the electrical resistivity of all concretes without SCMs and with SCMs. Increasing the chloride concentration from 5 to 20% further reduces the electrical resistivity. The least effect of chloride solution exposure is related to concretes containing zeolite. Replacement of zeolite in concrete reduces the electrical resistivity in all  $w/b$  ratios, and the impact of chloride solution exposure is almost the same as that of concrete without SCMs. The effect of chloride on electrical resistivity in concrete containing silica fume is insignificant at a  $w/b$  ratio of 0.5. However, by decreasing the ratio of  $w/b$ , chlorine significantly affects electrical resistance and causes it to be greatly reduced. In these concretes, increasing the concentration has little effect on changes in electrical resistivity.
+
+In concrete containing a combination of silica fume and zeolite, in different ratios of  $w/b$ , the effect of chloride is significant, and with increasing chloride concentration, the electrical resistivity decreases sharply.
+
+![Scatter plot comparing RCPT and RCMT test results based on pozzolans (NC, SF, ZE, SZ). The x-axis is 'charge passed (coulomb)' and the y-axis is 'DRCMT (m2/s × 10^-12)'. Vertical dashed lines separate the data series.](dba42063d2ba87f5d6f4fab4882b5d0d_img.jpg)
+
+Scatter plot comparing RCPT and RCMT test results based on pozzolans (NC, SF, ZE, SZ). The x-axis is 'charge passed (coulomb)' and the y-axis is 'DRCMT (m2/s × 10^-12)'. Vertical dashed lines separate the data series.
+
+**Fig. 6** Comparison of RCPT and RCMT test results based on pozzolans
+
+![Figure 7: A scatter plot comparing the results of the RCPT (Rapid Chloride Permeability Test) and the Ponging test. The x-axis represents 'charge passed (coulomb)' ranging from 0 to 7000. The y-axis represents 'Dp (m2/s > 10-12)' ranging from 0 to 12. The data points show a clear linear relationship, with a regression line and the equation Dp = 0.0008DRCPT + 5.1623 and R^2 = 0.9836 displayed on the plot.](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+Figure 7: A scatter plot comparing the results of the RCPT (Rapid Chloride Permeability Test) and the Ponging test. The x-axis represents 'charge passed (coulomb)' ranging from 0 to 7000. The y-axis represents 'Dp (m2/s > 10-12)' ranging from 0 to 12. The data points show a clear linear relationship, with a regression line and the equation Dp = 0.0008DRCPT + 5.1623 and R^2 = 0.9836 displayed on the plot.
+
+Fig. 7 Comparison of ponding and RCPT tests
+
+### 3.6 Relationship Between RCPT and RCMT Tests
+
+To compare and evaluate the results of the rapid chloride permeability test and the rapid chloride migration test, Fig. 5 is presented. This comparison seems important since both tests are based on the resistance of concrete against chloride ion penetration.
+
+According to Fig. 5, as shown in the results of each experiment separately, by reducing the ratio of  $w/b$ , the resistance of concrete to chloride ion penetration increased. Reduction of passed charge rate and chloride migration coefficient in lower  $w/b$  ratios was observed in both control specimens (without SCMs) and samples containing SCMs.
+
+It seems to be a linear relationship between these two tests in concrete with an acceptable error.
+
+$$DRCMT = 0.0025DRCPT + 2.4221, \quad (4)$$
+
+$$R^2 = 0.9141,$$
+
+where DRCMT is the rapid chloride migration test coefficient, and DRCPT is the rapid chloride permeability test coefficient.
+
+A notable point is reducing the penetration of chloride in the specimens. As can be seen in Fig. 6, the trend of increasing the resistance of concrete to chloride penetration in concrete with different SCMs was almost the same and different from the control specimens. In concrete without SCMs, the graph slope decreases more when the  $w/b$  ratio
+
+drops from 0.50 to 0.45 than when it declines from 0.45 to 0.40. This trend is reversed in the case of specimens containing each of the silica fume and zeolite alone or simultaneously; the slope of diagrams from 0.45 to 0.40 is much higher than the 0.50 to 0.45 ratios.
+
+The control sample observed the most significant reduction in chloride ion penetration by reducing the  $w/b$  ratio from 0.50 to 0.45. In the process of lowering the  $w/b$  ratio from 0.45 to 0.40, the slope of the specimens containing SCMs is relatively steep. This indicates that the ratio of the reduction in migration coefficient rate to the decrease in passed charge rate has been higher. The chloride migration coefficient in this range has decreased by an average of 57%.
+
+### 3.7 Relationship Between Ponding and RCPT Tests
+
+The ponding test is the most accurate test to determine the penetration of chloride ions in concrete. However, because performing this test is difficult, time-consuming, and expensive, accelerated tests such as RCPT have been used instead of that test. As a result, a comparison between the results of these two tests was conducted to verify the accuracy of the accelerated chloride ion test in concrete, which is discussed below.
+
+The first point observed in Fig. 7 is the linear relationship between the results of the two tests. According to Fig. 7, the RCPT and ponding tests are linearly related in SCMs present or absent at all  $w/b$  ratios.
+
+$$D_p = 0.0008DRCPT + 5.1623, \quad (5)$$
+
+$$R^2 = 0.9836,$$
+
+where  $D_p$  and DRCPT are diffusion based on ponding and passed charged, respectively, thus, it is concluded that despite the drawbacks of the RCPT test (rising specimen temperature), the results have acceptable accuracy.
+
+It seems that using the result of the rapid chloride permeability test, the amount of penetrated chloride in concrete can be easily calculated at high speed and an acceptable error.
+
+**Table 4** Chloride diffusion coefficient values obtained from the ponding test and rapid chloride migration test (RCMT) in different concrete
+
+| w/b  | Ponding                                  |  | RCMT  |  | Ponding |  | RCMT |  | Ponding |  | RCMT  |  |      |  |      |
+|------|------------------------------------------|--|-------|--|---------|--|------|--|---------|--|-------|--|------|--|------|
+|      | NC                                       |  | SF    |  | ZE      |  | SZ   |  |         |  |       |  |      |  |      |
+|      | (m <sup>2</sup> /s × 10 <sup>-12</sup> ) |  |       |  |         |  |      |  |         |  |       |  |      |  |      |
+| 0.4  | 7.89                                     |  | 10.61 |  | 5.58    |  | 3.00 |  | 6.14    |  | 3.55  |  | 5.55 |  | 1.77 |
+| 0.45 | 8.94                                     |  | 13.1  |  | 6.04    |  | 6.67 |  | 6.54    |  | 8.38  |  | 5.73 |  | 4.44 |
+| 0.5  | 10.54                                    |  | 18.71 |  | 6.58    |  | 7.43 |  | 7.40    |  | 10.87 |  | 6.22 |  | 5.6  |
+
+![Figure 8: Comparison of ponding and RCMT tests. A scatter plot showing the relationship between Dp (m2/s x 10-12) on the y-axis (0 to 12) and DRCMT (m2/s x 10-12) on the x-axis (0 to 20). The data points show a positive linear correlation. The regression equation is Dp = 0.3032DRCMT + 4.5453 with R^2 = 0.9359.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 8: Comparison of ponding and RCMT tests. A scatter plot showing the relationship between Dp (m2/s x 10-12) on the y-axis (0 to 12) and DRCMT (m2/s x 10-12) on the x-axis (0 to 20). The data points show a positive linear correlation. The regression equation is Dp = 0.3032DRCMT + 4.5453 with R^2 = 0.9359.
+
+Fig. 8 Comparison of ponding and RCMT tests
+
+### 3.8 Relationship Between Ponding and RCMT Tests
+
+In this section, the values of diffusion coefficient obtained from ponding and RCMT test in different concrete are investigated.
+
+![Figure 9(a): Relationship between electrical resistivity and Ponding test for concrete exposed to water. A scatter plot showing Dp (m2/s x 10-12) on the y-axis (0 to 12) versus electrical resistivity (Ω.m) on the x-axis (0 to 300). The data points show a negative correlation. The regression equation is Dp = 21.089ER - 0.239 with R^2 = 0.8534.](33228b4227fa57e1477b27b9e07483e6_img.jpg)
+
+Figure 9(a): Relationship between electrical resistivity and Ponding test for concrete exposed to water. A scatter plot showing Dp (m2/s x 10-12) on the y-axis (0 to 12) versus electrical resistivity (Ω.m) on the x-axis (0 to 300). The data points show a negative correlation. The regression equation is Dp = 21.089ER - 0.239 with R^2 = 0.8534.
+
+(a) exposed to water
+
+![Figure 9(b): Relationship between electrical resistivity and Ponding test for concrete exposed to 5% NaCl. A scatter plot showing Dp (m2/s x 10-12) on the y-axis (0 to 12) versus electrical resistivity (Ω.m) on the x-axis (0 to 300). The data points show a negative correlation. The regression equation is Dp = 21.114ER - 0.247 with R^2 = 0.858.](df476ed6ad0bb890c67aa63e7647d071_img.jpg)
+
+Figure 9(b): Relationship between electrical resistivity and Ponding test for concrete exposed to 5% NaCl. A scatter plot showing Dp (m2/s x 10-12) on the y-axis (0 to 12) versus electrical resistivity (Ω.m) on the x-axis (0 to 300). The data points show a negative correlation. The regression equation is Dp = 21.114ER - 0.247 with R^2 = 0.858.
+
+(b) exposed to 5% NaCl
+
+![Figure 9(c): Relationship between electrical resistivity and Ponding test for concrete exposed to 20% NaCl. A scatter plot showing Dp (m2/s x 10-12) on the y-axis (0 to 12) versus electrical resistivity (Ω.m) on the x-axis (0 to 300). The data points show a negative correlation. The regression equation is Dp = 20.201ER - 0.248 with R^2 = 0.8945.](58de972a8c79c238b69cbeeafcc8d5fb_img.jpg)
+
+Figure 9(c): Relationship between electrical resistivity and Ponding test for concrete exposed to 20% NaCl. A scatter plot showing Dp (m2/s x 10-12) on the y-axis (0 to 12) versus electrical resistivity (Ω.m) on the x-axis (0 to 300). The data points show a negative correlation. The regression equation is Dp = 20.201ER - 0.248 with R^2 = 0.8945.
+
+(c) exposed to 20% NaCl
+
+Fig. 9 Relationship between electrical resistivity and Ponding test
+
+Table 4 shows the chloride ion diffusion coefficient values obtained from ponding and chloride ion migration (RCMT) tests. A comparison of values shows that in concrete without cement substitute, the amount of diffusion coefficient obtained from RCMT is significantly higher than the diffusion coefficient-based ponding test. This difference is between 5 and 8 units. But with the replacement of cementitious materials, this difference is not the same and varies in different ratios of  $w/b$ . For the  $w/b$  ratio of 0.5, the value obtained from the RCMT test is generally less than that obtained from the ponding. In concrete containing silica fume-zeolite composition, the amount received from ponding is generally higher than that obtained from RCMT.
+
+Figure 8 shows the relationship between the ponding test's diffusion coefficients and the RCMT test results. Based on the drawn linear fit, there is a good synchronization between these two experiments, and the  $R^2$  coefficient is about 0.93.
+
+![Figure 10: A scatter plot showing the relationship between electrical resistivity (Ω.m) on the x-axis (0 to 600) and the diffusion coefficient Dp (m²/s x 10⁻¹²) on the y-axis (5 to 11). Three data series are shown for different w/b ratios: 0.4 (blue circles), 0.45 (orange triangles), and 0.5 (grey squares). All series show a decreasing trend, with higher w/b ratios resulting in higher Dp values for a given resistivity. The data points are approximately: (0.4) (50, 7.8), (100, 6.8), (200, 6.1), (300, 5.7), (400, 5.5), (500, 5.4); (0.45) (50, 8.8), (100, 7.5), (200, 6.5), (300, 6.0), (400, 5.8), (500, 5.6); (0.5) (50, 10.5), (100, 7.2), (200, 6.2), (300, 5.8), (400, 5.6), (500, 5.5).](10c82dcc5f2c237961329dd29d65859c_img.jpg)
+
+Figure 10: A scatter plot showing the relationship between electrical resistivity (Ω.m) on the x-axis (0 to 600) and the diffusion coefficient Dp (m²/s x 10⁻¹²) on the y-axis (5 to 11). Three data series are shown for different w/b ratios: 0.4 (blue circles), 0.45 (orange triangles), and 0.5 (grey squares). All series show a decreasing trend, with higher w/b ratios resulting in higher Dp values for a given resistivity. The data points are approximately: (0.4) (50, 7.8), (100, 6.8), (200, 6.1), (300, 5.7), (400, 5.5), (500, 5.4); (0.45) (50, 8.8), (100, 7.5), (200, 6.5), (300, 6.0), (400, 5.8), (500, 5.6); (0.5) (50, 10.5), (100, 7.2), (200, 6.2), (300, 5.8), (400, 5.6), (500, 5.5).
+
+**Fig. 10** Relationship between electrical resistivity and Ponging test in different  $w/b$  ratios
+
+**Table 5** The equation between electrical resistivity and Ponging test
+
+| $w/b$ ratio | Power equation     | $R^2$ |
+|-------------|--------------------|-------|
+| 0.4         | $14.675x^{-0.164}$ | 0.956 |
+| 0.45        | $18.358x^{-0.198}$ | 0.948 |
+| 0.5         | $22.314x^{-0.228}$ | 0.881 |
+
+$$D_p = 0.3032D_{RCMT} + 4.5453, \quad (6)$$
+
+$$R^2 = 0.9359,$$
+
+where  $D_p$  and  $D_{RCMT}$  are diffusions based on ponding and RCMT tests, respectively. Ru He et al. and Rilem TC211-PAE [35, 36] studies observed a relatively similar relationship. Although Rui He et al. [36] equations were calculated for mortar and paste, results showed a good trend and coordination with previous studies.
+
+### 3.9 Relationship Between Electrical Resistivity and Ponging Test
+
+Figure 9 shows the relationship between electrical resistance results and the diffusion coefficient obtained from the Ponging test. According to previous research, the relationship between electrical resistivity and diffusion coefficient is exponential [15, 37]. The fitting of the exponential model of the results is presented in Fig. 9. As can be seen, the relation between electrical resistivity and diffusion coefficient of the ponding test change in different curing conditions, and most of the accuracy is related to the curing condition in 20% chloride concentration. Changing the
+
+curing leads to changes in the relationship. Curing in water causes the highest constant coefficient, and increasing the salt concentration reduces the constant coefficient. The relationship's power is negative, indicating a decrease in the diffusion coefficient of chloride ions with an increase in electrical resistivity. The model's power in water curing is less than in conditions with different salt concentrations.
+
+The results of the power equation fitting between the electrical resistivity test and the diffusion coefficient of all specimens do not have a suitable approximation. By separating the results in different ratios of  $w/b$  and fitting the power equation from them, the relationship with much higher accuracy is obtained (Fig. 10). The details of the power equation are given in Table 5. The values of these equations show that decreasing the  $w/b$  ratio causes an overall increase in the diffusion coefficient level. On the other hand, based on the power of the equation, increasing the electrical resistivity in concretes with a high  $w/b$  ratio significantly reduces the diffusion coefficient of chloride ions.
+
+### 3.10 Relationship Between Electrical Resistivity and RCPT
+
+As shown in the previous sections, the ponding test is closely related to accelerated chloride ion tests such as RCPT and RCMT. As expected, the relationship between these two tests and the electrical resistance test is similar to that between reflection and electrical resistance tests. As can be seen in Fig. 11, in all three curing conditions, the relationship between the rapid chloride permeability test and electrical resistivity test is exponential. With increasing electrical resistivity, the penetration of chloride ions in concrete has decreased. As mentioned in the previous section, the reduction of the  $w/b$  ratio and the use of SCMs has increased the resistance of concrete to the penetration of chloride ions and its electrical resistivity. Thus, it seems that using the 28-day electrical resistivity of concrete, it is possible to estimate the penetration of chloride ions in concrete with a suitable approximation through the relationships presented in Fig. 11.
+
+By separating the results in different ratios of  $w/b$  and fitting the power equation from the RCPT-Electrical Resistivity test results, the relationship with much higher accuracy is obtained (Fig. 12). The details of the power equation are given in Table 6. The values of these equations show that the charge passed by concretes with a
+
+![Figure 11: Three scatter plots showing the relationship between electrical resistivity (Ω.m) and charge passed (coulomb) for different exposure conditions. (a) exposed to water: DRCPT = 139933ER^-0.893, R^2 = 0.874. (b) exposed to 5% NaCl: DRCPT = 143075ER^-0.927, R^2 = 0.8427. (c) exposed to 20% NaCl: DRCPT = 92631ER^-0.881, R^2 = 0.8572. All plots show a decreasing trend in charge passed as electrical resistivity increases.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+Figure 11: Three scatter plots showing the relationship between electrical resistivity (Ω.m) and charge passed (coulomb) for different exposure conditions. (a) exposed to water: DRCPT = 139933ER^-0.893, R^2 = 0.874. (b) exposed to 5% NaCl: DRCPT = 143075ER^-0.927, R^2 = 0.8427. (c) exposed to 20% NaCl: DRCPT = 92631ER^-0.881, R^2 = 0.8572. All plots show a decreasing trend in charge passed as electrical resistivity increases.
+
+**Fig. 11** Relationship between electrical resistivity and RCPT test
+
+![Figure 12: A scatter plot showing the relationship between electrical resistivity (Ω.m) and charge passed (coulomb) for different w/b ratios. Three data series are shown: w/b = 0.4 (blue circles), w/b = 0.45 (orange diamonds), and w/b = 0.5 (grey squares). The charge passed decreases as electrical resistivity increases, and the curves shift downwards as the w/b ratio increases.](252ea48d02dce93965b91746fb376f35_img.jpg)
+
+Figure 12: A scatter plot showing the relationship between electrical resistivity (Ω.m) and charge passed (coulomb) for different w/b ratios. Three data series are shown: w/b = 0.4 (blue circles), w/b = 0.45 (orange diamonds), and w/b = 0.5 (grey squares). The charge passed decreases as electrical resistivity increases, and the curves shift downwards as the w/b ratio increases.
+
+**Fig. 12** Relationship between electrical resistivity and RCPT test in different  $w/b$  ratio
+
+higher  $w/b$  ratio is more elevated. Decreasing the  $w/b$  ratio leads to an overall reduction in the passing charge level. On the other hand, based on the power of the equation, increasing the electrical resistivity in concretes with a high
+
+**Table 6** The equation between electrical resistivity and the RCPT test
+
+| $w/b$ | Power equation     | $R^2$  |
+|-------|--------------------|--------|
+| 0.4   | $153168X^{-0.961}$ | 0.9665 |
+| 0.45  | $114728X^{-0.861}$ | 0.972  |
+| 0.5   | $63433X^{-0.664}$  | 0.9645 |
+
+$w/b$  ratio has a greater effect on reducing the permeability of chloride ions.
+
+### 3.11 Relationship Between Electrical Resistivity and RCMT
+
+According to Fig. 13, the relationship between the results of the chloride ion migration test and the electrical resistivity test of the specimens is exponential. Still, the cor-
+
+![Figure 13: Relationship between electrical resistivity and RCMT test. Three scatter plots (a, b, c) show DRCM vs electrical resistivity for different exposure conditions. (a) exposed to water: DRCM = 169.41ER^-0.648, R^2 = 0.734. (b) exposed to 5% NaCl: DRCM = 168.3ER^-0.668, R^2 = 0.698. (c) exposed to 20% NaCl: DRCM = 127.01ER^-0.642, R^2 = 0.7254.](b05a8a3551db31147979064952179990_img.jpg)
+
+Figure 13 consists of three scatter plots, (a), (b), and (c), showing the relationship between DRCM (in units of  $m^2/s \times 10^{-12}$ ) on the y-axis and electrical resistivity ( $\Omega \cdot m$ ) on the x-axis. The y-axis ranges from 0 to 20, and the x-axis ranges from 0 to 600. Each plot includes a power-law regression line and its equation and R-squared value.
+
+- (a) exposed to water:  $DRCM = 169.41ER^{-0.648}$ ,  $R^2 = 0.734$
+- (b) exposed to 5% NaCl:  $DRCM = 168.3ER^{-0.668}$ ,  $R^2 = 0.698$
+- (c) exposed to 20% NaCl:  $DRCM = 127.01ER^{-0.642}$ ,  $R^2 = 0.7254$
+
+Figure 13: Relationship between electrical resistivity and RCMT test. Three scatter plots (a, b, c) show DRCM vs electrical resistivity for different exposure conditions. (a) exposed to water: DRCM = 169.41ER^-0.648, R^2 = 0.734. (b) exposed to 5% NaCl: DRCM = 168.3ER^-0.668, R^2 = 0.698. (c) exposed to 20% NaCl: DRCM = 127.01ER^-0.642, R^2 = 0.7254.
+
+Fig. 13 Relationship between electrical resistivity and RCMT test
+
+**Table 7** The equation between electrical resistivity and RCMT test
+
+| w/b  | Power equation     | $R^2$  |
+|------|--------------------|--------|
+| 0.4  | $214.24X^{-0.772}$ | 0.9676 |
+| 0.45 | $79.132X^{-0.462}$ | 0.9888 |
+| 0.5  | $117.88X^{-0.525}$ | 0.9253 |
+
+relation between the results of this test and the electrical resistivity is less than the previous two tests.
+
+The exact relationship is established in the results of the RCMT test as in the previous sections. The diffusion of concretes with a higher  $w/b$  ratio is more elevated, and decreasing the  $w/b$  ratio causes an overall decrease in the diffusion level. The details of the power equation are given in Table 7.
+
+### 3.12 Thermogravimetric Analysis
+
+Table 8 presents the amount of  $\text{Ca}(\text{OH})_2$  at 28, 140, 250, and 365 days. The amount of  $\text{Ca}(\text{OH})_2$  and its increase can
+
+**Table 8** The amount of  $\text{Ca}(\text{OH})_2$  at the ages of 28, 140, 250, and 365 days in different concretes
+
+| Mix code | 28 day<br>$\text{Ca}(\text{OH})_2$ (%) | 140 day | 250 day | 365 day | 365–28 |
+|----------|----------------------------------------|---------|---------|---------|--------|
+| C-0.4    | 15.21                                  | 16.62   | 17.80   | 19.25   | 4.04   |
+| SF-0.4   | 13.99                                  | 16.83   | 18.25   | 19.06   | 5.07   |
+| Ze-0.4   | 12.30                                  | 12.94   | 14.75   | 15.85   | 3.55   |
+| SZ-0.4   | 11.87                                  | 13.81   | 14.66   | 15.91   | 4.04   |
+| C-0.45   | 18.89                                  | 20.46   | 21.89   | 23.24   | 4.35   |
+| SF-0.45  | 16.68                                  | 19.27   | 20.31   | 21.00   | 4.32   |
+| Ze-0.45  | 13.52                                  | 14.50   | 16.04   | 17.02   | 3.5    |
+| SZ-0.45  | 12.74                                  | 15.01   | 15.79   | 17.03   | 4.29   |
+| C-0.5    | 19.54                                  | 21.89   | 23.89   | 25.27   | 5.73   |
+| SF-0.5   | 18.53                                  | 21.67   | 22.82   | 23.52   | 4.99   |
+| Ze-0.5   | 14.25                                  | 15.29   | 16.74   | 17.62   | 3.37   |
+| SZ-0.5   | 11.92                                  | 14.50   | 15.17   | 16.37   | 4.45   |
+
+be considered an estimate of the hydration cement and cementitious supplementary materials (SCMs). These results are shown in Fig. 14 in all ratios of  $w/b$ . The results
+
+![Figure 14: Three line graphs showing the amount of Ca(OH)2 (%) over time (Age in days) for different w/b ratios and SCM types. (a) w/b=0.4, (b) w/b=0.45, and (c) w/b=0.5. Each graph compares four mix designs: C-0.4, SF-0.4, Ze-0.4, and SZ-0.4 (or C-0.45, SF-0.45, Ze-0.45, and SZ-0.45). The y-axis ranges from 5 to 26% and the x-axis from 28 to 365 days. In all cases, Ca(OH)2 content increases with age and is generally higher for lower w/b ratios and higher SCM content.](c2b98986bdf45e15707f6b2bd7ade2bd_img.jpg)
+
+| Age (day) | w/b = 0.4 |        |        |        | w/b = 0.45 |         |         |         | w/b = 0.5 |        |        |        |
+|-----------|-----------|--------|--------|--------|------------|---------|---------|---------|-----------|--------|--------|--------|
+|           | C-0.4     | SF-0.4 | Ze-0.4 | SZ-0.4 | C-0.45     | SF-0.45 | Ze-0.45 | SZ-0.45 | C-0.5     | SF-0.5 | Ze-0.5 | SZ-0.5 |
+| 28        | 15.5      | 14.5   | 12.5   | 12.0   | 19.0       | 17.0    | 13.5    | 12.5    | 19.5      | 18.0   | 14.0   | 11.5   |
+| 140       | 17.0      | 16.5   | 13.5   | 13.5   | 20.5       | 19.0    | 14.5    | 14.5    | 21.5      | 20.5   | 15.0   | 14.0   |
+| 250       | 18.5      | 17.5   | 14.5   | 14.5   | 21.5       | 20.0    | 15.5    | 15.0    | 23.0      | 22.5   | 16.0   | 14.5   |
+| 365       | 19.5      | 18.5   | 15.5   | 15.5   | 23.0       | 21.0    | 16.5    | 16.5    | 25.0      | 24.0   | 17.0   | 16.0   |
+
+Figure 14: Three line graphs showing the amount of Ca(OH)2 (%) over time (Age in days) for different w/b ratios and SCM types. (a) w/b=0.4, (b) w/b=0.45, and (c) w/b=0.5. Each graph compares four mix designs: C-0.4, SF-0.4, Ze-0.4, and SZ-0.4 (or C-0.45, SF-0.45, Ze-0.45, and SZ-0.45). The y-axis ranges from 5 to 26% and the x-axis from 28 to 365 days. In all cases, Ca(OH)2 content increases with age and is generally higher for lower w/b ratios and higher SCM content.
+
+Fig. 14 The amount of  $\text{Ca}(\text{OH})_2$  in different  $w/b$  ratio contain SCMs
+
+show that the amount of  $\text{Ca}(\text{OH})_2$  in concrete without SCMs increases over time (growth of hydration). Also, in concrete without SCMs, the growth rate decreases over time as the  $w/b$  ratio decreases. In addition, the total amount of  $\text{Ca}(\text{OH})_2$  in concrete with low  $w/b$  is less, and the difference in the amount of  $\text{Ca}(\text{OH})_2$  from 28 to 365 days is greater for concretes with higher  $w/b$ .
+
+After the correction, the amount of  $\text{Ca}(\text{OH})_2$  in concretes containing different SCMs increases over time [24, 38]. The growth rate of  $\text{Ca}(\text{OH})_2$  with time in SZ, SF, and Ze is rising, respectively. The total amount of  $\text{Ca}(\text{OH})_2$  is reduced by replacing SCMs at 365 days. The reduction is proportional to the amount of replacement so that the total amount of  $\text{Ca}(\text{OH})_2$  is the lowest in SZ concretes and the highest in SF mixes.
+
+## 4 Conclusion
+
+This research evaluated 12 mix designs with three  $w/b$  ratios and two types of SCMs based on compressive strength, Ponging, RCPT, RCMT, electrical resistivity, and TG tests. The results of this research are as follows:
+
+1. In all experiments which have been performed in this study, the reduction of the  $w/b$  ratio and use of SCMs lead to improvement in concrete properties (increase in compressive strength and electrical resistivity, decrease in penetration of chloride ion). However, using SCMs was more effective than reducing the  $w/b$  ratio.
+2. In concrete without SCMs, reducing the  $w/b$  ratio from 0.5 to 0.4 has decreased the chloride diffusion coefficient by about 25%. In concrete containing zeolite,
+
+- reducing the  $w/b$  ratio from 0.5 to 0.4 improved the diffusion coefficient by about 17%. In concrete containing silica fume and zeolite-silica fume combination, this amount was 15% and 17%, respectively. The best SCM is replacing the binary combination of zeolite-silica fume.
+3. In the RCPT test, replacing part of the cement with SCMs greatly reduced the passing charge of concrete. The best result belonged to the combination of silica fume and zeolite. Specimens containing SF and SZ improved the results of the RCPT test between 82 to 90 percent in comparison to standard concrete in different  $w/b$  ratios. This caused a shift from the “high” and “medium” zone to the “low” and “very low” penetration zone. Reducing the  $w/b$  ratio without using SCMs was far less effective.
+  4. Using zeolite alone and combining zeolite and silica fume had the lowest and highest improvement of concrete containing SCMs against chloride penetration in the RCMT test. The average gain for ZE and SZ specimens compared to the standard concrete in three  $w/b$  ratios was 48 and 73 percent, respectively.
+  5. The increase in concrete electrical resistivity due to the replacement of pozzolans is much more significant than the  $w/b$  ratio effect. Simultaneous replacement of silica fume and zeolite causes the most significant increase in the electrical resistance of concrete. Exposure of concrete to NaCl environment reduces the electrical resistivity of concrete, and further increase of the concentration decreases the electrical resistance.
+  6. Since the ponding test is expensive and time-consuming, using the electrical resistivity test, the penetration of chloride ions in concrete can be estimated easily with appropriate accuracy.
+  7. The electrical resistivity test had exponential relationships with all three chloride tests. The relationship with the ponding test had the least error (7% on average), and the RCMT test had the most (15% on average).
+  8. RCPT was the closest result of determining the resistance of concrete against chloride penetration after the ponding test. This means that despite the RCPT test's drawbacks (rising specimen temperature due to the pace of performing the test), the results of this test were more accurate than the RCMT test.
+  9. In concrete without pozzolans, the passage of time increases calcium hydroxide production. Replacement of pozzolan reduces the amount of calcium hydroxide. The highest consumption of calcium hydroxide belonged to the SF specimens and the SZ specimens. Also, the higher the  $w/b$  ratio, the higher the calcium hydroxide produced.
+
+**Funding** No funding was received for this research.
+
+## Declarations
+
+**Conflict of interest** The authors of the study certify that they have NO affiliations with or involvement in any organization or entity with any financial interest (such as honoraria; educational grants; participation in speakers' bureaus; membership, employment, consultancies, stock ownership, or other equity interest; and expert testimony or patent-licensing arrangements), or non-financial interest (such as personal or professional relationships, affiliations, knowledge or beliefs) in the subject matter or materials discussed in this manuscript.
+
+## References
+
+1. Emir E, Konuk A, Daloğlu G (2011) Strength enhancement of Eskisehir tuff ashlar in Turkey. Constr Build Mater 25(7):3014–3019. <https://doi.org/10.1016/j.conbuildmat.2011.02.005>
+2. Yuan Q, Santhanam M (2013) Test methods for chloride transport in concrete. Performance of cement-based materials in aggressive aqueous environments. Springer, Berlin, pp 319–343. [https://doi.org/10.1007/978-94-007-5413-3\\_13](https://doi.org/10.1007/978-94-007-5413-3_13)
+3. ASTM C 1543 (2010) Standard Test Method for Determining the Penetration of Chloride Ion into Concrete by Ponding. West Conshohocken, PA: ASTM International. <https://www.astm.org/c1543-10a.html>
+4. AASHTO T 259 (2002) Standard method of test for resistance of concrete to chloride ion penetration. American Association of State Highway and Transportation Officials Washington.
+5. NT Build 443 (1995) Concrete, hardened: Accelerated chloride penetration. <http://www.nordtest.info/wp/1995/11/22/concrete-hardened-accelerated-chloride-penetration-nt-build-443/>
+6. AASHTO T 27 (2018) Standard method of test for sieve analysis of fine and coarse aggregates. American Association of State Highway and Transportation Officials Washington.
+7. ASTM C 1202 (2009) Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Penetration. Annual Book of ASTM Standards. American Society of Testing and Materials West Conshohocken. <https://www.astm.org/c1202-19.html>
+8. NORDTEST 492 (1999) Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments. <http://www.nordtest.info/wp/1999/11/21/concrete-mortar-and-cement-based-repair-materials-chloride-migration-coefficient-from-non-steady-state-migration-experiments-nt-build-492/>
+9. Beushausen H and Luco F (2015) Control of Concrete Durability: State-of-the-Art Report RILEM TC 230-PSC. Springer: Dordrecht, The Netherlands. <https://www.rilem.net/groupe/230-psc-performance-based-specifications-and-control-of-concrete-durability-244>
+10. Obla KH, Lobo CL, Kim H (2016) Tests and criteria for concrete resistant to chloride ion penetration. ACI Mater J 113(5):621–631. <https://doi.org/10.14359/51689107>
+11. Junior J, Balestra C, Medeiros-Junior R (2021) Comparison of test methods to determine resistance to chloride penetration in concrete: Sensitivity to the effect of fly ash. Constr Build Mater 277:122265. <https://doi.org/10.1016/j.conbuildmat.2021.122265>
+12. Panesar D, Zhang R (2020) Performance comparison of cement replacing materials in concrete: limestone fillers and supplementary cementing materials—a review. Constr Build Mater 251:118866. <https://doi.org/10.1016/j.conbuildmat.2020.118866>
+
+13. Samad S, Shah A (2017) Role of binary cement including supplementary cementitious material (SCM), in production of environmentally sustainable concrete: a critical review. *Int J Sustain Built Environ* 6(2):663–674. <https://doi.org/10.1016/j.ijisbe.2017.07.003>
+14. Silva A, Neves R, de Brito J (2017) Statistical modelling of the influential factors on chloride penetration in concrete. *Mag Concr Res* 69(5):255–270. <https://doi.org/10.1680/jmacr.16.00379>
+15. Park J-I et al (2016) Diffusion decay coefficient for chloride ions of concrete containing mineral admixtures. *Adv Mater Sci Eng*. <https://doi.org/10.1088/1755-1315/930/1/012015>
+16. Ribeiro DV et al (2021) Effects of binders characteristics and concrete dosing parameters on the chloride diffusion coefficient. *Cement Concr Compos* 122:104114. <https://doi.org/10.1016/j.cemconcomp.2021.104114>
+17. Alonso C, Andrade C, González J (1988) Relation between resistivity and corrosion rate of reinforcements in carbonated mortar made with several cement types. *Cem Concr Res* 18(5):687–698. [https://doi.org/10.1016/0008-8846\(88\)90091-9](https://doi.org/10.1016/0008-8846(88)90091-9)
+18. Cabrera JG (1996) Deterioration of concrete due to reinforcement steel corrosion. *Cement Concr Compos* 18(1):47–59. [https://doi.org/10.1016/0958-9465\(95\)00043-7](https://doi.org/10.1016/0958-9465(95)00043-7)
+19. Polder R et al (2000) Test methods for on site measurement of resistivity of concrete. *Mater Struct* 33(10):603–611. <https://doi.org/10.1007/BF02480599>
+20. Weiss W.J., et al. (2018) Toward performance specifications for concrete: linking resistivity, RCPT and diffusion predictions using the formation factor for use in specifications. In: *High tech concrete: where technology and engineering meet*. Springer, Berlin. p. 2057–2065. [https://doi.org/10.1007/978-3-319-59471-2\\_235](https://doi.org/10.1007/978-3-319-59471-2_235)
+21. Gao P et al (2017) Modification of chloride diffusion coefficient of concrete based on the electrical conductivity of pore solution. *Constr Build Mater* 145:361–366. <https://doi.org/10.1016/j.conbuildmat.2017.03.220>
+22. Liu Z, Zhang Y, Jiang Q (2014) Continuous tracking of the relationship between resistivity and pore structure of cement pastes. *Constr Build Mater* 53:26–31. <https://doi.org/10.1016/j.conbuildmat.2013.11.067>
+23. Xiang N et al (2020) Modelling the electrical resistivity of concrete with varied water and chloride contents. *Mag Concr Res* 72(11):552–563. <https://doi.org/10.1680/jmacr.18.00198>
+24. Ghoddousi P, Saadabadi LA (2017) Study on hydration products by electrical resistivity for self-compacting concrete with silica fume and metakaolin. *Constr Build Mater* 154:219–228. <https://doi.org/10.1016/j.conbuildmat.2017.07.178>
+25. ASTM C 128–12 (2012) Standard Test Method for Density, Relative Density (Specific Gravity), and Absorption of Fine Aggregate. <https://www.astm.org/c0128-01.html>
+26. ASTM C 33 (2003) standard specifications for concrete aggregates. *ASTM Standard Book*. <https://www.astm.org/c0033-c0033m-18.html>
+27. Newman J. and Choo B.S (2003) Advanced concrete technology 2: concrete properties: Elsevier. <https://www.elsevier.com/books/advanced-concrete-technology-2/newman/978-0-08-049000-7>
+28. Hassan AA, Lachemi M, Hossain KM (2012) Effect of meta-kaolin and silica fume on the durability of self-consolidating concrete. *Cement Concr Compos* 34(6):801–807. <https://doi.org/10.1016/j.cemconcomp.2012.02.013>
+29. Najimi M et al (2012) An experimental study on durability properties of concrete containing zeolite as a highly reactive natural pozzolan. *Constr Build Mater* 35:1023–1033. <https://doi.org/10.1016/j.conbuildmat.2012.04.038>
+30. ASTM C 143 (1996) Standard test method for slump of hydraulic cement concrete, ASTM International, West Conshohocken, PA. USA. Vol. 4. [https://www.astm.org/c0143\\_c0143m-12.html](https://www.astm.org/c0143_c0143m-12.html)
+31. British Standard 196–1:1995 Part 116 (1983) Method of testing concrete for strength. 1983, BSI London. <https://knowledge.bsigroup.com/products/methods-of-testing-cement-determination-of-strength-1/standard>
+32. Madhuri P, Rao BK, Chaitanya A (2021) Improved performance of concrete incorporated with natural zeolite powder as supplementary cementitious material. *Mater Today Proc* 47:5369–5378. <https://doi.org/10.1016/j.matpr.2021.06.089>
+33. ASTM C 1152 (1997) Standard test method for acid-soluble chloride in mortar and concrete. American Society for Testing and Materials, EUA. [https://www.astm.org/c1152\\_c1152m-20.html](https://www.astm.org/c1152_c1152m-20.html)
+34. Yu B et al (2019) Probabilistic prediction model for chloride diffusion coefficient of concrete in terms of material parameters. *Constr Build Mater* 215:941–957. <https://doi.org/10.1016/j.conbuildmat.2019.04.147>
+35. Alexander M, Bertron A, and De Belie N (2013) Performance of cement-based materials in aggressive aqueous environments, vol. 10. Springer, Berlin. <https://link.springer.com/book/https://doi.org/10.1007/978-94-007-5413-3>
+36. He R et al (2019) Correlating the chloride diffusion coefficient and pore structure of cement-based materials using modified noncontact electrical resistivity measurement. *J Mater Civ Eng* 31(3):04019006. [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0002616](https://doi.org/10.1061/(ASCE)MT.1943-5533.0002616)
+37. Van Noort R, Hunger M, Spiesz P (2016) Long-term chloride migration coefficient in slag cement-based concrete and resistivity as an alternative test method. *Constr Build Mater* 115:746–759. <https://doi.org/10.1016/j.conbuildmat.2016.04.054>
+38. Mounanga P et al (2004) Predicting Ca (OH) 2 content and chemical shrinkage of hydrating cement pastes using analytical approach. *Cem Concr Res* 34(2):255–265. <https://doi.org/10.1016/j.cemconres.2003.07.006>
+
+Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.

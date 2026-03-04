@@ -1,0 +1,1324 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# Chloride ion permeability improvement of recycled aggregate concrete using pretreated recycled aggregates by silica fume slurry
+
+![Check for updates button](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+Check for updates button
+
+Hossein Sasanipour<sup>a</sup>, Farhad Aslani<sup>b,c,\*</sup>, Javad Taherinezhad<sup>d</sup>
+
+<sup>a</sup> Central Lab., Sinab Gharb Consulting Engineers., Hamedan, Iran
+
+<sup>b</sup> Materials and Structures Innovation Group, School of Engineering, University of Western Australia, WA 6009, Australia
+
+<sup>c</sup> School of Engineering, Edith Cowan University, WA 6027, Australia
+
+<sup>d</sup> Civil Engineering Department, Bu-Ali Sina University, Hamedan, Iran
+
+## HIGHLIGHTS
+
+- Surface-coating method is an effective approach for addressing durability problems.
+- Chloride ion penetration has been investigated using RCPT and RCMT.
+- SEM images show an improvement of ITZ by incorporating pretreated RCAs.
+- Strong relationship between TCP and ER has been found.
+
+## ARTICLE INFO
+
+### Article history:
+
+Received 9 May 2020
+
+Received in revised form 19 October 2020
+
+Accepted 24 October 2020
+
+Available online 12 November 2020
+
+### Keywords:
+
+Recycled concrete aggregate
+
+Recycled aggregate concrete
+
+Silica fume slurry
+
+Pretreated aggregate
+
+Durability
+
+## ABSTRACT
+
+This paper aims to investigate the effects of surface pretreatment method by soaking recycled concrete aggregates (RCAs) in silica fume slurry on mechanical and durability properties of recycled aggregate concrete (RAC). Two surface modification methods, namely RACCM and RACCD were used to improve durability of mixes. Hardened properties of the mixes were assessed in terms of compressive strength and ultrasonic pulse velocity. Water absorption, bulk electrical resistivity and rapid chloride penetration test (RCPT) and rapid chloride migration test (RCMT) were experimentally tested to characterize durability properties. In addition, Scanning Electron Microscopy (SEM) of mixes was carried out and the effect of surface modification method on the microstructure of specimens was studied. Results revealed that using pretreated recycled aggregates significantly improved durability properties of mixes especially chloride ion penetration and electrical resistivity. Moreover, SEM images showed that utilizing pretreated RCAs had a pronounce influence to improve the interface transition zone culminating in lower permeability of specimens and higher electrical resistance. The correlation results showed a strong relationship between total charge passed and electrical resistivity.
+
+© 2020 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+Recycled concrete aggregates (RCAs) have been introduced to use in concrete production to conserve the natural resources and to use more efficiently the construction and demolition wastes which have been accumulated in landfills [1]. Previous studies express that with an increase in the replacement percentage of RCAs in recycled aggregate concrete (RAC) inferior durability and mechanical properties due to the old mortar adhered to RCAs have been captured. For instance, high water absorption of RCAs from
+
+attached cement mortar and cracks in the cement mortar closely affect the concrete properties [2–4]. In general, RCAs are mostly inhomogeneous, more porous, and less dense than the natural aggregates because 30–35% volume of RCA belongs to old cement paste adhered to natural aggregates consisting of 65–70%. It is obvious that the former is more porous than the latter [5]. Another point that seems to be important in RACs is the interfacial bond between old paste and aggregates regarding that a weak layer can be observed between them. The RAC mainly differs from normal concrete (NC) in the sense that the number of interfacial bond in RAC is more than that of in NC which can be considered as a main reason of lower quality of the former [6–8]. It is generally considered that concrete microstructure has three components; cement paste, aggregate, and ITZ. Noticeable to mention that ITZ
+
+\* Corresponding author at: Materials and Structures Innovation Group, School of Engineering, University of Western Australia, WA 6009, Australia.
+
+E-mail address: [farhad.aslani@uwa.edu.au](mailto:farhad.aslani@uwa.edu.au) (F. Aslani).
+
+has been observed to be a weak link between the aggregate and the paste, thereby improving the properties of ITZ can help to enhance strength and other properties of concrete [9,10]. Therefore, a variety of researches have been studied to find out modification methods to enhance the properties of RCA. There are found to be several techniques for improving the quality of RCAs, two most important of which are strengthening and removing adhered mortar (AM) [11]. Strengthening AM technique includes polymer emulsion [12–15], pozzolan slurry [16–18], Calcium carbonate biodeposition [19], carbonation [20,21]; removal of AM technique includes mechanical rubbing [22], pre-soaking in water [23], and pre-soaking in acid [24].
+
+Recently, supplementary cementitious materials (SCMs) have been used as surface-coating pozzolanic materials which can mitigate the negative influences of RCA on properties of RAC. Strengthening RCA surface by SCMs is considered an effective approach for solving the problems caused by weak AM. By incorporating SCMs, e.g., silica fume (SF), fly ash (FA), ground granulated blast furnace slag (GGBS) and etc., the voids and pores that located on the surface of AM can be filled. Pozzolanic particles accumulated on the surface of RCA and in pores facilitate new hydration products to form, which results in strengthening RCA and improving the microstructure of the ITZ. Thus, the strength and durability of RCAs can both be enhanced [5,25,26]. Surface treatment of RCAs with pozzolan slurries especially those including SF could ameliorate ITZ in concrete [27,28]. SF can make a thin layer around the recycled aggregates immersed in the slurry. SF adhered on the surface of RCAs can react with  $\text{Ca}(\text{OH})_2$  to generate C-S-H, in turn, reducing the porosity of AM and making dense ITZ [27,29]. Tam et al. [30] used a two-stage mixing approach (TSMA) to treat RCAs; half of water, cement, and RCAs were mixed at the first stage which formed a thin layer of cement slurry on the surface of RCAs. Microstructural analysis of RAC in Fig. 1 indicated that TSMA has significantly strengthened the ITZ between cement mortar and RCA, thereby increasing compressive strength. Tam and Tam (2005) [28] showed that replacing 2% of cement with SF in the pre-mix procedure provided a strong ITZ and causing an improvement of compressive strength.
+
+Pre-soaking RCAs in slurries containing SCMs is a new modification approach to enhance performance of RACs. Shaikh et al. [31] proposed a modification method using nano-silica solution. The results indicated that incorporating RCAs prepared by pre-soaking RCAs into nano-silica solution improved chloride ion penetration resistance and decreased permeable voids.
+
+Zeng et al. [32] proposed a modification method by soaking RCAs in nano-silica suspension with several soaking time as follows: 0 s, 6 s, 2.5 min, 1 h, and 24 h. It was found that modification method for 1 h soaking improved significantly mechanical proper-
+
+ties and durability of RACs, e.g., compressive strength, microhardness of ITZ, corrosion risk and corrosion-induced cracks due to improvement of ITZ.
+
+## 2. Research significance
+
+From the past researches, although mechanical and microstructural studies of RACs have been done and many different aspects of using treated RCAs have been studied, the effect of pretreated RCAs on the durability of concrete such as electrical resistance and chloride ion penetration resistance have rarely been investigated. Besides, for a durable concrete exposed to aggressive attacks including chloride ion, resistance to penetration of ions is a vital aspect. In parallel with the increase of ions penetration in concrete, the probability of corrosion in the steel rebars will be increased. It is expected that due to the poor properties of RCAs the risk of steel corrosion in RACs increases. Therefore, using SCMs as pretreatment materials to control the chloride ion permeability of RAC is the interest of this study from point of view that permeability of concrete is one of the most important concrete characteristics determining the durability [33]. In this study, two pretreatment methods for coarse RCAs, which 100% replaced with natural coarse aggregates, were considered and the effects of those methods on durability and mechanical properties have been carried out as follows:
+
+Mechanical tests
+
+- Compressive strength test according to ASTM C39 [34]
+- Ultrasonic pulse velocity test according to ASTM C597 [35]
+
+Durability tests
+
+- Water absorption test according to BS 1881- part 122 [36]
+- Electrical resistance test (two-electrode method)
+- Rapid chloride penetration test according to ASTM C1202 [37]
+- Rapid chloride migration test according to NT build 492 [38]
+
+Moreover, the microstructural study of ITZ in the RACs using untreated RCAs, pretreated RCAs and reference mixes containing natural aggregates was examined.
+
+## 3. Materials
+
+### 3.1. Cement, silica fume and limestone powder
+
+Ordinary Portland Cement (OPC) according to ASTM type II has been used in this research. Cement was replaced with SF (8% by
+
+![Figure 1: Two scanning electron micrographs (SEM) comparing the Interfacial Transition Zone (ITZ) between cement mortar and recycled aggregate (RA). The left image shows a 'weak layer' with a 'Crack' between the 'Cement mortar' and 'RA'. The right image shows an 'improved ITZ' with a 'Filled Crack' between the 'Cement mortar' and 'RA'.](8e7d26fffe42c80ca00d9cd99fca0968_img.jpg)
+
+Figure 1: Two scanning electron micrographs (SEM) comparing the Interfacial Transition Zone (ITZ) between cement mortar and recycled aggregate (RA). The left image shows a 'weak layer' with a 'Crack' between the 'Cement mortar' and 'RA'. The right image shows an 'improved ITZ' with a 'Filled Crack' between the 'Cement mortar' and 'RA'.
+
+**Fig. 1.** Using two stage mixing approach which improved the ITZ: Left) weak layer between cement mortar and recycled aggregate, and Right) improved ITZ through using TSMA.
+
+weight) in all mixes, and SF as SCM in coating process for enhancing RCAs was applied. The Chemical, physical and mechanical properties of cement and SF are shown in Tables 1, 2.
+
+### 3.2. Coarse recycled and natural aggregates
+
+The cube specimens taken from concrete of a residential building to determine compressive strength were crushed by rock crushing machine in order to produce coarse RCAs. Specific gravity and water absorption of RCAs were 2.39 and 5.4%, respectively based on ASTM C127 [39]. In this study, the natural fine and coarse aggregates were used with specific gravity of 2.63 and 2.63, and water absorption of 1.7% and 2.61%, respectively. Since the fine aggregate used in this study was not fine enough, limestone powder has been used as filling material with the specific gravity of 2.58. The particle distribution of aggregates used in this study is also shown in Fig. 2.
+
+### 3.3. Admixture
+
+Chemical admixture known as Carboxal SRJ572 based on ether polycarboxylate was used to provide workability. It should be
+
+mentioned that to eliminate the effect of chemical admixture on durability properties of mixes, in all concrete mixes the quantity of superplasticizer was kept 1.1% by weight of cement. The quantity of superplasticizer was selected based on try and error to reach an appropriate workability of mixes in the laboratory.
+
+## 4. Modification methods, mixtures of concrete, and test methods
+
+To investigate the effect of pretreatment methods on durability of RAC, two modification methods were recommended. In both methods, SFS including 0.25 kg SF and one litter water for eight kg of RCA was used (1 lit W + 250gr SF + 8 kg RCA). For the first method, called RACCM (RAC which aggregates Coated Manually), RCAs coated by SFS manually. After pouring RCAs into SFS, the coated aggregates were transferred to oven and dried at 45°C for three days and then were used in the mixtures. In the second modification method which was called RACCD (RAC which aggregates Coated in Desiccator), RCAs poured in desiccator in dry manner for 2 h and then saturated in SFS under pressure at desiccator for one hour. Having been coated, the RCAs were transferred in oven dried machine same as the RACCM method.
+
+Four groups of mixes with different water-cement (W/C) ratios (i.e., the reference mixes prepared with natural aggregates, recycled control mixes containing RCAs, and two other mixes cast with pretreated RCAs) were studied as listed in Table 3. The procedure of concrete mixing has also been shown in Fig. 3. After 24 h of casting in moulds, all specimens were then demoulded and cured in water tank until the time of testing. In this study, mechanical and durability tests were considered. For each test 3 specimens were used to determine the results.
+
+Compressive strength tests were done on 100 mm cubes specimens at 28 days. The results of compressive strength are given in Table 3. The compressive strength results show that all mixes have strength over 50 MPa. It can also be seen that the modification method did not affect the compressive strength. Since a wide range of studies on the effect of RCAs on compressive strength of concrete can be found in the literature, this study mostly focused on the effect of pretreatment methods on durability of RACs in the following sections. The compressive strength test results have comprehensively been explained in previous study of the authors [40].
+
+The water absorption of mixes was determined based on BS 1881-Part122 [36] at 91 days on the  $\emptyset 75 \times 75$  mm specimens. The test of pulse velocity measurement was also carried out based on ASTM C597 [35]. Portable ultrasonic non-destructive digital indicating tester (PUNDIT) was used to measure pulse velocity. For each mix, three specimens of the cube (100 mm) and three specimens of cylinder ( $\emptyset 100 \times 200$  mm) at the saturated surface dry (SSD) conditions were tested at the 7, 28, and 91 days. The bulk electrical resistivity of mixes was determined by two-electrode method on both cube and cylinder specimens with dimensions mentioned in UPV test. The specimens were tested at 28 and 91 days at the SSD situation.
+
+To investigate the resistance of concrete against the penetration of chloride ion, two common tests (i.e., rapid chloride penetration test, RCPT, based on ASTM C1202 [37] and rapid chloride migration test, RCMT, based on NT build 492 [38]) were carried out on 50 mm-thick specimens taken from  $\emptyset 100 \times 200$  mm cylinder specimens. The silver nitrate,  $\text{AgNO}_3$ , has been used to determine the chloride ion penetration areas. After test, 0.1 M silver nitrate solution was sprayed on the half-freshly split section. When the white silver chloride precipitation on the split surface is clearly visible the penetration depth and areas can be measured. Meanwhile, SEM analysis were considered to strengthen the arguments provided in discussions. The specimens for the SEM profile were taken
+
+**Table 1**  
+Chemical properties of cement and silica fume.
+
+| Chemical properties            | Cement | Silica fume |
+|--------------------------------|--------|-------------|
+|                                | (%)    | (%)         |
+| SiO <sub>2</sub>               | 21.27  | 85-95       |
+| CaO                            | 62.95  | –           |
+| Fe <sub>2</sub> O <sub>3</sub> | 4.03   | 0.4-2       |
+| Al <sub>2</sub> O <sub>3</sub> | 4.95   | 0.5-1.7     |
+| MgO                            | 1.55   | 0.1-0.9     |
+| Na <sub>2</sub> O              | 0.49   | 0.15-0.2    |
+| K <sub>2</sub> O               | 0.65   | 0.15-1.02   |
+| SO <sub>3</sub>                | 2.26   | –           |
+| C <sub>3</sub> A               | 6.3    | –           |
+| LOI                            | 2.11   | 3.5         |
+
+**Table 2**  
+Physical and mechanical properties of cement and silica fume.
+
+| 0508000Physical properties             | Cement       | Silica fume |
+|----------------------------------------|--------------|-------------|
+| 0508000Specific gravity                | 3-3.1        | 2.21        |
+| Specific surface (cm <sup>2</sup> /gr) | 2910         | 14.000      |
+| Setting Time (min)                     | Initial- 154 | –           |
+| Final- 195                             | –            | –           |
+| Mortar Compressive strength (MPa)      |              |             |
+| 0508000f <sub>c</sub> 3 days           | 20.1         | –           |
+| f <sub>c</sub> 7 days                  | 28.2         | –           |
+| f <sub>c</sub> 28 days                 | 40.3         | –           |
+
+![Figure 2: Particle size distribution curves of aggregates. The graph plots the percentage of material passing a sieve (0 to 100) against the sieve opening in mm on a logarithmic scale (0.01 to 100). Four curves are shown: limestone (open circles), fine aggregate (asterisks), coarse natural aggregate (open triangles), and coarse recycled aggregate (open diamonds). The limestone curve is the steepest, followed by fine aggregate, coarse natural aggregate, and coarse recycled aggregate.](efe05e64cc211c110cbc96718fb54d44_img.jpg)
+
+Figure 2: Particle size distribution curves of aggregates. The graph plots the percentage of material passing a sieve (0 to 100) against the sieve opening in mm on a logarithmic scale (0.01 to 100). Four curves are shown: limestone (open circles), fine aggregate (asterisks), coarse natural aggregate (open triangles), and coarse recycled aggregate (open diamonds). The limestone curve is the steepest, followed by fine aggregate, coarse natural aggregate, and coarse recycled aggregate.
+
+**Fig. 2.** Particle size distribution curves of aggregates.
+
+**Table 3**
+
+Mix proportion, slump and compressive strength.
+
+| Mix Code   | W/C  | C     | W   | SF   | Coarsenaturalaggregate | Coarserecycledaggregate | Fineaggregate | Limestonepowder | SPa(%) | Compressivestrength(MPa) |
+|------------|------|-------|-----|------|------------------------|-------------------------|---------------|-----------------|--------|--------------------------|
+|            |      |       |     |      |                        |                         |               |                 |        | kg/m <sup>3</sup>        |
+| NC 0.30    | 0.30 | 386.4 | 126 | 33.6 | 750                    | –                       | 938           | 184             | 1.1    | 78.1                     |
+| NC 0.35    | 0.35 | 386.4 | 147 | 33.6 | 728                    | –                       | 911           | 179             | 1.1    | 72.6                     |
+| NC 0.40    | 0.40 | 386.4 | 168 | 33.6 | 706                    | –                       | 883           | 173             | 1.1    | 58.9                     |
+| RAC 0.30   | 0.30 | 386.4 | 126 | 33.6 | –                      | 682                     | 938           | 184             | 1.1    | 60.3                     |
+| RAC 0.35   | 0.35 | 386.4 | 147 | 33.6 | –                      | 662                     | 911           | 179             | 1.1    | 57.2                     |
+| RAC 0.40   | 0.40 | 386.4 | 168 | 33.6 | –                      | 641                     | 883           | 173             | 1.1    | 55.5                     |
+| RACCM 0.30 | 0.30 | 386.4 | 126 | 33.6 | –                      | 682                     | 938           | 184             | 1.1    | 61                       |
+| RACCM 0.35 | 0.35 | 386.4 | 147 | 33.6 | –                      | 662                     | 911           | 179             | 1.1    | 54.5                     |
+| RACCM 0.40 | 0.40 | 386.4 | 168 | 33.6 | –                      | 641                     | 883           | 173             | 1.1    | 50.6                     |
+| RACCD 0.30 | 0.30 | 386.4 | 126 | 33.6 | –                      | 682                     | 938           | 184             | 1.1    | 59.8                     |
+| RACCD 0.35 | 0.35 | 386.4 | 147 | 33.6 | –                      | 662                     | 911           | 179             | 1.1    | 55.4                     |
+| RACCD 0.40 | 0.40 | 386.4 | 168 | 33.6 | –                      | 641                     | 883           | 173             | 1.1    | 50.4                     |
+
+a Superplasticizer.
+
+![Flowchart of the concrete mixing procedure. The process starts with 'Aggregates+ 1/2 (water+SP)' followed by 'Mixing 60s'. Then 'Addition Silica fume' is added, followed by 'Mixing 120 s'. Next, 'Addition 1/2 (water + SP)' is added, followed by 'Mixing 120 s'. Then, 'Addition Limestone' is added, followed by 'Mixing 120 s'. Finally, 'Addition Cement' is added, followed by 'Mixing 180 s' to produce the 'Concrete mix'.](12a6537c92844d5b393104c02e8dfc2f_img.jpg)
+
+Flowchart of the concrete mixing procedure. The process starts with 'Aggregates+ 1/2 (water+SP)' followed by 'Mixing 60s'. Then 'Addition Silica fume' is added, followed by 'Mixing 120 s'. Next, 'Addition 1/2 (water + SP)' is added, followed by 'Mixing 120 s'. Then, 'Addition Limestone' is added, followed by 'Mixing 120 s'. Finally, 'Addition Cement' is added, followed by 'Mixing 180 s' to produce the 'Concrete mix'.
+
+**Fig. 3.** Mixing procedure of concrete mixes.![Line graph showing Water absorption % for NC, RAC, RACCM, and RACCD mixes at W/C ratios of 0.30, 0.35, and 0.40. Water absorption generally increases with higher W/C ratios and the use of recycled aggregates (RAC, RACCM, RACCD).](2db53d6ef524be5cde118e647f73ed90_img.jpg)
+
+| Mix   | W/C 0.30 | W/C 0.35 | W/C 0.40 |
+|-------|----------|----------|----------|
+| NC    | 0.98     | 1.22     | 1.43     |
+| RAC   | 1.83     | 2.03     | 2.28     |
+| RACCM | 1.41     | 1.74     | 1.83     |
+| RACCD | 1.47     | 1.65     | 1.92     |
+
+Line graph showing Water absorption % for NC, RAC, RACCM, and RACCD mixes at W/C ratios of 0.30, 0.35, and 0.40. Water absorption generally increases with higher W/C ratios and the use of recycled aggregates (RAC, RACCM, RACCD).
+
+**Fig. 4.** Effect of pretreatment methods on water absorption RAC mixes.![Line graph showing Slump (mm) for NC, RAC, RACCM, and RACCD mixes at W/C ratios of 0.30, 0.35, and 0.40. Slump generally decreases with higher W/C ratios and the use of recycled aggregates (RAC, RACCM, RACCD).](9df11121dce75cf8f86a97e7d2840bd5_img.jpg)
+
+| Mix   | W/C 0.30 | W/C 0.35 | W/C 0.40 |
+|-------|----------|----------|----------|
+| NC    | 50       | 110      | 140      |
+| RAC   | 45       | 85       | 120      |
+| RACCM | 70       | 130      | 160      |
+| RACCD | 75       | 110      | 145      |
+
+Line graph showing Slump (mm) for NC, RAC, RACCM, and RACCD mixes at W/C ratios of 0.30, 0.35, and 0.40. Slump generally decreases with higher W/C ratios and the use of recycled aggregates (RAC, RACCM, RACCD).
+
+**Fig. 6.** Effect of RCAs and pretreatment methods on concrete slump.![Three micrographs (a, b, c) showing negative aspects of RCAs. (a) Pores on the surface of RCA. (b) Cracks on the surface of RCA. (c) Mortar, Weak interface transition zone (ITZ), and RCA.](8d5dd461d53a81859a9ae0d04d9bbaec_img.jpg)
+
+Three micrographs (a, b, c) showing negative aspects of RCAs. (a) Pores on the surface of RCA. (b) Cracks on the surface of RCA. (c) Mortar, Weak interface transition zone (ITZ), and RCA.
+
+**Fig. 5.** Negative aspects of RCAs causing water absorption to increase.
+
+from hardened samples. Then, they were carefully cut, polished, dried and coated with gold.
+
+## 5. Results and discussion
+
+### 5.1. Water absorption (WA)
+
+Fig. 4 shows the effect of RACs and pretreatment methods on 30 min WA by immersion. After 91 days, the drying process of the samples started according to BS 1881- part 122 [36]. It is clearly seen that the WA of RAC is higher than that of NC which can be attributed to the pores (Fig. 5a), cracks (Fig. 5b), and weak ITZ (Fig. 5c) in the RCAs resulting from the AM. Fig. 4 also shows
+
+that the higher W/C ratio, the higher WA in all concrete mixes which is related to the increase of porosity and voids when the W/C ratio is increased. The results indicated that using SF as a surface modifier, effectively reduced WA. SFS as treatment materials coated the surface of aggregates to provide an outer strong thin layer leading to decrease WA between 14 and 22% and 16–20% for RACCM and RACCD mixes, respectively, in different W/C ratios. The results obtained by Algin et al. [41] which studied the effect of surface treatment methods, show that treatment of RCAs with cement-SFS can reduce WA of RCAs between 4 and 6% for different size of aggregates. Results of other studies [28,42,43] confirm that the inclusion of pozzolanic materials can reduce the size of voids in hydrated cement and can fill the pores on the surface of RCAs,
+
+![Figure 7: Effect of water-cement ratio, RCAs, and surface treatment methods on the UPV at 7, 28 and 91 days. The figure consists of six subplots (a-f) showing UPV (km/s) on the x-axis (3.0 to 5.5) for different concrete mixes (NC, RAC, RACCM, RACCD) and W/C ratios (0.30, 0.35, 0.40). A color bar at the bottom indicates concrete quality: Medium (yellow), Good (light green), and Excellent (dark green).](3ef2266eb61ae3929cdae1742c1f526e_img.jpg)
+
+**Concrete quality:** ■ Medium ■ Good ■ Excellent
+
+| Sample Type | W/C Ratio | 7 days (UPV km/s) | 28 days (UPV km/s) | 91 days (UPV km/s) |
+|-------------|-----------|-------------------|--------------------|--------------------|
+| NC          | 0.30      | 4.975             | 5.205              | 5.443              |
+|             | 0.35      | 4.724             | 4.968              | 5.247              |
+|             | 0.40      | 4.776             | 4.903              | 5.179              |
+| RAC         | 0.30      | 4.650             | 4.767              | 4.920              |
+|             | 0.35      | 4.446             | 4.572              | 4.738              |
+|             | 0.40      | 4.310             | 4.462              | 4.662              |
+| RACCM       | 0.30      | 4.472             | 4.621              | 4.820              |
+|             | 0.35      | 4.282             | 4.513              | 4.697              |
+|             | 0.40      | 4.137             | 4.409              | 4.610              |
+| RACCD       | 0.30      | 4.296             | 4.531              | 4.705              |
+|             | 0.35      | 4.448             | 4.600              | 4.785              |
+|             | 0.40      | 4.317             | 4.501              | 4.702              |
+
+Figure 7: Effect of water-cement ratio, RCAs, and surface treatment methods on the UPV at 7, 28 and 91 days. The figure consists of six subplots (a-f) showing UPV (km/s) on the x-axis (3.0 to 5.5) for different concrete mixes (NC, RAC, RACCM, RACCD) and W/C ratios (0.30, 0.35, 0.40). A color bar at the bottom indicates concrete quality: Medium (yellow), Good (light green), and Excellent (dark green).
+
+Fig. 7. Effect of water-cement ratio, RCAs, and surface treatment methods on the UPV at 7, 28 and 91 days.
+
+which reduces permeability of concrete and significantly improves its durability. SFS can introduce active particles into the cracks and weak layer of the RCAs, which culminates in filling the pores on the surface of the RCAs and consume the accumulated  $\text{Ca}(\text{OH})_2$  in the pores to form new hydration products.
+
+As illustrated in Fig. 6, pretreated RCAs can affect the possible slump loss of mixes resulting in consistent concrete mixes due to the low WA of modified RCAs in the initiated time of mixing. In addition, aggregates coated by SF make themselves in the fresh mixture easier to move because of the fine surface around the pre-treated RCAs, thereby resulting in an increase in slump.
+
+### 5.2. Ultrasonic pulse velocity (UPV)
+
+The results of UPV test at 7, 28, and 91 days for both cube and cylinder specimens in different W/C ratios are presented in Fig. 7a-f. According to the results, in mixes containing RCAs with and without using the pretreatment method, replacement of RCAs reduces the UPV of mixtures in comparison with NC mixtures. Previous studies demonstrate that the UPV decreases with the increase of porosity and W/C ratio [2,44,45]. As previously demonstrated that the velocity of ultrasonic pulse also depends on density and interfacial bond between paste and aggregates [46,47], subsequently incorporating RCAs in the mixes causes a reduction in UPV. As illustrated in Fig. 7, treatment methods have no significant effect on the UPV. It can be attributed to the physical properties of SF which is lighter than cement. Since pulse velocity is depended on concrete density, the density of matrix in micro-scale decreases in vicinity of ITZ in mixes containing treated RCAs
+
+which, can cause a decrease in UPV results. On the other hand using surface-coating method strengthens the bond between paste and aggregates, thus improving ITZ and increasing pulse velocity. Considering both negative and positive effect of SF may reduce or enhance UPV.
+
+Even though porous materials attached to the surface of RCAs would reduce the pulse velocity, all UPV values at 91 days in cube samples and most of which in cylinder ones exceeded 4.5 km/s and they can be classified in the range of excellent values according to BIS 13311-92 [48]. It is worth mentioning that the rate of changes of UPV from 7 to 28 days and 28 to 91 days is very slow and negligible for both kinds of specimens which can be attributed to the hydration process of cement at the early ages [49]. This results are in a good agreement with the authors' previous publication which has investigated the durability evaluation of self-compacting concrete prepared with coarse RCAs containing SF [45].
+
+It is obvious that the UPV results in cube samples show velocities more than that of cylinder samples which is considered to be a little difference to the former. This conclusion agrees with author's research mentioned above sighting that due to difference between volume of cube and cylinder specimens, a very small reduction in UPV can be obtained. However, other studies confirm this statement that UPV in most cases not depended on shape of specimen [45,50].
+
+### 5.3. Electrical resistivity (ER)
+
+The electrical resistivity of mixture values at 28 and 91 days for reference and recycled mixes containing untreated and treated
+
+![Figure 8: Electrical resistivity (ER) test results. The figure consists of four horizontal bar charts labeled (a), (b), (c), and (d). Each chart shows ER values in Ω.m for four mix types (RACCD, RACCM, RAC, NC) across three water-to-cement ratios (W/C 0.40, W/C 0.35, W/C 0.30). A color scale at the bottom indicates corrosion risk: Very High (dark red), High (red), Moderate (light green), and Low (dark green).](2c51e13558d27d3452dfec3fb73aaed1_img.jpg)
+
+**Corrosion risk:** ■ Very High ■ High ■ Moderate ■ Low
+
+| Mix Type | W/C Ratio | 28 days (Cube) | 91 days (Cube) | 28 days (Cylinder) | 91 days (Cylinder) |
+|----------|-----------|----------------|----------------|--------------------|--------------------|
+| RACCD    | W/C 0.40  | 135.1          | 348.8          | 136.0              | 326.1              |
+|          | W/C 0.35  | 150.2          | 369.0          | 143.1              | 342.7              |
+|          | W/C 0.30  | 168.5          | 485.5          | 163.3              | 469.4              |
+| RACCM    | W/C 0.40  | 134.8          | 343.3          | 127.4              | 281.5              |
+|          | W/C 0.35  | 165.6          | 369.7          | 156.8              | 355.4              |
+|          | W/C 0.30  | 197.0          | 505.6          | 190.3              | 487.3              |
+| RAC      | W/C 0.40  | 99.9           | 219.6          | 106.4              | 205.7              |
+|          | W/C 0.35  | 119.9          | 271.4          | 121.2              | 250.8              |
+|          | W/C 0.30  | 156.5          | 375.5          | 142.6              | 332.1              |
+| NC       | W/C 0.40  | 101.0          | 228.6          | 97.8               | 217.8              |
+|          | W/C 0.35  | 127.1          | 308.3          | 119.8              | 286.2              |
+|          | W/C 0.30  | 152.8          | 385.9          | 141.7              | 382.2              |
+
+Figure 8: Electrical resistivity (ER) test results. The figure consists of four horizontal bar charts labeled (a), (b), (c), and (d). Each chart shows ER values in Ω.m for four mix types (RACCD, RACCM, RAC, NC) across three water-to-cement ratios (W/C 0.40, W/C 0.35, W/C 0.30). A color scale at the bottom indicates corrosion risk: Very High (dark red), High (red), Moderate (light green), and Low (dark green).
+
+**Fig. 8.** Electrical resistivity of mixes: a) ER test results at 28 days on cube samples, b) ER test results at 91 days on cube samples, c) ER test results at 28 days on cylindrical samples, and d) ER test results at 91 days on cylindrical samples.
+
+RACs is shown in Fig. 8. As illustrated in Fig. 8a-d ER decreases effectively when the W/C ratio increases in both cube and cylinder specimens at 28 and 91 days. This phenomenon has been obtained in other studies [45,51]. An increase in W/C ratio leads to form a higher porosity (more permeable voids) in concrete resulting in lower ER. Generally, ER is affected by the age of concrete which is attributed to the degree of hydration especially in mixes containing supplementary cementitious materials such as SF (see Fig. 8b, d). Concrete porosities can be reduced in that further hydration of cementitious materials helps to the reduction of pores at the late ages [52]. As shown in Fig. 8b, d a sharp increase in ER can be seen at 91 days in comparison with 28 days in Fig. 8a, c which is mainly related to increasing pozzolanic action associated with utilizing SF at late age.
+
+It is clear that the ER of mixes containing untreated RCAs at 91 days is lower than that of NC mixes prepared with natural aggregates. As mentioned in Fig. 5, it can be related to the negative aspects of RCAs. Fig. 9a, b shows the microstructure of normal concrete and RAC using untreated aggregates, respectively. As illustrated in Fig. 9b, porous structures, cracks on the surface of RCAs, and the high number of weak interfacial bond can be seen.
+
+The results indicated that surface pretreatment methods significantly improved the ER of RACs. Compared with that in mixes without treated RCAs, the ER of RACCM and RACCD mixes increased 35–56% and 29–59%, respectively, for 0.3 to 0.40 W/C ratios in cube samples at 91 days. The same trend can be also found for cylinder specimens (42–47% and 37–59% for RACCM and
+
+RACCD mixes, respectively). In some studies [53], it can be found that a small amount of C-S-H can be seen in the interface, however, the pozzolanic activity of SF which coated RCAs can produce more amount of C-S-H gel in vicinity of the interface [25,45,54] (see Fig. 10), thereby strengthening interface transition zone and increasing ER especially at 91 days.
+
+It can be observed that the ITZ includes four stages, called, hydrated cement products (consisting of ettringite and C-S-H), unhydrated cement particles, calcium hydroxide (CH), and porosity [55]. The surface-coating technique by using SFS which works as filling materials to fill the pores and voids on the AM and seal the RCA surface. SF reacts more actively with calcium hydroxide (CH) in the AM (Fig. 10b) leading to the formation of new hydrated compounds (C-S-H) by the pozzolanic activity (Fig. 10c, d) [17,56]. As a result, incorporating pretreated RCAs coated by SF causes an increase in  $(Al + Fe)/Ca$  ratio which means lower  $Ca(OH)_2$  and more amount of C-S-H [57].
+
+Evaluation of corrosion risk of mixtures shows that ER of mixtures including pretreated RCAs (except one cylinder sample) exceeds 300 ( $\Omega \cdot m$ ) which can be considered in suitable range to prevent corrosion induced by chloride ions. The corrosion intensity of those is also classified in low range in terms of electrical resistivity [58–61].
+
+### 5.4. Chloride ion permeability
+
+#### 5.4.1. Rapid chloride penetration test (RCPT)
+
+Chloride ion penetration tests, according to ASTM C1202 [37] were performed on concrete specimens at 28 and 91 days. The results of RCPT for all concrete mixtures are given in Fig. 11. There is seen to be an increasing trend in total charge passed (TCP) in parallel with the increasing W/C ratio. It can be attributed to the increase of porosity and weak interface between cement paste and aggregates so that the permeability resistance of mixtures against chloride ions decreases. As illustrated in Fig. 11a, b, untreated RCAs have an acceptable potential to be used in concrete in comparison with reference mixes. Fig. 11a shows that all mixes are in the low permeability range at 28 days followed by a pronounced change at 91 days which can be classified in very low permeability range (Fig. 11b). Both modification methods' results of RCPT at 91 days indicated lower TCP than that of RAC mixes prepared without pretreatment methods. The reduction of TCP for RACCM and RACCD in comparison with RAC mixes was recorded 41, 24, 30%, and 28, 34, 39%, respectively, in different W/C at 91 days. As shown in microstructural images (Fig. 12), modification of RCAs greatly improved the interface, thus reducing TCP in rapid chloride penetration test which means lower chloride ions permeability. As shown in Fig. 12 a dense ITZ can be found in mix containing natural aggregates, in contrast, mix using untreated RCAs shows a weak interface transition zone in Fig. 12b. The SEM images, as illustrated in Fig. 12c and 12d, also indicate that the new interface transition zone after using treatment methods is denser than the ITZ without treated RCAs in Fig. 12b because of more C-S-H generation in vicinity of recycled aggregates and new paste. The results are in line with available literature [57].
+
+Fig. 13 illustrates that chloride ions tend to pass through mortar and interface, therefore, porosity and ITZ are two important key components to control the permeability of concrete. Surface-coating treatment by using SF strengthens the AM in RCA culminating in an effectively improvement of micro and macro properties of RCA. Owing to the pozzolanic nature and small particles size of SF, pores and voids of weak AM can be filled. Also, SF can react with calcium hydroxide ( $Ca(OH)_2$ ), the main component of AM and one of cement hydration productions (Fig. 12b), forming new hydrated components especially C-S-H (Fig. 12c, d) [5,27,29 and 57].
+
+![Figure 9: SEM images of concrete microstructure. Image (a) shows normal concrete with natural aggregates, featuring a dense interface transition zone (ITZ) between the paste (containing cement and silica fume) and the aggregate. Image (b) shows recycled aggregate concrete (RAC) with untreated RCAs, exhibiting a weak ITZ, numerous pores, and cracks. Both images include technical data at the bottom: 'a' and 'b' for the image number, '0047' and '0043' for the sample ID, '20KV' for the accelerating voltage, 'X1,000' for the magnification, '10µm' for the scale bar, and 'WD34' for the working distance.](dc5460bda0c59ba9317dd5ba9b416b0b_img.jpg)
+
+Figure 9: SEM images of concrete microstructure. Image (a) shows normal concrete with natural aggregates, featuring a dense interface transition zone (ITZ) between the paste (containing cement and silica fume) and the aggregate. Image (b) shows recycled aggregate concrete (RAC) with untreated RCAs, exhibiting a weak ITZ, numerous pores, and cracks. Both images include technical data at the bottom: 'a' and 'b' for the image number, '0047' and '0043' for the sample ID, '20KV' for the accelerating voltage, 'X1,000' for the magnification, '10µm' for the scale bar, and 'WD34' for the working distance.
+
+**Fig. 9.** Normal and recycled aggregate concrete: a) concrete containing natural aggregate- NC 0.40, and b) concrete containing recycled concrete aggregate- RAC 0.30.
+
+![Figure 10: SEM images showing the effect of surface pretreatment methods on the improvement of ITZ. (a) Normal concrete with a detail at X1000 showing a clean ITZ. (b) Concrete containing RCA with a detail at X1000 showing accumulated CH. (c) Mix including pretreated RCA (RCACM) with a detail at X1000 showing new hydrated components (C-S-H).](32a03202e95ff09a974e12e4be687885_img.jpg)
+
+Figure 10 consists of three pairs of SEM images, labeled (a), (b), and (c). Each pair shows a wide-field view on the left and a magnified detail view on the right, indicated by a red arrow labeled 'Detail X 1000'.  
+ (a) Normal concrete: The wide-field view shows 'Paste' and 'Natural Aggregate' with a green dashed circle labeled 'DET.' and yellow arrows pointing to the 'ITZ' (Interfacial Transition Zone). The detail view shows a clean ITZ.  
+ (b) Concrete containing RCA: The wide-field view shows 'Paste', 'Recycled Concrete Aggregate', and a 'Crack' with a green dashed circle labeled 'DET.' and yellow arrows pointing to the 'ITZ'. The detail view shows 'Accumulated CH' (Calcium Hydroxide) in the ITZ.  
+ (c) Mix including pretreated RCA (RCACM): The wide-field view shows 'Paste', 'Pretreated Recycled Concrete Aggregate Coated by silica fume', and a green dashed circle labeled 'DET.' with yellow arrows pointing to the 'ITZ'. The detail view shows 'New hydrated components (C-S-H)' in the ITZ.
+
+Figure 10: SEM images showing the effect of surface pretreatment methods on the improvement of ITZ. (a) Normal concrete with a detail at X1000 showing a clean ITZ. (b) Concrete containing RCA with a detail at X1000 showing accumulated CH. (c) Mix including pretreated RCA (RCACM) with a detail at X1000 showing new hydrated components (C-S-H).
+
+**Fig. 10.** Effect of surface pretreatment methods on the improvement of ITZ ( $w/c$  ratio = 0.40): a) normal concrete, b) concrete containing RCA, c) mix including pretreated RCA (RCACM), and d) mix including pretreated RCA (RCACD).
+
+The relationship between electrical resistivity and total charge passed according to ASTM C1202 is given in Fig. 14. The figure contains 28 and 91 days results of mixtures determined a wide range of results including cylinder and cube samples. Total charge passed is an important parameter for the durability of concretes, and limitations of TCP have been applied in ASTM C1202. The strong relationship ( $R = 0.96$  for cylinder samples and  $R = 0.97$  for cube
+
+samples) between TCP and electrical resistivity established indicate that the electrical resistivity can be used as a durability indicator.
+
+#### 5.4.2. Rapid chloride migration test (RCMT)
+
+The results of RCMT according to NT build 492 [38] at 91 days are presented in Fig. 15. As with the chloride ion migration coeffi-
+
+![Figure 10 (continued) showing SEM images of concrete microstructure. The left image shows a pretreated recycled concrete aggregate coated by silica fume, with labels for 'DET.' and 'ITZ'. The right image is a 1000x magnification detail of the interface zone, showing 'New hydrated components (C-S-H)'. Both images include technical data at the bottom: 0011 20KV X300 100µm WD33 (left) and 0012 20KV X1,000 10µm WD33 (right).](0ba998c66ef6a980bac9c0c12e9452bf_img.jpg)
+
+Figure 10 (continued) showing SEM images of concrete microstructure. The left image shows a pretreated recycled concrete aggregate coated by silica fume, with labels for 'DET.' and 'ITZ'. The right image is a 1000x magnification detail of the interface zone, showing 'New hydrated components (C-S-H)'. Both images include technical data at the bottom: 0011 20KV X300 100µm WD33 (left) and 0012 20KV X1,000 10µm WD33 (right).
+
+Fig. 10 (continued)
+
+![Figure 11: Effect of water-cement ratio, RCAs, and surface treatment methods on chloride ion penetration resistance. (a) 28 days and (b) 91 days. Both charts show TCP (coulombs) on the y-axis (0 to 4000) and mix types (NC, RAC, RACCM, RACCD) on the x-axis. Three W/C ratios are compared: 0.30 (blue), 0.35 (orange), and 0.40 (grey). Data values are labeled on the bars.](891ff9b651838b7f59e9a1612a739e15_img.jpg)
+
+| Mix Type | W/C 0.30 | W/C 0.35 | W/C 0.40 |
+|----------|----------|----------|----------|
+| NC       | 1195     | 1308     | 1805     |
+| RAC      | 1112     | 1702     | 1857     |
+| RACCM    | 1038     | 1194     | 1452     |
+| RACCD    | 1134     | 1425     | 1610     |
+
+  
+
+| Mix Type | W/C 0.30 | W/C 0.35 | W/C 0.40 |
+|----------|----------|----------|----------|
+| NC       | 399      | 541      | 846      |
+| RAC      | 592      | 744      | 849      |
+| RACCM    | 351      | 562      | 593      |
+| RACCD    | 429      | 488      | 518      |
+
+Figure 11: Effect of water-cement ratio, RCAs, and surface treatment methods on chloride ion penetration resistance. (a) 28 days and (b) 91 days. Both charts show TCP (coulombs) on the y-axis (0 to 4000) and mix types (NC, RAC, RACCM, RACCD) on the x-axis. Three W/C ratios are compared: 0.30 (blue), 0.35 (orange), and 0.40 (grey). Data values are labeled on the bars.
+
+**Chloride ion penetrability (CIP) based on ASTM C1202:** ■ Negligible ■Very low ■ Low ■ Moderate
+
+Fig. 11. Effect of water-cement ratio, RCAs, and surface treatment methods on chloride ion penetration resistance: a) 28 days, and b) 91 days.
+
+cients of three RACs and reference mixes, it can be seen an increasing trend in chloride ion migration coefficient ( $D_{nssm}$ ) when the W/C ratio increased which mainly related to porosity and weak ITZ in higher W/C ratios. Using untreated RCAs causes an increase in chloride ion migration coefficient in comparison with reference mixes which means lower resistance to chloride ion penetration. Fig. 16a, b indicate inhomogeneous structure of RAC with weak interface which affected on the increase of chloride ion migration coefficient in contrast with the normal concrete having dense ITZ and homogeneous microstructure.
+
+Incorporating pretreated RCAs improved concrete resistance against chloride ion penetration in RACCM and RACCD mixtures. Contributing SF as modification material not only acts as a filling material to seal the pores on the surface of RCAs resulting in lower porosity, dense microstructure, and stronger ITZ, but also further promote hydration due to high reactivity. Fig. 16 shows that pozzolanic reaction of SF reduces the number of cracks on the RCA and potentially can improve the bond strength. The use of surface-coating method by SFS is the effective method to modify RCAs, as displayed in Fig. 16c, d. This method eliminates large cracks on the RCAs surface, making RCA structure more homogeneous. It can be attributed to the fine particles and specific area of SF causing the calcium hydroxide, the main component of AM,
+
+reacts with SF and forms a new C-S-H leading to denser microstructure and low permeability in recycled concrete.
+
+Fig. 17 shows the chloride ion penetration areas in RCPT and RCMT tests. As illustrated in most of figures chloride solution tend to pass through the mortar and ITZ which can be attributed to the less permeability of aggregates than the hydrated cement paste and mortar [9]. As illustrated in Fig. 17, an increase in W/C ratio leads to increase in penetration depth of chloride ion in both RCPT (at 28 days) and RCMT (at 91 days) which can be attributed to the more pores, voids, and weak ITZ in parallel with the increase of W/C ratio. As shown in Fig. 17 the penetration depth in RCPT at 91 days is approximately 0 in all mixes. However, in RCMT the penetration of chloride ion can be obviously seen at 28 and 91 day. RCPT differs from RCMT because of different concentrations of solutions, test time and applying voltage. Therefore, the results are different to each other. In ASTM C1202, the penetration depth measuring of chloride ion has not been mentioned to report, however, in this study it was measured to better recognition.
+
+SFS improved the resistance of chloride penetration Fig. 17b-d indicate that the penetration depth decreased when the pretreated RCAs were incorporated in mixes. These results are in line with the results of RCPT and RCMT in this study.
+
+![Figure 12: Improvement of ITZ by using pretreated RCAs. (a) Normal concrete: SEM of natural aggregate in paste. (b) Concrete with RCA: SEM showing a weak ITZ. (c) Concrete with pretreated RCA (RCACM): SEM showing a dashed line indicating the ITZ. (d) Concrete with pretreated RCA (RCACD): SEM showing new hydrated components (C-S-H) in the ITZ.](349ca0a6a9c2e2651a4deeeaf8be6da1_img.jpg)
+
+Figure 12 consists of four pairs of SEM images, labeled (a), (b), (c), and (d). Each pair shows a low-magnification image on the left and a high-magnification detail view on the right, indicated by a red arrow labeled 'Detail X 1000'.
+
+- (a) Normal concrete:** The left image shows a 'Natural aggregate' surrounded by 'Paste'. A green circle labeled 'DET.' and an orange rectangle labeled 'ITZ' are marked. The right image is a 1000x magnification of the ITZ, showing a relatively smooth interface.
+- (b) Concrete containing RCA:** The left image shows 'Recycled Concrete Aggregate' in 'Paste'. A green circle labeled 'DET.' and a yellow arrow pointing to a crack labeled 'Weak ITZ' are marked. The right image is a 1000x magnification of the ITZ, showing a significant crack and labeled 'Accumulated CH' (Calcium Hydroxide).
+- (c) Mix including pretreated RCA (RCACM):** The left image shows 'Pretreated Recycled Concrete Aggregate Coated by silica fume' in 'Paste'. A green circle labeled 'DET.' and a dashed yellow line labeled 'ITZ' are marked. The right image is a 1000x magnification of the ITZ, showing a more defined interface.
+- (d) Mix including pretreated RCA (RCACD):** The left image shows 'Pretreated Recycled Concrete Aggregate Coated by silica fume' in 'Paste'. A green circle labeled 'DET.' and a dashed yellow line labeled 'ITZ' are marked. The right image is a 1000x magnification of the ITZ, showing a dense, well-hydrated interface labeled 'New hydrated components (C-S-H)'.
+
+Figure 12: Improvement of ITZ by using pretreated RCAs. (a) Normal concrete: SEM of natural aggregate in paste. (b) Concrete with RCA: SEM showing a weak ITZ. (c) Concrete with pretreated RCA (RCACM): SEM showing a dashed line indicating the ITZ. (d) Concrete with pretreated RCA (RCACD): SEM showing new hydrated components (C-S-H) in the ITZ.
+
+**Fig. 12.** The improvement of ITZ by using pretreated RCAs ( $w/c$  ratio = 0.35): a) normal concrete, b) concrete containing RCA, c) mix including pretreated RCA (RCACM), and d) mix including pretreated RCA (RCACD).
+
+![Figure 12 (continued) showing two SEM images. The left image is a low-magnification view (0016 20KV X300 100µm WD19) showing the interface between 'Paste' and 'Pretreated Recycled Concrete Aggregate Coated by silica fume'. A green circle highlights a 'DET.' (Detail) area, and a yellow dashed line indicates the 'ITZ' (Interfacial Transition Zone). A red arrow labeled 'Detail X 1000' points to the right image. The right image is a high-magnification view (0017 20KV X1,000 10µm WD19) showing 'New hydrated components (C-S-H)' and 'Pretreated Recycled Concrete Aggregate Coated by silica fume'.](6d9013c24741e861f3c8e0a763b6da22_img.jpg)
+
+Figure 12 (continued) showing two SEM images. The left image is a low-magnification view (0016 20KV X300 100µm WD19) showing the interface between 'Paste' and 'Pretreated Recycled Concrete Aggregate Coated by silica fume'. A green circle highlights a 'DET.' (Detail) area, and a yellow dashed line indicates the 'ITZ' (Interfacial Transition Zone). A red arrow labeled 'Detail X 1000' points to the right image. The right image is a high-magnification view (0017 20KV X1,000 10µm WD19) showing 'New hydrated components (C-S-H)' and 'Pretreated Recycled Concrete Aggregate Coated by silica fume'.
+
+Fig. 12 (continued)
+
+![Figure 13: Chloride ion tendency to pass through mortar and ITZ. The image shows four cross-sections of concrete samples. The top two samples are labeled 'RAC 0.35' and the bottom two are labeled 'RAC 0.35'. A red dashed line indicates the 'Chloride penetration' path through the ITZ. The samples show varying degrees of chloride penetration, with the pretreated samples appearing to have less penetration.](d29cfbf30a471dc06a78be27f86bd1cf_img.jpg)
+
+Figure 13: Chloride ion tendency to pass through mortar and ITZ. The image shows four cross-sections of concrete samples. The top two samples are labeled 'RAC 0.35' and the bottom two are labeled 'RAC 0.35'. A red dashed line indicates the 'Chloride penetration' path through the ITZ. The samples show varying degrees of chloride penetration, with the pretreated samples appearing to have less penetration.
+
+Fig. 13. Chloride ion tendency to pass through mortar and ITZ.
+
+![Figure 15: Rapid chloride Migration Test (RCMT) results at 91 days. The figure includes a bar chart and a table. The bar chart shows the non-steady-state migration coefficient (Dnssm x 10^-12) for four water-cement ratios (0.3, 0.35, 0.4) across four mix types: RCACD (yellow), RACCM (grey), RCA (orange), and Reference mixes (blue). The values generally increase with water-cement ratio. The table below the chart provides the exact numerical values for Dnssm x 10^-12.](b712e7522f1bb7135730c7d1abb46d43_img.jpg)
+
+|                 | 0.3  | 0.35 | 0.4  |
+|-----------------|------|------|------|
+| RCACD           | 2.27 | 2.77 | 3.73 |
+| RACCM           | 2.17 | 2.31 | 3.55 |
+| RCA             | 2.99 | 3.26 | 5.03 |
+| Reference mixes | 2.56 | 3.22 | 4.93 |
+
+Figure 15: Rapid chloride Migration Test (RCMT) results at 91 days. The figure includes a bar chart and a table. The bar chart shows the non-steady-state migration coefficient (Dnssm x 10^-12) for four water-cement ratios (0.3, 0.35, 0.4) across four mix types: RCACD (yellow), RACCM (grey), RCA (orange), and Reference mixes (blue). The values generally increase with water-cement ratio. The table below the chart provides the exact numerical values for Dnssm x 10^-12.
+
+Fig. 15. Rapid chloride Migration Test (RCMT) results at 91 days. ( $D_{nssm}$ ): non-steady-state migration coefficient.![Figure 14: Relationship between total charge passed (TCP) and electrical resistivity (ER). The graph plots TCP (coulombs) on the y-axis (0 to 2000) against ER (Ω.m) on the x-axis (100 to 550). Two data series are shown: 'cylinder samples' (blue circles) and 'cube samples' (orange squares). Both series show a strong negative correlation, with regression equations and R-squared values provided: y = 225974x^1.042, R^2 = 0.964 for cylinders, and y = 199208x^1.008, R^2 = 0.9686 for cubes.](0ac183e926716c7de215c87c38e61dbc_img.jpg)
+
+Figure 14: Relationship between total charge passed (TCP) and electrical resistivity (ER). The graph plots TCP (coulombs) on the y-axis (0 to 2000) against ER (Ω.m) on the x-axis (100 to 550). Two data series are shown: 'cylinder samples' (blue circles) and 'cube samples' (orange squares). Both series show a strong negative correlation, with regression equations and R-squared values provided: y = 225974x^1.042, R^2 = 0.964 for cylinders, and y = 199208x^1.008, R^2 = 0.9686 for cubes.
+
+Fig. 14. Relationship between total charge passed and electrical resistivity.
+
+## 6. Conclusion
+
+In this study, two surface modification approaches were investigated to evaluate the durability of mixtures containing coarse RCAs. RCAs were coated by soaking in silica fume slurry and results of modification methods are summarized as follows:
+
+(1) Modification methods using silica fume slurry improve the water absorption. RACs prepared with pretreated RCAs exhibited obviously in different water-cement ratios about 14–22% and 16–20% reduction in WA in RACCM and RACCD series, respectively.
+
+(2) With the pretreatment of RCAs by silica fume slurry, enhanced UPV was not achieved. However, all mixtures can be classified in excellent range in terms of concrete quality.
+
+(3) Having applied pretreatment modification methods, RCAs exhibited improved electrical resistivity of mixtures. Incorporating pretreated RCAs reduces corrosion risk induced by chloride ions in terms of electrical resistivity. The strong relationship between TCP
+
+![Four SEM images (a, b, c, d) showing the microstructure of concrete with different aggregate treatments.](e3b8510f6a2194e250205ab7bc38076d_img.jpg)
+
+Figure 16 consists of four scanning electron microscope (SEM) images labeled (a) through (d), each showing a different concrete microstructure at 1,000x magnification. The images are arranged in a 2x2 grid.
+
+- (a) Normal concrete:** Shows a clear boundary between a smooth, dark "Natural aggregate" on the left and a porous, light-colored "Paste" on the right. The text "Homogeneous microstructure" is overlaid in the center. The SEM scale bar at the bottom indicates 10 µm.
+- (b) RAC using untreated RCA:** Shows a highly irregular and porous "Recycled Concrete Aggregate" mixed with "Paste". The aggregate particles are angular and have a rough surface. The SEM scale bar at the bottom indicates 10 µm.
+- (c) RAC including pretreated RCAs-RACCM method:** Shows "Pretreated Recycled Concrete Aggregate Coated by silica fume" (indicated by an arrow) and "New hydrated components (C-S-H)" (indicated by arrows). The aggregate appears more rounded and has a smoother surface compared to (b). The SEM scale bar at the bottom indicates 10 µm.
+- (d) RAC using pretreated RCAs-RACCD method:** Shows "Pretreated Recycled Concrete Aggregate Coated by silica fume" (indicated by an arrow) and "New hydrated components (C-S-H)" (indicated by arrows). The aggregate appears more rounded and has a smoother surface compared to (b). The SEM scale bar at the bottom indicates 10 µm.
+
+Four SEM images (a, b, c, d) showing the microstructure of concrete with different aggregate treatments.
+
+**Fig. 16.** Effect of pretreatment methods to strengthen RAC ( $w/c$  ratio = 0.30): a) normal concrete, b) RAC using untreated RCA, c) RAC including pretreated RCAs-RACCM method, and d) RAC using pretreated RCAs-RACCD method.
+
+![Figure 17: Chloride penetration areas and average penetration in specimens of NC 0.3–1&2 mixes. (a) shows RCPT and RCMT results for NC 0.3–1&2 mixes at 28 and 91 days. (b) shows RCPT and RCMT results for RAC 0.30–1&2, RACCM 0.30–1&2, and RACCD 0.30–1&2 mixes at 91 days.](b05a8a3551db31147979064952179990_img.jpg)
+
+**(a)**
+
+**28 days**  
+Mix: NC-0.30  
+TCP= 1195  
+CIP: Low
+
+**91 days**  
+Mix: NC-0.30  
+TCP= 399  
+CIP: Very Low
+
+**RCPT Specimens-28 days**  
+Mix: NC-0.30  
+Average Penetration: 7.50
+
+**RCPT Specimens-91 days**  
+Mix: NC-0.30  
+Average Penetration: 0.00
+
+**(b)**
+
+**RCMT Specimens - 91days**  
+Mix: NC-0.30  
+Average Penetration: 10.6 mm
+
+Figure 17: Chloride penetration areas and average penetration in specimens of NC 0.3–1&2 mixes. (a) shows RCPT and RCMT results for NC 0.3–1&2 mixes at 28 and 91 days. (b) shows RCPT and RCMT results for RAC 0.30–1&2, RACCM 0.30–1&2, and RACCD 0.30–1&2 mixes at 91 days.
+
+**Fig. 17. a-1.** Chloride penetration areas and average penetration in specimens of NC 0.3–1&2 mixes: a) RCPT results, and b) RCMT results. **a-2.** Chloride penetration areas and average penetration in specimens of NC 0.35–1&2 mixes: a) RCPT results, and b) RCMT results. **a-3.** Chloride penetration areas and average penetration in specimens of NC 0.40–1&2 mixes: a) RCPT results, and b) RCMT results. **b-1.** Chloride penetration areas and average penetration in specimens of RAC 0.30–1&2 mixes: a) RCPT results, and b) RCMT results. **b-2.** Chloride penetration areas and average penetration in specimens of RAC 0.35–1&2 mixes: a) RCPT results, and b) RCMT results. **b-3.** Chloride penetration areas and average penetration in specimens of RACCM 0.30–1&2 mixes: a) RCPT results, and b) RCMT results. **c-1.** Chloride penetration areas and average penetration in specimens of RACCM 0.35–1&2 mixes: a) RCPT results, and b) RCMT results. **c-2.** Chloride penetration areas and average penetration in specimens of RACCM 0.40–1&2 mixes: a) RCPT results, and b) RCMT results. **c-3.** Chloride penetration areas and average penetration in specimens of RACCD 0.30–1&2 mixes: a) RCPT results, and b) RCMT results. **d-1.** Chloride penetration areas and average penetration in specimens of RACCD 0.35–1&2 mixes: a) RCPT results, and b) RCMT results. **d-2.** Chloride penetration areas and average penetration in specimens of RACCD 0.40–1&2 mixes: a) RCPT results, and b) RCMT results.
+
+![Graph of passing current vs time for 28 days RAC-0.35 mix.](c2b98986bdf45e15707f6b2bd7ade2bd_img.jpg)
+
+28 days  
+Mix : RAC-0.35  
+TCP= 1702  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.075               |
+| 30         | 0.080               |
+| 60         | 0.082               |
+| 90         | 0.085               |
+| 120        | 0.088               |
+| 150        | 0.090               |
+| 180        | 0.092               |
+| 210        | 0.095               |
+| 240        | 0.095               |
+| 270        | 0.095               |
+| 300        | 0.095               |
+| 330        | 0.095               |
+| 360        | 0.095               |
+
+Graph of passing current vs time for 28 days RAC-0.35 mix.
+
+![RCPT specimens for 28 days RAC-0.35 mix showing chloride penetration.](a1d3651b1300f3670e3a9547bafc4db6_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: RAC-0.35  
+Average Penetration: 10.5 mm
+
+Chloride penetration areas
+
+RCPT specimens for 28 days RAC-0.35 mix showing chloride penetration.
+
+![Graph of passing current vs time for 91 days RAC-0.35 mix.](411fa16c3211377525ba37c57784fee0_img.jpg)
+
+91 days  
+Mix: RAC-0.35  
+TCP= 744  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.035               |
+| 30         | 0.035               |
+| 60         | 0.035               |
+| 90         | 0.035               |
+| 120        | 0.035               |
+| 150        | 0.035               |
+| 180        | 0.035               |
+| 210        | 0.035               |
+| 240        | 0.035               |
+| 270        | 0.035               |
+| 300        | 0.035               |
+| 330        | 0.035               |
+| 360        | 0.035               |
+
+Graph of passing current vs time for 91 days RAC-0.35 mix.
+
+![RCPT specimens for 91 days RAC-0.35 mix showing no chloride penetration.](472b4b1952940f919fbd8584e83daa36_img.jpg)
+
+RCPT Specimens-91 days  
+Mix: RAC-0.35  
+Average Penetration: 0.00 mm
+
+RCPT specimens for 91 days RAC-0.35 mix showing no chloride penetration.
+
+(a)
+
+![RCMT specimens for 91 days RAC-0.35 mix showing chloride penetration.](159f15d60777adb6b16c91d84b32c32f_img.jpg)
+
+RCMT Specimens – 91 days  
+Mix: RAC-0.35  
+Average Penetration: 11.1 mm
+
+Chloride penetration areas
+
+RCMT specimens for 91 days RAC-0.35 mix showing chloride penetration.
+
+(b)
+
+Fig. 17 (continued)
+
+![Two graphs showing passing current over time for RACCM-0.40 mix at 28 and 91 days.](177e8bc1c595b7fe3461d9919f87e044_img.jpg)
+
+28 days  
+Mix: RACCM-0.40  
+TCP: 1452  
+CIP: LOW
+
+91 days  
+Mix: RACCM-0.40  
+TCP= 593  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+Two graphs showing passing current over time for RACCM-0.40 mix at 28 and 91 days.
+
+![RCPT specimens for RACCM-0.40 mix at 28 and 91 days.](0e240e8e4783e664047fbdb5fbd0989f_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: RACCM-0.40  
+Average Penetration: 10.9 mm
+
+RCPT Specimens-91 days  
+Mix: RACCM-0.40  
+Average Penetration: 0.00 mm
+
+Chloride penetration areas
+
+RCPT specimens for RACCM-0.40 mix at 28 and 91 days.
+
+(a)
+
+![RCMT specimens for RACCM-0.40 mix at 91 days.](be217a121b8cc1b82eb1598749372865_img.jpg)
+
+RCMT Specimens – 91 days  
+Mix: RACCM-0.40  
+Average Penetration: 12.3 mm
+
+Chloride penetration areas
+
+RCMT specimens for RACCM-0.40 mix at 91 days.
+
+(b)
+
+Fig. 17 (continued)
+
+![Graph of passing current vs time for 28 days RCPT specimens.](b3df5964338063224492c01f09e4fed6_img.jpg)
+
+28 days  
+Mix: NC-0.35  
+TCP= 1308  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.065               |
+| 30         | 0.065               |
+| 60         | 0.065               |
+| 90         | 0.065               |
+| 120        | 0.065               |
+| 150        | 0.065               |
+| 180        | 0.065               |
+| 210        | 0.065               |
+| 240        | 0.065               |
+| 270        | 0.065               |
+| 300        | 0.065               |
+| 330        | 0.065               |
+| 360        | 0.065               |
+
+Graph of passing current vs time for 28 days RCPT specimens.
+
+![Photograph of 28-day RCPT specimens showing chloride penetration.](555df5c0300cb1fca5dc028fec5ec6be_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: NC-0.35  
+Average Penetration: 9.10
+
+Chloride penetration areas
+
+Photograph of 28-day RCPT specimens showing chloride penetration.
+
+![Graph of passing current vs time for 91 days RCPT specimens.](e95f47f7a4c01c8889d6d46919b4c73d_img.jpg)
+
+91 days  
+Mix: NC-0.35  
+TCP= 541  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.025               |
+| 30         | 0.025               |
+| 60         | 0.025               |
+| 90         | 0.025               |
+| 120        | 0.025               |
+| 150        | 0.025               |
+| 180        | 0.025               |
+| 210        | 0.025               |
+| 240        | 0.025               |
+| 270        | 0.025               |
+| 300        | 0.025               |
+| 330        | 0.025               |
+| 360        | 0.025               |
+
+Graph of passing current vs time for 91 days RCPT specimens.
+
+![Photograph of 91-day RCPT specimens showing chloride penetration.](a4d009d5dd6a4d83759d6d6538188e23_img.jpg)
+
+RCPT Specimens-91 days  
+Mix: NC-0.35  
+Average Penetration: 0.00
+
+Photograph of 91-day RCPT specimens showing chloride penetration.
+
+(a)
+
+![Photograph of 91-day RCMT specimens showing chloride penetration.](0656422bf374a8a7bcc6fe99adc48599_img.jpg)
+
+RCMT Specimens - 91days  
+Mix: NC-0.35  
+Average Penetration: 11.1 mm
+
+Chloride penetration areas
+
+Photograph of 91-day RCMT specimens showing chloride penetration.
+
+(b)
+
+Fig. 17 (continued)
+
+![Two line graphs showing passing current over time for 28-day and 91-day specimens.](f4d72193f77f6646a2a1f4baaa927154_img.jpg)
+
+28 days  
+Mix: NC-0.40  
+TCP= 1805  
+CIP: Low
+
+91 days  
+Mix: NC-0.40  
+TCP= 846  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+Two line graphs showing passing current over time for 28-day and 91-day specimens.
+
+![Photographs of RCPT specimens at 28 days and 91 days, showing chloride penetration areas.](6cc4a2d5ea0462e4825d57bd689bd2b3_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: NC-0.40  
+Average Penetration: 10.4
+
+RCPT Specimens-91 days  
+Mix: NC-0.40  
+Average Penetration: 0.00
+
+Chloride penetration areas
+
+Photographs of RCPT specimens at 28 days and 91 days, showing chloride penetration areas.
+
+(a)
+
+![Photographs of RCMT specimens at 91 days, showing chloride penetration areas.](53cb558495f8cc93c4202314ef492966_img.jpg)
+
+RCMT Specimens – 91 days  
+Mix: NC-0.40  
+Average Penetration: 13.4
+
+Chloride penetration areas
+
+Photographs of RCMT specimens at 91 days, showing chloride penetration areas.
+
+(b)
+
+Fig. 17 (continued)
+
+![Graph of passing current vs time for 28-day RAC-0.30 mix with low CIP. The current is low, around 0.05 A, and remains stable over 360 minutes.](b6750d26d3dd287a4a4d49b3670a44bd_img.jpg)
+
+28 days  
+Mix: RAC-0.30  
+TCP= 1112  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph of passing current vs time for 28-day RAC-0.30 mix with low CIP. The current is low, around 0.05 A, and remains stable over 360 minutes.
+
+![Two cross-sections of 28-day RAC-0.30 mix specimens showing chloride penetration. The penetration is relatively uniform and shallow, indicated by red lines.](fed351d1b7c4568a439a8682c27f8cc3_img.jpg)
+
+RAC0.3  
+1
+
+RAC0.3  
+2
+
+Chloride penetration areas
+
+RCPT Specimens-28 days  
+Mix: RAC-0.30  
+Average Penetration: 9.9 mm
+
+Two cross-sections of 28-day RAC-0.30 mix specimens showing chloride penetration. The penetration is relatively uniform and shallow, indicated by red lines.
+
+![Graph of passing current vs time for 91-day RAC-0.30 mix with very low CIP. The current is very low, around 0.02 A, and remains stable over 360 minutes.](ef25c3cf1fdb334fc8679e85ab5265ca_img.jpg)
+
+91 days  
+Mix: RAC- 0.30  
+TCP= 592  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph of passing current vs time for 91-day RAC-0.30 mix with very low CIP. The current is very low, around 0.02 A, and remains stable over 360 minutes.
+
+![Four cross-sections of 91-day RAC-0.30 mix specimens showing no chloride penetration, indicated by white lines.](eafe8d3fa89d770007168b5d2e09e87a_img.jpg)
+
+RCPT Specimens-91 days  
+Mix: RAC-0.30  
+Average Penetration: 0.00 mm
+
+Four cross-sections of 91-day RAC-0.30 mix specimens showing no chloride penetration, indicated by white lines.
+
+(a)
+
+![Two cross-sections of 91-day RAC-0.30 mix specimens showing chloride penetration. The penetration is deeper and more irregular than at 28 days, indicated by yellow lines.](7d066b8cdb123b3cba3584e8bb66f557_img.jpg)
+
+RCMT Specimens – 91 days  
+Mix: RAC-0.30  
+Average Penetration: 10.2
+
+Chloride penetration areas
+
+Two cross-sections of 91-day RAC-0.30 mix specimens showing chloride penetration. The penetration is deeper and more irregular than at 28 days, indicated by yellow lines.
+
+(b)
+
+Fig. 17 (continued)
+
+![Figure 17(a): Electrochemical and chloride penetration results for RAC-0.40 mix at 28 and 91 days.](7bed2d7c96d86bf922295a1252da52a5_img.jpg)
+
+Figure 17(a) presents electrochemical and chloride penetration results for RAC-0.40 mix at 28 and 91 days.
+
+**Electrochemical Data:**
+
+| Age (days) | Mix      | TCP (mΩ) | CIP (A)  |
+|------------|----------|----------|----------|
+| 28         | RAC-0.40 | 1857     | Low      |
+| 91         | RAC-0.40 | 849      | Very Low |
+
+**Chloride Penetration Results:**
+
+- 28 days:** RCPT Specimens-28 days, Mix: RAC-0.40, Average Penetration: 11.2 mm. The image shows four cross-sections of concrete specimens with red lines indicating chloride penetration areas.
+- 91 days:** RCPT Specimens-91 days, Mix: RAC-0.40, Average Penetration: 0.00 mm. The image shows four cross-sections of concrete specimens with no visible chloride penetration.
+
+Figure 17(a): Electrochemical and chloride penetration results for RAC-0.40 mix at 28 and 91 days.
+
+![Figure 17(b): Chloride penetration results for RCMT specimens at 91 days.](78ebfe3116918cd317b54c861da8d8d2_img.jpg)
+
+Figure 17(b) shows chloride penetration results for RCMT specimens at 91 days. The image displays four cross-sections of concrete specimens with yellow lines indicating chloride penetration areas. The text indicates: RCMT Specimens - 91 days, Mix: RAC-0.40, Average Penetration: 12 mm.
+
+Figure 17(b): Chloride penetration results for RCMT specimens at 91 days.
+
+(b)
+
+Fig. 17 (continued)
+
+![Graph of passing current vs time for 28-day RACCM-0.30 mix. The current is relatively stable around 0.05 A.](96a7eac66ef72bb016c280278506ac63_img.jpg)
+
+28 days  
+Mix: RACCM-0.30  
+TCP: 1038  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph of passing current vs time for 28-day RACCM-0.30 mix. The current is relatively stable around 0.05 A.
+
+![Two cross-sections of 28-day RACCM-0.30 specimens showing chloride penetration. The penetration is visible as a red line along the right edge of the specimens.](63c666b05041841b01fdef9fa4153ff7_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: RACCM-0.30  
+Average Penetration: 7.7 mm
+
+RACCM 0.3  
+1
+
+Chloride penetration areas
+
+RACCM 0.3  
+2
+
+Two cross-sections of 28-day RACCM-0.30 specimens showing chloride penetration. The penetration is visible as a red line along the right edge of the specimens.
+
+![Graph of passing current vs time for 91-day RACCM-0.3 mix. The current is very low, near 0.00 A.](f85bf99d372e735d228361bf4d3cf7e6_img.jpg)
+
+91 days  
+Mix: RACCM-0.3  
+TCP= 351  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph of passing current vs time for 91-day RACCM-0.3 mix. The current is very low, near 0.00 A.
+
+![Four cross-sections of 91-day RACCM-0.30 specimens showing no visible chloride penetration.](6c87dea9e65426eedb6b2a6838b12274_img.jpg)
+
+RCPT Specimens-91 days  
+Mix: RACCM-0.30  
+Average Penetration: 0.00 mm
+
+Four cross-sections of 91-day RACCM-0.30 specimens showing no visible chloride penetration.
+
+(a)
+
+![Four cross-sections of 91-day RACCM-0.30 specimens showing chloride penetration. The penetration is indicated by yellow lines along the right edge of the specimens.](1fd4fda95d22e337df091dfa8fa80f90_img.jpg)
+
+RCMT Specimens - 91 days  
+Mix: RACCM-0.30  
+Average Penetration: 9.4 mm
+
+Chloride penetration areas
+
+Four cross-sections of 91-day RACCM-0.30 specimens showing chloride penetration. The penetration is indicated by yellow lines along the right edge of the specimens.
+
+(b)
+
+Fig. 17 (continued)
+
+![Graph of passing current vs time for 28 days. The current is relatively stable around 0.06 A.](2a77eb32ef4c4d8a5c1758a53a908336_img.jpg)
+
+28 days  
+Mix: RACCM-0.35  
+TCP: 1194  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.055               |
+| 30         | 0.058               |
+| 60         | 0.060               |
+| 90         | 0.062               |
+| 120        | 0.063               |
+| 150        | 0.064               |
+| 180        | 0.065               |
+| 210        | 0.065               |
+| 240        | 0.065               |
+| 270        | 0.065               |
+| 300        | 0.065               |
+| 330        | 0.065               |
+| 360        | 0.065               |
+
+Graph of passing current vs time for 28 days. The current is relatively stable around 0.06 A.
+
+![Two RCPT specimens at 28 days showing chloride penetration. The first specimen (1) shows a red line indicating penetration depth. The second specimen (2) is also shown. Labels indicate the mix and average penetration of 9.8 mm.](20ab59bc10b900f6cf8a34549848bbf4_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: RACCM-0.35  
+Average Penetration: 9.8 mm
+
+RACCM-0.35  
+1
+
+RACCM-0.35  
+2
+
+Chloride penetration areas
+
+Two RCPT specimens at 28 days showing chloride penetration. The first specimen (1) shows a red line indicating penetration depth. The second specimen (2) is also shown. Labels indicate the mix and average penetration of 9.8 mm.
+
+![Graph of passing current vs time for 91 days. The current is very low, around 0.02 A.](79cb7fa0e9c78ec5cd0b0de977824f8d_img.jpg)
+
+91 days  
+Mix: RACCM-0.35  
+TCP= 562  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.025               |
+| 30         | 0.025               |
+| 60         | 0.025               |
+| 90         | 0.025               |
+| 120        | 0.025               |
+| 150        | 0.025               |
+| 180        | 0.025               |
+| 210        | 0.025               |
+| 240        | 0.025               |
+| 270        | 0.025               |
+| 300        | 0.025               |
+| 330        | 0.025               |
+| 360        | 0.025               |
+
+Graph of passing current vs time for 91 days. The current is very low, around 0.02 A.
+
+![Four RCPT specimens at 91 days. The specimens show no visible chloride penetration, indicated by a label stating average penetration of 0.00 mm.](b038de46b62ad59f030ec5a0501673e1_img.jpg)
+
+RCPT Specimens-91 days  
+Mix: RACCM-0.35  
+Average Penetration: 0.00 mm
+
+Four RCPT specimens at 91 days. The specimens show no visible chloride penetration, indicated by a label stating average penetration of 0.00 mm.
+
+(a)
+
+![Four RCMT specimens at 91 days showing chloride penetration. Yellow lines on the cross-sections indicate the depth of chloride penetration, which is labeled as 9.8 mm on average.](40aa08ca83c29a9281c0096fb9335f55_img.jpg)
+
+RCMT Specimens - 91 days  
+Mix: RACCM-0.35  
+Average Penetration: 9.8 mm
+
+Chloride penetration areas
+
+Four RCMT specimens at 91 days showing chloride penetration. Yellow lines on the cross-sections indicate the depth of chloride penetration, which is labeled as 9.8 mm on average.
+
+(b)
+
+Fig. 17 (continued)
+
+![Graph of passing current vs time for 28-day RACCD-0.30 mix with low CIP. The current is relatively stable around 0.05 A.](9a19da4f7fccb96a934411c0bb5a386d_img.jpg)
+
+28 days  
+Mix: RACCD-0.30  
+TCP: 1134  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph of passing current vs time for 28-day RACCD-0.30 mix with low CIP. The current is relatively stable around 0.05 A.
+
+![Graph of passing current vs time for 91-day RACCD-0.30 mix with very low CIP. The current is very low, near 0.00 A.](7f687094e6abe34a9cf491942b296d9a_img.jpg)
+
+91 days  
+Mix: RACCD-0.30  
+TCP= 429  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph of passing current vs time for 91-day RACCD-0.30 mix with very low CIP. The current is very low, near 0.00 A.
+
+![RCPT test results for 28-day and 91-day RACCD-0.30 mixes. The 28-day specimen shows significant chloride penetration (10 mm), while the 91-day specimen shows no penetration (0.00 mm).](5f748e9d8e77de7b6a98e6039de7d0fd_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: RACCD-0.30  
+Average Penetration: 10 mm
+
+RACCD 0.3  
+1
+
+Chloride penetration areas
+
+RACCD 0.3  
+2
+
+RCPT Specimens-91 days  
+Mix: RACCD-0.30  
+Average Penetration: 0.00 mm
+
+RCPT test results for 28-day and 91-day RACCD-0.30 mixes. The 28-day specimen shows significant chloride penetration (10 mm), while the 91-day specimen shows no penetration (0.00 mm).
+
+(a)
+
+![RCMT test results for 91-day RACCD-0.30 mix showing chloride penetration areas at 9.6 mm.](6f78ea3343d75a12a76a4c51af28da87_img.jpg)
+
+RCMT Specimens – 91 days  
+Mix: RACCD-0.3  
+Average Penetration: 9.6 mm
+
+Chloride penetration areas
+
+RCMT test results for 91-day RACCD-0.30 mix showing chloride penetration areas at 9.6 mm.
+
+(b)
+
+Fig. 17 (continued)
+
+![Graph showing passing current (A) vs time (Min) for 28 days. The current starts at approximately 0.06 A and increases slightly to about 0.08 A over 360 minutes. The area under the curve is shaded green.](9b5411fa2d169b66f6185fbf67b49766_img.jpg)
+
+28 days  
+Mix: RACCD-0.35  
+TCP: 1425  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph showing passing current (A) vs time (Min) for 28 days. The current starts at approximately 0.06 A and increases slightly to about 0.08 A over 360 minutes. The area under the curve is shaded green.
+
+![Two cross-sections of 28-day-old concrete specimens. The left section is labeled '1' and the right '2'. Red lines indicate chloride penetration paths. A label 'Chloride penetration areas' points to the right section.](a2c9fe78d22304889baddc26f4329ddf_img.jpg)
+
+RACCD-0.35  
+1
+
+RACCD-0.35  
+2
+
+Chloride penetration areas
+
+RCPT Specimens-28 days  
+Mix: RACCD-0.35  
+Average Penetration: 10.6 mm
+
+Two cross-sections of 28-day-old concrete specimens. The left section is labeled '1' and the right '2'. Red lines indicate chloride penetration paths. A label 'Chloride penetration areas' points to the right section.
+
+![Graph showing passing current (A) vs time (Min) for 91 days. The current remains constant at approximately 0.02 A over 360 minutes. The area under the curve is shaded green.](50fecd0e7c9bf4ebf321d8367d42cc94_img.jpg)
+
+91 days  
+Mix: RACCD-0.35  
+TCP= 488  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+Graph showing passing current (A) vs time (Min) for 91 days. The current remains constant at approximately 0.02 A over 360 minutes. The area under the curve is shaded green.
+
+![Four cross-sections of 91-day-old concrete specimens. No chloride penetration is visible, as indicated by the 'Average Penetration: 0.00 mm' label.](26070f41b834cefd33d293fecdba9868_img.jpg)
+
+RCPT Specimens-91 days  
+Mix: RACCD-0.35  
+Average Penetration: 0.00 mm
+
+Four cross-sections of 91-day-old concrete specimens. No chloride penetration is visible, as indicated by the 'Average Penetration: 0.00 mm' label.
+
+(a)
+
+![Four cross-sections of 91-day-old concrete specimens. Yellow lines indicate chloride penetration paths. A label 'Chloride penetration areas' points to the right section.](0ab720844e454afef91e5d68f4ab8ad9_img.jpg)
+
+RCMT Specimens – 91 days  
+Mix: RACCD-0.35  
+Average Penetration: 9.8 mm
+
+Chloride penetration areas
+
+Four cross-sections of 91-day-old concrete specimens. Yellow lines indicate chloride penetration paths. A label 'Chloride penetration areas' points to the right section.
+
+(b)
+
+Fig. 17 (continued)
+
+![Graph of passing current vs time for 28-day RACCD-0.4 mix with low CIP.](485c57a6add7e0bd7898009db1179ee6_img.jpg)
+
+28 days  
+Mix: RACCD-0.4  
+TCP: 1610  
+CIP: Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.065               |
+| 30         | 0.070               |
+| 60         | 0.075               |
+| 90         | 0.078               |
+| 120        | 0.080               |
+| 150        | 0.082               |
+| 180        | 0.085               |
+| 210        | 0.088               |
+| 240        | 0.090               |
+| 270        | 0.092               |
+| 300        | 0.095               |
+| 330        | 0.098               |
+| 360        | 0.100               |
+
+Graph of passing current vs time for 28-day RACCD-0.4 mix with low CIP.
+
+![RCPT specimens for 28-day RACCD-0.4 mix with low CIP, showing chloride penetration.](c613ca237231251d524291a877d91f7a_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: RACCD-0.4  
+Average Penetration: 12.3 mm
+
+RACCD 0.4  
+1
+
+RACCD 0.4  
+2
+
+Chloride penetration areas
+
+RCPT specimens for 28-day RACCD-0.4 mix with low CIP, showing chloride penetration.
+
+![Graph of passing current vs time for 91-day RACCD-0.4 mix with very low CIP.](06ccd604e7eac77c7a5a323b6a913f15_img.jpg)
+
+91 days  
+Mix: RACCD-0.4  
+TCP= 518  
+CIP: Very Low
+
+Passing current (A)
+
+Time (Min)
+
+| Time (Min) | Passing current (A) |
+|------------|---------------------|
+| 0          | 0.022               |
+| 30         | 0.022               |
+| 60         | 0.022               |
+| 90         | 0.022               |
+| 120        | 0.022               |
+| 150        | 0.022               |
+| 180        | 0.022               |
+| 210        | 0.022               |
+| 240        | 0.022               |
+| 270        | 0.022               |
+| 300        | 0.022               |
+| 330        | 0.022               |
+| 360        | 0.022               |
+
+Graph of passing current vs time for 91-day RACCD-0.4 mix with very low CIP.
+
+![RCPT specimens for 28-day RACCD-0.4 mix with very low CIP, showing no chloride penetration.](dce3b3c0d517ac0849753d045d625343_img.jpg)
+
+RCPT Specimens-28 days  
+Mix: RACCD-0.4  
+Average Penetration: 0.00 mm
+
+RCPT specimens for 28-day RACCD-0.4 mix with very low CIP, showing no chloride penetration.
+
+(a)
+
+![RCMT specimens for 91-day RACCD-0.4 mix with very low CIP, showing chloride penetration.](8b7d06054b5d46b891858673c714c794_img.jpg)
+
+RCMT Specimens – 91 days  
+Mix: RACCD-0.4  
+Average Penetration: 10.3 mm
+
+Chloride penetration areas
+
+RCMT specimens for 91-day RACCD-0.4 mix with very low CIP, showing chloride penetration.
+
+(b)
+
+Fig. 17 (continued)
+
+and electrical resistivity shows that electrical resistivity can be used as a durability indicator.
+
+(4) Pretreated RCAs reduced total charge passed and chloride ion migration coefficient in RCPT and RCMT at 91 days, respectively. The 91 days results show that using silica fume as pretreatment materials improved the penetrability of chloride ions and mixtures made with modified RCAs can be classified in very low penetrability of chloride ions based on ASTM C1202. Chloride diffusivity (chloride ion migration coefficient) of mixtures obtained according to NT Build 492 shows that pretreated RCAs improved concrete resistance to chloride ion penetration. It should be noted that RACCM and RACCD indicated the lowest chloride ion migration coefficient which means high performance concretes in terms of durability against chloride ion penetration.
+
+## CRediT authorship contribution statement
+
+**Hossein Sasanipour:** Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft. **Farhad Aslani:** Supervision, Conceptualization, Methodology, Validation, Data curation, Writing - review & editing. **Javad Taherinezhad:** Conceptualization, Methodology, Validation, Data curation.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## References
+
+- B.B. Mukharjee, S.V. Barai, Influence of Nano-Silica on the properties of recycled aggregate concrete, *Constr. Build. Mater.* 55 (2014) 29–37, <https://doi.org/10.1016/j.conbuildmat.2014.01.003>.
+- H. Sasanipour, F. Aslani, Durability properties evaluation of self-compacting concrete prepared with waste fine and coarse recycled concrete aggregates, *Constr. Build. Mater.* 236 (2020) 117540, <https://doi.org/10.1016/j.conbuildmat.2019.117540>.
+- M. Etxeberria, E. Vázquez, A. Marí, M. Barra, Influence of amount of recycled coarse aggregates and production process on properties of recycled aggregate concrete, *Cem. Concr. Res.* 37 (5) (2007) 735–742, <https://doi.org/10.1016/j.cemconres.2007.02.002>.
+- V.W.Y. Tam, X.F. Gao, C.M. Tam, C.H. Chan, New approach in measuring water absorption of recycled aggregates, *Constr. Build. Mater.* 22 (3) (2008) 364–369, <https://doi.org/10.1016/j.conbuildmat.2006.08.009>.
+- D. Kong, T. Lei, J. Zheng, C. Ma, J. Jiang, J. Jiang, Effect and mechanism of surface-coating pozzolanic materials around aggregate on properties and ITZ microstructure of recycled aggregate concrete, *Constr. Build. Mater.* 24 (5) (2010) 701–708, <https://doi.org/10.1016/j.conbuildmat.2009.10.038>.
+- N. Otsuki, S.-I. Miyazato, W. Yodsudjai, Influence of Recycled Aggregate on Interfacial Transition Zone, Strength, Chloride Penetration and Carbonation of Concrete, *J. Mater. Civ. Eng.* 15 (5) (2003) 443–451, [https://doi.org/10.1061/\(ASCE\)0899-1561\(2003\)15:5\(443\)](https://doi.org/10.1061/(ASCE)0899-1561(2003)15:5(443)).
+- F. Aslani, G. Ma, D.L. Yim Wan, G. Muselin, Development of high-performance self-compacting concrete using waste recycled concrete aggregates and rubber granules, *J. Cleaner Prod.* 182 (2018) 553–566, <https://doi.org/10.1016/j.jclepro.2018.02.074>.
+- M. Nilii, H. Sasanipour, F. Aslani, The effect of fine and coarse recycled aggregates on fresh and mechanical properties of self-compacting concrete, *Materials (Basel).* (2019) 1–15.
+- M. Hoseini, V. Bindiganavile, N. Bantia, The effect of mechanical stress on permeability of concrete: A review, *Cem. Concr. Compos.* 31 (4) (2009) 213–220, <https://doi.org/10.1016/j.cemconcomp.2009.02.003>.
+- H.Z. Cui, X. Shi, S.A. Memon, F. Xing, W. Tang, Experimental Study on the Influence of Water Absorption of Recycled Coarse Aggregates on Properties of the Resulting Concretes, *J. Mater. Civ. Eng.* 27 (4) (2015) 04014138, [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0001086](https://doi.org/10.1061/(ASCE)MT.1943-5533.0001086).
+- C. Shi, Y. Li, J. Zhang, W. Li, L. Chong, Z. Xie, Performance enhancement of recycled concrete aggregate – A review, *J. Cleaner Prod.* 112 (2016) 466–472, <https://doi.org/10.1016/j.jclepro.2015.08.057>.
+- M. Tsujino, T. Noguchi, M. Tamura, M. Kanematsu, I. Maruyama, Application of Conventionally Recycled Coarse Aggregate to Concrete Structure by Surface Modification Treatment, *ACT 5* (1) (2007) 13–25, <https://doi.org/10.3151/jact.5.13>.
+- V. Spaeth, A. Djerbi Tegguer, Improvement of recycled concrete aggregate properties by polymer treatments, *Int. J. Sustain Built Environ.* 2 (2) (2013) 143–152, <https://doi.org/10.1016/j.ijsebe.2014.03.003>.
+- Y.-G. Zhu, S.-C. Kou, C.-S. Poon, J.-G. Dai, Q.-Y. Li, Influence of silane-based water repellent on the durability properties of recycled aggregate concrete, *Cem. Concr. Compos.* 35 (1) (2013) 32–38, <https://doi.org/10.1016/j.cemconcomp.2012.08.008>.
+- S.-C. Kou, C.-S. Poon, Properties of concrete prepared with PVA-impregnated recycled concrete aggregates, *Cem. Concr. Compos.* 32 (8) (2010) 649–654, <https://doi.org/10.1016/j.cemconcomp.2010.05.003>.
+- J. Wang, J. Zhang, D. Cao, H. Dang, B.o. Ding, Comparison of recycled aggregate treatment methods on the performance for recycled concrete, *Constr. Build. Mater.* 234 (2020) 117366, <https://doi.org/10.1016/j.conbuildmat.2019.117366>.
+- V.S. Babu, A.K. Mullick, K.K. Jain, P.K. Singh, Strength and durability characteristics of high-strength concrete with recycled aggregate-influence of processing, *J. Sustain. Cement-Based Mater.* 4 (1) (2015) 54–71, <https://doi.org/10.1080/21650373.2014.976777>.
+- A. Shayan, A. Xu, Performance and Properties of Structural Concrete made with Recycled Concrete Aggregate, *ACI Mater. J.* (2003), <https://doi.org/10.14359/12812>.
+- A.M. Grabiec, J. Klama, D. Zawal, D. Krupa, Modification of recycled concrete aggregate by calcium carbonate biodeposition, *Constr. Build. Mater.* 34 (2012) 145–150, <https://doi.org/10.1016/j.conbuildmat.2012.02.027>.
+- S.-C. Kou, B.-J. Zhan, C.-S. Poon, Use of a C02 curing step to improve the properties of concrete prepared with recycled aggregates, *Cem. Concr. Compos.* 45 (2014) 22–28, <https://doi.org/10.1016/j.cemconcomp.2013.09.008>.
+- J. Zhang, C. Shi, Y. Li, X. Pan, C.-S. Poon, Z. Xie, Performance Enhancement of self-compacting Concrete Aggregates through Carbonation, *J. Mater. Civ. Eng.* 27 (11) (2015) 04015029, [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0001296](https://doi.org/10.1061/(ASCE)MT.1943-5533.0001296).
+- H. Shima, R. Matsuhashi, Y. Yoshida, H. Tateyashiki, Life Cycle Analysis of High Quality Recycled Aggregate Produced by Heating and Rubbing Method, *IEEE Trans. EIS* 123 (10) (2003) 1680–1687, <https://doi.org/10.1541/ieejeiss.123.1680>.
+- A. Katz, Treatments for the Improvement of Recycled Aggregate, *J. Mater. Civ. Eng.* 16 (6) (2004) 597–603, [https://doi.org/10.1061/\(ASCE\)0899-1561\(2004\)16:6\(597\)](https://doi.org/10.1061/(ASCE)0899-1561(2004)16:6(597)).
+- V.W.Y. Tam, C.M. Tam, K.N. Le, Removal of cement mortar remains from recycled aggregate using pre-soaking approaches, *Resour. Conserv. Recycl.* 50 (1) (2007) 82–101, <https://doi.org/10.1016/j.resconrec.2006.05.012>.
+- K. Kapoor, S.P. Singh, B. Singh, Durability of self-compacting concrete made with Recycled Concrete Aggregates and mineral admixtures, *Constr. Build. Mater.* 128 (2016) 67–76, <https://doi.org/10.1016/j.conbuildmat.2016.10.026>.
+- H. Sasanipour, F. Aslani, J. Taherinezhad, Effect of silica fume on durability of self-compacting concrete made with waste recycled concrete aggregates, *Constr. Build. Mater.* 227 (2019) 116598, <https://doi.org/10.1016/j.conbuildmat.2019.07.324>.
+- R. Wang, N. Yu, Y. Li, Methods for improving the microstructure of recycled concrete aggregate: A review, *Constr. Build. Mater.* 242 (2020) 118164, <https://doi.org/10.1016/j.conbuildmat.2020.118164>.
+- V.W.Y. Tam, C.M. Tam, Diversifying two-stage mixing approach (TSMA) for recycled aggregate concrete: TSMA and TSMAcc, *Constr. Build. Mater.* 22 (10) (2008) 2068–2077, <https://doi.org/10.1016/j.conbuildmat.2007.07.024>.
+- J. Li, H. Xiao, Y. Zhou, Influence of coating recycled aggregate surface with pozzolanic powder on properties of recycled aggregate concrete, *Constr. Build. Mater.* 23 (3) (2009) 1287–1291, <https://doi.org/10.1016/j.conbuildmat.2008.07.019>.
+- V.W.Y. Tam, X.F. Gao, C.M. Tam, Microstructural analysis of recycled aggregate concrete produced from two-stage mixing approach, *Cem. Concr. Res.* 35 (6) (2005) 1195–1203, <https://doi.org/10.1016/j.cemconres.2004.10.025>.
+- F. Shaikh, V. Chavda, N. Minhai, H.S. Arel, Effect of mixing methods of nano silica on properties of recycled aggregate concrete: SHAIKH et al., *Struct Concrete* 19 (2) (2018) 387–399, <https://doi.org/10.1002/suco.201700091>.
+- W. Zeng, Y. Zhao, H. Zheng, C.S. Poon, Improvement in corrosion resistance of recycled aggregate concrete by nano silica suspension modification on recycled aggregates, *Cem. Concr. Compos.* 106 (2020) 103476, <https://doi.org/10.1016/j.cemconcomp.2019.103476>.
+- Q. Wang, N. Bantia, W. Sun, C. Gu, Water permeability of Eco-Friendly Ductile Cementitious Composites (EDCC) under an applied compressive stress, *Cem. Concr. Compos.* 107 (2020) 103500, <https://doi.org/10.1016/j.cemconcomp.2019.103500>.
+- ASTM International, Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens 1, ASTM. (2020). doi:10.1520/C0039\_C0039M-20.
+- ASTM C597, Standard Test Method for Pulse Velocity Through Concrete, (1989) 4–7.
+- BS 1881-Part122, BS 1881-122:1983 Testing Concrete-Part 122: Method for determination of water absorption, *Br. Stand. Inst.* (1983) 8.
+- ASTM C1202, Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Ion Penetration, 2016. doi:10.1520/C1202-12.2.
+- N.T. Build, 492, Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments, Measurement (1999) 1–8.
+- ASTM C127, Standard Test Method for Density, Relative Density (Specific Gravity), and Absorption of Coarse Aggregate, 2004.
+
+- [40] H. SasaniPour, F. Aslani, Durability assessment of concrete containing surface pretreated coarse recycled concrete aggregates, Constr. Build. Mater. 264 (2020) 120203, <https://doi.org/10.1016/j.conbuildmat.2020.120203>.
+- [41] E. Güneyisi, M. Gesoğlu, Z. Algin, H. Yazici, Effect of surface treatment methods on the properties of self-compacting concrete with recycled aggregates, Constr. Build. Mater. 64 (2014) 172–183, <https://doi.org/10.1016/j.conbuildmat.2014.04.090>.
+- [42] A.A.A. Hassan, M. Lachemi, K.M.A. Hossain, Effect of metakaolin and silica fume on the durability of self-consolidating concrete, Cem. Concr. Compos. 34 (6) (2012) 801–807, <https://doi.org/10.1016/j.cemcompos.2012.02.013>.
+- [43] D. Pedro, J. de Brito, L. Evangelista, Durability performance of high-performance concrete made with recycled aggregates, fly ash and densified silica fume, Cem. Concr. Compos. 93 (2018) 63–74, <https://doi.org/10.1016/j.cemcompos.2018.07.002>.
+- [44] Z. Lafhaj, M. Goueygou, A. Djerbi, M. Kaczmarek, Correlation between porosity, permeability and ultrasonic parameters of mortar with variable water/cement ratio and water content, Cem. Concr. Res. 36 (4) (2006) 625–633, <https://doi.org/10.1016/j.cemconres.2005.11.009>.
+- [45] H. SasaniPour, F. Aslani, Effect of specimen shape, silica fume, and curing age on durability properties of self-compacting concrete incorporating coarse recycled concrete aggregates, Constr. Build. Mater. 228 (2019) 117054, <https://doi.org/10.1016/j.conbuildmat.2019.117054>.
+- [46] Y. Lin, C.P. Lai, T. Yen, Prediction of ultrasonic pulse velocity (UPV) in concrete, ACI Mater. J. (2003), <https://doi.org/10.14359/12459>.
+- [47] T.R. Naik, V.M. Malhotra, J.S. Popovics, The ultrasonic pulse velocity method, in: Handb. Nondestruct. Test. Concr. Second Ed., 2003. doi:10.1016/0963-8695(91)90410-5.
+- [48] NON-DESTRUCTIVE TESTING OF CONCRETE - METHODS OF TEST-PART 1 ULTRASONIC PULSE VELOCITY, Bur. INDIAN Stand. (1992).
+- [49] S. Popovics, J.L. Rose, J.S. Popovics, THE BEHAVIOR OF ULTRASONIC PULSES IN CONCRETE, Cem. Concr. Res. 20 (1990) 259–270.
+- [50] V.M. Malhotra, N.J. Carino, Nondestructive testing of concrete, CRC PRESS (2003).
+- [51] T.D. Rupnow, P.J. Icenogle, Surface Resistivity Measurements Evaluated as Alternative to Rapid Chloride Permeability Test for Quality Assurance and Acceptance, Transp. Res. Rec. 2290 (1) (2012) 30–37, <https://doi.org/10.3141/2290-04>.
+- [52] P. Azarsa, R. Gupta, Electrical Resistivity of Concrete for Durability Evaluation : A Review, Adv. Mater. Sci. Eng. (2017).
+- [53] C.S. Poon, Z.H. Shui, L. Lam, Effect of microstructure of ITZ on compressive strength of concrete prepared with recycled aggregates, Constr. Build. Mater. 18 (6) (2004) 461–468, <https://doi.org/10.1016/j.conbuildmat.2004.03.005>.
+- [54] F. Aslani, L. Hou, S. Nejadi, J. Sun, S. Abbasi, Experimental analysis of fiber-reinforced recycled aggregate self-compacting concrete using waste recycled concrete aggregates, polypropylene, and steel fibers, Structural Concrete 20 (5) (2019) 1670–1683, <https://doi.org/10.1002/suco.201800336>.
+- [55] W. Li, J. Xiao, Z. Sun, S. Kawashima, S.P. Shah, Interfacial transition zones in recycled aggregate concrete with different mixing approaches, Constr. Build. Mater. 35 (2012) 1045–1055, <https://doi.org/10.1016/j.conbuildmat.2012.06.022>.
+- [56] H.-L. Ho, R. Huang, W.-T. Lin, A. Cheng, Pore-structures and durability of concrete containing pre-coated fine recycled mixed aggregates using pozzolan and polyvinyl alcohol materials, Constr. Build. Mater. 160 (2018) 278–292, <https://doi.org/10.1016/j.conbuildmat.2017.11.063>.
+- [57] W.M. Shaban, J. Yang, H. Su, Q.-F. Liu, D.C.W. Tsang, L. Wang, J. Xie, L. Li, Properties of recycled concrete aggregates strengthened by different types of pozzolan slurry, Constr. Build. Mater. 216 (2019) 632–647, <https://doi.org/10.1016/j.conbuildmat.2019.04.231>.
+- [58] P.G. CAVALIER, P.R. VASSIE, INVESTIGATION AND REPAIR OF REINFORCEMENT CORROSION IN A BRIDGE DECK., Proc. Inst. Civ. Eng. 70 (3) (1981) 461–480, <https://doi.org/10.1680/iicep.1981.1784>.
+- [59] B.B. Hope, A.K. Ip, D.G. Manning, Corrosion and electrical impedance in concrete, Cem. Concr. Res. 15 (3) (1985) 525–534, [https://doi.org/10.1016/0008-8846\(85\)90127-9](https://doi.org/10.1016/0008-8846(85)90127-9).
+- [60] W. López, J.A. González, Influence of the degree of pore saturation on the resistivity of concrete and the corrosion rate of steel reinforcement, Cem. Concr. Res. 23 (2) (1993) 368–376, [https://doi.org/10.1016/0008-8846\(93\)90102-F](https://doi.org/10.1016/0008-8846(93)90102-F).
+- [61] W. Morris, A. Vico, M. Vazquez, S.R. de Sanchez, Corrosion of reinforcing steel evaluated by means of concrete resistivity measurements, Corros. Sci. 44 (1) (2002) 81–99, [https://doi.org/10.1016/S0010-938X\(01\)00033-6](https://doi.org/10.1016/S0010-938X(01)00033-6).

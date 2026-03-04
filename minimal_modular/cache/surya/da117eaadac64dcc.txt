@@ -1,0 +1,737 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# Durability of self-compacting concrete containing waste bottle glass and granulated slag
+
+![Check for updates button](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+Check for updates button
+
+T. Ali-Boucetta<sup>a,\*</sup>, M. Behim<sup>a</sup>, F. Cassagnabere<sup>b</sup>, M. Mouret<sup>b</sup>, A. Ayat<sup>c</sup>, W. Laifa<sup>d</sup>
+
+<sup>a</sup> Materials Geomaterials and Environment Laboratory, Badji Mokhtar-Annaba University, P.O. Box 12, 23000 Annaba, Algeria
+
+<sup>b</sup> Paul Sabatier University, UPS, INSA, LMDC (Laboratoire des Matériaux et Durabilité des Constructions), 135 Avenue de Rangueil, F-31077 Toulouse Cedex 04, France
+
+<sup>c</sup> Civil Engineering and Hydraulic Laboratory, 20 August 1955 University of Skikda, P.O. Box 26, 21000 El-Hadaiek, Skikda, Algeria
+
+<sup>d</sup> Chadli Bendjedid University, P.O. box 73, 36000 El Tarf, Algeria
+
+## H I G H L I G H T S
+
+- Glass and slag increase the compressive strength beyond 28 days.
+- Replacing the LF with the GP and GS improves the durability of concretes.
+- GP affects the resistance of SCCs to carbonation.
+- The use of ternary binders in SCHPCs offers better mechanical properties and durability.
+
+## A R T I C L E I N F O
+
+**Article history:**  
+Received 30 October 2019  
+Received in revised form 24 September 2020  
+Accepted 27 September 2020  
+Available online 3 January 2021
+
+**Keywords:**  
+Glass powder  
+Granulated slag  
+Capillary water absorption  
+Permeability to gas  
+Chloride migration  
+Accelerated carbonation  
+Leaching
+
+## A B S T R A C T
+
+This paper presents an experimental study to study the effect of two mineral additives to limestone filler (LF) on the strength and durability of self-compacting concrete. These are glass powder (GP) from the recovery of glass bottles of the same color and the granulated slag of blast furnaces (GS), a by-product of the steel industry of the El-Hadjar complex of the Annaba region (eastern Algeria). Two series of concrete mixes were prepared with two different resistance classes. Self-compacting concrete (SCC) and self-compacting high-performance concrete (SCHPC) were evaluated on the basis of mechanical resistance at different times, capillary water absorption, permeability to oxygen, water-accessible porosity, chloride migration, accelerated carbonation and ammonium nitrate leaching. The results of the tests showed that the incorporation of GP and GS improves the mechanical strength of concretes and reduces capillary water absorption, chloride ion diffusion, gas permeability and leaching kinetics compared to LF. However, the GP does not appear to improve the strength of concrete to carbonation, unlike the GS, which has not carbonated. The study also highlighted the enhanced effect of the combination of silica fume (SF), and in particular with the LF and the GP, for their best resistance with the action of carbon dioxide.
+
+© 2020 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+As of 2018, around 27 million metric tons of glass were recycled worldwide, which represented 21% of the total glass production in that year. Container glass (i.e. beer and soft drink bottles; wine and liquor bottles; and bottles and jars for food, cosmetics and other products) accounted for the highest recycling rate among glass materials, with around 32% of waste recycled [1]. This statistic still shows today that the amount of glass waste available is very important and its disposal as landfill generates significant environmental and financial costs.
+
+Algeria is a country in the midst of population growth, with over 42 million inhabitants according to the last survey, so it generates a lot of domestic wastes. Colored glass bottles are among the wastes which the recycling system has neglected. Unlike other recycled waste such as plastic, cardboard and paper or unusable tires, glass bottles are excluded from the collection system. However, estimates by the Algerian Ministry of the Environment indicate that 50,000 tons/year of glass can be recovered in Algeria [2,3]. However, in the absence of a collection and recycling system for glass bottles, they are thrown into dumpsters or in wild landfills (on the seafont, along roads and in green spaces), knowing that a glass bottle takes at least 4000 years to degrade.
+
+Glass is essentially silica ( $\text{SiO}_2$ ) material with over 70% and an appreciable amount of lime ( $\text{CaO}$ ) of over 11%. With a total of more
+
+\* Corresponding author.
+
+E-mail address: [tahar.aliboucetta@univ-annaba.dz](mailto:tahar.aliboucetta@univ-annaba.dz) (T. Ali-Boucetta).
+
+than 70% silica, alumina and iron, glass is classified according to ASTM C618 [4] as a Class N pozzolan. However, it contains a significant amount of sodium oxide ( $\text{Na}_2\text{O}$ ), estimated at over 12%. With these high levels of amorphous silica and sodium oxide, the use of glass in cementitious materials leaves researchers divided. Finely crushed, the  $\text{CaO}$  available in glass can react with  $\text{SiO}_2$  and water by forming calcium silicate hydrates (C-S-H), which improves the mechanical properties and durability of cementitious materials [5–11]. In granular form, glass can lead to disturbance that is detrimental due to alkali-silica reaction (ASR). In fact, the effect of glass on ASR is reported to be size dependent. When the particle size ranges from 1 mm to 1.5 mm, the results are contradictory. According to Meyer and Xi [12], glass particles greater than 1.2–1.5 mm promote ASR whereas Idir et al. [13] reported that for particles less than 1.25 mm in diameter, no significant swelling was observed. Other authors indicate that the expansion of the ASR was at its maximum with a particle size of 1.18 mm [14]. Regardless of the limits suggested by the authors, it is certain that the use of granular glass creates a risk of ASR. In contrast, when the glass particle size is reduced to 300  $\mu\text{m}$  or finer, ASR does not occur or is significantly mitigated to be considered non-existent [15–18]. The most common interpretation is that the fine glass particles promote the alkali consumption in the C-S-H gel structure during the pozzolanic reaction that occurs earlier than ASR, thus leaving insufficient alkali to induce ASR [16,19]. In addition, by consuming calcium hydroxide, the pozzolanic reaction reduces the availability of calcium for ASR [20]. By recently bringing together a quasi-exhaustive data set [21], it is now clear that waste glass (whether it be high-alkali or low alkali) used as a pozzolan powder, decreases the expansion due to ASR, whatever the method used to determine it.
+
+In 1964, the region of Annaba in eastern Algeria benefited from a large steel complex with the technology of the time, with two blast furnaces producing more than 500,000 tons/year of granulated blast furnace slag (GBFS). The use of GBFS in Algeria is limited to the production of CEM II 42.5/A [22], with a low rate of not more than 20% on average due to its low hydraulic power [23]. However, in the absence of production of Portland slag cement (CEM III) which can contain up to 95% slag, the quantities produced are not absorbed by the market. When broken, the granulated slag offers better mechanical properties and durability, as it reduces pore connectivity in concrete [23–26]. However, the carbonation resistance of concrete is often lower than that of concrete based on Portland cement [23,27,28].
+
+Self-compacting concretes (SCC) are very fluid, stable and homogeneous concretes. These properties can be obtained by the use of superplasticizer [29–31] and an increase in pulp volume to ensure a good dispersion of large aggregates without any tendency to static and/or dynamic segregation [32–35]. In order to maintain a volume of paste allowing the flow of SCC, two solutions are proposed. The first is the increase in the cement dosage, which leads to an additional economic cost and the risk of cracking due to a significant exothermic reaction. The second, more interesting way is to maintain a common cement dosage and to use a mineral additive. The literature referring to the use of mineral additive in SCC refers to the use of limestone filler [35–37]. Valuation of crushed bottle glass and granulated slag in SCC as mineral additives can be an interesting ecological and economic alternative.
+
+This paper is part of a research project on the effect of glass powder from glass recycling as a cement additive on the properties of SCC, with overall positive results [38–40]. It deals with aspects of the durability of the concretes tested. In fact, the use of glass powder and granulated slag as fine additions in concrete could be of benefit from a durability perspective [41–44]. The aim of this work is to highlight the effects of these additions on the durability of SCC and self-compacting high-performance concrete (SCHPC).
+
+Furthermore, this work includes a broader range of analyses of the effect of glass powder and granulated slag on: compressive strength, capillary water absorption, oxygen permeability, water-accessible porosity, chloride migration, accelerated carbonation and leaching in a half-saturated solution of ammonium nitrate.
+
+Although the properties found for granulated slag on durability have been reported in the literature, this study corroborates the fact that glass powder as a new cement additive is a waste that contributes to durability in construction.
+
+## 2. Experimental program
+
+### 2.1. Materials used
+
+#### 2.1.1. Cements
+
+Two types of cement were used during this study were worked out starting from the same clinker. C1 cement of the type CEM II/A-S 42.5N conforming to the European standard NF EN 197-1 [22] was used for making the SCC. C2 cement of the type CEM I 52.5R conforming to the European standard NF EN 197-1 [22] was used for the formulation of the SCHPC. The physical characteristics and the chemical and mineralogical composition of the clinker determined by the formula of Bogue are presented in Table 1. The particle size distribution of cements is illustrated in Fig. 1.
+
+#### 2.1.2. Limestone filler
+
+The limestone filler (LF) is a waste of calcareous rock crushing, coming from quarries of the production of aggregates for concrete. The X-ray diffractogram is presented in (Fig. 2), which show that the LF is primarily composed of calcite ( $\text{CaCO}_3$ ).
+
+#### 2.1.3. Glass powder
+
+The glass powder (GP) was obtained by the recovery of glass bottles of the same nature and the same color, thrown into nature (mountain, seaside, etc.). They were cleaned and finely ground. X-ray analysis (Fig. 3) shows a predominantly vitreous material. In addition to the vitreous fraction, the glass contained small amounts of iron. These traces can be attributed to the crushing step of glass, which was realized with a steel ball mill.
+
+#### 2.1.4. Granulated slag
+
+The granulated slag (GS) is produced by the steelworks of El Hadjar (Annaba, Algeria), presented in the form of sand of granulometry of 0–5 mm. The X-ray diffractogram of the granulated slag, presented in Fig. 4, shows that it is primarily composed of an amorphous phase. The content of glass is approximately 97% but has a low hydraulic reactivity [23]. The GS contains small quantities of iron and calcite.
+
+#### 2.1.5. Silica fume
+
+The used silica fume (SF) was an admixture containing micronic silica for concretes in aggressive environments and is of gray color. The recommended proportioning was from 15 to 30  $\text{kg}/\text{m}^3$  of concrete, whatever the cement proportioning may be. The analysis by X-ray diffraction (Fig. 5) of the SF showed a primarily vitreous material containing tridymite and cristobalite.
+
+The physical characteristics and the chemical compositions of the mineral additives are shown in Table 2, and their particle size distribution is illustrated in Fig. 1. The mineral additive used in this work was described previously and has been photographed and presented in Fig. 6.
+
+#### 2.1.6. Aggregates used
+
+Two sands and two gravels were used for making the concrete mix: a 0/2 mm siliceous dune sand (denoted S1) from the region
+
+**Table 1**  
+Physical properties and chemical mineralogy compositions of the cements.
+
+| Physical properties   |                                     |                                     |                                |                          |                |                 |                  |      |
+|-----------------------|-------------------------------------|-------------------------------------|--------------------------------|--------------------------|----------------|-----------------|------------------|------|
+|                       | App Density<br>(kg/m <sup>3</sup> ) | Abs Density<br>(kg/m <sup>3</sup> ) | S.S.B<br>(cm <sup>2</sup> /g)  | d <sub>50</sub><br>(µm)  | Clinker<br>(%) | Additive<br>(%) |                  |      |
+| C1                    | 1020                                | 3000                                | 3480                           | 20.4                     | 75             | 20              |                  |      |
+| C2                    | 1050                                | 3150                                | 5949                           | 13.2                     | 95             | 0               |                  |      |
+| Chemical compositions |                                     |                                     |                                |                          |                |                 |                  |      |
+| Oxides (%)            | CaO                                 | Al <sub>2</sub> O <sub>3</sub>      | Fe <sub>2</sub> O <sub>3</sub> | SiO <sub>2</sub>         | MgO            | SO <sub>3</sub> | K <sub>2</sub> O | LOI* |
+| C1                    | 60.41                               | 5.19                                | 2.94                           | 21.91                    | 1.60           | 2.19            | –                | 3.83 |
+| C2                    | 62.34                               | 5.74                                | 4.11                           | 21.67                    | 1.09           | 1.75            | 0.60             | 0.80 |
+| Bogue formulas        |                                     |                                     |                                |                          |                |                 |                  |      |
+| Elements (%)          | C <sub>3</sub> S<br>58.2            | C <sub>2</sub> S<br>18.5            | C <sub>3</sub> A<br>9.3        | C <sub>4</sub> AF<br>8.2 | Gypsum<br>5    |                 |                  |      |
+
+\* Loss on Ignition
+
+![Particle size distribution graph showing Volume (%) vs Particle size (µm) for CEM I, CEM II, LF, GP, and GS. The x-axis is logarithmic from 0.01 to 1000 µm. The y-axis is linear from 0 to 100%. CEM I and CEM II show a bimodal distribution with peaks around 10 µm and 100 µm. LF, GP, and GS show a more uniform distribution across the range.](af191c691aa1282801a350dbb14c7925_img.jpg)
+
+Particle size distribution graph showing Volume (%) vs Particle size (µm) for CEM I, CEM II, LF, GP, and GS. The x-axis is logarithmic from 0.01 to 1000 µm. The y-axis is linear from 0 to 100%. CEM I and CEM II show a bimodal distribution with peaks around 10 µm and 100 µm. LF, GP, and GS show a more uniform distribution across the range.
+
+**Fig. 1.** Particle size distribution of cement and admixtures.
+
+![XRD pattern of the limestone filler. The y-axis is Intensity (Counts/sec) from 0 to 6000. The x-axis is 2θ (Kα, Co), °C from 0 to 70. A sharp peak is labeled 'Calcite' at approximately 30°. Other smaller peaks are visible at higher angles.](87658d45f2d2f009cbb9cd1079519cb5_img.jpg)
+
+XRD pattern of the limestone filler. The y-axis is Intensity (Counts/sec) from 0 to 6000. The x-axis is 2θ (Kα, Co), °C from 0 to 70. A sharp peak is labeled 'Calcite' at approximately 30°. Other smaller peaks are visible at higher angles.
+
+**Fig. 2.** XRD pattern of the limestone filler.
+
+![XRD pattern of the glass powder. The y-axis is Intensity (Counts/sec) from 0 to 250. The x-axis is 2θ (Kα, Co), °C from 0 to 70. The pattern shows a broad amorphous halo with a peak labeled 'Metallic iron' at approximately 50°.](9ccd03fe518c562a3fe2d3119f50935e_img.jpg)
+
+XRD pattern of the glass powder. The y-axis is Intensity (Counts/sec) from 0 to 250. The x-axis is 2θ (Kα, Co), °C from 0 to 70. The pattern shows a broad amorphous halo with a peak labeled 'Metallic iron' at approximately 50°.
+
+**Fig. 3.** XRD pattern of the glass powder.
+
+![XRD pattern of the granulated slag. The y-axis is Intensity (Counts/sec) from 0 to 140. The x-axis is 2θ (Kα Co)°C from 0 to 80. The pattern shows two main peaks labeled 'Calcite' at approximately 28° and 'Metallic iron' at approximately 45°.](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+XRD pattern of the granulated slag. The y-axis is Intensity (Counts/sec) from 0 to 140. The x-axis is 2θ (Kα Co)°C from 0 to 80. The pattern shows two main peaks labeled 'Calcite' at approximately 28° and 'Metallic iron' at approximately 45°.
+
+Fig. 4. XRD pattern of the granulated slag.
+
+![XRD pattern of the silica fume. The y-axis is Intensity (Counts/sec) from 0 to 500. The x-axis is 2θ (Kα, Co)°C from 0 to 70. The pattern shows two main peaks labeled 'Tridymite' at approximately 25° and 'Cristobalite' at approximately 35°.](b7251436a2a3c0d1c00c3e935df2a8f5_img.jpg)
+
+XRD pattern of the silica fume. The y-axis is Intensity (Counts/sec) from 0 to 500. The x-axis is 2θ (Kα, Co)°C from 0 to 70. The pattern shows two main peaks labeled 'Tridymite' at approximately 25° and 'Cristobalite' at approximately 35°.
+
+Fig. 5. XRD pattern of the silica fume.
+
+of Oum Ali (Department of Tébessa), a 0/4 mm crushed limestone sand (denoted S2), a 3/8 mm gravel (denoted G1) and an 8/16 mm gravel (denoted G2). The gravels have the same mineralogical nature as the crushed sand, from the crushing quarry of Ain Abid (Department of Constantine). The main features of the aggregates are given in Table 3. The results of particle size analysis are shown in Fig. 7. The granulometric curves of aggregates are continue and indicate that the aggregates can be used in the composition of concrete.
+
+#### 2.1.7. Chemical admixtures
+
+In this study, two chemical admixtures were used, a water-reducing plasticizer based on modified polycarboxylate, commercially named Sika Viscocrete 3045, for making self-compacting concrete (denoted SP1) and a new generation, highly versatile, water-reducing superplasticizer based on acrylic copolymer, commercially named Sika Viscocrete Tempo 12, for making self-compacting high-performance concrete (denoted SP2). The two chemical admixtures are marketed in Algeria and comply with European standard NF EN 934-2 [45]. The technical data of the two products are presented in the Table 4.
+
+### 2.2. Mixture design
+
+Two series of concrete mixes were prepared, and their detailed mix proportions are presented in Table 5. In series I (SCC), it is an ordinary concrete with a compressive strength class of C35/45 in accordance with the European standard NF EN 206/CN [46]. Three SCC mixes were produced (SCC1, SCC2 and SCC3), containing LF, GS and GP respectively with the same dosage which corresponds to 60% by weight of cement. In series II (SCHPC), it is a high-performance concrete with a compressive strength class of C60/75 in accordance with the European standard NF EN 206/CN [46]. Three SCHPC mixes were produced (SCHPC 1, SCHPC 2 and SCHPC 3), containing LF, GS and GP respectively with the same dosage estimated at 25% by weight of cement and combined with SF at a dosage of 30 kg/m<sup>3</sup>.
+
+For the formulation of concrete, we have chosen an empirical approach to ensure the self-compactibility of the concrete following the recommendations of the AFGC [47], namely:
+
+- Gravel to sand ratio of  $G/S = 0.89$ .
+- Dosage of mineral additives is taken into account in relation to the mass of the cement. The quantity of particles smaller than 125  $\mu\text{m}$  (including cement) must be of the order of 500 kg/m<sup>3</sup>.
+- A high dosage of fines and resultant high paste volume ( $V = 370 \pm 18$  L), which favors the flow of concrete by reducing friction between aggregates.
+- Dosage of superplasticizer (SP) near to the saturation dosage determined on the basis of slump flow tests on concrete.
+
+### 2.3. Test procedures
+
+- The process of grinding was the same for all the additions. A ball mill of a capacity of 10 kg was used, and the time of grinding was the same for all the additions.
+- The X-ray diffraction analysis (XRD) of the mineral admixtures was carried out using a Siemens D 5000 diffractometer, with a cobalt anticathode ( $\text{Co K}\alpha$ ,  $\lambda = 1.789$  Å), in the range from 10° to 70° (2 $\theta$ ), a step size of 0.02°, and a time of counting of 12 s.
+
+Table 2
+
+Physical characteristics and chemical compositions of the mineral additives.
+
+| Physical characteristics |       | App Density                    | Abs Density                    | S.S.B                | I <sub>28</sub> * | I <sub>90</sub> * |                 |                  |       |      |      |
+|--------------------------|-------|--------------------------------|--------------------------------|----------------------|-------------------|-------------------|-----------------|------------------|-------|------|------|
+|                          |       | (kg/m <sup>3</sup> )           | (kg/m <sup>3</sup> )           | (cm <sup>2</sup> /g) | -                 | -                 |                 |                  |       |      |      |
+| LF                       |       | 857                            | 2450                           | 7581                 | 0.74              | 0.76              |                 |                  |       |      |      |
+| GS                       |       | 1215                           | 2910                           | 5539                 | 0.88              | 1.13              |                 |                  |       |      |      |
+| GP                       |       | 795                            | 2550                           | 5661                 | 0.85              | 1.14              |                 |                  |       |      |      |
+| SF                       |       | 500                            | 2240                           | 230,000              | 1.05              | 1.14              |                 |                  |       |      |      |
+| Chemical compositions    |       |                                |                                |                      |                   |                   |                 |                  |       |      |      |
+| Oxides (%)               | CaO   | Al <sub>2</sub> O <sub>3</sub> | Fe <sub>2</sub> O <sub>3</sub> | SiO <sub>2</sub>     | MgO               | Na <sub>2</sub> O | SO <sub>3</sub> | K <sub>2</sub> O | LOI   |      |      |
+| LF                       | 55.91 | 0.11                           | 0.06                           | 0.40                 | 0.18              | 0.05              | 0.04            | 0                | 42.68 |      |      |
+| GS                       | 40.69 | 8.17                           | 4.15                           | 34.41                | 4.56              | 0.10              | 0.36            | 0.89             | -     |      |      |
+| GP                       | 10.75 | 0.02                           | 0.95                           | 0.03                 | 0.41              | 0.05              | 76.93           | 99.01            | 0.26  | 0.15 | 0.30 |
+
+\* I<sub>28</sub> and I<sub>90</sub>: Activity indices at 28 and 90 days.
+
+![Figure 6: Four photographs of mineral additives. (a) Limestone filler: a light beige, fine powder. (b) Glass powder: a dark grey, irregularly shaped granular material. (c) Granulated slag: a light brown, irregularly shaped granular material. (d) Silica fume: a very fine, dark grey powder.](edd10d3006553f0a7a5a7f844ed8cd01_img.jpg)
+
+Figure 6: Four photographs of mineral additives. (a) Limestone filler: a light beige, fine powder. (b) Glass powder: a dark grey, irregularly shaped granular material. (c) Granulated slag: a light brown, irregularly shaped granular material. (d) Silica fume: a very fine, dark grey powder.
+
+Fig. 6. The mineral additive used: (a) limestone filler, (b) glass powder, (c) granulated slag and (d) silica fume.
+
+**Table 3**  
+Physical characteristics of aggregates.
+
+| Characteristics         | Unit              | S1   | Crushed |        |        |
+|-------------------------|-------------------|------|---------|--------|--------|
+|                         |                   |      | S2      | G1     | G2     |
+| Apparent density        | kg/m <sup>3</sup> | 1440 | 1375    | 1450   | 1500   |
+| Absolute density        | kg/m <sup>3</sup> | 2500 | 2500    | 2590   | 2590   |
+| d/D                     | –                 | 0/2  | 0/4     | 03-Aug | Aug-16 |
+| Fineness modulus        | –                 | 2.03 | 3.02    | –      | –      |
+| Sand equivalent         | %                 | 86   | 89      | –      | –      |
+| Absorption coefficients | %                 | 1.5  | 2.7     | 1.4    | 1.4    |
+| Los Angeles             | %                 | –    | –       | –      | 28     |
+| Flattening coefficient  | %                 | –    | –       | –      | 14.59  |
+| Micro Deval             | %                 | –    | –       | –      | 12     |
+
+![Figure 7: Granulometric curves of aggregates. The graph plots the percentage of material retained (Taniats, %) on the y-axis (0 to 100) against the sieve size (mm) on the x-axis (0.08 to 80). Four curves are shown: S1 (0/2) represented by squares, S2 (0/4) represented by diamonds, G1 (3/8) represented by triangles, and G2 (8/16) represented by circles. The curves show that S1 and S2 are fine aggregates, while G1 and G2 are coarse aggregates.](6f1efa91fb9b476380af7a35db4f14bf_img.jpg)
+
+Figure 7: Granulometric curves of aggregates. The graph plots the percentage of material retained (Taniats, %) on the y-axis (0 to 100) against the sieve size (mm) on the x-axis (0.08 to 80). Four curves are shown: S1 (0/2) represented by squares, S2 (0/4) represented by diamonds, G1 (3/8) represented by triangles, and G2 (8/16) represented by circles. The curves show that S1 and S2 are fine aggregates, while G1 and G2 are coarse aggregates.
+
+Fig. 7. Granulometric curves of aggregates.
+
+**Table 4**  
+Technical data of the two additives.
+
+|     | Abs Density | pH    | Solid content | Cl <sup>-</sup> ion content | Na <sub>2</sub> O eq content | Range of use |
+|-----|-------------|-------|---------------|-----------------------------|------------------------------|--------------|
+| SP1 | 1.11 ± 0.02 | 5 ± 1 | 36.4 ± 1.8%   | ≤ 0.1%                      | ≤ 2.5%                       | 0.25 à 2.5%  |
+| SP2 | 1.06 ± 0.01 | 6 ± 1 | 30.2 ± 1.3%   | ≤ 0.1%                      | ≤ 1%                         | 0.2 à 3%     |
+
+**Table 5**  
+Concrete mixture proportions used.
+
+|                     | Unit              | SCC LF | SCC GS | SCC GP | SCHPC LF | SCHPC GS | SCHPC GP |
+|---------------------|-------------------|--------|--------|--------|----------|----------|----------|
+| C1                  | kg/m <sup>3</sup> | 350    | 350    | 350    | –        | –        | –        |
+| C2                  |                   | –      | –      | –      | 450      | 450      | 450      |
+| W <sub>eff</sub>    | kg/m <sup>3</sup> | 175    | 175    | 175    | 158      | 158      | 158      |
+| LF                  | kg/m <sup>3</sup> | 210    | –      | –      | 112      | –        | –        |
+| GS                  |                   | –      | 210    | –      | –        | 112      | –        |
+| GP                  |                   | –      | –      | 210    | –        | –        | 112      |
+| SF                  |                   | –      | –      | –      | 30       | 30       | 30       |
+| S1 0/2              |                   | 530    | 542    | 532    | 538      | 542      | 538      |
+| S2 0/4              |                   | 282    | 290    | 285    | 285      | 288      | 285      |
+| G1 3/8              |                   | 207    | 212    | 210    | 212      | 215      | 212      |
+| G2 8/16             |                   | 515    | 528    | 288    | 524      | 529      | 526      |
+| SP1                 |                   | 7      | 7      | 7      | –        | –        | –        |
+| SP2                 |                   | –      | –      | –      | 10.8     | 10.8     | 10.8     |
+| W <sub>eff</sub> /B | –                 | 0.32   | 0.32   | 0.32   | 0.27     | 0.27     | 0.27     |
+| G/S                 | –                 | 0.89   | 0.89   | 0.89   | 0.89     | 0.89     | 0.89     |
+| Slump flow          | mm                | 725    | 715    | 690    | 690      | 670      | 655      |
+| Segregation ratio   | %                 | 16.76  | 10.78  | 6.11   | 7.86     | 6.04     | 5.81     |
+| L-Box ratio         | –                 | 0.83   | 0.85   | 0.85   | 0.80     | 0.83     | 0.85     |
+
+- The main purpose of thermogravimetric analysis (TGA) is to follow the change in mass as a function of temperature. For this, a powder sample of about 200 mg mass, which was manually crushed in an agate mortar, was placed in a cylindrical crucible in quartz. The sample then underwent a temperature rise of the ambient value to 1000 °C, with a step of 10 °C/min. The amount of remaining portlandite could be calculated by using Eq. (1).
+
+#### Remaining Portlandite quantity
+
+$$= \text{Mass loss} \times \frac{\text{molar mass of portlandite}}{\text{molar mass of water}} \quad (1)$$
+
+- The test of compressive strength was carried out on cubic test pieces of 10 × 10 × 10 cm size according to the NF EN 12390–3 standard [48], on a hydraulic press with a maximum capacity of 2000 kN. After 24 h, the test pieces were stored in water until the test deadlines of 7, 28, 90 and 365 days. For each concrete mix and each test deadline, the strength obtained was the average of three cubic specimens.
+
+In the following, the tests leading to the most-used durability indicators are described to compare the effect of GP and slag with the one of limestone filler on the durability of concrete. These tests highlight the different mechanisms of transfer of aggressive agents in concrete: absorption, permeation and diffusion. It is important to mention here that ASR tests were not conducted by considering the maximum particle size of GP used here (60 µm, see Fig. 1) and the results reported in literature (below 300 µm in size, GP particles do not cause ASR).
+
+- The capillary water absorption tests characterises the transfer capacity of a concrete by capillary rise. The test was performed on cylindrical samples with dimensions of 15 × 5 cm, as recommended by AFREM [49]. Three samples of the same formula were tested after a 28-day wet cure at a temperature of 22 °C and drying to a constant mass. The test consists of following
+
+the amount of water absorbed by a concrete sample submerged at a depth of about 3 mm by weighing at successive intervals of 0, 15, 30 min, 1, 2, 4, 8 and 24 h. From the mass measurements and for each maturity (t), the water absorption coefficient could be determined by Eq. (2).
+
+$$C_{a_t} = \frac{M_t - M_0}{A} \quad (2)$$
+
+where:  $C_{a_t}$  : the absorption coefficient at maturity t (kg/m<sup>2</sup>);  $M_t$ : the mass of the specimen at a given time (kg);  $M_0$ : the initial mass of the specimen (kg); and A: the section of the test piece in contact with water (m<sup>2</sup>).
+
+- For each concrete tested, the permeability to oxygen was measured according to the operative procedure AFPC AFREM [49], on three cylindrical specimens (11 × 22) cm, which were sawn after 56 days of curing in water, in order to obtain three discs of (5.0 ± 0.1) cm thickness. After cutting, the discs were rectified, and dried at a temperature of 80 °C until reaching a constant mass. The lateral face of the samples was insured by using an adhesive aluminum band; the samples were placed in a desiccator during 24 h before the test. Three pressures were applied to the samples, of 1, 2 and 3 bar.
+- For each concrete tested, water-accessible porosity was measured according to the operative procedure AFPC AFREM [49] on three samples resulting from three cylindrical specimens of (11 × 22) cm, after 28 days of conservation under water.
+- The chloride ion migration test was conducted using the procedure described in NT BUILD 492 [50]. Three samples of the same formula and dimensions 11 × 5 cm were tested after 28 days of water conservation at a temperature of 22 °C. The test involves applying a potential difference between two electrodes placed parallel to the faces of the sample, an anode upstream and a cathode downstream. At the end of the test, the sample was divided into two and a silver nitrate colour indicator was used to determine the depth of penetration of the chlorides. This depth of penetration appears in a light colour, while the area
+
+without chlorides appears in a dark colour. From this value, the coefficient of chloride ion diffusion was calculated from Eq. (3).
+
+$$D_{nssm} = \frac{0.0239(273 + T)L}{(U - 2)t} \left( X_d - 0.0238\sqrt{\frac{(273 + T)LX_d}{U - 2}} \right) \quad (3)$$
+
+where:  $D_{nssm}$ : the non-steady-state migration coefficient ( $\times 10^{-12} \text{ m}^2/\text{s}$ );  $U$ : absolute value of the applied voltage (V);  $T$ : average value of the initial and final temperatures in the anolyte solution ( $^{\circ}\text{C}$ );  $L$ : thickness of the specimen (mm);  $X_d$ : the average value of the penetration depths (mm); and  $t$ : test duration (hour).
+
+- For each concrete tested, the accelerated carbonation test was conducted according to the operative procedure AFPC AFREM [49], on two prismatic specimens of  $(7 \times 7 \times 28)$  cm. After 56 days of curing in water, the specimens were conditioned in a drying oven at  $40^{\circ}\text{C}$  during 48 h before being placed in the carbonation chamber ( $20^{\circ}\text{C}$  and 65% relative humidity), containing a gas mixture composed of 50% of air and 50% of  $\text{CO}_2$ . The depth of carbonation was determined after splitting the sample by 3 cm thickness at each expiration (7, 14, 21, 28 and 65 days) and spraying with a solution of phenolphthalein. Phenolphthalein is a colored pH indicator whose change is located in the vicinity of 9. This made it possible to differentiate the carbonated zone ( $\text{pH} < 9$ ) which remains colorless from the non-carbonated zone ( $\text{pH} > 9$  and up to 13) coloured in violet.
+- The protocol of the ammonium nitrate leaching test was conducted on the basis of the results of several studies [41,51,52], after 56 days of curing in water. For each concrete tested, the ammonium nitrate leaching test consisted of immersing cylindrical specimens of  $(11 \times 22)$  cm in an ammonium nitrate solution whose concentration was close to the half-saturation (equivalent to 500 g/l), regulated at  $\text{pH} = 7.0$  by adding nitric acid of 1 mol/liter concentration using a peristaltic pump. The solution was renewed to the half every 10 days. A water pump was introduced in closed-circuit into the device, in order to maintain a permanent agitation of the solution. At every term (7, 14, 21, 28 and 65 days), a layer of 3 cm was sawn under water, and the degraded thickness was measured by pulverization of an indicator of pH (phenolphthalein solution) on the sawn sample.
+
+## 3. Results and discussion
+
+### 3.1. Compressive strength
+
+The compressive strength tests performed on the two series of concrete mixtures at ages 7, 28, 90 and 365 days are presented in Figs. 8 and 9. Mineral additives improved the mechanical strength compared to the portland cement mixture by the filling effect, by the physical effect, and by the chemical or pozzolanic effect when they are reactive as GP, GS or SF.
+
+For the SCC series, the improvement of the resistance to 7 days for each mineral additive in this study is due, on the one hand, to the filling effect whose role is to fill the space between cement particles because of a high specific surface compared to that of cement (Tables 1 and 2). This effect leads to a better packing density [53] and a change in the total porosity and distribution of pore sizes in the cementitious matrix [54]. On the other hand, there is the physical effect which is also dependent on the fineness of the particles, and which contributes to the increase and acceleration of the hydration of the cement due to the formation of several nucleation sites. These sites are preferred environments for the development of hydrated crystals [55]. According to Kadri et al. [56], the physical effect of fine particles disappears at a more advanced age of hydration. The resistance of the SCC GP to 7 days is greater than that of
+
+![Bar chart showing the influence of mineral additives (CP, LF, GS, GP) on the compressive strength (MPa) of SCC at 7, 28, 90, and 365 days. The y-axis represents Compressive strength (MPa) from 0 to 100. The x-axis shows the mineral additives. For each additive, four bars represent the ages: 7 days (dark grey), 28 days (medium grey), 90 days (light grey), and 365 days (black). Strength increases with age for all additives, with GP showing the highest strength at 365 days (~70 MPa).](112f3fc5dde002caf1c91da443844204_img.jpg)
+
+| Additive | 7 days | 28 days | 90 days | 365 days |
+|----------|--------|---------|---------|----------|
+| CP       | ~20    | ~30     | ~35     | ~38      |
+| LF       | ~38    | ~45     | ~52     | ~55      |
+| GS       | ~35    | ~55     | ~68     | ~75      |
+| GP       | ~38    | ~50     | ~62     | ~70      |
+
+Bar chart showing the influence of mineral additives (CP, LF, GS, GP) on the compressive strength (MPa) of SCC at 7, 28, 90, and 365 days. The y-axis represents Compressive strength (MPa) from 0 to 100. The x-axis shows the mineral additives. For each additive, four bars represent the ages: 7 days (dark grey), 28 days (medium grey), 90 days (light grey), and 365 days (black). Strength increases with age for all additives, with GP showing the highest strength at 365 days (~70 MPa).
+
+Fig. 8. Influence of the nature of mineral additives on the compressive strength of SCC.
+
+![Bar chart showing the influence of mineral additives combined with SF (PC, LF, GS, GP) on the compressive strength (MPa) of SCHPC at 7, 28, 90, and 365 days. The y-axis represents Compressive strength (MPa) from 0 to 100. The x-axis shows the mineral additives. For each additive, four bars represent the ages: 7 days (dark grey), 28 days (medium grey), 90 days (light grey), and 365 days (black). Strength increases with age for all additives, with GP showing the highest strength at 365 days (~95 MPa).](f6c63daa87b1f2bde4b871f3d540e85b_img.jpg)
+
+| Additive | 7 days | 28 days | 90 days | 365 days |
+|----------|--------|---------|---------|----------|
+| PC       | ~35    | ~50     | ~55     | ~58      |
+| LF       | ~68    | ~78     | ~82     | ~85      |
+| GS       | ~62    | ~80     | ~88     | ~92      |
+| GP       | ~62    | ~80     | ~88     | ~95      |
+
+Bar chart showing the influence of mineral additives combined with SF (PC, LF, GS, GP) on the compressive strength (MPa) of SCHPC at 7, 28, 90, and 365 days. The y-axis represents Compressive strength (MPa) from 0 to 100. The x-axis shows the mineral additives. For each additive, four bars represent the ages: 7 days (dark grey), 28 days (medium grey), 90 days (light grey), and 365 days (black). Strength increases with age for all additives, with GP showing the highest strength at 365 days (~95 MPa).
+
+Fig. 9. Influence of the nature of mineral additives combined with the SF on the compressive strength of SCHPC.
+
+the GS. Indeed [5,57], show that the use of GP accelerates mechanical strength due to the presence of alkali in large quantities. The improvement in long-term resistance beyond 28 days for SCC GS and SCC GP is mainly due to the chemical effect of the additions. It has been shown that in the longer term, calcium hydroxide (CH) produced during cement hydration reacts with GS and results in additional calcium silicate hydrate (C-S-H) by a latent hydraulic reaction [58,59]. The  $\text{CaO}$  available in glass can react with the large amount of  $\text{SiO}_2$  and water by combining with CH to give rise to new C-S-H by a pozzolanic reaction [60]. Whatever the nature of these C-S-H, whether produced by hydraulic reaction or by pozzolanic reaction, they are not very different from those produced by the hydration of portland cement. Given that the formation of these C-S-H leads to an overall increase in solid volume, the porosity of the paste will eventually be reduced and the microstructure more densified, resulting in a higher compressive strength compared to ordinary paste containing portland cement [61]. The SCC LF hardening kinetics tend to stabilise beyond 28 days for the reason mentioned above. Contrary to SCC GS and SCC GP, the evolution of the long-term resistance continues even beyond 90 days. Indeed, the total potential of the chemical reactions (pozzolanic and hydraulic) of reactive additions is felt beyond 90 days [62,63].
+
+For the SCHPC series, it is important to note the beneficial effect of the ternary binder in combination with the SF in relation to the portland cement binder. The ternary binders (PC + GS + SF) and (PC + GP + SF) follow a kinetics of evolution of identical strengths. The development of 7 day strength is the result of two combined effects, a filling effect, and a physical effect, as outlined developed in the previous paragraph. The combination of GS and SF in ternary binders has been studied by several authors [63–65], all of which report a beneficial effect that results in increased compressive
+
+strength of SCC mixtures. Vaitkevicius et al. [66], studied the effect of ternary binders in high-performance concrete and reported that the best mechanical strengths were observed for a combination of GP and SF. The GP has a double role, that of a chemical activator and that of a pozzolanic material. When the pore solution of the cementitious matrix reaches  $\text{pH} \ge 13.0$ , the rate of dissolution of the GP increases rapidly. This releases a significant amount of alkaline present in the glass that acts as a catalyst for the decomposition of portland cement and SF [66]. The increased solubility of portland cement also increases the quantity of CH. With more than 72% of amorphous silica in the GP, it can react with CH to form new C-S-H. Thus, the concrete microstructure is more densified, and the compressive strength can be significantly increased.
+
+The contribution of the SF to the development of mechanical strength is linked to physical and chemical effects. They themselves are closely related to the micro-fine particles of the SF and the ability of the SF to react with CH to form C-S-H.
+
+### 3.2. Capillary water absorption
+
+Figs. 10 and 11 show the cumulative water per unit area of inflow surface against the square root of time for SCC and SCHPC, after a 28-day wet cure. The absorption coefficient characterises the absorption capacity of concrete over time. The finer the porous network, the lower the absorption kinetics and thus the absorption coefficient.
+
+The results obtained by applying Eq. (2) show that the absorption coefficient ( $C_a$ ) of the mixtures at the different maturities increases with the square root of time. However, there are two dif-
+
+ferent curve progressions. In fact, there is a linear evolution of the absorption coefficient in relation to the square root of time, up to 24 h (end of the test), which corresponds to the case of the SCC LF. According to Badreddine-Bessa [67], the larger the pores, the higher the slope of the line. On the other hand, some mixtures present a variation in the absorption coefficient versus the square root of time, which corresponds to a succession of linear segments characterised by a decrease in the slopes, such as SCC GS and SCC GP, and the SCHPC series. This decrease is the result of a slowdown in absorption. According to the same author, slope regression is related to two probable causes: the first indicates that the capillary rise has reached the entire height of the specimen. However, we were able to note in the test that the upper surface of the specimens was dry after 24 h. This indicates that the duration of the test was not sufficient for the capillary rise to cross through the entire height of the specimen. The second most plausible cause is the existence of several pore families. As soon as the capillary rise is completed in the largest capillary pores, after a while the absorption continues in the increasingly thin pores. As a result, the kinetics of absorption of these concretes are slowed which explains the decrease in the slope. Given the short duration of the test (24 h), this does not allow the filling of gel pores with a small diameter. Therefore, capillary absorption is primarily concerned with capillary pores.
+
+The sorptivity coefficient presented in Table 6 was calculated by the gradient of the linear section (between 0 and 8 h) from the curves presented in Figs. 10 and 11. GS and GP significantly reduce the sorptivity coefficients of SCC GS and SCC GP, relative to SCC LF. An approximate decrease in sorptivity of 74% and 85% was recorded for SCC GS and SCC GP, respectively. For the SCHPC series, the decrease in sorptivity is less significant with 27% and 33%, respectively, for SCHPC GS and SCHPC GP. The improved sorptivity is due to a finer structure of the pores of SCC GS and SCC GP. The beneficial effect of GS on sorptivity, at rates up to 50%, has been reported by several authors [68,69]. These authors justify this improvement by the formation of C-S-H during hydraulic reactions that contribute to the modification of the distribution and dimensions of capillary porosity. Matos et al. [60] have studied the effect of GP on the sorptivity of SCC. They concluded that SCC GP have a lower sorptivity than the control SCC. This result is attributed to the additional formation of C-S-H by the pozzolanic reactions that improves the microstructural homogeneity and refines its pore network. This leads to open porosity and a lower sorptivity.
+
+The low values of the absorption and sorptivity coefficient of the SCHPC series are mainly due to the beneficial effect of the ternary binders. Gesoglu et al. [65] report that the use of a ternary binder (PC + GS + SF) decreases the sorptivity of SCC. This is related to the formation of a larger amount of C-S-H produced by the hydraulic reaction of the GS and pozzolanic reaction of the SF, especially since the SF reactivity is significantly more important than the GS. Indeed, according to Tasdemir [70], the addition of the SF significantly reduces the sorptivity of concrete.
+
+### 3.3. Gas permeability test
+
+The results of the gas permeability test are presented in Figs. 12 and 13. These results show that the oxygen permeability is decreased when the GP or the GS is incorporated, in comparison
+
+![Fig. 10: Capillary water absorption of the SCC with addition of LF, GS and GP. The graph plots the absorption coefficient Ca (kg/m²) on the y-axis (0 to 6) against the square root of time (hour¹/²) on the x-axis (0 to 5). Three data series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). SCC LF shows a linear increase, while SCC GS and SCC GP show a decrease in slope after 2 hours.](68aa26525c9346e4590a15c75d394e9d_img.jpg)
+
+| Square root of time (hour <sup>1/2</sup> ) | SCC LF (kg/m <sup>2</sup> ) | SCC GS (kg/m <sup>2</sup> ) | SCC GP (kg/m <sup>2</sup> ) |
+|--------------------------------------------|-----------------------------|-----------------------------|-----------------------------|
+| 0                                          | 0                           | 0                           | 0                           |
+| 0.5                                        | 0.4                         | 0.3                         | 0.3                         |
+| 1.0                                        | 0.8                         | 0.5                         | 0.5                         |
+| 1.5                                        | 1.2                         | 0.6                         | 0.6                         |
+| 2.0                                        | 1.6                         | 0.8                         | 0.7                         |
+| 2.5                                        | 2.0                         | 0.9                         | 0.8                         |
+| 3.0                                        | 2.4                         | 1.0                         | 0.9                         |
+| 4.0                                        | 3.2                         | 1.2                         | 1.0                         |
+| 5.0                                        | 5.0                         | 1.4                         | 1.1                         |
+
+Fig. 10: Capillary water absorption of the SCC with addition of LF, GS and GP. The graph plots the absorption coefficient Ca (kg/m²) on the y-axis (0 to 6) against the square root of time (hour¹/²) on the x-axis (0 to 5). Three data series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). SCC LF shows a linear increase, while SCC GS and SCC GP show a decrease in slope after 2 hours.
+
+Fig. 10. Capillary water absorption of the SCC with addition of LF, GS and GP.
+
+![Fig. 11: Capillary water absorption of the SCHPC with addition of LF, GS and GP combined with the SF. The graph plots the absorption coefficient Ca (kg/m²) on the y-axis (0 to 6) against the square root of time (hour¹/²) on the x-axis (0 to 5). Three data series are shown: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a linear increase with a much lower slope than the SCC series.](9c083eee357eee8db2b92a92c4e97749_img.jpg)
+
+| Square root of time (hour <sup>1/2</sup> ) | SCHPC LF (kg/m <sup>2</sup> ) | SCHPC GS (kg/m <sup>2</sup> ) | SCHPC GP (kg/m <sup>2</sup> ) |
+|--------------------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| 0                                          | 0                             | 0                             | 0                             |
+| 0.5                                        | 0.2                           | 0.2                           | 0.2                           |
+| 1.0                                        | 0.3                           | 0.3                           | 0.3                           |
+| 1.5                                        | 0.4                           | 0.4                           | 0.4                           |
+| 2.0                                        | 0.5                           | 0.5                           | 0.5                           |
+| 2.5                                        | 0.6                           | 0.6                           | 0.6                           |
+| 3.0                                        | 0.8                           | 0.7                           | 0.7                           |
+| 4.0                                        | 1.0                           | 0.8                           | 0.8                           |
+| 5.0                                        | 1.2                           | 1.0                           | 1.1                           |
+
+Fig. 11: Capillary water absorption of the SCHPC with addition of LF, GS and GP combined with the SF. The graph plots the absorption coefficient Ca (kg/m²) on the y-axis (0 to 6) against the square root of time (hour¹/²) on the x-axis (0 to 5). Three data series are shown: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a linear increase with a much lower slope than the SCC series.
+
+Fig. 11. Capillary water absorption of the SCHPC with addition of LF, GS and GP combined with the SF.
+
+Table 6  
+Sorptivity coefficient of concrete mixtures ( $\text{kg}/\text{m}^2/\text{h}^{1/2}$ ).
+
+| Mixes | LF   | GS   | GP   |
+|-------|------|------|------|
+| SCC   | 1.06 | 0.28 | 0.16 |
+| SCHPC | 0.30 | 0.22 | 0.20 |
+
+![Fig. 12. Oxygen permeability of the SCC with addition of LF, GS and GP. The graph plots Permeability of O2 (10^-16 m^2) on the y-axis (0 to 0.4) against 1/Pm (bar^-1) on the x-axis (0 to 0.7). Three data series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). All series show a positive linear trend. SCC LF has the highest permeability, followed by SCC GS, and SCC GP has the lowest.](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+Fig. 12. Oxygen permeability of the SCC with addition of LF, GS and GP. The graph plots Permeability of O2 (10^-16 m^2) on the y-axis (0 to 0.4) against 1/Pm (bar^-1) on the x-axis (0 to 0.7). Three data series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). All series show a positive linear trend. SCC LF has the highest permeability, followed by SCC GS, and SCC GP has the lowest.
+
+Fig. 12. Oxygen permeability of the SCC with addition of LF, GS and GP.
+
+![Fig. 13. Oxygen permeability of the SCHPC with addition of LF, GS and GP combined with the SF. The graph plots Permeability of O2 (10^-16 m^2) on the y-axis (0 to 0.4) against 1/Pm (bar^-1) on the x-axis (0 to 0.7). Three data series are shown: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a positive linear trend. SCHPC LF has the highest permeability, followed by SCHPC GS, and SCHPC GP has the lowest.](891ff9b651838b7f59e9a1612a739e15_img.jpg)
+
+Fig. 13. Oxygen permeability of the SCHPC with addition of LF, GS and GP combined with the SF. The graph plots Permeability of O2 (10^-16 m^2) on the y-axis (0 to 0.4) against 1/Pm (bar^-1) on the x-axis (0 to 0.7). Three data series are shown: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a positive linear trend. SCHPC LF has the highest permeability, followed by SCHPC GS, and SCHPC GP has the lowest.
+
+Fig. 13. Oxygen permeability of the SCHPC with addition of LF, GS and GP combined with the SF.
+
+with the concretes containing LF. This observation is valid as well for the SCC and the SCHPC.
+
+The inert or reactive nature of a mineral additive influences the oxygen permeability of the concretes. The best results are obtained with reactive additives, either pozzolanic or latent hydraulic (respectively, GP and GS). This chemical effect is accentuated with time by producing C-S-H, which contributes to improve compactness of the concretes by forming a denser microstructure [71]. While the heterogeneous nucleation effect is in the short term, this effect is also common to all additives, whether inert or reactive. The incorporation of GP or GS into cementitious matrices modifies the microstructure of the material. In fact, Matos et al. [60], attribute this phenomenon to the additional formation of C-S-H formed during pozzolanic reactions, which improves the homogeneity of the microstructure and refines it is pore network. The result is a significant transformation of large pores into small pores, increas-
+
+ing the volume of small pores to the detriment of large pores. This phenomenon of pore refining leads to increased pore segmentation and tortuosity.
+
+Combining SF with LF improves permeability, presumably by the pozzolanic effect of SF, which results in improved microstructure. However, the performance of the SCHPC GP and SCHPC GS stay better. Indeed, several authors [66,72] report that the simultaneous use of GP and SF leads to better performance than their uncombined use. Ahmed et al. [73] affirm that a ternary mixture of cement, GS and SF has a better resistance to gas permeability than binary mixtures CEM I-SF or CEM I-GS.
+
+Intrinsic permeability ( $K_i$ ) and the Klinkenberg coefficient ( $\beta$ ) are obtained by a linear regression following the Klinkenberg approach [74]. Results are reported in Table 7. Intrinsic permeability coefficients for GP and GS mixtures are lower than those measured for SCC and SCHPC with LF addition. For these compositions, the Klinkenberg coefficient values are greater than those for mixtures with LF. Indeed, the higher this coefficient, the more the flow of oxygen in the sample is called molecular, i.e. the gas infiltrates through smaller pores [75].
+
+The Klinkenberg coefficient provides information on the connectivity and tortuosity of the porous network. Based on the results, it can be said that for mixtures with LF, they have porous networks that differ in terms of tortuosity and connectivity compared to mixtures with GP and GS. This can be explained by voids that have been filled during the formation of new hydrates.
+
+Following the Klinkenberg approach and according to the coefficient ( $\beta$ ), the proportion of molecular flows to total dry flow can be estimated, for an input pressure taken as an example equal to 2 bars by Eq. (4).
+
+$$\frac{Q_{mol}}{Q_{total}} = \frac{\beta}{P_m + \beta} \quad (4)$$
+
+where  $Q_{mol}$  and  $Q_{total}$  represent the share of the molecular flow and the share of the total flow, respectively.
+
+The results are shown in Table 6. This report can be considered as an estimate of pore distribution. Indeed, the percentage of molecular throughput in mixtures based on GP and GS is slightly higher than that of LF. Verdier and Carcasès [76] reports that the percentage of molecular throughput increased when pore sizes decreased, which corroborates the results obtained.
+
+### 3.4. Chloride migration
+
+The results of the migration coefficient obtained for the different mixtures by applying Eq. (3) are shown in Fig. 14. The migration coefficient depends on the nature of the addition. In fact, the SCC LF is the only concrete that has a significant migration coefficient compared to other mixtures. Luping and Nilsson [77] provided an indication on the levels of resistance to penetration of 28-day chloride ions. The limitations presented by the authors are reported in Fig. 14. This classification shows that the SCC LF,
+
+**Table 7**  
+Characteristics related to the oxygen permeability of the concretes.
+
+|                                  | SCC   |       |       | SCHPC |       |       |
+|----------------------------------|-------|-------|-------|-------|-------|-------|
+|                                  | LF    | GS    | GP    | LF    | GS    | GP    |
+| Porosity at water (%)            | 14.90 | 13.18 | 13.55 | 10.35 | 10.02 | 9.95  |
+| Coeff of variation (%)           | 6.7   | 2.3   | 4.6   | 7.1   | 1.5   | 2.7   |
+| $K_i$ ( $10^{-16} \text{ m}^2$ ) | 0.160 | 0.114 | 0.106 | 0.117 | 0.098 | 0.081 |
+| Coeff of variation (%)           | 5.0   | 9.0   | 12.0  | 3.0   | 10.0  | 11.0  |
+| $\beta$ (bar)                    | 1.401 | 1.604 | 1.560 | 1.577 | 1.691 | 1.829 |
+| Coeff of variation (%)           | 2.0   | 3.0   | 4.0   | 5.5   | 7.0   | 6.4   |
+| $Q_{mol}/Q_{total}$ (%)          | 48    | 52    | 51    | 51    | 53    | 55    |
+| Coeff of variation (%)           | 3.5   | 1.5   | 1     | 2.3   | 2.5   | 3     |
+
+![Bar chart showing Chloride ion penetration (D_0,28,mm) for SCC and SCHPC mixes (LF, GS, GP). SCC LF has the highest penetration (~16.5 x 10^-12 m^2/s), while SCHPC mixes have lower penetration, with GP being the lowest (~2.1 x 10^-12 m^2/s).](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+| Mix | SCC (D <sub>0,28</sub> , mm) | SCHPC (D <sub>0,28</sub> , mm) |
+|-----|------------------------------|--------------------------------|
+| LF  | ~16.5                        | ~3.0                           |
+| GS  | ~3.0                         | ~1.5                           |
+| GP  | ~2.1                         | ~1.0                           |
+
+Legend: SCC (dark grey), SCHPC (light grey). Thresholds: D > 16.10<sup>-12</sup> m<sup>2</sup>/s, D < 8.10<sup>-12</sup> m<sup>2</sup>/s, D < 2.10<sup>-12</sup> m<sup>2</sup>/s.
+
+Bar chart showing Chloride ion penetration (D\_0,28,mm) for SCC and SCHPC mixes (LF, GS, GP). SCC LF has the highest penetration (~16.5 x 10^-12 m^2/s), while SCHPC mixes have lower penetration, with GP being the lowest (~2.1 x 10^-12 m^2/s).
+
+**Fig. 14.** Chloride ion penetration of the concrete mixtures versus mineral admixtures.
+
+which has a diffusion coefficient greater than  $16.10^{-12} \text{ m}^2/\text{s}$ , is not suitable for a marine environment [77]. The SCC LG and SCC GP develop much better resistance to chloride ion penetration. Based on the strength classes defined by the same authors, the SCC GS and SCHPC LF have good resistance to the penetration of chlorides, corresponding to coefficients slightly above  $2.10^{-12} \text{ m}^2/\text{s}$ , which brings them closer to the first resistance class. The SCC GP, SCHPC GS and GP have diffusion coefficients of less than  $2.10^{-12} \text{ m}^2/\text{s}$ , allowing them to be placed in the first class of resistance characterised by increased resistance to the penetration of chlorides.
+
+The permeability of chlorides in concrete depends on the volume of pores and capillary dimensions. However, these parameters depend on the nature of the additions. Perlot et al. [41] reported that the migration coefficient is not conditioned by overall porosity, but rather by pore size distribution. Therefore, it is dependent on the development of the microstructure, which in turn is dependent on the reactivity of the additions. Pavoin et al. [78] reported that the use of LF had no significant impact on chloride ion penetration. The concrete base of the GP and GS developed increased resistance to the penetration of chlorides. Several authors [11,60,79] report the beneficial effect of GP on increasing the resistance to chloride ion penetration. These authors relate this result to the size and connectivity of reduced pores, the filling effect of glass particles, and the conversion of portlandite to secondary C-S-H. Hadj-sadok et al. [68] noted an increase in the resistance to penetration of chloride ions from LG-based mortars, and in particular, for a high dosage of 50%. This is attributed to the formation of secondary C-S-H by hydraulic reaction, which leads to a decrease in the volume of interconnected pores making the structure relatively more dense, tortuous, and discontinuous [68]. More recently, Xie et al. [80] studied the effect of the substitution of portland cement by GS and noted that, regardless of the measurement method, by migration, by diffusion or by sorption + diffusion, the GS significantly reduces the penetration of chloride ions from concrete. They explained this by the increased tortuosity of the concrete transport path, made possible by the formation of new hydrates such as C-S-H.
+
+Once again, the beneficial effect of ternary binders has been demonstrated, the combination of silica fume in SCHPC further reduces the penetration of chloride ions. Gesoglu et al. [65], found that 45% of GS combined with 15% SF appears to be the most effective combination to increase SCC resistance to chloride ion penetration. This low permeability is explained by the transformation of large pores into fine pores or by the refinement of pores. The ternary binder (PC + GP + SF) has the lowest migration coefficient compared to other mixtures. This is the result of an improvement in the concrete microstructure due to the pozzolanic reaction of the GP on one hand, and that of the SF on the other, favouring a greater quantity of secondary C-S-H.
+
+### 3.5. Accelerated carbonation test
+
+Figs. 15 and 16 illustrate the evolution of the carbonation thickness of the different concretes in relation to the square root of time.
+
+The use of mineral additives was not achieved by substitution of cement, but by addition by maintaining the constant cement dosage for each series (SCC and SCHPC). Several authors [81,82] affirm that the use of the slag decreases the carbonation resistance of the concretes, which is probable when part of cement is replaced by the slag, and in that case, the quantity of portlandite is decreased. It is precisely the portlandite which is carbonated in the first phase and constitutes a diffusional barrier contributing to a reduction and even stopping of the mechanism of carbonation by an increase in compactness. However, the addition of the GP greatly reduces the carbonation resistance to as much as the LF does. Matos et al. [19] studied the carbonation depth of mortars containing different GP dosages. The authors find an increase in the carbonation depth of mixtures containing GP compared to the control mixture regardless of the duration of exposure of the samples.
+
+Several authors [44,83] come to the same conclusion that the carbonation depth of GP mixtures is greater than that of Portland cement. The carbonation kinetics (corresponding to the straight slope) of the SCC GP are greater than those of the SCC LF (2.1 and 1.2 mm/day<sup>1/2</sup> respectively). This is in line with the findings of Frohard et al. [83] that GP significantly increases the carbonation kinetics of concrete.
+
+Densification of the cementitious matrices following the GP pozzolanic reaction was expected to limit CO<sub>2</sub> diffusion and thus
+
+![Line graph showing Carbonation depth (mm) versus Square root of time (day^1/2) for SCC LF, SCC GS, and SCC GP. SCC LF and SCC GP show a linear increase in carbonation depth over time, while SCC GS shows minimal carbonation depth.](9a0dacb540bed1811d90cc1555c3fe7a_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCC LF (mm) | SCC GS (mm) | SCC GP (mm) |
+|-------------------------------------------|-------------|-------------|-------------|
+| 3                                         | ~8.5        | ~0.5        | ~4.0        |
+| 4                                         | ~9.0        | ~0.5        | ~6.0        |
+| 5                                         | ~10.5       | ~1.0        | ~9.0        |
+| 8                                         | ~15.0       | ~1.0        | ~15.0       |
+
+Line graph showing Carbonation depth (mm) versus Square root of time (day^1/2) for SCC LF, SCC GS, and SCC GP. SCC LF and SCC GP show a linear increase in carbonation depth over time, while SCC GS shows minimal carbonation depth.
+
+**Fig. 15.** Carbonation depth of the SCC with addition of LF, GS and GP.
+
+![Line graph showing Carbonation depth (mm) versus Square root of time (day^1/2) for SCHPC LF, SCHPC GS, and SCHPC GP. SCHPC LF and SCHPC GP show a linear increase in carbonation depth over time, while SCHPC GS shows minimal carbonation depth.](91b7db8990b37ee7c7646b8df81bc199_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCHPC LF (mm) | SCHPC GS (mm) | SCHPC GP (mm) |
+|-------------------------------------------|---------------|---------------|---------------|
+| 3                                         | ~0.5          | ~0.5          | ~0.5          |
+| 4                                         | ~0.5          | ~0.5          | ~0.5          |
+| 5                                         | ~0.5          | ~0.5          | ~0.5          |
+| 8                                         | ~0.5          | ~0.5          | ~1.0          |
+
+Line graph showing Carbonation depth (mm) versus Square root of time (day^1/2) for SCHPC LF, SCHPC GS, and SCHPC GP. SCHPC LF and SCHPC GP show a linear increase in carbonation depth over time, while SCHPC GS shows minimal carbonation depth.
+
+**Fig. 16.** Carbonation depth of the SCHPC with addition of LF, GS and GP combined with the SF.
+
+slow the carbonation phenomenon. This is not explicitly the case for the SCC GP, which would suggest that the latter's carbonation is not the result of the carbonation of the remaining portlandite. But it is probably the carbonation of sodium oxide present in large quantities in the glass that has become carbonate or bicarbonate of soda by  $\text{CO}_2$  fixation.
+
+SCC GS and SCHPC (LF, GS and GP) showed no significant degradation. The carbonation depths measured during the test are of the order of the measurement error and therefore may be neglected. The use of SF in combination with other additives, in particular LF and GP, leads to the refinement of pores and the densification of the microstructure of cement paste by pozzolanic effect [84], thus slowing  $\text{CO}_2$  diffusion.
+
+Figs. 17 and 18 present the mass evolution of the concrete samples placed in the carbonation chamber. The increase in the masses during the first days is especially the result of a hygrometric balance of the concretes. For all the SCHPC and the SCC GS, the mass is stabilized, whereas for the SCC LF and SCC GP the mass continues to increase due to the carbonation effect, which corroborates the results presented in Figs. 15 and 16.
+
+### 3.6. Thermogravimetric analysis of cement paste
+
+Thermogravimetric analysis (TGA) was performed on healthy and carbonated pastes after a year of carbonation. These pastes are taken from studied concretes where each paste respects the same composition as that of the cement matrix that the concrete is composed of. Fig. 19 presents the results of the portlandite content of SCC and SCHPC paste obtained by applying Eq. (1).
+
+![Figure 17: Evolution of the mass of the SCC with addition of LF, GS and GP. The graph plots mass change (Δm in %) against the square root of time (day^1/2). Three series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). SCC LF and SCC GP show a steady increase in mass over time, while SCC GS remains relatively stable.](72d357d406618f3f884c3876fc3058ee_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCC LF (Δm %) | SCC GS (Δm %) | SCC GP (Δm %) |
+|-------------------------------------------|---------------|---------------|---------------|
+| 0                                         | 0             | 0             | 0             |
+| 3                                         | 1.8           | 0.7           | 1.1           |
+| 6                                         | 2.2           | 0.7           | 1.4           |
+| 9                                         | 2.5           | 0.7           | 1.8           |
+| 18                                        | 3.8           | 0.8           | 2.9           |
+
+Figure 17: Evolution of the mass of the SCC with addition of LF, GS and GP. The graph plots mass change (Δm in %) against the square root of time (day^1/2). Three series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). SCC LF and SCC GP show a steady increase in mass over time, while SCC GS remains relatively stable.
+
+Fig. 17. Evolution of the mass of the SCC with addition of LF, GS and GP.
+
+![Figure 18: Evolution of the mass of the SCHPC with addition of LF, GS and GP combined with the SF. The graph plots mass change (Δm in %) against the square root of time (day^1/2). Three series are shown: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All three series show a very slight increase in mass over time, remaining close to the zero line.](1640ec1dfae8bdfa5af950db7623febc_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCHPC LF (Δm %) | SCHPC GS (Δm %) | SCHPC GP (Δm %) |
+|-------------------------------------------|-----------------|-----------------|-----------------|
+| 0                                         | 0               | 0               | 0               |
+| 3                                         | 0.2             | 0.2             | 0.2             |
+| 6                                         | 0.2             | 0.2             | 0.2             |
+| 9                                         | 0.2             | 0.2             | 0.2             |
+| 18                                        | 0.3             | 0.2             | 0.2             |
+
+Figure 18: Evolution of the mass of the SCHPC with addition of LF, GS and GP combined with the SF. The graph plots mass change (Δm in %) against the square root of time (day^1/2). Three series are shown: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All three series show a very slight increase in mass over time, remaining close to the zero line.
+
+Fig. 18. Evolution of the mass of the SCHPC with addition of LF, GS and GP combined with the SF.
+
+![Figure 19: Calcium hydroxide content measured by TGA. The graph compares the portlandite content (%) for healthy paste (black bars) and carbonated paste (grey bars) for various mixtures: GP+SF, GS+SF, LF+SF, GP, GS, and LF. Healthy pastes consistently show higher portlandite content than their carbonated counterparts.](b51b03092124a58634f30947c8c76ef8_img.jpg)
+
+| Mixture | Healthy paste (Portlandite content %) | Carbonated paste (Portlandite content %) |
+|---------|---------------------------------------|------------------------------------------|
+| GP+SF   | 18                                    | 9                                        |
+| GS+SF   | 27                                    | 19                                       |
+| LF+SF   | 28                                    | 20                                       |
+| GP      | 20                                    | 15                                       |
+| GS      | 19                                    | 15                                       |
+| LF      | 32                                    | 6                                        |
+
+Figure 19: Calcium hydroxide content measured by TGA. The graph compares the portlandite content (%) for healthy paste (black bars) and carbonated paste (grey bars) for various mixtures: GP+SF, GS+SF, LF+SF, GP, GS, and LF. Healthy pastes consistently show higher portlandite content than their carbonated counterparts.
+
+Fig. 19. Calcium hydroxide content measured by TGA.
+
+The levels of portlandite in carbonated paste are lower than in healthy pastes for different reasons. As a first step, the decrease in the portlandite content of SCHPC series pastes is not the result of carbonation. Indeed, according to Figs. 15 and 16, these concretes have shown no visible signs of carbonation. This decrease in portlandite could then be explained by a probable pozzolanic reaction which would lead to the formation of additional C-S-H amounts.
+
+The presence of portlandite in the GP paste (Fig. 19) supports the hypothesis that the carbonation of SCC GP is not the result of the carbonation of portlandite, but probably that of another compound. In fact, the loss of the portlandite in the GP paste after passage to the carbonation chamber is estimated to be 26.85%, given that of the LF paste is estimated to be 81.33%. Recall that the SCC GP and SCC LF mixtures have carbonated completely after a year of conservation in a carbonation chamber.
+
+### 3.7. Constant pH leaching test
+
+Figs. 20 and 21, show the variation in the degraded thickness of SCC and SCHPC based on the square root of time. SCC containing reactive additives, such as GP and GS, develop greater leaching resistance, contrary to inert addition of LF. This results in a greater degraded depth for SCC LF than that measured for SCC GP and SCC GS. In addition, the degradation kinetic of SCC LF is faster than those of other concrete. Indeed, the degraded thickness progresses by  $2.65 \text{ mm/day}^{1/2}$  for SCC LF, compared to 1.91 and  $1.51 \text{ mm/day}^{1/2}$  for SCC GS and SCC GP, respectively. The same trend is observed for the SCHPC series: a leaching front advances for SCHPC LF of  $1.42 \text{ mm/day}^{1/2}$ , compared to 1.29 and  $1.35 \text{ mm/day}^{1/2}$  for
+
+![Figure 20: Leaching to ammonium nitrate of the SCC with addition of LF, GS and GP. The graph plots degraded depth (mm) against the square root of time (day^1/2). Three series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). SCC LF shows the highest degraded depth, increasing rapidly over time, while SCC GS and SCC GP show much lower and more stable degraded depths.](06032a1568ac160966bfb14ecd52046f_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCC LF (Degraded depth mm) | SCC GS (Degraded depth mm) | SCC GP (Degraded depth mm) |
+|-------------------------------------------|----------------------------|----------------------------|----------------------------|
+| 2                                         | 2.5                        | 1.5                        | 1.5                        |
+| 4                                         | 6.0                        | 4.0                        | 4.0                        |
+| 5                                         | 10.0                       | 6.5                        | 6.5                        |
+| 8                                         | 17.0                       | 12.0                       | 11.0                       |
+
+Figure 20: Leaching to ammonium nitrate of the SCC with addition of LF, GS and GP. The graph plots degraded depth (mm) against the square root of time (day^1/2). Three series are shown: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). SCC LF shows the highest degraded depth, increasing rapidly over time, while SCC GS and SCC GP show much lower and more stable degraded depths.
+
+Fig. 20. Leaching to ammonium nitrate of the SCC with addition of LF, GS and GP.
+
+![Fig. 21. Leaching to ammonium nitrate of the SCHPC with addition of LF, GS and GP combined with the SF. The graph shows Degraded depth (mm) on the y-axis (0 to 20) versus Square root of time (day^1/2) on the x-axis (2 to 9). Three series are plotted: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a linear increase in degraded depth over time, with SCHPC GP having the highest degradation rate.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCHPC LF (mm) | SCHPC GS (mm) | SCHPC GP (mm) |
+|-------------------------------------------|---------------|---------------|---------------|
+| 3.0                                       | 2.0           | 2.0           | 2.0           |
+| 4.0                                       | 3.0           | 3.0           | 3.0           |
+| 5.0                                       | 4.0           | 4.0           | 4.0           |
+| 6.0                                       | 5.0           | 5.0           | 5.0           |
+| 8.0                                       | 8.0           | 8.0           | 8.0           |
+
+Fig. 21. Leaching to ammonium nitrate of the SCHPC with addition of LF, GS and GP combined with the SF. The graph shows Degraded depth (mm) on the y-axis (0 to 20) versus Square root of time (day^1/2) on the x-axis (2 to 9). Three series are plotted: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a linear increase in degraded depth over time, with SCHPC GP having the highest degradation rate.
+
+**Fig. 21.** Leaching to ammonium nitrate of the SCHPC with addition of LF, GS and GP combined with the SF.
+
+SCHPC GS and SCHPC GP, respectively. Kamali et al. [85] reported that the presence of hydraulic or pozzolanic additives diminishes leaching kinetics independently of the E/L ratio. Several authors [7,10,11,25] argue that reactive additions, such as GP and GS, reduce the proportion of portlandite due to pozzolanic reactions, to form C-S-H, reducing the passage of aggressive agents. In addition, these C-S-H have generally lower C/S ratios than C-S-H from direct clinker hydration [86], which are therefore more silica-rich.
+
+The decrease in SCHPC leaching kinetics is mainly due to the use of a ternary binder (cement + additives + SF) which reduces the initial portlandite content of the cementitious matrices, resulting in a better densification of the microstructure [87]. Bibi et al. [88] have shown that the use of SF significantly increases the chemical resistance of cementitious materials to an aggressive medium, such as ammonium nitrate solution.
+
+The losses of mass according to the duration of the various mixtures placed in an ammonium nitrate solution are presented on Figs. 22 and 23. Ammonium nitrate has the advantage of being water soluble, and ammonium hydroxide  $\text{NH}_4\text{OH}$ , which is the corresponding base, is stronger than portlandite  $\text{Ca}(\text{OH})_2$ . Moreover, the nitrate ions  $\text{NO}_3^-$ , resulting from the dissolution of ammonium nitrate salts, react with the calcium ions  $\text{Ca}^{2+}$ , resulting from the dissolution of the portlandite, to form soluble calcium salts  $\text{Ca}(\text{NO}_3)_2$ . When there is no more portlandite, degradation continues with the decalcification of the C-S-H, which could explain the fact that for different degraded depths, the mass losses are not very different.
+
+![Fig. 22. Evolution of the mass of the SCC with addition of LF, GS and GP. The graph shows mass loss Δm (%) on the y-axis (0 to 2.5) versus Square root of time (day^1/2) on the x-axis (0 to 21). Three series are plotted: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). All series show a linear increase in mass loss over time, with SCC LF having the highest mass loss rate.](6279fafb3a874e174648eb907385c954_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCC LF (%) | SCC GS (%) | SCC GP (%) |
+|-------------------------------------------|------------|------------|------------|
+| 3.0                                       | 0.2        | 0.2        | 0.2        |
+| 6.0                                       | 0.4        | 0.4        | 0.4        |
+| 9.0                                       | 0.6        | 0.6        | 0.6        |
+| 18.0                                      | 1.8        | 1.8        | 1.4        |
+
+Fig. 22. Evolution of the mass of the SCC with addition of LF, GS and GP. The graph shows mass loss Δm (%) on the y-axis (0 to 2.5) versus Square root of time (day^1/2) on the x-axis (0 to 21). Three series are plotted: SCC LF (diamonds), SCC GS (squares), and SCC GP (triangles). All series show a linear increase in mass loss over time, with SCC LF having the highest mass loss rate.
+
+**Fig. 22.** Evolution of the mass of the SCC with addition of LF, GS and GP.
+
+![Fig. 23. Evolution of the mass of the SCHPC with addition of LF, GS and GP combined with the SF. The graph shows mass loss Δm (%) on the y-axis (0 to 2.5) versus Square root of time (day^1/2) on the x-axis (0 to 21). Three series are plotted: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a linear increase in mass loss over time, with SCHPC LF having the highest mass loss rate.](83dedc2074a453d13ce74cc2e1ae4ff5_img.jpg)
+
+| Square root of time (day <sup>1/2</sup> ) | SCHPC LF (%) | SCHPC GS (%) | SCHPC GP (%) |
+|-------------------------------------------|--------------|--------------|--------------|
+| 3.0                                       | 0.5          | 0.5          | 0.5          |
+| 6.0                                       | 1.0          | 1.0          | 1.0          |
+| 9.0                                       | 1.5          | 1.5          | 1.5          |
+| 18.0                                      | 2.4          | 2.4          | 2.1          |
+
+Fig. 23. Evolution of the mass of the SCHPC with addition of LF, GS and GP combined with the SF. The graph shows mass loss Δm (%) on the y-axis (0 to 2.5) versus Square root of time (day^1/2) on the x-axis (0 to 21). Three series are plotted: SCHPC LF (diamonds), SCHPC GS (squares), and SCHPC GP (triangles). All series show a linear increase in mass loss over time, with SCHPC LF having the highest mass loss rate.
+
+**Fig. 23.** Evolution of the mass of the SCHPC with addition of LF, GS and GP combined with the SF.
+
+## 4. Conclusions
+
+The main results of this investigation can be drawn:
+
+- In terms of mechanical strength to compression, it has been shown that the addition of GP and GS improves the mechanical strength of concrete following the pozzolanic and hydraulic activity that occurred. This is illustrated by a significant increase in activity indices between 28 and 90 days.
+- Lower sorptivity (S) values were found for GP and GS mixtures. This behaviour can be due to the refinement of the pore structure of the concrete produced by the pozzolanic and hydraulic effect of the additions.
+- The addition of GP and GS reduces the gas permeability coefficient. This reduction is linked to the improvement of the porous concrete network by the refinement and segmentation of capillary porosity during the formation of new hydrates, favouring a more tortuous microstructure.
+- Higher chloride penetration resistance was obtained for GP and GS based concrete. This is possible thanks to a decrease in the volume of interconnected pores, making the structure relatively dense, tortuous, and discontinuous.
+- The use of slag provides concrete with high carbonation strength even for a long period of  $\text{CO}_2$  exposure, unlike LF and GP, which carbonate proportionally at the square root of time.
+- Concrete with GP showed high performance against sustainability indicators, except for carbonation. The SCC GP has completely carbonated after a year of storage in the carbonation cell, as has the SCC LF. But, presumably this is for different reasons. It is possible that the sodium oxide ( $\text{Na}_2\text{O}$ ) in the glass has been converted to carbonate or bicarbonate of soda by carbon dioxide fixation, which could explain the behavior of SCC GP in relation to carbonation.
+- GP and GS reduce the leaching kinetics of concrete relative to the LF. This effect is due to the decrease in the content of portlandite due to chemical reactions that result in the formation of C-S-H. This reduces the size of pores and capillaries, reducing the passage of aggressive agents.
+- The use of a ternary binder containing SF increases the mechanical strength of the concrete and significantly improve the durability.
+- Finally, GP and GS represent valuable additional cement materials to improve mechanical resistance, sorptivity, gas permeability, chloride penetration, carbonation, and leaching of SCCs and SCHPCs. Therefore, these wastes can improve the durability of materials and contribute more to sustainability
+
+in construction. However, a thorough investigation is still needed to understand the mechanisms of interactions between GP and carbon dioxide.
+
+## CRediT authorship contribution statement
+
+**T. Ali-Boucetta:** Conceptualization, Methodology, Validation, Investigation, Writing – original draft. **M. Behim:** Writing – original draft. **F. Cassagnabere:** Methodology, Investigation, Writing – original draft. **M. Mouret:** Writing – original draft. **A. Ayat:** . **W. Laifa:** Investigation.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Acknowledgements
+
+The authors thank the technical staff of the LMDC laboratory of INSA Toulouse (France) for their assistance in carrying out the durability tests and thermogravimetric analysis.
+
+## References
+
+- Statista, Glass industry, 2020, Report available on <https://www.statista.com/study/43866/glass-industry>.
+- MATE, Atelier international sur le nouveau mode de gestion des déchets municipaux : Le Centre d'Enfouissement Technique (CET), 2004.
+- METAP, Le coût de la dégradation de l'environnement côtier en Algérie, 2005.
+- ASTM C 618-12, Standard specification for coal fly ash and raw or calcined natural pozzolan for use in concrete, ASTM International, West Conshohocken, PA, USA, 2012.
+- C. Shi, Y. Wu, C. Riefler, H. Wang, Characteristics and pozzolanic reactivity of glass powders, *Cem. Concr. Res.* 35 (5) (2005) 987–993, <https://doi.org/10.1016/j.cemconres.2004.05.015>.
+- C.H. Chen, R. Huang, J.K. Wu, C.C. Yang, Waste E-glass particles used in cementitious mixtures, *Cem. Concr. Res.* 36 (3) (2006) 449–456, <https://doi.org/10.1016/j.cemconres.2005.12.010>.
+- R. Idir, M. Cyr, A. Tagnit-Hamou, Pozzolanic properties of fine and coarse color-mixed glass cullet, *Cem. Concr. Compos.* 33 (1) (2011) 19–29, <https://doi.org/10.1016/j.cemconcomp.2010.09.013>.
+- M. Saillio, F. Frohard, T. Chausseaud, L. Divet, A. Tagnit-Hamou, Durability of concrete with alternative supplementary cementitious materials, 10th ACI/RILEM International Conference on Cementitious Materials and Alternative Binders for Sustainable Concrete, 2017.
+- A.M. Rashad, Recycled waste glass as fine aggregate replacement in cementitious materials based on Portland cement, *Constr. Build. Mater.* 72 (2014) 340–357, <https://doi.org/10.1016/j.conbuildmat.2014.08.092>.
+- A.A. Aliabdo, A.E.M.A. Elmoaty, A.Y. Aboshama, Utilization of waste glass powder in the production of cement and concrete, *Constr. Build. Mater.* 124 (2016) 866–877, <https://doi.org/10.1016/j.conbuildmat.2016.08.016>.
+- H. Du, K.H. Tan, Properties of high volume glass powder concrete, *Cem. Concr. Compos.* 75 (2017) 22–29, <https://doi.org/10.1016/j.cemconcomp.2016.10.010>.
+- C. Meyer, Y. Xi, Use of recycled glass and fly ash for precast concrete, *J. Mater. Civ. Eng.* 11 (2) (1999) 89–90.
+- R. Idir, M. Cyr, A. Tagnit-Hamou, Use of fine glass as ASR inhibitor in glass aggregate mortars, *Constr. Build. Mater.* 24 (7) (2010) 1309–1312, <https://doi.org/10.1016/j.conbuildmat.2009.12.030>.
+- H. Du, K.H. Tan, Effect of particle size on alkali-silica reaction in recycled glass mortars, *Constr. Build. Mater.* 66 (2014) 275–285, <https://doi.org/10.1016/j.conbuildmat.2014.05.092>.
+- T.C. Ling, C.S. Poon, Properties of architectural mortar prepared with recycled glass with different particle sizes, *Constr. Des.* 32 (5) (2011) 2675–2684, <https://doi.org/10.1016/j.matdes.2011.01.011>.
+- K. Zheng, Pozzolanic reaction of glass powder and its role in controlling alkali-silica reaction, *Cem. Concr. Compos.* 67 (2016) 30–38, <https://doi.org/10.1016/j.cemconcomp.2015.12.008>.
+- A. Adesina, S. Das, Influence of glass powder on the durability properties of engineered cementitious composites, *Constr. Build. Mater.* 242 (2020), <https://doi.org/10.1016/j.conbuildmat.2020.118199>.
+- P. Shoaie, F. Ameri, H.R. Musaeei, T. Ghasemi, C.C. Ban, Glass powder as a partial precursor in Portland cement and alkali-activated slag mortar: a comprehensive comparative study, *Constr. Build. Mater.* 251 (2020), <https://doi.org/10.1016/j.conbuildmat.2020.118991>.
+- A.M. Matos, J. Sousa-Coutinho, Durability of mortar using waste glass powder as cement replacement, *Constr. Build. Mater.* 36 (2012) 205–215, <https://doi.org/10.1016/j.conbuildmat.2012.04.027>.
+- R.F. Bleszyński, M.D.A. Thomas, Microstructural studies of alkali-silica reaction in fly ash concrete immersed in alkaline solutions, *Adv. Cem. Based Mater.* 7 (2) (1998) 66–78, [https://doi.org/10.1016/S1065-7355\(97\)00030-8](https://doi.org/10.1016/S1065-7355(97)00030-8).
+- E.T. Bueno, J.M. Paris, K.A. Clavier, C. Spreadbury, C.C. Ferraro, T.G. Townsend, A review of ground waste glass as a supplementary cementitious material: a focus on alkali-silica reaction, *J. Cleaner Prod.* 257 (2020), <https://doi.org/10.1016/j.jclepro.2020.120180>.
+- NF EN 197-1: Cement - Part 1 : composition, specifications and conformity criteria for common cements - Ciment, 2012.
+- M. Behim, M. Cyr, P. Clastres, Physical and chemical effects of El Hadjar slag used as an additive in cement-based materials, *Eur. J. Environ. Civ. En.* 15 (10) (2011) 1413–1432, <https://doi.org/10.1080/19648189.2011.9723352>.
+- V. Limbachya, E. Gangjian, P. Classe, Strength, durability and leaching properties of concrete paving blocks incorporating GGBS and SF, *Constr. Build. Mater.* 113 (2016) 273–279, <https://doi.org/10.1016/j.conbuildmat.2016.02.152>.
+- B.S. Divsholi, T.Y.D. Lim, S. Teng, Durability properties and microstructure of ground granulated blast furnace slag cement concrete, *Int. J. Concr. Struct. M.* 8 (2) (2014) 157–164, <https://doi.org/10.1007/s40699-013-0063-y>.
+- A. Younsi, P. Turcry, A. Ait-Mokhtar, S. Staquet, Accelerated carbonation of concrete with high content of mineral additions: effect of interactions between hydration and drying, *Cem. Concr. Res.* 43 (2013) 25–33, <https://doi.org/10.1016/j.cemconres.2012.10.008>.
+- Y. Jia, B. Aruhan, P. Yan, Natural and accelerated carbonation of concrete containing fly ash and GGBS after different initial curing period, *Mag. Concr. Res.* 64 (2) (2012) 143–150, <https://doi.org/10.1680/macr.10.00134>.
+- T.A. Harrison, G. Khanna, S. Kandasami, M.D. Newlands, M.R. Jones, Experience of using the prTS 12390-12 accelerated carbonation test to assess the relative performance of concrete, *Mag. Concr. Res.* 64 (8) (2012) 737–747, <https://doi.org/10.1680/macr.11.00162>.
+- N. Su, K.C. Hsu, H.W. Chai, A simple mix design method for self-compacting concrete, *Cem. Concr. Res.* 31 (12) (2001) 1799–1807, [https://doi.org/10.1016/S0008-8846\(01\)00566-X](https://doi.org/10.1016/S0008-8846(01)00566-X).
+- B. Felekoglu, H. Sarikahya, Effect of chemical structure of polycarboxylate-based superplasticizers on workability retention of self-compacting concrete, *Constr. Build. Mater.* 22 (9) (2008) 1972–1980, <https://doi.org/10.1016/j.conbuildmat.2007.07.005>.
+- O. Boukendakji, E.H. Kadri, S. Kenai, Effects of granulated blast furnace slag and superplasticizer type on the fresh properties and compressive strength of self-compacting concrete, *Cem. Concr. Compos.* 34 (4) (2012) 583–590, <https://doi.org/10.1016/j.cemconcomp.2011.08.013>.
+- C.T. Kennedy, The design of concrete mixes, *J. Proc.* 36 (2) (1940) 373–400.
+- S.G. Oh, T. Noguchi, F. Tomosawa, Toward mix design for rheology of self-compacting concrete, in: *Proc of 1st International RILEM Symposium on Self-Compacting Concrete*, 1999, pp. 361–372.
+- M. El Barrak, M. Mouret, A. Bascoul, Self-compacting concrete paste constituents: hierarchical classification of their influence on flow properties of the paste, *Cem. Concr. Compos.* 31 (1) (2009) 12–21, <https://doi.org/10.1016/j.cemconcomp.2008.10.002>.
+- P. Diedrich, M. Mouret, F. Ponchon, Simple tools for achieving self-compacting ability of concrete according to the nature of the limestone filler, *Constr. Build. Mater.* 48 (2013) 840–852, <https://doi.org/10.1016/j.conbuildmat.2013.07.071>.
+- W. Zhu, J.C. Gibbs, Use of different limestone and chalk powders in self-compacting concrete, *Cem. Concr. Res.* 35 (8) (2005) 1457–1462, <https://doi.org/10.1016/j.cemconres.2004.07.001>.
+- H.E. Elyamany, A.E.M.A. Elmoaty, B. Mohamed, Effect of filler types on physical, mechanical and microstructure of self-compacting concrete and Flow-able concrete, *Alex. Eng. J.* 53 (2) (2014) 295–307, <https://doi.org/10.1016/j.aej.2014.03.010>.
+- M. Behim, T. Ali-Boucetta, Valorisation du verre à bouteille comme addition fine dans les bétons autoplaçants, *Déchets, Sci. Tech.* 65 (2013) 20–28, <https://doi.org/10.4267/dechets-sciences-techniques.932>.
+- T. Ali-Boucetta, M. Behim, W. Laifa, G. Lambare, Influence de la réactivité des additions sur les propriétés des bétons autoplaçants, *Annales du Bâtiment et des Travaux Publics* 5 (2012) 6–15.
+- T. Ali-Boucetta, M. Behim, W. Laifa, Valorisation du laitier granulé et de la poudre de verre dans les bétons autoplaçants (BAP), *Synthèse: Revue des Sciences et de la Technologie* 27 (2013) 30–39.
+- C. Perlot, J. Verdier, M. Carcassés, Influence of cement type on transport properties and chemical degradation: application to nuclear waste storage, *Mater. Struct.* 39 (5) (2006) 511–523, <https://doi.org/10.1617/s11527-005-9020-9>.
+- E. Rozière, A. Loukili, F. Cusigh, A performance based approach for durability of concrete exposed to carbonation, *Constr. Build. Mater.* 23 (1) (2009) 190–199, <https://doi.org/10.1016/j.conbuildmat.2008.01.006>.
+- H. Shi, B. Xu, X. Zhou, Influence of mineral admixtures on compressive strength, gas permeability and carbonation of high performance concrete, *Constr. Build. Mater.* 23 (5) (2009) 1980–1985, <https://doi.org/10.1016/j.conbuildmat.2008.08.021>.
+- A.M. Matos, J. Sousa-Coutinho, Waste glass powder in cement: macro and micro scale study, *Adv. Cem. Res.* 28 (7) (2016) 423–432, <https://doi.org/10.1680/jadcr.14.00025>.
+
+- [45] NF EN 934-2+A1: Admixtures for concrete, mortar and grout - Part 2 : concrete admixtures - Definitions, requirements, conformity, marking and labeling, 2012.
+- [46] NF EN 206/CN: Concrete - Specification, performance, production and conformity - National addition to the standard NF EN 206, 2014.
+- [47] French Association of Civil Engineering AFGC. Recommendations for the use of self-compacting concrete. <<http://www.afgc.asso.fr/images/stories/pub/Recommendations-SCC-AFGC-version anglaise.pdf>>, 2008.
+- [48] NF EN 12390-3: Testing hardened concrete - Part 3 : compressive strength of test specimens, 2019.
+- [49] AFREM, Méthodes recommandées pour la mesure des grandeurs associées à la durabilité. Compte rendu des journées techniques AFPC-AFREM, Durabilité des bétons, 1997.
+- [50] NT BUILD 492, Concrete, Mortar and Cement based Repair Materials: Chloride Migration Coefficient from Non Steady State Migration Experiments, Nordtest Method, 1999.
+- [51] F.M. Lea, The action of ammonium salts on concrete, Mag. Concr. Res. 17 (52) (1965) 115–116, <https://doi.org/10.1680/macr.1965.17.52.115>.
+- [52] C. Carde, R. Francois, J.M. Torrenti, Leaching of both calcium hydroxide and CSH from cement paste: modeling the mechanical behavior, Cem. Concr. Res. 26 (8) (1996) 1257–1268, [https://doi.org/10.1016/0008-8846\(96\)00095-6](https://doi.org/10.1016/0008-8846(96)00095-6).
+- [53] E. Berodier, K. Scrivener, Evolution of pore structure in blended systems, Cem. Concr. Res. 73 (2015) 25–35, <https://doi.org/10.1016/j.cemconres.2015.02.025>.
+- [54] R. Cherif, A.A. Hamami, A. Ait-Mokhtar, J.F. Meusnier, Study of the pore solution and the microstructure of mineral additions blended cement pastes, Energy Procedia 139 (2017) 584–589.
+- [55] G. Ye, X. Liu, G. De Schutter, A.M. Poppe, L. Taerwe, L. Influence of limestone powder used as filler in SCC on hydration and microstructure of cement pastes, Cem. Concr. Compos. 29 (2) (2007) 94–102, <https://doi.org/10.1016/j.cemconcomp.2006.09.003>.
+- [56] E.H. Kadri, S. Aggoun, G. De Schutter, K. Eziane, Combined effect of chemical nature and fineness of mineral powders on Portland cement hydration, Mater. Struct. 43 (5) (2010) 665–673, <https://doi.org/10.1617/s11527-009-9519-6>.
+- [57] Y. Shao, T. Lefort, S. Moras, D. Rodriguez, Studies on concrete containing ground waste glass, Cem. Concr. Res. 30 (1) (2000) 91–100, [https://doi.org/10.1016/S0008-8846\(99\)00213-6](https://doi.org/10.1016/S0008-8846(99)00213-6).
+- [58] K.P. Sethy, D. Pasla, U.C. Sahoo, Utilization of high volume of industrial slag in self-compacting concrete, J. Cleaner Prod. 112 (2016) 581–587, <https://doi.org/10.1016/j.jclepro.2015.08.039>.
+- [59] O.K. Djelloul, B. Menadi, G. Wardeh, S. Kenai, Performance of self-compacting concrete made with coarse and fine recycled concrete aggregates and ground granulated blast-furnace slag, Adv. Concr. Constr. 6 (2) (2018) 103, <https://doi.org/10.12989/acc.2018.6.2.103>.
+- [60] A.M. Matos, T. Ramos, S. Nunes, J. Sousa-Coutinho, Durability enhancement of SCC with waste glass powder, Mater. Res. 19 (1) (2016) 67–74, <https://doi.org/10.1590/1980-5373-MR-2015-0288>.
+- [61] S. Mindess, Sustainability of concrete, Developments in the Formulation and Reinforcement of Concrete. (2019) 3–17, DOI:10.1016/B978-0-08-102616-8.00001-0.
+- [62] A. Mehta, D.K. Ashish, Silica fume and waste glass in cement concrete production: a review, J. Build. Eng. 100888 (2019), <https://doi.org/10.1016/j.jobe.2019.100888>.
+- [63] Z. Guo, J. Zhang, T. Jiang, T. Jiang, C. Chen, R. Bo, Y. Sun, Development of sustainable self-compacting concrete using recycled concrete aggregate and fly ash, slag, silica fume, Eur. J. Environ Civ. Eng. (2020) 1–22.
+- [64] M. Gesoğlu, E. Özbay, Effects of mineral admixtures on fresh and hardened properties of self-compacting concretes: binary, ternary and quaternary systems, Mater. Struct. 40 (9) (2007) 923–937, <https://doi.org/10.1617/s11527-007-9242-0>.
+- [65] M. Gesoğlu, E. Güneyisi, E. Özbay, Properties of self-compacting concretes made with binary, ternary, and quaternary cementitious blends of fly ash, blast furnace slag, and silica fume, Constr. Build. Mater. 23 (5) (2009) 1847–1854, <https://doi.org/10.1016/j.conbuildmat.2008.09.015>.
+- [66] V. Vaitkevičius, E. Šerelis, H. Hilbig, The effect of glass powder on the microstructure of ultra high performance concrete, Constr. Build. Mater. 68 (2014) 102–109, <https://doi.org/10.1016/j.conbuildmat.2014.05.101>.
+- [67] A. Badreddine-Bessa, Etude de la contribution des additions minérales aux propriétés physiques, mécaniques et de durabilité des mortiers (Doctoral dissertation, Cergy-Pontoise), 2004.
+- [68] A. Hadj-sadok, S. Kenai, L. Courard, A. Darimont, Microstructure and durability of mortars modified with medium active blast furnace slag, Constr. Build. Mater. 25 (2) (2011) 1018–1025, <https://doi.org/10.1016/j.conbuildmat.2010.06.077>.
+- [69] E. Güneyisi, M. Gesoğlu, A study on durability properties of high-performance concretes incorporating high replacement levels of slag, Mater. Struct. 41 (3) (2008) 479–493, <https://doi.org/10.1617/s11527-007-9260-y>.
+- [70] C. Tasdemir, Combined effects of mineral admixtures and curing conditions on the sorptivity coefficient of concrete, Cem. Concr. Res. 33 (10) (2003) 1637–1642, [https://doi.org/10.1016/S0008-8846\(03\)00112-1](https://doi.org/10.1016/S0008-8846(03)00112-1).
+- [71] A.B. Fraj, S. Bonnet, A. Khelidj, New approach for coupled chloride/moisture transport in non-saturated concrete with and without slag, Constr. Build. Mater. 35 (2012) 761–771, <https://doi.org/10.1016/j.conbuildmat.2012.04.106>.
+- [72] A. Shayan, A. Xu, Value-added utilisation of waste glass in concrete, Cem. Concr. Res. 34 (1) (2004) 81–89, [https://doi.org/10.1016/S0008-8846\(03\)00251-5](https://doi.org/10.1016/S0008-8846(03)00251-5).
+- [73] M.S. Ahmed, O. Kayali, W. Anderson, Chloride penetration in binary and ternary blended cement concretes as measured by two different rapid methods, Cem. Compos. 30 (7) (2008) 576–582, <https://doi.org/10.1016/j.cemcom.2008.02.005>.
+- [74] L.J. Klinkenberg, in: The Permeability of Porous Media to Liquids and Gases, American Petroleum Institute, 1941, pp. 200–213, <https://doi.org/10.5510/ogp20120200114>.
+- [75] V. Picandet, A. Khelidj, G. Bastian, Effect of axial compressive damage on gas permeability of ordinary and high-performance concrete, Cem. Concr. Res. 31 (11) (2001) 1525–1532, [https://doi.org/10.1016/S0008-8846\(01\)00546-4](https://doi.org/10.1016/S0008-8846(01)00546-4).
+- [76] J. Verdier, M. Carcassés, Equivalent gas permeability of concrete samples subjected to drying, Mag. Concr. Res. 56 (4) (2004) 223–230, <https://doi.org/10.1680/macr.2004.56.4.223>.
+- [77] T. Luping, L.O. Nilsson, Chloride diffusivity in high strength concrete at different ages, Nordic Concr. Res. 11 (1992) 162–171.
+- [78] A. Pavoline, D. Harbec, T. Chaussement, A. Tagnit-Hamou, L. Divet, Impact of alternative cementitious material on the mechanical and transfer properties of concrete, ACI Mater. J. 111 (3) (2014) 251–261, <https://hal.archives-ouvertes.fr/hal-01004231>.
+- [79] A. Omran, A. Tagnit-Hamou, Performance of glass-powder concrete in field applications, Constr. Build. Mater. 109 (2016) 84–95, <https://doi.org/10.1016/j.conbuildmat.2016.02.006>.
+- [80] J. Xie, J. Wang, Y. Liu, Y. Wang, Comparison of three different methods for measuring chloride transport in predamaged concretes, J. Mater. Civ. Eng. 32 (4) (2020) 04020033, [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0003108](https://doi.org/10.1061/(ASCE)MT.1943-5533.0003108).
+- [81] A. Bouikni, R.N. Swamy, A. Bali, Durability properties of concrete containing 50% and 65% slag, Constr. Build. Mater. 23 (8) (2009) 2836–2845, <https://doi.org/10.1016/j.conbuildmat.2009.02.040>.
+- [82] Q. Wang, P. Yan, J. Yang, B. Zhang, Influence of steel slag on mechanical properties and durability of concrete, Constr. Build. Mater. 47 (2013) 1414–1420, <https://doi.org/10.1016/j.conbuildmat.2013.06.044>.
+- [83] F. Frohard, T. Chaussement, L. Divet, A. Tagnit-Hamou, Propriétés des bétons incorporant des additions cimentaires alternatives: Durabilité vis-à-vis du risque de corrosion, Journées Techniques Ouvrages d'Art, France (2014) 17.
+- [84] M.I. Khan, R. Siddique, Utilization of silica fume in concrete: review of durability properties, Resour. Conserv. Recy. 57 (2011) 30–35, <https://doi.org/10.1016/j.resconrec.2011.09.016>.
+- [85] S. Kamali, M. Moranville, S. Leclercq, Material and environmental parameter effects on the leaching of cement pastes: experiments and modelling, Cem. Concr. Res. 38 (4) (2008) 575–585, <https://doi.org/10.1016/j.cemconres.2007.10.009>.
+- [86] J. Duchesne, M.A. Bérubé, Effect of supplementary cementing materials on the composition of cement hydration products, Adv. Cem. Based Mater. 2 (2) (1995) 43–52, [https://doi.org/10.1016/1065-7355\(95\)90024-1](https://doi.org/10.1016/1065-7355(95)90024-1).
+- [87] V. Matte, M. Moranville, Durability of reactive powder composites: influence of silica fume on the leaching properties of very low water/binder pastes, Cem. Concr. Compos. 21 (1) (1999) 1–9, [https://doi.org/10.1016/S0958-9465\(98\)00025-0](https://doi.org/10.1016/S0958-9465(98)00025-0).
+- [88] T. Bibi, J. Mirza, S. Khan, H. Hamid, Z. Fida, M.M. Tahir, Resistance of concrete protective coatings in different chemical environments, Jurnal Teknologi 74 (4) (2015).

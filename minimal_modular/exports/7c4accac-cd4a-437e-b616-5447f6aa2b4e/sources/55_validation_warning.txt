@@ -1,0 +1,9 @@
+VALIDATION WARNING FOR: 55.pdf
+============================================================
+
+Status: PARTIAL (data extracted but has quality issues)
+
+Quality Flags: EXTRACTION_EMPTY, ROW_COUNT_MISMATCH
+
+Validation Issues:
+Extraction produced no data after all attempts

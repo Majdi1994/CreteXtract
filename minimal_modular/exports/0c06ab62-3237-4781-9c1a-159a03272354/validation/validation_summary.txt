@@ -1,0 +1,197 @@
+================================================================================
+VALIDATION REPORT: NT_BUILD_492_Validation
+================================================================================
+
+OVERALL STATISTICS
+--------------------------------------------------------------------------------
+Total Rows: 220
+Total Rules: 26
+Enabled Rules: 26
+Overall Pass Rate: 5.00%
+
+PER-RULE VALIDATION RESULTS
+================================================================================
+  R_00_Scope: Scope Lock: NT BUILD 492: 220/220 rows passed ✓ PASS
+    pass_rate: 1.0
+    total_rows: 220
+    passed_rows: 220
+    failed_rows: 0
+  C1_reference_missing: Reference Required: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  C2_mixid_missing: Mix ID Required: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  C3_cementtype_missing: Cement Type Convention: 115/220 rows passed ✗ FAIL
+    pass_rate: 0.5227272727272727
+    total_rows: 220
+    passed_rows: 115
+    failed_rows: 105
+  C5_strength_type_invalid: Compressive Strength Type: 72/220 rows passed ✗ FAIL
+    pass_rate: 0.32727272727272727
+    total_rows: 220
+    passed_rows: 72
+    failed_rows: 148
+  R1_wb_invalid: Water Binder Ratio Range (Hard): 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  R1_wb_soft_high: Water Binder Ratio High (Soft): 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  R2_cube_cyl_out: Cube to Cylinder Ratio: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  KG0_neg_water: Non-negative Water: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  KG1_soft_out_water: Water Content Plausibility: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  KG0_neg_cement: Non-negative Cement: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  KG1_soft_out_cement: Cement Content Plausibility: 9/220 rows passed ✗ FAIL
+    pass_rate: 0.04090909090909091
+    total_rows: 220
+    passed_rows: 9
+    failed_rows: 211
+  TEMP1_invalid_curing: Curing Temperature Range: 15/220 rows passed ✗ FAIL
+    pass_rate: 0.06818181818181818
+    total_rows: 220
+    passed_rows: 15
+    failed_rows: 205
+  HUM1_invalid: Humidity Range: 32/220 rows passed ✗ FAIL
+    pass_rate: 0.14545454545454545
+    total_rows: 220
+    passed_rows: 32
+    failed_rows: 188
+  AIR1_invalid: Air Content Range: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  AGE1_strength_invalid: Strength Age Validity: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  STR1_invalid: Strength MPa Range: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  AGE2_migration_invalid: Migration Age Validity: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  SOL1_NaCl_invalid: Cathode Solution Range: 36/220 rows passed ✗ FAIL
+    pass_rate: 0.16363636363636364
+    total_rows: 220
+    passed_rows: 36
+    failed_rows: 184
+  DN1_nonpositive: Dnssm Validity: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  OX1_invalid_Cement_SiO2: Cement SiO2 Range: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  OX1_invalid_Cement_CaO: Cement CaO Range: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  OX2_sum_excess_Cement: Cement Oxide Sum Cap: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  X1_binder_total_zero: Total Binder Exists: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  X4_density_order_fail: Density Logic: 0/220 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 220
+    passed_rows: 0
+    failed_rows: 220
+  X3_wb_mismatch: W/B Consistency: 23/220 rows passed ✗ FAIL
+    pass_rate: 0.10454545454545454
+    total_rows: 220
+    passed_rows: 23
+    failed_rows: 197
+
+RULES BY SEVERITY
+--------------------------------------------------------------------------------
+  ERROR: 20 rules (pass rate: 5.00%)
+  WARNING: 6 rules (pass rate: 0.00%)
+
+RULES BY SCOPE
+--------------------------------------------------------------------------------
+  ROW: 26 rules
+
+PAPER-LEVEL METRICS
+================================================================================
+  Constraint Pass Rate: 3.8% (1/26 rules passed)
+  Completeness: N/A (requires dataframe)
+  Schema Valid Rate: 100%
+  Physics Outlier Rate: 0%
+
+EXTRACTION QUALITY INDEX (EQI)
+================================================================================
+  EQI Score: 33.7 / 100
+  Interpretation: ✗ UNRELIABLE EXTRACTION
+
+ACCEPTANCE DECISION
+================================================================================
+  Paper Accept: ✗ NO
+  Failed Criteria:
+    - cpr_ok: 3.8% < 95% required
+    - eqi_ok: 33.7 < 80 required
+
+FAILED/SKIPPED RULES SUMMARY
+--------------------------------------------------------------------------------
+  [ERROR] C1_reference_missing: Reference Required: 0/220 rows passed
+    Affected rows: 220
+  [ERROR] C2_mixid_missing: Mix ID Required: 0/220 rows passed
+    Affected rows: 220
+  [WARNING] C3_cementtype_missing: Cement Type Convention: 115/220 rows passed
+    Affected rows: 105
+  [ERROR] C5_strength_type_invalid: Compressive Strength Type: 72/220 rows passed
+    Affected rows: 148
+  [ERROR] R1_wb_invalid: Water Binder Ratio Range (Hard): 0/220 rows passed
+    Affected rows: 220
+  [WARNING] R1_wb_soft_high: Water Binder Ratio High (Soft): 0/220 rows passed
+    Affected rows: 220
+  [WARNING] R2_cube_cyl_out: Cube to Cylinder Ratio: 0/220 rows passed
+    Affected rows: 220
+  [ERROR] KG0_neg_water: Non-negative Water: 0/220 rows passed
+    Affected rows: 220
+  [WARNING] KG1_soft_out_water: Water Content Plausibility: 0/220 rows passed
+    Affected rows: 220
+  [ERROR] KG0_neg_cement: Non-negative Cement: 0/220 rows passed
+    Affected rows: 220
+  ... and 15 more
+
+================================================================================

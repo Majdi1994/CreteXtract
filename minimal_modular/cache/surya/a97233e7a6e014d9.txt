@@ -1,0 +1,391 @@
+
+
+![Check for updates button](0538daaa5583c23e17db3a12f2281a55_img.jpg)
+
+Check for updates button
+
+# 6-month evaluation of concrete aging factor using chloride migration test: Effects of binder type and w/b ratio
+
+Gustavo Bosel Wally<sup>a,b,\*</sup>, Michele da Cruz Larrossa<sup>c</sup>, Leandro Candido de Lemos Pinheiro<sup>b</sup>, Mauro de Vasconcellos Real<sup>a,d</sup>, Fábio Costa Magalhães<sup>b,d,\*</sup>
+
+<sup>a</sup> Graduate Program in Civil Engineering, Federal University of Rio Grande do Sul, 90035-190 Porto Alegre, RS, Brazil
+
+<sup>b</sup> Structures and Building Materials Laboratory, Federal Institute of Rio Grande do Sul, 96201-460 Rio Grande, RS, Brazil
+
+<sup>c</sup> Graduate Program in Materials Science and Engineering, Federal University of Pelotas, 96010-610 Pelotas, RS, Brazil
+
+<sup>d</sup> Graduate Program in Ocean Engineering, Federal University of Rio Grande, 96203-900 Rio Grande, RS, Brazil
+
+## ARTICLE INFO
+
+### Keywords:
+
+Concrete durability  
+Chloride penetration  
+Aging factor
+
+## ABSTRACT
+
+Service life modeling is a relevant tool in the design of durable concrete structures. Among the service life prediction models, many introduce the so-called concrete aging factor, which aims to express the reduction of concrete diffusivity over time. This paper presents an experimental assessment of the concrete aging factor up to the age of 6 months based on the chloride migration coefficient. Several concretes produced with different binder types, mineral additions, and water/binder ratios were evaluated. Concrete compressive strength and surface electrical resistivity are also addressed. The results indicate a strong influence of the type of binder and the use of mineral additions on the aging factor of the concrete – especially in concretes with water/binder ratio = 0.45. The inclusion of the aging factor in service life prediction models and the extrapolation of data obtained at the first ages of concrete for long-term analysis are discussed.
+
+## 1. Introduction
+
+Concrete durability specifications are moving from prescriptive to performance-based approaches [1,2]. In performance-based approaches, at least one durability indicator test method should be evaluated, and service life predictions made during the structure's design [3–5]. For the case of concrete exposed to marine environments, the chloride diffusion coefficient is usually taken as a durability indicator. Furthermore, the solution of Fick's 2nd Law of Diffusion (Eq. (1)) [6,7] has been used to predict the chloride concentration of chlorides in concrete after a time  $t$ .
+
+$$C_{(x,t)} = C_s \left( 1 - \operatorname{erf} \frac{x}{2 \sqrt{D t}} \right) \quad (1)$$
+
+In Eq. (1),  $C_{(x,t)}$  is the chloride content at the concrete depth  $x$  after the time  $t$ ,  $C_s$  is the chloride content at the concrete surface, and  $D$  is the chloride diffusion coefficient of concrete.
+
+In a performance-based approach, the evaluation of concrete diffusivity aims to verify the conformity of the material concerning durability parameters even at the earliest ages of concrete [8]. The objective is to
+
+establish a procedure similar to the one adopted in evaluating the conformity of the concrete compressive strength, obtaining the durability parameters already in the first ages. This early determination of durability indicators, preferably up to 56 days, seeks to ensure concrete quality control for eventual mix design interventions in cases of non-compliance. It is also desired to reassess the service life predictions, taking the durability indicators as input parameters.
+
+Although the model presented in Eq. (1) considers that the chloride diffusion coefficient is constant, the reduction of concrete diffusivity over time has been observed in several studies [9–12]. Such variation, expressed by the concrete aging factor ( $\alpha$ ), occurs mainly due to the refinement of the concrete pore structure during the cement hydration process and possible pozzolanic reactions. It, therefore, depends, among other factors, on the water/binder ratio, the cement type and content, and the mineral admixture type and content. It should be noted that the microstructural changes in concrete are long-term processes, which can last for several years. However, it has been observed that the most pronounced processes occur at early ages. Additionally, the need for data that enable the service life modeling of the of the placed concrete contributes to the use of data obtained in a short time interval.
+
+\* Corresponding authors.
+
+E-mail addresses: [gustavo.wally@gmail.com](mailto:gustavo.wally@gmail.com) (G.B. Wally), [fabiocmagalhaes@gmail.com](mailto:fabiocmagalhaes@gmail.com) (F.C. Magalhães).
+
+The time dependence of the chloride diffusion coefficient of concrete significantly influences models that estimate the penetration of chlorides in concrete [13,14]. The aging factor must be considered when evaluating the service life of reinforced concrete structures. Otherwise, the non-consideration of the concrete aging factor, although still used in some models, leads to overestimated values concerning the chloride penetration rate in concrete [15,16].
+
+Although several service life prediction models consider the reduction of the diffusion coefficient of concrete over time [17–21], there is still a significant divergence in how each model considers this variation. The difficulty of standardizing the models, added to the great scatter of the experimental results in the temporal evaluation of the diffusion coefficient, has contributed to the increase of uncertainties in the durability design.
+
+Despite several studies experimentally evaluating the concrete aging factor (e.g. [22–24]), there is still a lack of understanding of the concrete diffusivity behavior over time. This fact is mainly due to different cement compositions, the characteristics of mineral admixture, and other aspects that influence the microstructural conformation of concrete and its diffusivity variation. Additionally, it is essential to collect new data about the concrete aging factor, enabling the enrichment of databases on this parameter and the calibration of values presented in normative texts.
+
+This paper evaluates the compressive strength, surface electrical resistivity, and chloride migration coefficient of concretes with varying binder types and w/b ratios. The evolution of these properties until the age of 180 days is evaluated. The possible correlations between these parameters are analyzed. Based on the chloride diffusivity, the concrete aging factor is calculated.
+
+## 2. Methodology
+
+### 2.1. Materials
+
+Brazilian Portland cement Type IV and Type V [25] were used in the production of the concretes. Brazilian cement Type IV is a pozzolanic cement, which may contain from 15 to 50% of fly ash in its composition. Brazilian cement Type V is a high early-strength cement, like ASTM Type III [26]. Three different mineral admixtures (metakaolin, silica fume, and rice husk silica), natural quartz sand, coarse aggregate, potable water, and the polyfunctional additive were also used.
+
+Types of cement and pozzolanic admixtures were chemically characterized using energy-dispersive X-ray analysis (EDX). Its characterizations are shown in Table 1. The physical characteristics of the aggregates used are presented in Table 2.
+
+Seven different concrete mixtures were produced, varying the cement type, the type of mineral admixture, and the w/b ratio (0.45 and 0.55). The concrete slump was set at  $100 \pm 10$  mm. When necessary, the polyfunctional additive was used to increase the concrete workability. Table 3 shows the consumption of materials per cubic meter of concrete. In Table 3, W45 and W55 indicate concrete mixtures with w/b ratios = 0.45 and 0.55, respectively. SF, MK, and RHS indicate the use of silica fume, metakaolin, or rice husk silica as a partial cement replacement (8% by mass). Lastly, V refers to concrete produced with Brazilian Portland cement Type V, while IV indicates Brazilian Portland cement Type IV use.
+
+**Table 1**  
+Characterization of types of cement and pozzolanic additions (Unit:%).
+
+|                         | CaO   | SiO <sub>2</sub> | Al <sub>2</sub> O <sub>3</sub> | Fe <sub>2</sub> O <sub>3</sub> | Others |
+|-------------------------|-------|------------------|--------------------------------|--------------------------------|--------|
+| Portland cement Type IV | 58.66 | 20.45            | 7.87                           | 7.19                           | 5.83   |
+| Portland cement Type V  | 78.45 | 10.57            | 5.90                           | –                              | 5.08   |
+| Metakaolin              | 0.26  | 43.68            | 37.95                          | 12.79                          | 14.32  |
+| Silica fume             | 3.43  | 90.99            | –                              | 0.52                           | 5.06   |
+| Rice husk silica        | 2.16  | 90.00            | –                              | 0.19                           | 7.65   |
+
+**Table 2**  
+Physical characteristics of the aggregates used.
+
+| Parameter                                  | Fine sand         | Medium sand       | Coarse aggregate   |
+|--------------------------------------------|-------------------|-------------------|--------------------|
+| Fineness modulus                           | 1.64 <sup>a</sup> | 2.42 <sup>a</sup> | 6.71 <sup>a</sup>  |
+| Maximum diameter [mm]                      | 2.40 <sup>a</sup> | 2.40 <sup>a</sup> | 12.50 <sup>a</sup> |
+| Bulk specific gravity [g/cm <sup>3</sup> ] | 2.67 <sup>b</sup> | 2.65 <sup>b</sup> | 1.46 <sup>c</sup>  |
+
+Test methods: <sup>a</sup> NBR NM 248 [27]
+
+<sup>b</sup> NBR NM 52 [28]
+
+<sup>c</sup> NBR NM 53 [29].
+
+After casting, the specimens were subjected to submerged curing in a water tank saturated with lime and controlled temperature, according to the specifications of NBR 5738 [30].
+
+### 2.2. Methods
+
+#### 2.2.1. Mechanical characterization of concretes
+
+Concrete mechanical performance was assessed by employing the compressive strength test. At the ages of 7, 28, and 180 days, three cylindrical specimens ( $\phi 100 \times 200$  mm) of each concrete mix were evaluated according to the Brazilian NBR 5739 [31]. It should be noted that many codes take concrete compressive strength as a surrogate durability test.
+
+#### 2.2.2. Concrete surface electrical resistivity
+
+The four-probe Wenner resistivity method was used to assess concrete surface electrical resistivity at the ages of 28 and 180 days. Three cylindrical specimens ( $\phi 100 \times 200$  mm) of each concrete mix were evaluated. The recommendations of AASHTO T358 [32] were adopted, with spacing between electrodes of 38.1 mm (1.5"). A maximum sinusoidal voltage wave of 10 V at a frequency of 26 Hz was applied.
+
+#### 2.2.3. Rapid chloride migration
+
+The non-steady-state migration coefficient ( $D_{nssm}$ ) was determined using the rapid chloride migration (RCM) test. This method was proposed by Tang [33] and standardized by NT Build 492 [34]. Four samples of dimensions  $\phi 100$  mm x 50 mm from each concrete mix were evaluated at the ages of 28, 91, and 180 days.
+
+To avoid the use of samples that presented very different gravel and paste contents, the mortar content of the samples subjected to the RCM test was determined. For this, an adaptation of ASTM E562 [35] was used, as proposed by Ribeiro [36]. Through this methodology, it is possible to estimate the relative quantity of a determined phase by overlaying a mesh on the sample and quantifying the nodes that appear in the evaluated phase. Nodes in the transition zone are assigned 0.5 points, while nodes positioned in the analyzed phase receive 1 point. Lastly, the phase percentage in the sample is obtained by the relationship between the total number of points and the total knots of the mesh used. Fig. 1 schematically presents this methodology.
+
+Initially, the samples were subjected to an externally applied voltage of 30 V, adjusted according to the electrical current initially measured; the applied voltage could vary between 10 and 60 V. The temperature of the anodic solution was also measured at the beginning and the end of the test. After being subjected to ionic migration, the samples were diametrically broken, and 0.1 M AgNO<sub>3</sub> solution was sprayed on the split concrete surface to reveal the depth of chloride ion penetration. Lastly, the  $D_{nssm}$  was calculated according to Eq. (2).
+
+$$D_{nssm} = \frac{0.0239 (273 + T)L}{(U - 2)t} \left( x_D - 0.0238 \sqrt{\frac{(273 + T) L x_D}{U - 2}} \right) \quad (2)$$
+
+where  $D_{nssm}$  is the non-steady-state migration coefficient ( $\times 10^{-12}$  m<sup>2</sup>/s),  $U$  is the absolute value of the applied voltage (V),  $T$  is the average value of the initial and final temperatures in the anolyte solution (°C),  $L$  is the thickness of the sample (mm),  $x_D$  is the average value
+
+**Table 3**  
+Material consumption of concrete mixes [kg/m<sup>3</sup>].
+
+| Mix     | Cement type | w/b ratio | Cement content | SF    | MK    | RHS   | Fine sand | Medium sand | Coarse aggregate | Polyfunctional additive [%*] | Slump [mm] |
+|---------|-------------|-----------|----------------|-------|-------|-------|-----------|-------------|------------------|------------------------------|------------|
+| W45-SF  | Type V      | 0.45      | 368.00         | 32.00 | –     | –     | 128.00    | 512.00      | 960.00           | 1.08                         | 85         |
+| W45-MK  |             |           | 368.00         | –     | 32.00 | –     | 128.00    | 512.00      | 960.00           | 0.76                         | 90         |
+| W45-RHS |             |           | 368.00         | –     | –     | 32.00 | 128.00    | 512.00      | 960.00           | 0.36                         | 100        |
+| W45-V   | Type IV     | 0.55      | 400.00         | –     | –     | –     | 128.00    | 512.00      | 960.00           | 0.25                         | 95         |
+| W55-V   |             |           | 383.00         | –     | –     | –     | 122.56    | 490.24      | 919.20           | –                            | 170        |
+| W45-IV  |             |           | 400.00         | –     | –     | –     | 128.00    | 512.00      | 960.00           | 0.30                         | 95         |
+| W55-IV  |             | 0.55      | 383.00         | –     | –     | –     | 122.56    | 490.24      | 919.20           | –                            | 190        |
+
+\* by mass of binder.
+
+![Diagram illustrating the methodology for determining the percentage of mortar in concrete samples. The diagram shows a circular cross-section of a concrete sample with a grid. Labels indicate 'Coarse aggregate' and 'Mortar'. A legend at the bottom shows '○ 1 point' and '● 0.5 point'.](89337b7d31e8913d0af346758554070a_img.jpg)
+
+Diagram illustrating the methodology for determining the percentage of mortar in concrete samples. The diagram shows a circular cross-section of a concrete sample with a grid. Labels indicate 'Coarse aggregate' and 'Mortar'. A legend at the bottom shows '○ 1 point' and '● 0.5 point'.
+
+**Fig. 1.** Methodology used for determining the percentage of mortar in the samples used in chloride penetration tests.
+
+of the chloride penetration depths (mm), and  $t$  is the test duration (h).
+
+After the determination of the  $D_{nssm}$  values, the aging factor of the concretes was calculated based on Eq. (3).
+
+$$D_{nssm}(t) = D_{nssm0} \left( \frac{t_0}{t} \right)^\alpha \quad (3)$$
+
+In Eq. (3),  $D_{nssm}(t)$  is the non-steady-state migration coefficient at the intended age  $t$ ,  $D_{nssm0}$  is the non-steady-state migration coefficient at the age  $t_0$  ( $t_0 = 28$  d), and  $\alpha$  is the concrete aging factor.
+
+## 3. Results and discussions
+
+### 3.1. Compressive strength
+
+The development of compressive strength up to the age of 180 days is shown in Fig. 2. It should be noted that mechanical strength, although not a parameter directly related to the transport of aggressive agents inside the concrete, allows inferences about the concrete porosity. Additionally, this is a property highly valued by designers when deciding on the methodology for checking the quality of the placed concrete [37,38], in addition to being one of the requirements commonly presented by standards that adopt prescriptive specifications in their durability approaches [39–41].
+
+Silica fume, metakaolin, and rice husk silica increased the concrete compressive strength. A similar situation is observed when using Type IV cement, which contains fly ash in its composition. These increments occur mainly due to the pozzolanic reaction between  $\text{Ca}(\text{OH})_2$  from cement hydration and  $\text{SiO}_2$  present in pozzolanic additions. Several studies have also observed this effect, such as [42–44].
+
+It should also be noted that the reduction in the values obtained for the W45-SF concrete between the ages of 28 and 180 days is relatively small, being lower than the variation commonly observed between specimens evaluated at the same age. Thus, such a reduction does not indicate a decrease in the material's mechanical strength but reflects the variability of concrete properties and the compressive strength test itself.
+
+### 3.2. Concrete surface electrical resistivity
+
+The surface electrical resistivity of the concrete at the ages of 28 and 180 days is presented in Fig. 3. The concrete resistivity also increased over time, similar to the compressive strength. This phenomenon is due to the use of mineral admixtures and reduced w/b ratio. This increase
+
+![Bar chart showing the compressive strength [MPa] of various concrete mixes at 7, 28, and 180 days. The mixes are W45-SF, W45-MK, W45-RHS, W45-V, W45-IV, W55-V, and W55-IV. The y-axis ranges from 0.00 to 60.00 MPa. The chart shows that strength generally increases with age and is higher for mixes with mineral admixtures.](efe05e64cc211c110cbc96718fb54d44_img.jpg)
+
+| Mix     | 7 days | 28 days | 180 days |
+|---------|--------|---------|----------|
+| W45-SF  | 42.80  | 56.25   | 54.55    |
+| W45-MK  | 40.90  | 51.35   | 56.20    |
+| W45-RHS | 25.40  | 44.70   | 52.10    |
+| W45-V   | 32.80  | 46.85   | 46.90    |
+| W45-IV  | 30.35  | 38.75   | 48.70    |
+| W55-V   | 24.47  | 33.52   | 34.45    |
+| W55-IV  | 15.95  | 21.85   | 34.25    |
+
+Bar chart showing the compressive strength [MPa] of various concrete mixes at 7, 28, and 180 days. The mixes are W45-SF, W45-MK, W45-RHS, W45-V, W45-IV, W55-V, and W55-IV. The y-axis ranges from 0.00 to 60.00 MPa. The chart shows that strength generally increases with age and is higher for mixes with mineral admixtures.
+
+**Fig. 2.** Compressive strength of the evaluated concretes.
+
+![Bar chart showing Electrical resistivity [kΩcm] for various concrete mixes at 28 days and 180 days. The mixes are W45-SF, W45-MK, W45-RHS, W45-V, W45-IV, W55-V, and W55-IV. Resistivity values are: W45-SF (28: 57.38, 180: 72.29), W45-MK (28: 26.26, 180: 55.06), W45-RHS (28: 35.48, 180: 49.85), W45-V (28: 11.70, 180: 23.21), W45-IV (28: 54.99, 180: 57.20), W55-V (28: 6.06, 180: 14.10), W55-IV (28: 21.25, 180: 32.50).](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+| Concrete mix | 28 days [kΩcm] | 180 days [kΩcm] |
+|--------------|----------------|-----------------|
+| W45-SF       | 57.38          | 72.29           |
+| W45-MK       | 26.26          | 55.06           |
+| W45-RHS      | 35.48          | 49.85           |
+| W45-V        | 11.70          | 23.21           |
+| W45-IV       | 54.99          | 57.20           |
+| W55-V        | 6.06           | 14.10           |
+| W55-IV       | 21.25          | 32.50           |
+
+Bar chart showing Electrical resistivity [kΩcm] for various concrete mixes at 28 days and 180 days. The mixes are W45-SF, W45-MK, W45-RHS, W45-V, W45-IV, W55-V, and W55-IV. Resistivity values are: W45-SF (28: 57.38, 180: 72.29), W45-MK (28: 26.26, 180: 55.06), W45-RHS (28: 35.48, 180: 49.85), W45-V (28: 11.70, 180: 23.21), W45-IV (28: 54.99, 180: 57.20), W55-V (28: 6.06, 180: 14.10), W55-IV (28: 21.25, 180: 32.50).
+
+Fig. 3. Electrical resistivity of the evaluated concretes.
+
+occurs due to the evolution of cement hydration, pozzolanic reactions, and the lower porosity of concrete. As the concrete pore structure is more tortuous and less interconnected, the greater the resistance imposed by the concrete microstructure to the passage of the flow of charge [45,46].
+
+It is worth highlighting the increase in the over-time resistivity of the W45-MK mix. This concrete, whose compressive strength increased by approximately 9% between 28 and 180 days, had an increase of roughly 110% in its electrical resistivity during the same period. According to Cascudo et al. [47], significant increases in the concrete electrical resistivity results from the reduction of the ion content in the concrete pore solution – mainly  $\text{OH}^-$  and  $\text{Ca}^{2+}$ ; media with lower ionic concentration tend to conduct less electric current.
+
+On the other hand, concretes that do not contain mineral admixtures (W45-V and W55-V), although they have high compressive strength, have significantly lower electrical resistivities compared to the other evaluated concretes. These findings corroborate the importance of assessing the concrete durability based on test methods that assess the material's performance against degradation mechanisms and not just the prescription of limit values for parameters such as compressive strength and w/b ratio.
+
+The correlations between the results of compressive strength and surface electrical resistivity are shown in Fig. 4. Based on Fig. 4, it is observed that there is no good correlation between concrete compressive strength and electrical resistivity. Despite this, it is noted that at 180 days, when there is already more significant consolidation of the concrete microstructure, the correlation between these properties is significantly more robust.
+
+### 3.3. Rapid chloride migration
+
+The chloride migration coefficients, obtained based on the rapid chloride migration test, are shown in Fig. 5.
+
+Similar to what has already been discussed regarding concrete compressive strength and surface electrical resistivity, lower chloride migration coefficients are observed in concrete with a lower water/binder ratio and some mineral admixture. Among the concretes containing mineral admixtures, it is noteworthy that the W45-MK concrete presented the lowest  $D_{nssm}$  at 28 days. However, due to the marked reductions observed in the chloride migration coefficient, at 180 days, the lowest diffusivity is observed in W45-IV, W45-SF, and W45-RHS concretes. Such reductions may be linked to the high levels of  $\text{SiO}_2$  present in the binder systems of these concretes. These high levels of  $\text{SiO}_2$  cause significant changes in the concrete microstructure at more advanced ages due to the pozzolanic reactions.
+
+When evaluating concretes produced without mineral admixtures, it is noted that increasing the water/binder ratio from 0.45 to 0.55 increased chloride diffusivity by 51.91%, 35.49%, and 45.30% at ages 28, 91, and 180 days, respectively.
+
+Another significant aspect to observe is linked to the fact that most of the evaluated concretes show a tendency towards stabilization of their chloride migration coefficient at 180 days, with values suffering small (or no) reductions compared to the results obtained at 91 days. However, several service life prediction models that include the time-dependence of chloride penetration consider that the diffusion coefficient suffers reductions until the end of the concrete service life (e.g., [17–19]). Other models suggest that the decrease in diffusivity is limited
+
+![Scatter plot showing the correlation between Compressive strength [MPa] (Y-axis, 0.00 to 60.00) and Resistivity [kΩcm] (X-axis, 0.00 to 80.00). Data points are shown for 28 days (green triangles) and 180 days (blue squares). Two regression lines are plotted: one for 28 days (y = 0.2414x + 34.546, R² = 0.1728) and one for 180 days (y = 0.3442x + 31.778, R² = 0.6254).](86217e3bee6dae268b45ab77a523c660_img.jpg)
+
+| Age      | Resistivity [kΩcm] | Compressive strength [MPa] |
+|----------|--------------------|----------------------------|
+| 28 days  | ~10                | ~33                        |
+| 28 days  | ~15                | ~45                        |
+| 28 days  | ~20                | ~22                        |
+| 28 days  | ~25                | ~55                        |
+| 28 days  | ~30                | ~43                        |
+| 28 days  | ~35                | ~50                        |
+| 28 days  | ~40                | ~42                        |
+| 28 days  | ~45                | ~38                        |
+| 28 days  | ~50                | ~40                        |
+| 28 days  | ~55                | ~35                        |
+| 28 days  | ~60                | ~45                        |
+| 180 days | ~15                | ~34                        |
+| 180 days | ~20                | ~45                        |
+| 180 days | ~25                | ~48                        |
+| 180 days | ~30                | ~35                        |
+| 180 days | ~35                | ~42                        |
+| 180 days | ~40                | ~38                        |
+| 180 days | ~45                | ~45                        |
+| 180 days | ~50                | ~48                        |
+| 180 days | ~55                | ~42                        |
+| 180 days | ~60                | ~45                        |
+
+Scatter plot showing the correlation between Compressive strength [MPa] (Y-axis, 0.00 to 60.00) and Resistivity [kΩcm] (X-axis, 0.00 to 80.00). Data points are shown for 28 days (green triangles) and 180 days (blue squares). Two regression lines are plotted: one for 28 days (y = 0.2414x + 34.546, R² = 0.1728) and one for 180 days (y = 0.3442x + 31.778, R² = 0.6254).
+
+Fig. 4. Correlation between compressive strength and electrical resistivity of concretes.
+
+![Bar chart showing the chloride migration coefficient (Dnssm) for various concrete mixes at 28, 91, and 180 days. The y-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. The x-axis lists concrete mixes: W45-SF, W45-MK, W45-RHS, W45-V, W45-IV, W55-V, and W55-IV. The legend indicates: green bars for 28 days, dark blue bars for 91 days, and light blue bars for 180 days. Data values are labeled above each bar.](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+| Concrete mix | 28 days ( $D_{nssm} \times 10^{-12}$ [m <sup>2</sup> /s]) | 91 days ( $D_{nssm} \times 10^{-12}$ [m <sup>2</sup> /s]) | 180 days ( $D_{nssm} \times 10^{-12}$ [m <sup>2</sup> /s]) |
+|--------------|-----------------------------------------------------------|-----------------------------------------------------------|------------------------------------------------------------|
+| W45-SF       | 4.25                                                      | 1.78                                                      | 0.94                                                       |
+| W45-MK       | 4.05                                                      | 2.80                                                      | 2.65                                                       |
+| W45-RHS      | 7.30                                                      | 3.36                                                      | 1.87                                                       |
+| W45-V        | 12.67                                                     | 6.96                                                      | 6.38                                                       |
+| W45-IV       | 7.25                                                      | 1.11                                                      | 0.93                                                       |
+| W55-V        | 19.88                                                     | 9.43                                                      | 9.27                                                       |
+| W55-IV       | 9.03                                                      | 4.11                                                      | 4.04                                                       |
+
+Bar chart showing the chloride migration coefficient (Dnssm) for various concrete mixes at 28, 91, and 180 days. The y-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. The x-axis lists concrete mixes: W45-SF, W45-MK, W45-RHS, W45-V, W45-IV, W55-V, and W55-IV. The legend indicates: green bars for 28 days, dark blue bars for 91 days, and light blue bars for 180 days. Data values are labeled above each bar.
+
+Fig. 5. Chloride migration coefficient of concretes.
+
+to a certain age of the concrete, after which the chloride diffusion coefficient becomes constant. Still, these ages are quite advanced, such as 25 years [20] and 30 years [48]. However, considering the reduction of concrete diffusivity for an indefinite period can lead to underestimated values regarding the chloride penetration in concrete. Therefore, the service life modeling of reinforced concrete structures considering the reduction of chloride diffusion coefficient over time must be carried out cautiously and, preferably, based on long-term data related to chloride diffusivity.
+
+The correlations between the chloride diffusivity and the compressive strength are presented in Fig. 6. In turn, Fig. 7 shows the correlations between the chloride migration coefficient and the surface electrical resistivity.
+
+Naturally, it can be seen in Fig. 6 that there is a tendency for the chloride migration coefficient to decrease as the compressive strength increases. However, if analyzed, for example, concretes that present compressive strength between 40 and 60 MPa, chloride migration coefficients vary between  $0.93 \times 10^{-12}$  m<sup>2</sup>/s and  $12.67 \times 10^{-12}$  m<sup>2</sup>/s. Similar behavior was observed by several authors, such as Nganga et al. [49], Ribeiro et al. [50], and Wally et al. [51]. Similar considerations are also presented in the *fib* Model Code 2010 [18], which states that compressive strength is not a complete measure of concrete durability. The low efficiency of compressive strength in reflecting concrete durability parameters is corroborated by the determination coefficients observed at 28 days ( $R^2 = 0.236$ ) and 180 days ( $R^2 = 0.4976$ ), which indicates the weak correlation between concrete compressive strength and chloride migration coefficient.
+
+Regarding Fig. 7, there is a good correlation between the chloride migration coefficient and the surface electrical resistivity of the concrete
+
+at 180 days ( $R^2 = 0.8773$ ). This fact tends to be related to the fact that both test methods are of short duration. Neither the RCM nor the resistivity tests can identify the results of chemical interactions between chloride ions and the compounds present in the cementitious matrix. Furthermore, these results corroborate the considerations of other studies (e.g. [52,53]) on the possibility of using the surface electrical resistivity test as a preliminary indicator of the concrete durability potential.
+
+### 3.4. Concrete aging factor
+
+The over-time behavior of the concrete diffusivity is presented in Fig. 8. The aging factors presented in Table 4 were obtained from the adjustment of the values shown in Fig. 5 to Eq. (3).
+
+In general, it is observed that the aging factor values show high variability, due to the wide range of factors that affect this parameter. Thomas e Bamforth [24], when evaluating the influence of using fly ash and slag on the concrete diffusivity, obtained  $\alpha$  values between 0.1 and 1.2. Assessing the chloride penetration in silica fume concrete, Shekarchi et al. [54] observed a similar range of aging factors ( $0.21 < \alpha < 1.18$ ). On the same way, Audenaert et al. [55] obtained aging factors ranging from 0.17 to 1.38. This fact indicates the importance of experimental campaigns for the consolidation of a database capable of giving greater precision to the durability design of reinforced concrete structures exposed to marine environments.
+
+Among the concretes with water/binder ratio = 0.45, it is observed that the highest  $\alpha$  values are presented by the W-45-IV, W45-SF, and W45-RHS concretes. This fact is due to the expressive reduction of  $D_{nssm}$  presented by these concretes, previously discussed. On the other hand,
+
+![Scatter plot showing the correlation between compressive strength [MPa] and chloride migration coefficient (Dnssm) for 28 days and 180 days. The y-axis is Compressive strength [MPa] ranging from 0.00 to 60.00. The x-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. Green triangles represent 28 days data, and blue squares represent 180 days data. Two regression lines are shown with their respective equations and R^2 values.](d6226b6d22b1babc1eeeb93e07cc9cc4_img.jpg)
+
+| Age      | Regression Equation     | R <sup>2</sup> |
+|----------|-------------------------|----------------|
+| 28 days  | $y = -1.0175x + 51.261$ | 0.236          |
+| 180 days | $y = -2.0496x + 54.372$ | 0.4976         |
+
+Scatter plot showing the correlation between compressive strength [MPa] and chloride migration coefficient (Dnssm) for 28 days and 180 days. The y-axis is Compressive strength [MPa] ranging from 0.00 to 60.00. The x-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. Green triangles represent 28 days data, and blue squares represent 180 days data. Two regression lines are shown with their respective equations and R^2 values.
+
+Fig. 6. Correlation between compressive strength and chloride migration coefficient of concretes.
+
+![Figure 7: Scatter plot showing the correlation between chloride migration coefficient (Dnssm) and surface electrical resistivity of concretes. The y-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. The x-axis is Resistivity [kΩcm] ranging from 0.00 to 80.00. Data points are shown for 28 days (green triangles) and 180 days (blue squares). Two regression lines are provided: one for 28 days (y = -0.2053x + 15.456, R^2 = 0.5486) and one for 180 days (y = -0.1403x + 9.823, R^2 = 0.8773).](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 7: Scatter plot showing the correlation between chloride migration coefficient (Dnssm) and surface electrical resistivity of concretes. The y-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. The x-axis is Resistivity [kΩcm] ranging from 0.00 to 80.00. Data points are shown for 28 days (green triangles) and 180 days (blue squares). Two regression lines are provided: one for 28 days (y = -0.2053x + 15.456, R^2 = 0.5486) and one for 180 days (y = -0.1403x + 9.823, R^2 = 0.8773).
+
+Fig. 7. Correlation between chloride migration coefficient and surface electrical resistivity of concretes.
+
+![Figure 8: Graph showing the over-time reduction of chloride diffusivity. The y-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. The x-axis is Time [days] ranging from 0 to 200. Data points are shown for various mixes: W45-SF (open square), W45-MK (open diamond), W45-RHS (open triangle), W45-V (cross), W45-IV (asterisk), W55-V (plus), and W55-IV (open circle). Curves represent the trend for each mix over time.](ac99eff233b8fe51d30f499e7413c345_img.jpg)
+
+Figure 8: Graph showing the over-time reduction of chloride diffusivity. The y-axis is Dnssm (x 10^-12) [m^2/s] ranging from 0.00 to 20.00. The x-axis is Time [days] ranging from 0 to 200. Data points are shown for various mixes: W45-SF (open square), W45-MK (open diamond), W45-RHS (open triangle), W45-V (cross), W45-IV (asterisk), W55-V (plus), and W55-IV (open circle). Curves represent the trend for each mix over time.
+
+Fig. 8. Over-time reduction of chloride diffusivity.
+
+**Table 4**  
+Calculated aging factor of concretes.
+
+| Mix     | Aging factor ( $\alpha$ ) | R <sup>2</sup> |
+|---------|---------------------------|----------------|
+| W45-SF  | 0.803                     | 0.998          |
+| W45-MK  | 0.237                     | 0.954          |
+| W45-RHS | 0.724                     | 0.997          |
+| W45-V   | 0.384                     | 0.961          |
+| W45-IV  | 1.157                     | 0.985          |
+| W55-V   | 0.435                     | 0.935          |
+| W55-IV  | 0.458                     | 0.937          |
+
+the W45-V and W45-MK concretes present aging factors considerably lower than the others. Additionally, evaluating the concretes with water/binder ratio = 0.55, aging factors were obtained with values very close to each other. Thus, although the influence of the binder type on the aging factor seems to be quite clear in concretes with a water/binder ratio = 0.45, the same does not occur when the water/binder ratio = 0.55. Such an observation may indicate that the physical changes in the concrete microstructure resulting from the increase in the water/binder ratio make the effects generated by the presence of mineral admixtures less effective; that is, the porosity effects stand out over the chemical effects.
+
+Regarding the influence of the water/binder ratio, different behaviors are obtained for concretes containing Type IV (W45-IV and W55-IV) and Type V (W45-V and W55-V) Portland types of cement. In Type IV cement concrete, it is observed that the increase in the water/binder ratio increases the penetrability of chlorides and reduces the aging factor, like what was observed by Audenaert et al. [55]. As for the W45-V and W55-V concretes, the increase in the water/binder ratio
+
+generated a slight reduction in the aging factor.
+
+## 4. Conclusion
+
+In this paper, the influences of binder type and water/binder ratio on the reduction of chloride diffusivity up to 6 months were evaluated using a migration-based test method. From the results presented, it can be concluded that:
+
+- Compressive strength is not a suitable concrete durability indicator. It was observed in this study that concretes that present similar compressive strengths can present significantly different electrical resistivities and chloride migration coefficients. Additionally, it was found that there is no good correlation between compressive strength and electrical resistivity and between compressive strength and chloride migration coefficient.
+- The binder type and the use of pozzolanic additions strongly influences the aging factor in concretes with a water/binder ratio = 0.45. Among these concretes ( $w/b = 0.45$ ),  $\alpha$  values ranging from 0.237 to 1.157 were observed. Regarding concretes with a water/binder ratio = 0.55, although the different binder types controlled considerably different diffusivities, the reduction in the migration coefficient over time, expressed by the aging factor, was quite similar.
+- Among the evaluated concretes, it was observed that the chloride diffusivity suffered small reductions between the ages of 91 and 180 days. This fact indicates the trend of substantial reduction in the variation of the chloride migration coefficient already in the first months after concrete production. In this way, the consideration of the action of the aging factor up to ages such as 25 or 30 years,
+
+adopted by certain service life models, may underestimate the chloride penetration in concrete. Thus, the introduction of the aging factor in models to estimate the chloride ingress in concrete and the service life modeling of structural elements based on these models must be carried out cautiously and, preferably, subsidized by long-term data.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Acknowledgments
+
+The authors thank FAPERGS (Research Support Foundation of Rio Grande do Sul) for the financial support (PqG 07/2021). M.V. Real thanks CNPq (Brazilian National Council for Scientific and Technological Development) for the research grant (Process 302548/2021–1).
+
+## References
+
+- [1] R.J. Torrent, Bridge durability design after EN standards: present and future, *Struct. Infrastruct. Eng.* 15 (2019) 886–898, <https://doi.org/10.1080/15732479.2017.1414859>.
+- [2] G.B. Wally, F.C. Magalhães, L.C.P. Silva Filho, From prescriptive to performance-based: An overview of international trends in specifying durable concretes, *J. Build. Eng.* 52 (2022), 104359, <https://doi.org/10.1016/j.jobee.2022.104359>.
+- [3] H. Beushausen, R. Torrent, M.G. Alexander, Performance-based approaches for concrete durability: State of the art and future research needs, *Cem. Concr. Res.* 119 (2019) 11–20, <https://doi.org/10.1016/j.cemconres.2019.01.003>.
+- [4] R.D. Hooton, Future directions for design, specification, testing, and construction of durable concrete structures, *Cem. Concr. Res.* 124 (2019), 105827, <https://doi.org/10.1016/j.cemconres.2019.105827>.
+- [5] F.R. Teixeira, G.B. Wally, F.C. Magalhães, F.K. Sell Junior, C.M. Paliga, A.S. Torres, Evaluation of chloride penetration-related properties in concretes produced with partial replacement of cement by ornamental rock waste, *Materia 26* (2021), <https://doi.org/10.1590/S1517-707620210003.13029> e-13029.
+- [6] M. Collepardi, A. Marcialis, R. Turriziani, Penetration of Chloride Ions into Cement Pastes and Concretes, *J. Amer. Ceramic Soc.* 55 (1972) 534–535, <https://doi.org/10.1111/j.1151-2916.1972.tb13424.x>.
+- [7] J. Crank, *The Mathematics of Diffusion*, 2nd ed., Clarendon Press, Bristol, 1975.
+- [8] B. Sangju, R. Gopal, B. Bhajantri, A review on performance-based specifications toward concrete durability, *Struct. Concr.* 22 (2021) 2526–2538, <https://doi.org/10.1002/suco.201900542>.
+- [9] F.F. Raof, F. Presuel-Moreno, Analysis of apparent chloride diffusivity and aging factor experimentally determined for high performance concrete exposed to seawater, in: 9th International Conference on Concrete Under Severe Conditions: Environment & Loading. Porto Alegre, 2019, <https://doi.org/10.31808/5ca6e03e5ca4f0d40ac88b4>.
+- [10] F. Presuel-Moreno, Y.Y. Wu, Y. Liu, Effect of curing regime on concrete resistivity and aging factor over time, *Constr. Build. Mater.* 48 (2013) 874–882, <https://doi.org/10.1016/j.conbuildmat.2013.07.094>.
+- [11] F. Favretto, F.C. Magalhães, A.T.C. Guimarães, M.A. Climent, M.V. Real, Models for estimation of saturation degree of concrete through the environmental variables applied to the reliability analysis of reinforced concrete structures attacked by chloride ions, *Materia 26* (2021) 13001, <https://doi.org/10.1590/S1517-707620210003.13001>, e-.
+- [12] K. Stanish, M. Thomas, The use of bulk diffusion tests to establish time-dependent concrete chloride diffusion coefficients, *Cem. Concr. Res.* 33 (2003) 55–62, [https://doi.org/10.1016/S0008-8846\(02\)00925-0](https://doi.org/10.1016/S0008-8846(02)00925-0).
+- [13] G. Markeset, O. Skjølsvold, Time dependent chloride diffusion coefficient - field studies of concrete exposed to marine environment in Norway, in: 2nd International Symposium on Service Life Design for Infrastructure. Delft, 2010, pp. 83–90.
+- [14] G.B. Wally, F.C. Magalhães, M.V. Real, L.C.P. Silva Filho, On factors affecting probabilistic service life modeling of concrete structures under marine environments, *IBRACON Struct. Mater.* J. 15 (2022) e15605, <https://doi.org/10.1590/S1983-41952022000600005>.
+- [15] L. Tang, L.-O. Nilsson, Chloride diffusivity in high strength concrete at different ages, *Nordic Concrete Research, The Nordic Concrete Federation (Publication n. 11)* (1992) 162–171.
+- [16] C. Andrade, M. Castellote, R. d'Andrea, Measurement of aging effect on chloride diffusion coefficients in cementitious matrices, *J. Nuc. Mater.* 412 (2011) 209–216, <https://doi.org/10.1016/j.jnucmat.2010.12.236>.
+- [17] Duracrete. General guidelines for durability design and redesign, the European Union – Brute EuRam III, research project BE95-1347: probabilistic performance based durability design of concrete structures, 2000.
+- [18] Fédération Internationale du Béton. fib Model Code 2010, 2013.
+- [19] O.E. Gjørv, *Durability Design of Concrete Structures in Severe Environments*, 2nd ed., CRC Press, Boca Raton, 2014.
+- [20] E.C. Bentz, M.D.A. Thomas. Life-365 Service Life Prediction Model and Computer Program for Predicting the Service Life and Life-Cycle Cost of Reinforced Concrete Exposed to Chlorides, Version 2.2.3. Life-365TM Consortium III, 2020.
+- [21] L. Tang, L.-O. Nilsson, A numerical method for prediction of chloride penetration into concrete structures, *The Modelling of Microstructure and its Potential for Studying Transport Properties and Durability* (1994) 539–552.
+- [22] H.S. Al-alaily, A.A.A. Hassan, Time-dependence of chloride diffusion for concrete containing metakaolin, *J. Build. Eng.* 7 (2016) 159–169, <https://doi.org/10.1016/j.jobee.2016.06.003>.
+- [23] M. Nøkken, A. Boddy, R.D. Hooton, M.D.A. Thomas, Time dependent diffusion in concrete - three laboratory studies, *Cem. Concr. Res.* 36 (2006) 200–207, <https://doi.org/10.1016/j.cemconres.2004.03.030>.
+- [24] M.D.A. Thomas, P.B. Bamforth, Modelling chloride diffusion in concrete: Effect of fly ash and slag, *Cem. Concr. Res.* 29 (1999) 487–495, [https://doi.org/10.1016/S0008-8846\(98\)00192-6](https://doi.org/10.1016/S0008-8846(98)00192-6).
+- [25] Associação Brasileira de Normas Técnicas, *Portland Cement — Requirements*, 16697, (in Portuguese), NBR, 2018.
+- [26] American Society for Testing and Materials, *Standard Specification for Portland Cement*, ASTM C150 (2022).
+- [27] Associação Brasileira de Normas Técnicas, *Aggregates - Sieve analysis of fine and coarse aggregates*, (in Portuguese), NBR NM 248 (2003).
+- [28] Associação Brasileira de Normas Técnicas, *Fine aggregate - Determination of the bulk specific gravity and apparent specific gravity*, (in Portuguese), NBR NM 52 (2009).
+- [29] Associação Brasileira de Normas Técnicas, *Coarse aggregate - Determination of the bulk specific gravity, apparent specific gravity and water absorption*, (in Portuguese), NBR NM 53 (2003).
+- [30] Associação Brasileira de Normas Técnicas, *Concrete - Procedure for molding and curing concrete test specimens*, (in Portuguese), NBR 5738 (2015).
+- [31] Associação Brasileira de Normas Técnicas, *Concrete - Compression test of cylindrical specimens*, (in Portuguese), NBR 5739 (2018).
+- [32] American Association of State Highway and Transportation Officials, *Standard Method of Test for Surface Resistivity Indication of Concrete's Ability to Resist Chloride Ion Penetration*, AASHTO T 358 (2019).
+- [33] L. Tang, Electrically accelerated methods for determining chloride diffusivity in concrete - current development, *Mag. Concr. Res.* 48 (1996) 173–179, <https://doi.org/10.1680/macr.1996.48.176.173>.
+- [34] Nordtest. Concrete, Mortar and Cement-based Repair Materials: Chloride Migration Coefficient from Non-steady-state Migration Experiments, *NT Build. 492* (1999).
+- [35] American Society for Testing and Materials, *Standard Test Method for Determining Volume Fraction by Systematic Manual Point Count*, ASTM E562 (2019).
+- [36] D.V. Ribeiro, *Influence of red mud addition in properties and corrosibility of reinforced concrete* (in Portuguese), PhD thesis, Federal University of São Carlos, 2010.
+- [37] F.C. Magalhães, M.V. Real, L.C.P. Silva Filho, The problem of non-compliant concrete and its influence on the reliability of reinforced concrete columns, *Mater. Struct.* 49 (2016) 1485–1497, <https://doi.org/10.1617/s11527-015-0590-x>.
+- [38] F.C. Magalhães, M.V. Real, L.C.P. Silva Filho, Effects of concrete quality control on the reliability assessment of reinforced concrete columns, *Materia 23* (2018) 12157, <https://doi.org/10.1590/S1517-707620180003.0491>, e-.
+- [39] Associação Brasileira de Normas Técnicas, *Design of Concrete Structures - Procedure*, (in Portuguese), 6118, NBR, 2014.
+- [40] American Concrete Institute, *Building Code Requirements for Structural Concrete*, ACI 318 (2019).
+- [41] European Committee for Standardization, *Concrete: Specification, performance, production and conformity*, EN 206 (2013).
+- [42] A.A.A. Hassan, M. Lachemi, K.M.A. Hossain, Effect of metakaolin and silica fume on the durability of self-consolidating concrete, *Cem. Concr. Compos.* 34 (2012) 801–807, <https://doi.org/10.1016/j.cemconcomp.2012.02.013>.
+- [43] P. Duan, Z. Shui, W. Chen, C. Shen, Effects of metakaolin, silica fume and slag on pore structure, interfacial transition zone and compressive strength of concrete, *Constr. Build. Mater.* 44 (2013) 1–6, <https://doi.org/10.1016/j.conbuildmat.2013.02.075>.
+- [44] R. Bucher, P. Diederich, G. Escadeillas, M. Cyr, Service life of metakaolin-based concrete exposed to carbonation: Comparison with blended cement containing fly ash, blast furnace slag and limestone filler, *Cem. Concr. Res.* 99 (2017) 18–29, <https://doi.org/10.1016/j.cemconres.2017.04.013>.
+- [45] R.A. Medeiros-Junior, M.G. Lima, Electrical resistivity of unsaturated concrete using different types of cement, *Constr. Build. Mater.* 107 (2016) 11–16, <https://doi.org/10.1016/j.conbuildmat.2013.02.075>.
+- [46] A.M. Aguirre-Guerrero, R.A. Robayo-Salazar, R.M. Gutiérrez, Corrosion resistance of alkali-activated binary reinforced concrete based on natural volcanic pozzolan exposed to chlorides, *J. Build. Eng.* 33 (2021), 101593, <https://doi.org/10.1016/j.jobee.2020.101593>.
+- [47] O. Cascudo, R. Teodoro, A.M. Oliveira, H. Carasek, Effect of Different Metakaolins on Chloride-Related Durability of Concrete, *ACI Mater. J.* 118 (2021) 3–14, <https://doi.org/10.14359/51732634>.
+- [48] Q. Li, K. Li, X. Zhou, Q. Zhang, Z. Fan, Model-based durability design of concrete structures in Hong Kong-Zhuhai-Macau sea link project, *Struct. Safety* 53 (2015) 1–12, <https://doi.org/10.1016/j.strusafe.2014.11.002>.
+- [49] G.W. Nganga, M.G. Alexander, H.D. Beushausen, *Quality control of reinforced concrete structures for durability*, in: International Conference on Durability of Building Materials and Components, São Paulo, 2014, pp. 1–9.
+
+- [50] D.V. Ribeiro, S.A. Pinto, N.S. Amorim Junior, J.S. Andrade Neto, I.H.L. Santos, S. L. Marques, M.J.S. França, Effects of binders characteristics and concrete dosing parameters on the chloride diffusion coefficient, *Cem. Concr. Compos.* 122 (2021), 104114, <https://doi.org/10.1016/j.cemconcomp.2021.104114>.
+- [51] G.B. Wally, F.C. Magalhães, F.K. Sell Junior, F.R. Teixeira, M.V. Real, Estimating service life of reinforced concrete structures with binders containing silica fume and metakaolin under chloride environment: Durability indicators and probabilistic assessment, *Mater. Struct.* 54 (2021) 98, <https://doi.org/10.1617/s11527-021-01698-7>.
+- [52] R. Van Noort, M. Hunger, P. Spiesz, Long-term chloride migration coefficient in slag cement-based concrete and resistivity as an alternative test method, *Constr. Build. Mater.* 115 (2016) 746–759, <https://doi.org/10.1016/j.conbuildmat.2016.04.054>.
+- [53] S. Kang, Z. Lloyd, A. Behravan, M.T. Ley, The relationship between the apparent diffusion coefficient and surface electrical resistivity of fly ash concrete, *Constr. Build. Mater.* 299 (2021), 123964, <https://doi.org/10.1016/j.conbuildmat.2021.123964>.
+- [54] M. Shekarchi, A. Rafiee, H. Layssi, Long-term chloride diffusion in silica fume concrete in harsh marine climates, *Cem. Concr. Compos.* 31 (2009) 769–775, <https://doi.org/10.1016/j.cemconcomp.2009.08.005>.
+- [55] K. Audenaert, Q. Yuan, G. de Schutter, On the time dependency of the chloride migration coefficient in concrete, *Constr. Build. Mater.* 24 (2010) 396–402, <https://doi.org/10.1016/j.conbuildmat.2009.07.003>.

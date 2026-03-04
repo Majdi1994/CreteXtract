@@ -1,0 +1,367 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# The effect of supplementary cementitious materials on the permeability of chloride in steam cured high-ferrite Portland cement concrete
+
+![Check for updates button](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+Check for updates button
+
+Xiao Huang<sup>a,b</sup>, Shuguang Hu<sup>a,b,\*</sup>, Fazhou Wang<sup>a,b,\*</sup>, Lu Yang<sup>a,b</sup>, Meijuan Rao<sup>a,b</sup>, Yuandong Mu<sup>a,b</sup>, Caixia Wang<sup>c</sup>
+
+<sup>a</sup> State Key Laboratory of Silicate Materials for Architectures, Wuhan University of Technology, Wuhan 430070, China
+
+<sup>b</sup> School of Materials Science and Engineering, Wuhan University of Technology, Wuhan 430070, China
+
+<sup>c</sup> Institute for Disaster Management and Reconstruction, Sichuan University, Chengdu 610000, China
+
+## H I G H L I G H T S
+
+- Pore structure of HFPC concrete is obviously optimized by addition of SF.
+- MK contributes to form more aluminate hydrates enhancing binding capacity of chloride.
+- The elevated temperature is detrimental to resistance of chloride penetration.
+
+## A R T I C L E I N F O
+
+### Article history:
+
+Received 4 July 2018
+
+Received in revised form 12 November 2018
+
+Accepted 13 November 2018
+
+Available online 27 November 2018
+
+### Keywords:
+
+High-ferrite Portland cement
+
+Permeability
+
+Chloride
+
+Curing temperature
+
+Supplementary cementitious materials
+
+## A B S T R A C T
+
+As a typical kind of sulphate resistance Portland cement (SRPC), high-ferrite Portland cement (HFPC) has drawn extensive interesting, and is expected to be used in marine environment, but the low chloride resistance is a primary issue and requires to be notably enhanced. This study therefore has investigated the effects of the curing temperature and supplementary cementitious materials (SCMs) on chloride migration in HFPC precast concrete. The results show that two representative SCMs, namely, silica fume (SF) and metakaolin (MK), could significantly improve the resistance of steam cured HFPC concrete to chloride permeation. The improving mechanism of SF is based on optimization of the pore structure to retard migration of chloride, while MK is based on promotion of the chloride binding capacity. This study could give an insight into a new type of precast concrete with excellent sulphate and chloride resistance in marine environment.
+
+© 2018 Published by Elsevier Ltd.
+
+## 1. Introduction
+
+Due to convenient productivity, excellent constructability and quality guarantee, the precast concrete is popularly used in many areas, especially expected in marine infrastructures, and attracts growing concerns, but the durability is a major issue to be consideration in marine environment [1–3]. Mehta and Gerwick [4] investigated the San Mateo bridge over San Francisco bay and concluded that steam-cured beams have been seriously corroded, but moist-cured beams perform satisfactory. In the process of prefabrication, the elevated curing temperature is necessary to shorten the production period and improve the efficiency of construction
+
+[5] but leads to deterioration of pore structure and heterogeneous distribution of hydrates [6,7]. It crucially restricts the application of steam cured concrete in the erosive environment.
+
+There are several ways have been successfully used to improve the durability of heat-cured concrete served in marine environment, such as application of supplementary cementitious materials (SCMs) [5,8] and modification of the mineral composition of cement clinker [9]. Generally, the cement with higher  $C_3S/C_2S$  ratios is more susceptible to sulphate attack due to formation of the higher amount of  $Ca(OH)_2$  [10].  $C_3A$  and its hydrates are the main target of sulphate erosion and the lower  $C_3A$  content in cement clinker shows excellent resistance to corrosion of sulphate [11–13]. Besides, the cement with high contents of  $C_4AF$  has been proved to be the most beneficial in controlling sulphate attack [9]. Therefore, high-ferrite Portland cement (HFPC), a kind of sulphate-resistant Portland cement (SRPC), is invented to deal with concrete used in sulphate-rich condition such as Oresund bridge [14].
+
+\* Corresponding authors at: State Key Laboratory of Silicate Materials for Architectures, Wuhan University of Technology, 122# Luoshi Road, Wuhan 430070, China.
+
+E-mail addresses: [hsg@whut.edu.cn](mailto:hsg@whut.edu.cn) (S. Hu), [fzhwang@whut.edu.cn](mailto:fzhwang@whut.edu.cn) (F. Wang).
+
+HFPC has an outstanding performance to sulphate erosion, but shows moderate corrosion resistance of chloride for lower content of  $C_3A$  [15]. There is a vital necessity to enhance chloride resistivity of HFPC to deal with invasion of chloride in seawater. However, hardly any papers pay attention to improve chloride resistance of HFPC by utilization of SCMs. Therefore, two representative types of SCMs, silica fume (SF) and metakaolin (MK), that could remarkably decrease the permeability of chloride [16], are chosen in this study. The objective of this paper is to comprehensively study the chloride permeability of HFPC concrete and ultimately ensure long-time availability of steam cured HFPC concrete served in marine environment.
+
+## 2. Experiment
+
+### 2.1. Raw materials
+
+The chemical composition of HFPC, SF and MK was measured by X-ray fluorescence analysis shown in Table 1. The proximate proportions of cement mineral were calculated using the Bogue method:  $C_3S = 40.5\%$ ,  $C_2S = 32.4\%$ ,  $C_3A = 1.8\%$ , and  $C_4AF = 18.0\%$ . According to the criterion of ASTM C150 and GB 748-2005, this cement corresponds to high sulphate-resistant Portland cement (HSRPC). The silica fume and metakaolin were purchased from a company.
+
+### 2.2. Specimen preparation
+
+The total amount of binder (the sum of HFPC and SCMs) used for concrete was equal to  $350 \text{ kg/m}^3$ , the water-to-binder ratio was 0.40, the sand ratio was 45%, and the volume-weight of concrete was about  $2400 \text{ kg/m}^3$ . The replacement of SCMs to HFPC was 0.15, and two different curing regimes (described in detail in the following paragraph) were employed to cure homogeneous concrete. As seen in Table 2, six types of concrete mixtures, denoted as HS 20, SF 20, MK 20, HS 80, SF 80 and MK 80, represented various substitutions of SCMs and curing temperature.
+
+The fresh mixed concrete was immediately cast into steel moulds of cubical size of  $100 \text{ mm} \times 100 \text{ mm} \times 100 \text{ mm}$  for compressive strength tests and of cylindrical size of  $\phi 100 \text{ mm} \times 200 \text{ mm}$  for RCM tests. After vibration, the cast concrete was covered with film to prevent water evaporation.
+
+These cast specimens were equally divided into two parts and transferred to two places for continuous curing. Under a curing temperature of  $20^\circ\text{C}$ , HS 20, SF 20 and MK 20 were put in a moist room (relative humidity  $\ge 95\%$ ,  $20 \pm 2^\circ\text{C}$ ) for  $24 \pm 2 \text{ h}$  and then the demoulded samples were immersed under saturated calcium hydroxide solution ( $20 \pm 1^\circ\text{C}$ ). At the curing temperature of  $80^\circ\text{C}$ , HS 80, SF 80 and MK 80 were moved to a steam cured box and followed by the specific steam cured regime: The temperature was firstly maintained at  $20^\circ\text{C}$  for 3 h and then elevated to  $80^\circ\text{C}$  at a rate of  $15^\circ\text{C/h}$  followed by holding at  $80^\circ\text{C}$  for 12 h. Finally, the temperature was reduced to  $20^\circ\text{C}$  at a rate of  $15^\circ\text{C/h}$ . After high-temperature curing, the samples were demoulded and also immersed under saturated calcium hydroxide solution ( $20 \pm 1^\circ\text{C}$ ) as same as  $20^\circ\text{C}$ . In the meantime, the cement paste which only contained binder and water was also produced and experienced the same curing regime as concrete, and well prepared for further analysis at specific curing age.
+
+### 2.3. Test methods
+
+The chloride diffusion coefficient was conducted by the rapid chloride migration (RCM) test based on NT Build 492 method [17,18]. The total bound chloride and physical bound chloride concentrations were tested critically according to reference [19]. NaCl solutions at five different concentrations of 0.005, 0.01, 0.02, 0.05 and  $0.1 \text{ mol/L}$  were used in this study.
+
+The ground fine powder of cement paste (produced at the same curing regime as concrete) was prepared for thermogravimetric analysis (TGA) heating from  $30^\circ\text{C}$  to  $1000^\circ\text{C}$  at  $10^\circ\text{C/min}$  under protective atmosphere of nitrogen.  $^{27}\text{Al}$  and  $^{29}\text{Si}$  nuclear magnetic resonance (NMR) spectra of ground powder were obtained using an NMR Spectrometer (Bruker AVANCE III). To determine pore size distribution of HFPC pastes, nitrogen adsorption was performed using a TriStarII 3020 instrument.
+
+## 3. Result
+
+### 3.1. Compressive strength
+
+The concrete cured at temperatures of  $20$  and  $80^\circ\text{C}$  is measured at ages of 3, 14 and 28 days, as shown in Fig. 1. The compressive strength of concrete made by pure HFPC is significantly improved by increasing the curing temperature at 3 days, but shows little increase in the following ages. A notable growth was observed in pure HFPC concrete cured at  $20^\circ\text{C}$  in 14 and 28 days. Under room temperature curing, SF and MK decrease the compressive strength of HFPC concrete at early ages 3 and 14 days, but enhance the compressive strength at 28 days because of their pozzolanic reactivity. Under curing at  $80^\circ\text{C}$ , the compressive strengths of these two
+
+![Bar chart showing the compressive strength (MPa) of HFPC concrete at 3, 14, and 28 days for six mixtures: HS 20, MK 20, SF 20, HS 80, MK 80, and SF 80. The y-axis ranges from 0 to 60 MPa. The x-axis shows time in days (3, 14, 28). HS 80 consistently shows the highest strength, while SF 20 and MK 20 show lower strength at early ages but higher strength at 28 days compared to their 20°C counterparts.](37cfa71265987d101ed991bf42d56ca2_img.jpg)
+
+| Mixture | 3 days (MPa) | 14 days (MPa) | 28 days (MPa) |
+|---------|--------------|---------------|---------------|
+| HS 20   | ~18          | ~38           | ~45           |
+| MK 20   | ~15          | ~30           | ~48           |
+| SF 20   | ~16          | ~32           | ~46           |
+| HS 80   | ~35          | ~36           | ~36           |
+| MK 80   | ~42          | ~43           | ~46           |
+| SF 80   | ~35          | ~37           | ~40           |
+
+Bar chart showing the compressive strength (MPa) of HFPC concrete at 3, 14, and 28 days for six mixtures: HS 20, MK 20, SF 20, HS 80, MK 80, and SF 80. The y-axis ranges from 0 to 60 MPa. The x-axis shows time in days (3, 14, 28). HS 80 consistently shows the highest strength, while SF 20 and MK 20 show lower strength at early ages but higher strength at 28 days compared to their 20°C counterparts.
+
+Fig. 1. Compressive strength of HFPC concrete curing at different temperature.
+
+**Table 1**
+
+Chemical composition of HFPC, silica fume and metakaolin.
+
+| Materials   | Weight (%)     |                         |                         |              |              |                       |                      |               |                |                        |      |
+|-------------|----------------|-------------------------|-------------------------|--------------|--------------|-----------------------|----------------------|---------------|----------------|------------------------|------|
+|             | $\text{SiO}_2$ | $\text{Al}_2\text{O}_3$ | $\text{Fe}_2\text{O}_3$ | $\text{MgO}$ | $\text{CaO}$ | $\text{Na}_2\text{O}$ | $\text{K}_2\text{O}$ | $\text{SO}_3$ | $\text{TiO}_2$ | $\text{P}_2\text{O}_5$ | Loss |
+| HFPC        | 21.93          | 4.45                    | 5.92                    | 1.35         | 61.90        | 0.16                  | 0.52                 | 2.24          | 0.26           | 0.08                   | 1.19 |
+| Silica fume | 94.36          | 0.67                    | 0.82                    | 0.29         | 0.85         | 0.08                  | 0.33                 | 0.31          | –              | 0.25                   | 2.04 |
+| Metakaolin  | 54.51          | 40.89                   | 0.72                    | 0.09         | 0.04         | 0.38                  | 0.51                 | 0.16          | 0.36           | 0.64                   | 1.69 |
+
+**Table 2**
+
+Mix proportions of concrete ( $\text{kg/m}^3$ ).
+
+| Mixture type | Water | HFPC  | Sand | Coarse aggregate | Silica fume | Metakaolin | Curing temperature |
+|--------------|-------|-------|------|------------------|-------------|------------|--------------------|
+| HS 20        | 140   | 350   | 850  | 1040             | –           | –          | $20^\circ\text{C}$ |
+| SF 20        | 140   | 297.5 | 850  | 1040             | 52.5        | –          | $20^\circ\text{C}$ |
+| MK 20        | 140   | 297.5 | 850  | 1040             | –           | 52.5       | $20^\circ\text{C}$ |
+| HS 80        | 140   | 350   | 850  | 1040             | –           | –          | $80^\circ\text{C}$ |
+| SF 80        | 140   | 297.5 | 850  | 1040             | 52.5        | –          | $80^\circ\text{C}$ |
+| MK 80        | 140   | 297.5 | 850  | 1040             | –           | 52.5       | $80^\circ\text{C}$ |
+
+SCMs were evaluated at all curing ages. In addition, the beneficial effect of MK on strength is greater than SF in HFPC. These results are consistent with the findings in OPC concrete [3,20,21].
+
+### 3.2. Permeability of chloride in HFPC concrete
+
+The RCM test is used here to characterize chloride permeation of HFPC concrete. The chloride migration coefficients are displayed in Fig. 2. The concrete under high-temperature curing shows a remarkable increase of migration coefficients. High-temperature curing increases the cement hydration rate and accelerates the establishment of a well-developed physical structure in early age, but leads to unevenly distributed products that detrimentally impact long-term durability [20,22]. SF and MK dramatically reduce the chloride migration coefficients of concrete; regardless of the concrete being cured at room temperature or high temperature, with MK being slightly superior to SF in the decrease extent of the migration coefficients. However, the retardation mechanism of chloride migration in HFPC concrete induced by SF and MK is obscure and must be further explored.
+
+### 3.3. Chloride binding in HFPC concrete
+
+The Freundlich and Langmuir isotherm fitted curves for HS 20 are calculated by Eqs. (1) and (2), respectively.
+
+![Bar chart showing Chloride migration coefficient (10^-12 m^2/s) for HS, SF, and MK concrete cured at 20 °C and 80 °C. HS 20 °C is 7.07, HS 80 °C is 12.37, SF 20 °C is 2.54, SF 80 °C is 5.25, MK 20 °C is 2.45, and MK 80 °C is 4.31.](87658d45f2d2f009cbb9cd1079519cb5_img.jpg)
+
+| Concrete Type | 20 °C (10 <sup>-12</sup> m <sup>2</sup> /s) | 80 °C (10 <sup>-12</sup> m <sup>2</sup> /s) |
+|---------------|---------------------------------------------|---------------------------------------------|
+| HS            | 7.07                                        | 12.37                                       |
+| SF            | 2.54                                        | 5.25                                        |
+| MK            | 2.45                                        | 4.31                                        |
+
+Bar chart showing Chloride migration coefficient (10^-12 m^2/s) for HS, SF, and MK concrete cured at 20 °C and 80 °C. HS 20 °C is 7.07, HS 80 °C is 12.37, SF 20 °C is 2.54, SF 80 °C is 5.25, MK 20 °C is 2.45, and MK 80 °C is 4.31.
+
+Fig. 2. Chloride migration coefficients of HFPC concrete curing at different temperature after 28 days.
+
+![Two graphs showing total chloride adsorption isotherms. Graph (a) is for 20 °C and graph (b) is for 80 °C. Both show Binding Chloride, C_b (mg/g sample) vs Free Chloride, C_f (mol/L) for HS 80 (diamond), SF 80 (square), and MK 80 (triangle).](9ccd03fe518c562a3fe2d3119f50935e_img.jpg)
+
+| Free Chloride, $C_f$ (mol/L) | 20 °C Binding Chloride, $C_b$ (mg/g sample) |       |       | 80 °C Binding Chloride, $C_b$ (mg/g sample) |       |       |
+|------------------------------|---------------------------------------------|-------|-------|---------------------------------------------|-------|-------|
+|                              | HS 20                                       | SF 20 | MK 20 | HS 80                                       | SF 80 | MK 80 |
+| 0.00                         | 1.0                                         | 1.0   | 1.0   | 0.8                                         | 0.8   | 0.8   |
+| 0.02                         | 2.5                                         | 1.8   | 1.5   | 2.2                                         | 1.5   | 1.2   |
+| 0.04                         | 3.2                                         | 2.5   | 2.2   | 3.0                                         | 2.2   | 1.8   |
+| 0.06                         | 4.0                                         | 3.2   | 2.8   | 3.8                                         | 3.0   | 2.5   |
+| 0.08                         | 4.8                                         | 3.8   | 3.5   | 4.5                                         | 3.8   | 3.2   |
+| 0.10                         | 5.5                                         | 4.5   | 4.2   | 5.2                                         | 4.2   | 3.8   |
+
+Two graphs showing total chloride adsorption isotherms. Graph (a) is for 20 °C and graph (b) is for 80 °C. Both show Binding Chloride, C\_b (mg/g sample) vs Free Chloride, C\_f (mol/L) for HS 80 (diamond), SF 80 (square), and MK 80 (triangle).
+
+Fig. 3. Total chloride adsorption isotherms for HFPC concrete cured (a) 20 °C and (b) 80 °C at the age of 28 days.
+
+Freundlich isotherm:
+
+$$C_b = \alpha \cdot C_f^\beta \quad (1)$$
+
+Langmuir isotherm:
+
+$$C_b = \frac{\alpha \cdot C_f}{1 + \beta \cdot C_f} \quad (2)$$
+
+where  $\alpha$  and  $\beta$  are binding constants, with values of 212.766 and 44.851, respectively for the Langmuir isotherm and of 18.455 and 0.565, respectively, for the Freundlich isotherm. The value of the coefficient of determination ( $r^2$ ) for the Langmuir isotherm is 0.982 and that for the Freundlich isotherm is 0.991. The Freundlich isotherm is therefore selected to be the non-linear fitting curve for all the specimens.
+
+Fig. 3 shows the total bound chloride and fitted curves for HFPC concrete cured at 20 and 80 °C after 28 days. The total bound chloride ions of concrete with MK is obviously greater than the reference concrete HS 20 for curing at 20 or 80 °C, whereas the concrete with SF shows a minor decrease of total bound chloride compared to HS 20. Furthermore, a considerable amount of bound of chloride ions occurs in the HFPC concrete. The total bound chloride is decreased by increasing the curing temperature, especially for the specimen with MK and to a lesser extent for plain concrete and the specimen with SF.
+
+Fig. 4 shows physical chloride adsorption isotherms for HFPC concrete cured at 20 and 80 °C obtained from desorption tests. The chloride ions desorbed from each specimen are regarded as physically bound chloride of HFPC concrete [19]. The physically bound chloride of concrete with MK is only slightly higher than that of the other two mixtures, especially for steamed concrete. The concrete with SF shows a comparative physical chloride binding capacity to bare HFPC concrete. The thermal condition also decreases physically bound chloride ions relative to total bound of chloride.
+
+The ratios of physically bound chloride are presented in Table 3. Under room temperature (20 °C) curing, physically bound chloride ions account for primary proportion of adsorption chloride (above 50%) in HS 20 and SF 20. The addition of SF could substantially improve ratio of physical adsorption in HFPC concrete. However, the physically bound of chloride ions of MK 20 only corresponds to up 31.54% of the total adsorption. As the curing temperature increases, the ratios of physical chloride adsorption display a mild increase among these three specimens. However, the concrete with MK consistently exhibits a relatively lower physical chloride binding capacity.
+
+In summary, the concrete with replacement of SF is mainly dependent on physical adsorption and reduces the total binding
+
+![Figure 4: Physical chloride adsorption isotherms for HFPC concrete cured at (a) 20 °C and (b) 80 °C at age of 28 days. The figure consists of two scatter plots with trend lines. Plot (a) shows data for 20 °C curing, and plot (b) shows data for 80 °C curing. Both plots show Binding Chloride, C_b (mg/g sample) on the y-axis versus Free Chloride, C_f (mol/L) on the x-axis. Data series include HS 20 (diamonds), SF 20 (squares), and MK 20 (triangles).](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+Figure 4: Physical chloride adsorption isotherms for HFPC concrete cured at (a) 20 °C and (b) 80 °C at age of 28 days. The figure consists of two scatter plots with trend lines. Plot (a) shows data for 20 °C curing, and plot (b) shows data for 80 °C curing. Both plots show Binding Chloride, C\_b (mg/g sample) on the y-axis versus Free Chloride, C\_f (mol/L) on the x-axis. Data series include HS 20 (diamonds), SF 20 (squares), and MK 20 (triangles).
+
+Fig. 4. Physical chloride adsorption isotherms for HFPC concrete cured (a) 20 °C and (b) 80 °C at age of 28 days.
+
+Table 3
+
+Ratios of physically bound chloride in total chloride absorption.
+
+| Number | Ratios of physically bound chloride (%) |            |            |            |           | Average |
+|--------|-----------------------------------------|------------|------------|------------|-----------|---------|
+|        | 0.005 mol/L                             | 0.01 mol/L | 0.02 mol/L | 0.05 mol/L | 0.1 mol/L |         |
+| HS 20  | 55.00                                   | 50.63      | 51.26      | 64.05      | 51.72     | 54.53   |
+| SF 20  | 69.44                                   | 66.67      | 57.07      | 60.71      | 70.09     | 64.80   |
+| MK 20  | 30.45                                   | 27.68      | 23.09      | 34.38      | 42.13     | 31.54   |
+| HS 80  | 59.03                                   | 58.33      | 62.50      | 71.43      | 53.85     | 61.03   |
+| SF 80  | 80.36                                   | 72.92      | 55.40      | 66.67      | 69.79     | 69.03   |
+| MK 80  | 37.95                                   | 35.16      | 38.09      | 45.00      | 60.16     | 43.27   |
+
+of chloride ions. However, the concrete with MK chemically binds most chloride ions and shows a prominent increase in the total binding of chloride that benefits retardation of chloride migration in HFPC concrete. The chloride binding capacity is intimately related to the composition of hydration products and the variations of hydrates induced by SF and MK must be further analysed to elucidate these discrepancies of bound chloride.
+
+### 3.4. Thermogravimetric analysis
+
+Differential thermogravimetric (DTG) and thermogravimetric (TG) curves are shown in Fig. 5. The first broad peak between 50 and 150 °C in the DTG curve corresponds to the dehydration of C-S-H gels and ettringite (AFt), followed by a weak endothermic peak that only appears in the mixture with MK corresponding to dehydration of monosulphate (AFm) at approximately 190 °C [6]. An intense peak in the range of 400–500 °C corresponds to the decomposition of calcium hydroxide (CH) [23]. The temperature range of 600–800 °C is considered as decomposition of carbonization products due to the contact of hydrates with carbon dioxide in the air [24].
+
+The paste with SF obviously strengthens the first peak of the plain HFPC paste, and the mass loss of paste with SF is simultaneously lower than that of the reference paste shown in the TG curve. This indicates that more C-S-H gels and ettringite formed in the paste with addition of SF. It is supposed to generate more C-S-H gels than ettringite; however, it is difficult to identify for similar dehydration intervals of these two hydration products. An additional endothermic peak of the paste with MK at approximately 190 °C reveals that MK promotes the formation of more AFm phases in HFPC pastes; this promotion is obviously strengthened by rising curing temperature. The blended pastes significantly decrease the CH content in HFPC pastes, and the elevated temperature intensifies this reduction effect. This indicates that SF and MK both present high pozzolanic activity, especially at elevated curing temperature. The total weight loss of MK 20 is mildly higher than
+
+![Figure 5: TG/DTG curves for HFPC pastes cured at (a) 20 °C and (b) 80 °C after 28 days. The figure consists of two plots. Plot (a) shows data for 20 °C curing, and plot (b) shows data for 80 °C curing. Both plots show TG (%) on the left y-axis and DTG (%/°C) on the right y-axis versus Temperature (°C) on the x-axis. Data series include HS 20 (TG, dashed), HS 20 (DTG, solid), SF 20 (TG, dotted), SF 20 (DTG, solid), MK 20 (TG, dashed), and MK 20 (DTG, solid). Key features labeled include AFm, C-S-H, AFt, CH, and Carbonization.](61d9180e505c3366d5ad3dd72408f6fe_img.jpg)
+
+Figure 5: TG/DTG curves for HFPC pastes cured at (a) 20 °C and (b) 80 °C after 28 days. The figure consists of two plots. Plot (a) shows data for 20 °C curing, and plot (b) shows data for 80 °C curing. Both plots show TG (%) on the left y-axis and DTG (%/°C) on the right y-axis versus Temperature (°C) on the x-axis. Data series include HS 20 (TG, dashed), HS 20 (DTG, solid), SF 20 (TG, dotted), SF 20 (DTG, solid), MK 20 (TG, dashed), and MK 20 (DTG, solid). Key features labeled include AFm, C-S-H, AFt, CH, and Carbonization.
+
+Fig. 5. TG/DTG curves for HFPC pastes cured at (a) 20 °C and (b) 80 °C after 28 days.
+
+other two pastes, and all the pastes show a dramatic decrease of total weight loss after curing at 80 °C. High curing temperature crucially hinders sustaining hydration of HFPC.
+
+### 3.5. Solid-state nuclear magnetic resonance (NMR)
+
+#### 3.5.1. $^{29}\text{Si}$ MAS NMR
+
+The main chain length (MCL) of C-S-H gels and the ratio of Al to Si in C-S-H are calculated as follows:
+
+$$\text{MCL} = \frac{2I(Q^1) + 2I(Q^2) + 3I(Q^2(\text{Al}))}{I(Q^1)} \quad (3)$$
+
+$$\text{Al/Si} = \frac{0.5I(Q^2(\text{Al}))}{I(Q^1) + I(Q^2) + I(Q^2(\text{Al}))} \quad (4)$$
+
+where  $I(Q^0)$ ,  $I(Q^1)$ ,  $I(Q^2)$  and  $I(Q^2(\text{Al}))$  represent the integrated intensities of signals  $Q^0$ ,  $Q^1$ ,  $Q^2$  and  $Q^2(\text{Al})$  in hydrated HFPC paste, respectively.
+
+According to the  $^{29}\text{Si}$  NMR spectra and deconvolution data shown in Fig. 6 and Table 4, the pastes blended with SCMs notably reduce the intensity of  $Q^0$ , and the proportion of  $Q^0$  is increased with curing temperature, except for plain HFPC paste. This result indicates that SCMs improves the hydration degree of HFPC under room temperature, and the elevated curing temperature significantly impedes anhydrous  $Q^0$  species to  $Q^1$  and  $Q^2$  units, consistent with the TG result. For a plain SPRC specimen, it is observed that the elevated curing temperature decreases the proportion of  $Q^0$ . This phenomenon indicates the high temperature can promote the later hydration of plain SPRC, as also discovered by other researchers [20]. The main chain length of C-S-H is enhanced with addition of SCMs. The siliceous material SF could contribute silicon to C-S-H gel polymerization, and the aluminium supplied by aluminosiliceous material MK promotes substantially the formation
+
+of highly polymerized and cross-linked C-A-S-H gels [25]. The heated temperature intensifies pozzolanic activity of SCMs by continuously increasing the chain length, thereby confirming the sharp decrease of portlandite in HFPC pastes.
+
+#### 3.5.2. $^{27}\text{Al}$ MAS NMR
+
+$^{27}\text{Al}$  MAS NMR spectra for HFPC pastes are shown in Fig. 7. Two different types of coordination of Al are present in the spectrum: one is tetrahedrally coordinated aluminium Al(VI) at approximately 65 ppm, and the other one is octahedrally coordinated aluminium Al(VI) at approximately 10 ppm. A broad peak at approximately 65 ppm is contributed by the glassy phase of MK and Al substituting Si in the C-S-H chains [26] and appears in the pastes with MK. The sharp peak at approximately 10 ppm is caused by aluminate and sulfoaluminate hydrates. However, there are some subtle differences to distinguish these aluminate hydrates. The chemical shift of approximately 9 ppm corresponds to AFm and that of 13 ppm corresponds to AFt [25]. Therefore, the aluminate hydrates of HFPC pastes with and without SF contain more AFt phases and less AFm phases. With the addition of MK, more aluminate hydration products are generated in the paste and primarily consist of AFm phases. In addition, curing at elevated temperature decomposes the AFt phases and accelerates formation of more AFm phases, leading to a lower chemical shift.
+
+### 3.6. Nitrogen adsorption
+
+The pore size of concrete is generally divided into harmless pores (<20 nm), less-harmful pores (20–50 nm), harmful pores (50–200 nm) and more-harmful pores (>200 nm) [27]. Because the nitrogen adsorption test is used to measure micro-pores and meso-pores ranging from 2 nm to 200 nm, the pore distribution of HFPC pastes is analysed and compared by dividing it into three ranges in this study.
+
+![Figure 6: 29Si MAS NMR spectra of HFPC pastes. (a) 20 °C and (b) 80 °C after 28 days. The spectra show peaks for Q0, Q1, Q2, and Q2(Al). The legend indicates HS 20 (black), MK 20 (red), and SF 20 (blue) for (a), and HS 80 (black), MK 80 (red), and SF 80 (blue) for (b).](a6a79139513e8df64dfc0b986a556f5f_img.jpg)
+
+Figure 6: 29Si MAS NMR spectra of HFPC pastes. (a) 20 °C and (b) 80 °C after 28 days. The spectra show peaks for Q0, Q1, Q2, and Q2(Al). The legend indicates HS 20 (black), MK 20 (red), and SF 20 (blue) for (a), and HS 80 (black), MK 80 (red), and SF 80 (blue) for (b).
+
+Fig. 6.  $^{29}\text{Si}$  MAS NMR spectra of HFPC pastes cured at (a) 20 °C and (b) 80 °C after 28 days.
+
+Table 4
+
+Deconvolution results of HFPC pastes.
+
+| Number | $I(Q^0)$ | $I(Q^1)$ | $I(Q^2(\text{Al}))$ | $I(Q^2)$ | MCL   | Al/Si |
+|--------|----------|----------|---------------------|----------|-------|-------|
+| HS 20  | 40.56%   | 46.06%   | –                   | 13.38%   | 2.58  | –     |
+| HS 80  | 30.73%   | 33.31%   | 13.34%              | 22.63%   | 4.56  | 0.096 |
+| SF 20  | 25.31%   | 34.01%   | 15.85%              | 24.83%   | 4.86  | 0.106 |
+| SF 80  | 28.23%   | 27.45%   | 16.38%              | 27.94%   | 5.83  | 0.114 |
+| MK 20  | 37.64%   | 15.18%   | 24.67%              | 22.50%   | 9.84  | 0.198 |
+| MK 80  | 49.18%   | 11.61%   | 19.10%              | 20.11%   | 10.40 | 0.188 |
+
+![Figure 7: 27Al MAS NMR spectra of HFPC pastes. (a) 20 °C and (b) 80 °C after 28 days. The spectra show peaks for Al(IV), Al(VI), AFm, and AFt. HS 20 is black, MK 20 is red, and SF 20 is blue for 20 °C. HS 80 is black, MK 80 is red, and SF 80 is blue for 80 °C.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 7: 27Al MAS NMR spectra of HFPC pastes. (a) 20 °C and (b) 80 °C after 28 days. The spectra show peaks for Al(IV), Al(VI), AFm, and AFt. HS 20 is black, MK 20 is red, and SF 20 is blue for 20 °C. HS 80 is black, MK 80 is red, and SF 80 is blue for 80 °C.
+
+Fig. 7.  $^{27}\text{Al}$  MAS NMR spectra of HFPC pastes cured at (a) 20 °C and (b) 80 °C after 28 days.
+
+![Figure 8: Pore size distribution of HFPC pastes at curing age of 28 days. The chart shows Pore Volume (cm³/g) for Total (2-200nm), <20nm, 20nm-50nm, and >50nm categories. HS 20 is black, SF 20 is blue, MK 20 is grey, HS 80 is red, SF 80 is green, and MK 80 is orange.](ac99eff233b8fe51d30f499e7413c345_img.jpg)
+
+| Pore Size Category | HS 20 | SF 20 | MK 20 | HS 80 | SF 80 | MK 80 |
+|--------------------|-------|-------|-------|-------|-------|-------|
+| Total (2-200nm)    | 0.080 | 0.095 | 0.085 | 0.070 | 0.070 | 0.075 |
+| <20nm              | 0.040 | 0.060 | 0.040 | 0.030 | 0.030 | 0.025 |
+| 20nm-50nm          | 0.018 | 0.015 | 0.025 | 0.022 | 0.020 | 0.028 |
+| >50nm              | 0.020 | 0.020 | 0.022 | 0.020 | 0.020 | 0.028 |
+
+Figure 8: Pore size distribution of HFPC pastes at curing age of 28 days. The chart shows Pore Volume (cm³/g) for Total (2-200nm), <20nm, 20nm-50nm, and >50nm categories. HS 20 is black, SF 20 is blue, MK 20 is grey, HS 80 is red, SF 80 is green, and MK 80 is orange.
+
+Fig. 8. Pore size distribution of HFPC pastes at curing age of 28 days.
+
+According to the pore size distribution of HFPC pastes shown in Fig. 8, the total pore volume augments with blend of SCMs but decreases with elevated curing temperature. The pore volume of the smallest pore size (<20 nm) presents a prominent increase with the addition of SF and shows minor changes with addition of MK. Thermal curing seriously decreases this pore volume due to the reduction of hydration degree of cement. This type of pore is also defined as gel-pore and is associated with the proportion of amorphous colloids in cementitious materials [28]. The augment of this pore volume degrades the permeability of chloride in concrete, so the addition of SF could significantly enhance the resistance to chloride penetration, leading to a decrease of the migration rate of chloride confirmed by RCM test. The middle pore volume (20–50 nm) and largest pore volume (>50 nm) decline slightly with SF, while the addition of MK leads to a marked increase in these volumes, thus reducing chloride penetration. In contrast, curing at the elevated temperature increases these volumes which is beneficial to chloride transport and responsible for an increase of chloride migration coefficients.
+
+Overall, SF optimizes the pore distribution of HFPC paste, increasing gel-pore volume and probably decreasing harmful pore volume, thereby inhibiting chloride penetration. In contrast, MK shows little impact on gel-pore volume and probably improves the quantity of harmful pore volume which is advantageous to migration of chloride. The evaluated curing temperature not only reduces gel-pore volume but also increases harmful pore volume, resulting in a greatly degraded resistance capability of chloride permeation.
+
+## 4. Discussion
+
+Two typical SCMs introduced in HFPC concrete could obviously enhance its mechanical and durability properties: one is siliceous material silica fume, and the other is aluminosiliceous material metakaolin. But, the mechanism of improvement is apparently different from the test results. We further discuss and analyse this mechanism in the following paragraphs.
+
+The permeability of chloride is vitally dependent on two factors: binding chloride capacity and pore structure. SF accelerates formation of more long chain length of C-S-H gels, which are responsible for physical adsorption of chloride [29]. The number of bound chloride ions should increase blended with SF; however, the total number of bound chloride ions is conversely reduced, and the amount of physically bound chloride ions remain comparable to that of reference pastes, as observed by some studies [30,31]. Several changes induced by SF could explain this phenomenon. Increased C-S-H gel polymerization is intimately related with decreased Ca/Si ratio and lower Ca/Si ratio of C-S-H may have a negative impact on binding [32]. The reduction of pH may also be responsible for the decrease of bound chloride. The third change is to alter the mineral proportion of cement, leading to dilute contents of  $\text{C}_3\text{A}$  and  $\text{C}_4\text{AF}$  that are the primary phase to bind chloride ions in Portland cement based materials [33]. The dilution effect decisively decreases bound chloride and is a generally accepted explanation of chloride reduction of pastes with the addition of SF. In addition, physical bound chloride ions are easily desorbed from C-S-H gels [19] and result in lower bound chloride. Obviously, the paste with SF has excellent chloride resistant permeability through a mechanism other than enhanced binding chloride capacity. Therefore, the reduction of chloride permeability in paste with SF is only by virtue of optimization of the pore structure. The pore distribution test also confirms this deduction. A large growth of mesoporous volume (<20 nm) intensifies to retard chloride migration, attributed to the formation of a mass of amorphous C-S-H gels that have larger specific surface area than other hydrates in the cement paste. Simultaneously, a minor decrease of harmful pore volume (>20 nm) also mitigates the permeation of chloride. Because the nitrogen adsorption method is used to analyse micropores and mesopores of materials, the macropores show an inconspicuous variation in this paper. Although more C-S-H gels generated in the paste with SF show a mildly poor effect on chloride binding, they could fill pores and refine the pore distribution, leading to a compact microstructure and the formation of a
+
+physical hindrance effect that critically lowers the amount of chloride invasion.
+
+MK could promote chloride binding capability of HFPC pastes, closely associated with the variations of the hydration products. Aluminium induced by MK could substitute silicon with the incorporation of C-S-H to form C-A-S-H, which has a longer average chain length; longer chain lengths have been demonstrated to increase the bound chloride ions [19]. Moreover, MK accelerates the generation of more aluminate hydrates, verified to be AFm phases, which exhibit favourable anionic exchange capacity and are considered as good candidates to bind anionic species present in the external condition, such as chloride and carbonate [34]. This results in highly increased quantity of bound chloride ions, and most of these ions are chemically stabilized in the hydrates. However, the replacement of MK degrades the pore structure, increasing the harmful pore volume and exhibiting few variations of gel pore volume. This degradation is intensified with elevated curing temperature. It is primarily ascribed to the morphology of the hydration products in the mixture with MK. AFm, a form of crystalline hydration product, appears with regular and undivided shape in microstructure and possesses a relatively lower surface area than C-S-H gels. The amount of gel pores consequently shows few changes and declines under thermal curing because of better growth of aluminate hydrates. In general, more hydration products in specimens with MK are able to fill pores and compact the microstructure; however, the incremental harmful pore volume is contrary to the presumptive result. It might be induced by the pore test method, which is inappropriate for evaluating macropores in concrete. Regardless, the improvement of resistance to the penetration of chloride is strongly dependent on the promotion of chloride binding capacity, not on optimizing pore structure.
+
+The high curing temperature reduces bound chloride ions and simultaneously degrades pore distribution, resulting in a significant decrease of the chloride diffusion coefficient. When cement is hydrated at high temperature, the reaction is more rapid than diffusion. A denser hydration product would tightly encompass hydrating cement and extremely retard subsequent hydration by inhibiting diffusion of ions. Furthermore, the hydrates would be distributed less unevenly [35]. The cement based materials would have a lower hydration degree and higher porosity under heated curing. Although the SCMs have preferable pozzolanic activity with elevated temperatures, they could only modify the limited areas that are surrounded by a dense hydration shell [36]. It definitely has a positive effect on improving the microstructure and effectively decreases the permeability of chloride.
+
+## 5. Conclusion
+
+This paper presents the results of comprehensive study on the permeability of chloride in steam cured HFPC concrete. The conclusions are as follows:
+
+- i. SF accelerates to generate more long-chain C-S-H gels, showing a reduction of bound chloride ions. However, these gels optimize the pore structure, with increasing gel pore and reducing harmful pore volume, resulting in the decline of chloride permeation.
+- ii. MK promotes formation of massive aluminate hydrates, such as AFm, and the incorporation of aluminium in C-S-H. These hydration products all obviously enhance binding capacity of chloride. However, the variations of hydrates do not have a positive effect on the pore distribution. The decrease in permeability of chloride in MK blended concrete corresponds to the increase of bound chloride.
+
+- iii. The elevated temperature not only decreases bound chloride ions but also degrades pore structure, and it is extremely detrimental to resistance of chloride penetration. However, the SCMs could mitigate this negative influence.
+
+Therefore, it is concluded that improving mechanisms of the chloride resistance induced by SF and MK are radically different, but could effectively reduce the permeability of chloride in steam cured HFPC concrete.
+
+## Acknowledgment
+
+This work was supported by National Key Research and Development Program of China (Project 2016YFB0303501) and National Natural Science Foundation of China (Project NO.51709209).
+
+## Conflict of interest
+
+All the authors declare that we do not have any commercial or associative conflicting interest in connection with the work submitted.
+
+## References
+
+- [1] A.A. Ramezanianpour, M.H. Khazali, P. Vosoughi, Effect of steam curing cycles on strength and durability of SCC: a case study in precast concrete, *Constr. Build. Mater.* 49 (2013) 807–813.
+- [2] S. Nie, S. Hu, F. Wang, P. Yuan, Y. Zhu, J. Ye, et al., Internal curing – a suitable method for improving the performance of heat-cured concrete, *Constr. Build. Mater.* 122 (2016) 294–301.
+- [3] F. Cassagnabère, G. Escadellias, M. Mouret, Study of the reactivity of cement/metakaolin binders at early age for specific use in steam cured precast concrete, *Constr. Build. Mater.* 23 (2) (2009) 775–784.
+- [4] P.K. Mehta, B. Gerwick, Cracking-corrosion interaction in concrete exposed to marine environment, *Concr. Int: Des Constr* 4 (1982) 45–51.
+- [5] D.W.S. Ho, C.W. Chua, C.T. Tam, Steam-cured concrete incorporating mineral admixtures, *Cem Con Res.* 31 (4) (2003) 519–527.
+- [6] B. Lothenbach, F. Winnefeld, C. Alder, E. Wieland, P. Lunk, Effect of temperature on the pore solution, microstructure and hydration products of Portland cement pastes, *Cem. Concr. Res.* 37 (2007) 483–491.
+- [7] Y. Cao, R.J. Detwiler, Backscattered electron imaging of cement pastes cured at elevated temperatures, *Cem. Concr. Res.* 25 (1995) 627–638.
+- [8] B.J. Liu, Y.J. Xie, J. Li, Influence of steam curing on the compressive strength of concrete containing supplementary cementing materials, *Cem. Concr. Res.* 35 (2005) 994–998.
+- [9] P.J. Tikalsky, D. Roy, B. Scheetz, T. Krize, Redefining cement characteristics for sulfate-resistant Portland cement, *Cem. Concr. Res.* 32 (8) (2002) 1239–1246.
+- [10] M.T. Gaztanaga, S. Goni, A.M. Guerrero, M.S. Hernandez, Carbonation of hydrated calcium aluminate cement and ordinary Portland cements of varying alkali content, *Proceedings of the 10th International Congress on the Chemistry of Cement*, vol. X, 1997.
+- [11] H.F.W. Taylor, *Cement Chemistry*, Thomas Telford, London, 1997.
+- [12] B. Camacho, M. Abdellkader, R. Pozo, M. Terrades, The Influence of Sulfuric Environments on Concretes elaborated with Sulfate Resistant Cements and Mineral Admixtures. Part 1: concrete exposed to Sodium Sulfate ( $\text{Na}_2\text{SO}_4$ ), *Revista de la Construcción* 12 (2) (2013) 16–31.
+- [13] F. Alapour, R. Hooton, Sulfate resistance of Portland and slag cement concretes exposed to sodium sulfate for 38 years, *ACI Mater. J.* 114 (3) (2017) 477–490.
+- [14] A. Emanuelson, E. Henderson, S. Hansen, Hydration of ferrite  $\text{Ca}_2\text{AlFeO}_5$  in the presence of sulphates and bases, *Cem. Concr. Res.* 26 (11) (1996) 1689–1694.
+- [15] A.K. Suryavanshi, J.D. Scantlebury, S.B. Lyon, The binding of chloride ions by sulphate resistant Portland cement, *Cem. Concr. Res.* 25 (3) (1995) 581–592.
+- [16] H. Toutanji, N. Delatte, S. Aggoun, R. Duval, A. Danson, Effect of supplementary cementitious materials on the compressive strength and durability of short-term cured concrete, *Cem. Concr. Res.* 34 (2) (2004) 311–319.
+- [17] L. Tang, *Chloride transport in concrete – measurement and prediction* PhD thesis, Chalmers University of Technology, Gothenburg, Sweden, 1996.
+- [18] NT Build 492. Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments. Nord test method, 1999.
+- [19] M. Thomas, R. Hooton, A. Scott, H. Zibara, The effect of supplementary cementitious materials on chloride binding in hardened cement paste, *Cem. Concr. Res.* 42 (1) (2012) 1–7.
+- [20] I. Elkhadiri, F. Puertas, The effect of curing temperature on sulphate-resistant cement hydration and strength, *Constr. Build. Mater.* 22 (7) (2008) 1331–1341.
+
+- [21] F.R. Andriolo, B.C. Sgarabozza, The use of pozzolans from calcined clays in preventing excessive expansion due to alkali-silica in some Brazilian dams, in: Proceedings of the 7th international conference of AAR, Grattan Bellow, New Jersey, 1986, pp. 66–70.
+- [22] K. Kopecksko, G. Balazs, Concrete with improved chloride binding and chloride resistivity by blended cements, *Adv. Mater. Sci. Eng.* 2017 (2017).
+- [23] Y. Fang, J. Chang, Microstructure changes of waste hydrated cement paste induced by accelerated carbonation, *Constr. Build. Mater.* 76 (2015) 360–365.
+- [24] J. Dweck, P. Ferreira da Silva, P. Büchler, F. Cartledge, Study by thermogravimetry of the evolution of ettringite phase during type II Portland cement hydration, *J. Therm. Anal. Calorim.* 69 (2002) 179–186.
+- [25] P. Shen, L. Lu, W. Chen, F. Wang, S. Hu, Efficiency of metakaolin in steam cured high strength concrete, *Constr. Build. Mater.* 152 (2017) 357–366.
+- [26] C. Porteneuve et al., Water leaching of high and ultra-high performance concrete: a nuclear magnetic resonance study, *C. R. Acad. Sci.-Ser. IIC-Chem.* 4 (11) (2001) 809–814.
+- [27] M. Zhang, H. Li, Pore structure and chloride permeability of concrete containing nano-particles for pavement, *Constr. Build. Mater.* 25 (2) (2011) 608–616.
+- [28] Q. Zeng, K. Li, T. Fen-Chong, P. Dangla, Pore structure characterization of cement pastes blended with high-volume fly-ash, *Cem. Concr. Res.* 42 (1) (2012) 194–204.
+- [29] O. Wowra, M.J. Setzer, Sorption of chlorides on hydrated cements and  $C_3S$  pastes, in: M.J. Setzer, R. Auberg (Eds.), *Frost Resistance of Concrete*, E & FN Spon, London, 1997, pp. 147–153.
+- [30] C. Arya, Y. Xu, Effect of cement type on chloride binding and corrosion of steel in concrete, *Cem. Concr. Res.* 25 (4) (1995) 893–902.
+- [31] D.F.H. Rasheeduzaifar, S. Ehtesham Hussain, A.S. Al-Gahtani, Pore solution composition and reinforcement corrosion characteristics of microsilica blended cement concrete, *Cem. Concr. Res.* 21 (6) (1991) 1035–1047.
+- [32] J.J. Beaudoin, V.S. Ramachandran, R.F. Feldman, Interaction of chloride and C-S-H, *Cem. Concr. Res.* 20 (6) (1990) 875–883.
+- [33] Zibara Hassan, Binding of external chloride by cement pastes PhD thesis, Department of Building Materials, University of Toronto, Canada, 2001.
+- [34] A. Mesbah, C. Cau-dit-Coumes, F. Frizon, F. Leroux, J. Ravaux, G. Renaudin, A New investigation of the  $Cl^- - CO_3^{2-}$  substitution in AFm phases, *J. Am. Ceram. Soc.* 94 (6) (2011) 1901–1910.
+- [35] M.C. Garci Juenger, H.M. Jennings, The use of nitrogen adsorption to assess the microstructure of cement paste, *Cem. Concr. Res.* 31 (6) (2001) 883–892.
+- [36] K.L. Scrivener, The effect of heat treatment of inner product C-S-H, *Cem. Concr. Res.* 22 (6) (1992) 1224–1226.

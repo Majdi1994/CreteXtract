@@ -1,0 +1,475 @@
+
+
+# Effect of Curing Condition on Resistance to Chloride Ingress in Concrete Using Ground Granulated Blast Furnace Slag
+
+JangHyun Park <sup>1</sup>![ORCID icon](c3d993ca47bfe2a953c700506ce31fa0_img.jpg), Cheol Park <sup>2</sup>, SungHyung Joh <sup>2</sup> and HanSeung Lee <sup>3,\*</sup>
+
+- <sup>1</sup> Architectural Engineering, Hanyang University, Seoul 04763, Korea; narus7@hanyang.ac.kr  
+<sup>2</sup> Concrete Research Office, Technology Research Center, Ssangyong Cement Industrial Co., Ltd., Daejeon 34115, Korea; chpark@ssyc.co.kr (C.P.); kurisuma@ssyc.co.kr (S.J.)  
+<sup>3</sup> School of Architecture and Architectural Engineering, Hanyang University, ERICA, Ansan 15588, Korea  
+\* Correspondence: ercleehs@hanyang.ac.kr; Tel.: +82-10-6229-9494
+
+Received: 4 September 2019; Accepted: 28 September 2019; Published: 2 October 2019
+
+![Check for updates icon](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+Check for updates icon
+
+**Abstract:** Changes in the salt attack resistance of concrete using ground granulated blast furnace slag (GGBFS) were examined based on different curing conditions. These conditions were divided into air and underwater curing. Three concrete mixes with GGBFS replacement ratios of 0% (control group), 30% and 60% were fabricated. Then, evaluation of concrete compressive strength, evaluation of chloride ion diffusion coefficient and electrochemical impedance spectroscopy (EIS) were performed. As the GGBFS replacement ratio increased, the concrete compressive strength of the air cured specimens decreased compared to the underwater cured specimens. With respect to the chloride ion diffusion coefficient measurements, the coefficient decreased as the GGBFS replacement ratio increased. However, the diffusion coefficient of the air cured specimen relative to the underwater cured ones increased up to two times. The EIS results showed that as the GGBFS replacement ratio increased,  $|Z|$  increased in every frequency range. However, the  $|Z|$  of the air cured specimen was lower than the underwater cured one. This showed the same tendency as the evaluation results of the chloride ion diffusion coefficient.
+
+**Keywords:** concrete; salt attack; ground granulated blast furnace slag; curing condition; diffusion coefficient; electrochemical impedance spectroscopy
+
+## 1. Introduction
+
+The performance of concrete is determined by its strength and durability. As the durability of concrete has recently emerged as a critical social issue, the development of high-quality concrete with high durability is urgently needed. The most important problem affecting the durability of reinforced concrete is the deterioration of embedded rebars due to corrosion [1,2]. The rebars embedded in concrete are protected from corrosion by stable oxide films that are formed on the surfaces in the strong alkaline (pH between 12.5 and 14) cement environment. However, the rebars are corroded by the reduced pH because of the neutralization of concrete or the penetration of chloride ions. The volume of the rebars thus increases because of the corrosion products resulting from the corrosion of rebars, which causes concrete cracks [3–5].
+
+Reinforced concrete structures in areas affected by the marine environment require considerable maintenance costs owing to rebar corrosion caused by chloride ion penetration. The construction of reinforced concrete structures with excellent resistance to the marine environment is critical, not only from the point of view of stability of the structure, but also from the economic aspect [6–8]. One method to improve the durability of concrete against salt damage is to use additives such as blast furnace slag
+
+fine powder or fly ash, which are known to be effective at blocking intrusion by harmful elements such as chloride ions, by rendering a dense pore structures to concrete [9–15].
+
+It has been reported in literature that using these additives in concrete is environmentally friendly because it helps reduce CO<sub>2</sub> emissions into the atmosphere [16]. Furthermore, it is known that the additives considerably decrease the permeability and diffusion rate of water and chloride ions in hardened concrete, suppress the sulfate and alkali-aggregate reactions and prevent corrosion of the rebars [17–30].
+
+However, one problem that has been continuously noted is that the replacement of cement with ground granulated blast furnace slag (GGBFS) is associated with high variations in quality and high dependency on the curing environment. In particular, with regard to the curing environment, it is reported that when cement is replaced with GGBFS, the pore structure of concrete changes greatly among underwater curing, air dry curing and carbonation [31–37]. Furthermore, it is reported that the formation of pores is closely related to the material curing environment and the pore size and distribution inside concrete are closely related to the penetration and diffusion of deteriorating factors outside the concrete [28,34,35,38–41].
+
+Thus, when GGBFS is used in concrete, the curing conditions have a high correlation with resistance performance against the deteriorating factors of concrete. Therefore, systematic research is required on the variation of resistance of concrete with GGBFS to salt damage according to the curing conditions. To evaluate the effects of curing conditions on concrete containing GGBFS, in this study, the chloride ion penetration resistance of concrete was measured and compared for different curing environments for concrete specimens that were further divided as air-dry cured and underwater cured. Furthermore, the impedances of rebars embedded in concrete were measured and compared. The results of this study are expected to provide basic data on the effects of curing conditions on resistance to chloride ingress of concrete with GGBFS.
+
+## 2. Materials and Specimens
+
+### 2.1. Materials
+
+Type 1 ordinary Portland cement (OPC) of ASTM C 150 [42] with a density of 3.15 g/cm<sup>3</sup> (S Company, Seoul, South Korea) was used in this study. In addition, Grade-80 GGBFS of ASTM C 989 [43] with a Blaine fineness of 4000 cm<sup>2</sup>/g (S Company, Seoul, South Korea) was used. Table 1 lists the chemical compositions according to the binder.
+
+**Table 1.** Chemical compositions of cement and ground granulated blast furnace slag (GGBFS).
+
+| Name  | Chemical Compositions (%) |                                |                  |                                |       |      |                 |                  |      |       |
+|-------|---------------------------|--------------------------------|------------------|--------------------------------|-------|------|-----------------|------------------|------|-------|
+|       | SiO <sub>2</sub>          | Al <sub>2</sub> O <sub>3</sub> | TiO <sub>2</sub> | Fe <sub>2</sub> O <sub>3</sub> | CaO   | MgO  | SO <sub>3</sub> | K <sub>2</sub> O | etc. | L.O.I |
+| OPC   | 19.74                     | 5.33                           | 0.30             | 2.93                           | 61.74 | 3.78 | 2.47            | 0.89             | 2.82 | 2.3   |
+| GGBFS | 33.35                     | 13.36                          | 0.59             | 0.33                           | 44.62 | 4.12 | 2.69            | 0.41             | 0.53 | 0.1   |
+
+To reduce the effect of aggregates between the rebar and concrete cover, the maximum size of coarse aggregates was limited to 13 mm and the fine aggregates were prepared by mixing crushed sand and washed sea sand. In South Korea, it is common to use a combination of crushed aggregates and washed (decontaminated chloride) sea sand owing to the depletion of river sand [44,45]. The superplasticizer and air-entering & high-range water reducing agent were used together to secure the fluidity and air contents of concrete. Also, to control the effects of chloride ion in chemical admixture, the admixture from S company (South Korea) were used, which are not contained chloride ions.
+
+### 2.2. Concrete Mix Proportion
+
+For this experiment, nine types of concrete specimens were prepared according to the GGBFS replacement ratio and W/B ratio: three GGBFS replacement ratios of OPC 100%, OPC 70% + GGBFS
+
+30% and OPC 40% + GGBFS 60% and three W/B ratios of 40%, 50% and 60%. Table 2 lists the concrete mix proportions according to the experiment levels.
+
+**Table 2.** Concrete mix proportion.
+
+| Name   | W/B (%) | Unit Weight (kg/m <sup>3</sup> ) |     |        |                 |                 | Unit Weight (g/m <sup>3</sup> ) |      |      |
+|--------|---------|----------------------------------|-----|--------|-----------------|-----------------|---------------------------------|------|------|
+|        |         | W                                | C   | GG BFS | S1 <sup>1</sup> | S2 <sup>2</sup> | G <sup>3</sup>                  | S.P. | A.E. |
+| OPC-40 | 40      | 180                              | 450 | -      | 553             | 240             | 867                             | 3600 | 150  |
+| OPC-50 | 50      | 180                              | 360 | -      | 607             | 260             | 867                             | 3240 | 117  |
+| OPC-60 | 60      | 180                              | 300 | -      | 640             | 273             | 867                             | 3007 | 93   |
+| S3-40  | 40      | 180                              | 315 | 135    | 547             | 240             | 867                             | 3150 | 157  |
+| S3-50  | 50      | 180                              | 252 | 108    | 600             | 260             | 867                             | 2880 | 130  |
+| S3-60  | 60      | 180                              | 210 | 90     | 640             | 273             | 867                             | 2400 | 120  |
+| S6-40  | 40      | 180                              | 180 | 270    | 540             | 233             | 867                             | 2700 | 430  |
+| S6-50  | 50      | 180                              | 144 | 216    | 600             | 253             | 867                             | 2160 | 300  |
+| S6-60  | 60      | 180                              | 120 | 180    | 633             | 267             | 867                             | 2100 | 250  |
+
+<sup>1</sup> Crushed Sand, <sup>2</sup> Sea Sand (Washed), <sup>3</sup> Maximum size of coarse aggregate: 13 mm.
+
+### 2.3. Specimens
+
+#### 2.3.1. Specimen for Chloride Ion Migration Coefficient of Concrete
+
+Immediately after the concrete was mixed for specimen fabrication, it was poured into a  $\varnothing 100 \times 200$  mm cylindrical mold and sealed. The specimen was demolded 24 h later and cured for 28 days. After the curing was complete, the specimen was cut into samples of height 50 mm and the two samples from the middle of the specimen were used. Figure 1 shows the schematic diagram of the concrete specimens for chloride penetration test [46].
+
+![Figure 1: Schematic diagram of specimen for chloride penetration test. The diagram shows a large cylindrical specimen with a diameter of 100 mm and a height of 200 mm. A central portion of the specimen is highlighted with a dashed yellow box. An arrow points from this central portion to a smaller diagram showing two separate cylindrical samples, each with a diameter of 100 mm and a height of 50 mm, representing the cut samples used for testing.](9d71890acd754a1325e9415e44a7dacb_img.jpg)
+
+Figure 1: Schematic diagram of specimen for chloride penetration test. The diagram shows a large cylindrical specimen with a diameter of 100 mm and a height of 200 mm. A central portion of the specimen is highlighted with a dashed yellow box. An arrow points from this central portion to a smaller diagram showing two separate cylindrical samples, each with a diameter of 100 mm and a height of 50 mm, representing the cut samples used for testing.
+
+**Figure 1.** Schematic diagram of specimen for chloride penetration test.
+
+#### 2.3.2. Specimen for Electrochemical Measurements
+
+The reinforced concrete specimens were prepared by fixing a  $\varnothing 13$  mm rebar at the center of the  $\varnothing 100 \times 200$  mm cylindrical mold and then pouring the concrete into the mold. For the rebar embedded in the concrete, SD-400 deformed rebars were used. After the rebar surface was cleaned by grit blast, an epoxy coating was applied to the surface and only a length of 100 mm at the center of the concrete specimen was exposed. Figure 2 shows a schematic of the fabricated reinforced concrete specimen.
+
+![Figure 2: Schematic diagram of specimen for electrochemical measurement. The left side shows a top-down view of a cylindrical specimen with a diameter of 100 mm and a central hole with a diameter of 44 mm and a depth of 13 mm. The right side shows a side view of the specimen with a height of 200 mm, a diameter of 100 mm, and a central hole with a diameter of 44 mm and a depth of 13 mm. A green vertical bar is shown on the top surface of the specimen in the side view.](ddfe517a5ad9c77c89a57a5e780b24ca_img.jpg)
+
+Figure 2: Schematic diagram of specimen for electrochemical measurement. The left side shows a top-down view of a cylindrical specimen with a diameter of 100 mm and a central hole with a diameter of 44 mm and a depth of 13 mm. The right side shows a side view of the specimen with a height of 200 mm, a diameter of 100 mm, and a central hole with a diameter of 44 mm and a depth of 13 mm. A green vertical bar is shown on the top surface of the specimen in the side view.
+
+**Figure 2.** Schematic diagram of specimen for electrochemical measurement.
+
+#### 2.3.3. Curing Method
+
+To compare the salt damage resistances of concrete specimens according to the curing conditions, the concrete specimen poured in the mold was demolded after 24 h. Then, the concrete specimens were cured separately for by air and underwater curing for 28 days. The air curing conditions were a temperature of  $20 \pm 2^\circ\text{C}$  and relative humidity of  $60 \pm 5\%$ . For underwater curing, the specimen was completely immersed in water at a temperature of  $20 \pm 2^\circ\text{C}$ .
+
+## 3. Experimental Method
+
+### 3.1. Evaluation of Concrete Compressive Strength
+
+The concrete compressive strength was evaluated in accordance with ASTM C39 [47] at 3, 7 and 28 days of curing. For each experimental level, nine cylindrical concrete specimens of  $\varnothing 100 \times 200$  mm were fabricated. The concrete compressive strengths of three specimens were measured simultaneously and their average value was used.
+
+### 3.2. Evaluation of Resistance to Chloride Ion Penetration of Concrete
+
+To evaluate resistance to chloride ingress of concrete, it is most accurate to conduct exposure test. However, exposure test need a very long time. Therefore, it is common to evaluate the resistance and diffusion coefficient of harmful ions of concrete using electrochemical acceleration. In general, ASTM C 1202 and NT-BUILD 492 are used for evaluating chloride ingress in concrete. In this study, among the chloride ion penetration resistance evaluation methods, the chloride migration coefficient from non-steady-state migration experiments were conducted by NT BUILD 492 [46], which is a northern European regulation often used as a quantitative evaluation method. Figure 3 shows the schematic of the cells configured for this experiment and photographs of the installed experimental setup.
+
+![Figure 3(a): Schematic diagram of the migration set-up. A cylindrical concrete specimen is placed in a cell. The cell is filled with a 0.3N NaOH solution (Anolyte) on the right and a 10% NaCl solution (Catholyte) on the left. An anode is placed in the NaOH solution and a cathode is placed in the NaCl solution. A rubber sleeve is used to seal the cell. A potential (DC) is applied across the anode and cathode.](4676c063222d5d8f1cd1204331748b72_img.jpg)
+
+Figure 3(a): Schematic diagram of the migration set-up. A cylindrical concrete specimen is placed in a cell. The cell is filled with a 0.3N NaOH solution (Anolyte) on the right and a 10% NaCl solution (Catholyte) on the left. An anode is placed in the NaOH solution and a cathode is placed in the NaCl solution. A rubber sleeve is used to seal the cell. A potential (DC) is applied across the anode and cathode.
+
+![Figure 3(b): Photograph image of NT BUILD 492 Test setup. The setup consists of several cells containing concrete specimens, connected to a power supply and monitoring equipment. The cells are placed on a table, and various wires and cables are connected to the equipment.](8d5dd461d53a81859a9ae0d04d9bbaec_img.jpg)
+
+Figure 3(b): Photograph image of NT BUILD 492 Test setup. The setup consists of several cells containing concrete specimens, connected to a power supply and monitoring equipment. The cells are placed on a table, and various wires and cables are connected to the equipment.
+
+**Figure 3.** (a) One arrangement of the migration set-up; (b) Photograph image of NT BUILD 492 Test setup.
+
+This experiment is a non-steady-state electric migration experiment to determine the chloride migration coefficient of the repair material composed of concrete, mortar and cement. Concrete specimens of size  $\emptyset 100 \times 50$  mm were prepared, saturated  $\text{Ca}(\text{OH})_2$  solution was filled in a desiccator using a vacuum pump and the specimen was immersed in the solution. The inside of the desiccator was maintained in a vacuum state using a vacuum pump and the pores in the concrete were filled with saturated  $\text{Ca}(\text{OH})_2$  solution. When the pretreatment was complete, chloride ion diffusion cells were prepared as shown in Figure 4. The anode was filled with 0.3M NaOH and the cathode was filled with 10% NaOH solution. Then, the initial current value ( $I_{30\text{V}}$ ) was measured. Next, the actual applied voltage was adjusted by finding the range of current according to the initial value in Table 3. The chloride ion penetration resistance was tested using the potential difference by selecting an appropriate time according to the current.
+
+![Schematic diagram of electrochemical impedance spectroscopy (EIS) experiment. A cylindrical concrete specimen is immersed in a 3.5 wt% NaCl solution. The specimen is connected to a potentiostat. The Working Electrode (WE) is a steel bar embedded in the specimen. The Counter Electrode (CE) is a SUS (stainless steel) rod. The Reference Electrode (RE) is an Ag/AgCl electrode. The potentiostat has three terminals: WE (blue), RE (red), and CE (black). The diagram shows the connections from the potentiostat to the electrodes. Dimensions of 4.4mm are indicated for the electrode lengths within the solution.](aa81b9b80bd1e3d723922b3a033564a2_img.jpg)
+
+Schematic diagram of electrochemical impedance spectroscopy (EIS) experiment. A cylindrical concrete specimen is immersed in a 3.5 wt% NaCl solution. The specimen is connected to a potentiostat. The Working Electrode (WE) is a steel bar embedded in the specimen. The Counter Electrode (CE) is a SUS (stainless steel) rod. The Reference Electrode (RE) is an Ag/AgCl electrode. The potentiostat has three terminals: WE (blue), RE (red), and CE (black). The diagram shows the connections from the potentiostat to the electrodes. Dimensions of 4.4mm are indicated for the electrode lengths within the solution.
+
+Figure 4. Schematic diagram of electrochemical impedance spectroscopy (EIS) experiment.
+
+Table 3. Test voltage and duration for concrete specimen with normal binder content [46].
+
+| Initial Current $I_{30\text{V}}$<br>(with 30V) (mA) | Applied Voltage $U$<br>(after Adjustment) (V) | Possible New Initial<br>Current $I_0$ (mA) | Test Duration<br>(Hour) |
+|-----------------------------------------------------|-----------------------------------------------|--------------------------------------------|-------------------------|
+| $I_0 < 5$                                           | 60                                            | $I_0 < 10$                                 | 96                      |
+| $5 \le I_0 < 10$                                    | 60                                            | $10 \le I_0 < 20$                          | 48                      |
+| $10 \le I_0 < 15$                                   | 60                                            | $20 \le I_0 < 30$                          | 24                      |
+| $15 \le I_0 < 20$                                   | 50                                            | $25 \le I_0 < 35$                          | 24                      |
+| $20 \le I_0 < 30$                                   | 40                                            | $25 \le I_0 < 40$                          | 24                      |
+| $30 \le I_0 < 40$                                   | 35                                            | $35 \le I_0 < 50$                          | 24                      |
+| $40 \le I_0 < 60$                                   | 30                                            | $40 \le I_0 < 60$                          | 24                      |
+| $60 \le I_0 < 90$                                   | 25                                            | $50 \le I_0 < 75$                          | 24                      |
+| $90 \le I_0 < 120$                                  | 20                                            | $60 \le I_0 < 80$                          | 24                      |
+| $120 \le I_0 < 180$                                 | 15                                            | $60 \le I_0 < 90$                          | 24                      |
+| $180 \le I_0 < 360$                                 | 10                                            | $60 \le I_0 < 120$                         | 24                      |
+| $I_0 \ge 360$                                       | 10                                            | $I_0 \ge 120$                              | 6                       |
+
+After the test, the specimen was split in the axial direction into two pieces. When 0.1N  $\text{AgNO}_3$  solution was sprayed on the split section, discolored parts appeared on the specimen depending on the penetration depth of the chloride ions. The diffusion coefficient was determined using the average of seven measurements in 10 mm intervals of the chloride penetration depth.
+
+Equation (1) is used to estimate the diffusion coefficient from the chloride ion penetration depth [46].
+
+$$D_{nssm} = \frac{0.0239(273 + T)L}{(U - 2)t} \left( x_d - 0.0238 \sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right) \quad (1)$$
+
+where
+
+$D_{nssm}$  is a non-steady-state migration coefficient ( $\times 10^{-12}$   $\text{m}^2/\text{s}$ )
+
+$U$  is the absolute value of the applied voltage (V)
+
+$T$  is the average of the initial and final temperatures in the anolyte solution ( $^{\circ}\text{C}$ )
+
+$L$  is the thickness of the specimen (mm)
+
+$x_d$  is the average value of the penetration depths (mm)
+
+$t$  is the test duration (hour)
+
+### 3.3. Electrochemical Measurement
+
+The impedance of the embedded rebar based on the concrete mix and curing conditions was measured using electrochemical impedance spectroscopy (EIS). The experimental apparatus used in this experiment included a Potentiostat (PGSTAT302N, Metrohm Autolab, Kanaalweg, Utrecht, Netherlands). The three-electrode system for the experiment was setup using the rebar as the working electrode (WE), STS304 as the counter electrode (CE) and Ag/AgCl as the reference electrode (RE). Table 4 outlines the EIS experiment and Figure 4 shows a schematic of the cells configured for this experiment [48–50].
+
+**Table 4.** Experimental overview of EIS experiment.
+
+| Frequency Range | $10^5 \sim 10^{-2}$ Hz                    |
+|-----------------|-------------------------------------------|
+| Specimen Size   | $\varnothing 100 \times 200 \text{ mm}^2$ |
+| Cover concrete  | 44 mm                                     |
+| WE              | $\varnothing 13 \text{ mm rebar (SD400)}$ |
+| RE              | Ag/AgCl                                   |
+| CE              | STS 304                                   |
+
+According to electrochemical theory, a simple electrochemical electrode system can be described by an equivalent circuit [48–50], as shown in Figure 5.
+
+![Schematic diagram of a simple electrochemical electrode system. An input signal is connected to a resistor labeled R_s (solution resistance). This is followed by a parallel combination of a capacitor labeled C_dl (double layer capacitance) and a resistor labeled R_p (polarization resistance). The output is taken from the node between C_dl and R_p.](43fec6623ab9cb223a9ff74e2d2a4402_img.jpg)
+
+Schematic diagram of a simple electrochemical electrode system. An input signal is connected to a resistor labeled R\_s (solution resistance). This is followed by a parallel combination of a capacitor labeled C\_dl (double layer capacitance) and a resistor labeled R\_p (polarization resistance). The output is taken from the node between C\_dl and R\_p.
+
+**Figure 5.** Schematic diagram of a simple electrochemical electrode system.
+
+Here,  $R_s$  denotes the solution resistance,  $C_{dl}$  denotes the capacitance of an electrical double layer and  $R_p$  denotes the polarization resistance by charge transfer reaction. Figure 6 shows a Bode plot corresponding to the impedance result graphs for Figure 5.
+
+![Bode modulus plot of EIS. The y-axis is labeled |Z| / Ω cm² and the x-axis is labeled Frequency / Hz. The plot shows a high-frequency plateau at R_s + R_p, a mid-frequency plateau at R_s, and a low-frequency plateau at R_s. The transition between the high and mid-frequency plateaus is labeled R_p.](6a412ce0ee3ac6bd290d214edd54c1da_img.jpg)
+
+Bode modulus plot of EIS. The y-axis is labeled |Z| / Ω cm² and the x-axis is labeled Frequency / Hz. The plot shows a high-frequency plateau at R\_s + R\_p, a mid-frequency plateau at R\_s, and a low-frequency plateau at R\_s. The transition between the high and mid-frequency plateaus is labeled R\_p.
+
+**Figure 6.** Bode modulus plot of EIS.
+
+$R_s$  corresponds to the impedance of the highest frequency and  $R_s + R_p$  corresponds to the impedance of the lowest frequency. Regarding the rebars embedded in concrete, the  $R_p$  of the rebar is composed of the resistance of the film  $R_f$  and the charge transfer resistance  $R_{ct}$  [48–53]. Therefore, the corrosion resistance performance of the rebars can be represented by  $R_p$ . In the EIS experiment, it can be assumed that the value of the Bode plot at 100 kHz is equal to  $R_s$  and the value of the plot at 0.1 Hz is equal to  $R_s + R_p$ . Therefore,  $R_p$  can be calculated.
+
+## 4. Results and Discussion
+
+### 4.1. Result of Concrete Compressive Strength
+
+Table 5 shows the concrete compressive strength for each experimental level according to the curing conditions and age. Figure 7 shows the changes in concrete compressive strengths according to the curing conditions and age.
+
+**Table 5.** Result of compressive strength test.
+
+| Name   |      | Compressive Strength (MPa) |      |      | Rate of Change<br>28d (%) |
+|--------|------|----------------------------|------|------|---------------------------|
+|        |      | 3d                         | 7d   | 28d  |                           |
+| OPC-40 | W *  | 35.9                       | 42.3 | 51.7 | -7.43                     |
+|        | A ** | 35.8                       | 42.7 | 47.8 |                           |
+| OPC-50 | W    | 26.1                       | 32.7 | 41.1 | -5.79                     |
+|        | A    | 25.9                       | 32.7 | 38.7 |                           |
+| OPC-60 | W    | 18.4                       | 23.2 | 30.0 | -2.66                     |
+|        | A    | 18.0                       | 23.2 | 29.2 |                           |
+| S3-40  | W    | 28.3                       | 37.8 | 53.6 | -7.58                     |
+|        | A    | 27.2                       | 37.8 | 49.5 |                           |
+| S3-50  | W    | 19.6                       | 28.9 | 43.9 | -13.28                    |
+|        | A    | 19.4                       | 28.9 | 38.1 |                           |
+| S3-60  | W    | 13.6                       | 22.6 | 34.0 | -17.06                    |
+|        | A    | 13.6                       | 20.9 | 28.2 |                           |
+| S6-40  | W    | 25.2                       | 40.8 | 50.7 | -9.61                     |
+|        | A    | 24.7                       | 37.1 | 45.8 |                           |
+| S6-50  | W    | 17.3                       | 30.1 | 42.7 | -15.85                    |
+|        | A    | 16.6                       | 28.8 | 35.9 |                           |
+| S6-60  | W    | 11.8                       | 22.4 | 33.4 | -17.98                    |
+|        | A    | 11.8                       | 20.9 | 27.4 |                           |
+
+![Figure 7. Cont. shows two line graphs (a) and (b) plotting Compressive Strength (MPa) against Curing Time (day) for various concrete mixtures. Graph (a) shows OPC-40-A, OPC-40-W, OPC-50-A, and OPC-50-W. Graph (b) shows S3-40-A, S3-40-W, S3-50-A, S3-50-W, S3-60-A, and S3-60-W. In both graphs, strength increases over time, with water-cured (W) samples generally showing higher strength than air-cured (A) samples. Dashed lines represent the trend for air-cured samples, while solid lines represent water-cured samples.](023b142f90e1253702ac88b18380d3ec_img.jpg)
+
+**(a)**
+
+**(b)**
+
+Figure 7. Cont. shows two line graphs (a) and (b) plotting Compressive Strength (MPa) against Curing Time (day) for various concrete mixtures. Graph (a) shows OPC-40-A, OPC-40-W, OPC-50-A, and OPC-50-W. Graph (b) shows S3-40-A, S3-40-W, S3-50-A, S3-50-W, S3-60-A, and S3-60-W. In both graphs, strength increases over time, with water-cured (W) samples generally showing higher strength than air-cured (A) samples. Dashed lines represent the trend for air-cured samples, while solid lines represent water-cured samples.
+
+**Figure 7. Cont.**
+
+![Figure 7: (c) Compressive strength (MPa) vs. Curing Time (day) for OPC 40% + GGBFS 60% mixtures. (d) Reduction rate of Compressive strength (%) vs. W/B Ratio (%) for OPC, S3, and S6 mixtures.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 7 consists of two line graphs. Graph (c) plots Compressive Strength (MPa) on the y-axis (0 to 60) against Curing Time (day) on the x-axis (0 to 30). It shows six data series: S6-40-A (dashed line with 'x' markers), S6-40-W (solid line with square markers), S6-50-A (dashed line with 'x' markers), S6-50-W (solid line with triangle markers), S6-60-A (dashed line with 'x' markers), and S6-60-W (solid line with circle markers). All series show an upward trend, with underwater curing (W) generally resulting in higher strength than air-drying (A) for the same mixture. Graph (d) plots the Reduction rate of Compressive strength (%) on the y-axis (0 to 20) against the W/B Ratio (%) on the x-axis (40 to 60). It shows three data series: OPC (solid line with square markers), S3 (dashed line with triangle markers), and S6 (solid line with circle markers). The reduction rate increases with the W/B ratio for all series, with S6 showing the highest reduction rate and OPC the lowest.
+
+| Curing Time (day) | S6-40-A | S6-40-W | S6-50-A | S6-50-W | S6-60-A | S6-60-W |
+|-------------------|---------|---------|---------|---------|---------|---------|
+| 5                 | 15      | 25      | 18      | 30      | 12      | 22      |
+| 10                | 20      | 35      | 22      | 35      | 15      | 25      |
+| 20                | 25      | 45      | 28      | 40      | 18      | 30      |
+| 28                | 30      | 50      | 32      | 45      | 20      | 35      |
+
+| W/B Ratio (%) | OPC | S3 | S6 |
+|---------------|-----|----|----|
+| 40            | 10  | 8  | 12 |
+| 50            | 5   | 15 | 18 |
+| 60            | 2   | 18 | 20 |
+
+Figure 7: (c) Compressive strength (MPa) vs. Curing Time (day) for OPC 40% + GGBFS 60% mixtures. (d) Reduction rate of Compressive strength (%) vs. W/B Ratio (%) for OPC, S3, and S6 mixtures.
+
+**Figure 7.** Compressive strength of concrete according to curing day and curing condition. (a) Ordinary Portland cement (OPC), (b) OPC 70% + GGBFS 30%, (c) OPC 40% + GGBFS 60%, (d) Reduction rate of Compressive strength according to W/B(28d).
+
+Equation (2) is used for estimating the rate of change for compressive strength by curing condition.
+
+$$Rate\ of\ change(\%) = \frac{IA - UW}{UW} \times 100\ (\%) \quad (2)$$
+
+where
+
+$UW$  is the result of underwater curing condition
+
+$IA$  is the result of air-dry curing condition
+
+The descending order of the measured initial compressive strengths of the concretes is  $OPC > S3 > S6$ . However, the 28-day compressive strength of the S3-40-W specimen was 53.6 MPa, which is higher than the 51.7 MPa of the OPC-40-W specimen. The difference was less than 2 MPa, which is not large. This seems to be due to the expression of compressive strength caused by the latent hydraulic activity of the GGBFS. In every specimen, the tendency of decreasing compressive strength with increasing W/B ratio was observed [24,31,39].
+
+In particular, the concrete mixed with GGBFS showed higher dependence on underwater curing for the strength expression than on the OPC. The strength reduction rate of the air-dry cured specimen relative to the underwater cured specimen was less than 8% for the OPC. However, the concrete mixed with additives showed 10–20% strength reduction rates at most levels. The OPC showed a lower strength reduction rate as the W/B increased. This seems to be because many hydration products were generated by the hydration reaction of cement as there was sufficient curing water. The specimen mixed with GGBFS showed a higher strength reduction rate as the W/B increased. This is attributed to the fact that the curing water was insufficient for latent hydraulic activity of the GGBFS and the generation of hydration products decreased owing to the lower absolute quantity of cement. Furthermore, the low age (28 d) was assumed to have had an effect as well. The S3-40 specimen showed a low strength reduction rate. This seems to be because the amount of mix water was sufficient for hydration of the cement and the GGBFS also partially showed latent hydraulic activity [24,39].
+
+Furthermore, the concrete mixed with GGBFS that was air cured showed limited strength expression because the inside of the concrete was not dense owing to slow hydration reaction speed. This is also expected to affect the penetration resistance of chloride ions, which is affected by the porosity. Consequently, as the W/B is lower in the air curing condition, proper mixing of the GGBFS will be more effective in delaying rebar corrosion due to salt damage [24,39].
+
+### 4.2. Results of Chloride Ion Diffusion Coefficient of Concrete
+
+Table 6 and Figure 8 show the chloride ion diffusion coefficient changes of concrete at each experimental level according to the curing conditions and W/B ratio.
+
+**Table 6.** Result of Chloride diffusion coefficient of concrete according to curing condition.
+
+| Name   |   | Chloride Diffusion Coefficient<br>(28d) ( $\times 10^{-12}$ m <sup>2</sup> /s) | Rate of Change<br>(%) |
+|--------|---|--------------------------------------------------------------------------------|-----------------------|
+| OPC-40 | W | 9.92                                                                           | 28.53                 |
+|        | A | 12.75                                                                          |                       |
+| OPC-50 | W | 16.56                                                                          | 15.70                 |
+|        | A | 19.16                                                                          |                       |
+| OPC-60 | W | 22.05                                                                          | 17.94                 |
+|        | A | 37.03                                                                          |                       |
+| S3-40  | W | 4.47                                                                           | -0.45                 |
+|        | A | 4.45                                                                           |                       |
+| S3-50  | W | 5.41                                                                           | 33.83                 |
+|        | A | 7.24                                                                           |                       |
+| S3-60  | W | 7.42                                                                           | 111.19                |
+|        | A | 15.67                                                                          |                       |
+| S6-40  | W | 2.51                                                                           | 52.99                 |
+|        | A | 3.84                                                                           |                       |
+| S6-50  | W | 3.24                                                                           | 87.96                 |
+|        | A | 6.09                                                                           |                       |
+| S6-60  | W | 4.12                                                                           | 96.60                 |
+|        | A | 8.10                                                                           |                       |
+
+As a result of NT BUILD 492 test, Chloride ion diffusion coefficient increase according to W/B ratio increase. All 28-days air-dry cured specimens show higher chloride ion diffusion coefficient than all 28-days under-water cured specimens. Also, Increase rate of chloride ion diffusion coefficient of air-cured specimens by W/B are higher than one of water-cured specimens. Only the S3-40 specimen showed no change in the concrete chloride diffusion coefficient according to curing condition under the condition of W/B 40%. This seems to be because under the air curing condition at GGBFS and W/B replacements of 30% and 40%, dense pore structures were formed by the hydration of concrete and the latent hydraulic activity of GGBFS. In addition, at the W/B of 50% and 60% conditions, the chloride ion diffusion coefficient of the air cured specimen was higher than that of the underwater cured specimen. It was found that as the W/B increased, the chloride diffusion coefficient of the concrete according to the curing conditions increased [39].
+
+In the case of the OPC specimens, the increase rate of the concrete chloride diffusion coefficient decreased by the curing condition as the W/B increased. However, in the case of the OPC with GGBFS specimens, the increase rate of the concrete chloride diffusion by curing condition increased as the W/B increased. The increase rate of OPC was lowest at 17.94% but the increase by absolute value was the highest. The specimen that showed the highest increase rate was S3. The increase rate of the chloride diffusion coefficient of S3 was the lowest at 40% W/B but it was 111% at 60% W/B. All specimens using GGBFS showed high increase rates of chloride diffusion coefficient by the curing conditions as the W/B increased. This is consistent with the tendency of decreasing compressive strength of the air cured concrete relative to the underwater cured concrete mentioned in Section 4.1. This is attributed to the fact that the pore water was not sufficient for the smooth progress of latent hydraulic activity of GGBFS in the air cured condition. Therefore, to secure salt damage resistance of concrete produced by replacing cement with GGBFS, special attention should be paid to the concrete curing condition [54].
+
+![Figure 8: Chloride ion diffusion coefficient of concrete. (a) OPC-W and OPC-A vs W/B Ratio. (b) S3-W and S3-A vs W/B Ratio. (c) S6-W and S6-A vs W/B Ratio. (d) All specimens vs GGBFS Replacement Ratio.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 8 consists of four subplots (a, b, c, d) showing the Chloride ion diffusion coefficient ( $\times 10^{-12} \text{ m}^2/\text{s}$ ) on the y-axis (0 to 40) against different parameters on the x-axis.
+
+- (a) OPC-W (blue line with circles) and OPC-A (orange dashed line with triangles) vs W/B Ratio (%). Both show an increasing trend with W/B Ratio, with OPC-A consistently higher than OPC-W.
+- (b) S3-W (blue line with circles) and S3-A (orange dashed line with triangles) vs W/B Ratio (%). Both show an increasing trend with W/B Ratio, with S3-A consistently higher than S3-W.
+- (c) S6-W (blue line with circles) and S6-A (orange dashed line with triangles) vs W/B Ratio (%). Both show an increasing trend with W/B Ratio, with S6-A consistently higher than S6-W.
+- (d) Chloride ion diffusion coefficient of all specimens according to GGBFS replacement ratio (%). The x-axis is GGBFS Replacement Ratio (0, 30, 60). The legend includes W-40% (blue solid line), W-50% (orange solid line), W-60% (red solid line), A-40% (blue dashed line), A-50% (orange dashed line), and A-60% (red dashed line). All series show a decreasing trend as the GGBFS replacement ratio increases.
+
+Figure 8: Chloride ion diffusion coefficient of concrete. (a) OPC-W and OPC-A vs W/B Ratio. (b) S3-W and S3-A vs W/B Ratio. (c) S6-W and S6-A vs W/B Ratio. (d) All specimens vs GGBFS Replacement Ratio.
+
+**Figure 8.** Chloride ion diffusion coefficient of concrete according to curing condition and W/B ratio. (a) OPC, (b) OPC 70% + GGBFS 30%, (c) OPC 40% + GGBFS 60%, (d) Chloride ion diffusion coefficient of all specimens according to GGBFS replacement ratio.
+
+### 4.3. Result of Electrochemical Measurements
+
+Figure 9 show the Bode Modulus and phase plots for EIS measurement results of rebars embedded in concrete according to the curing conditions.
+
+The descending order of measured impedance  $|Z|$  of the rebars embedded in concrete according to the applied frequency range was S6 > S3 > OPC. As the GGBFS replacement ratio of cement increased, the impedances of the rebars embedded in concrete increased [23,52]. For the S6-40-W specimen, which showed the highest  $|Z|$ , the  $|Z|$  in the low-frequency range was 1374.26  $\Omega\text{cm}^2$ , which is approximately 3.28 times that of the OPC-40-W specimen, 418.46  $\Omega\text{cm}^2$  and 2.06 times that of the  $|Z|$  of the S3-40-W specimen, 668.19  $\Omega\text{cm}^2$ .
+
+Table 7 and Figure 10 show the  $R_s$  and  $R_p$  for EIS measurement results of rebars embedded in concrete according to the curing conditions and GGBFS replacement ratios.
+
+The OPC specimens showed differences in  $|Z|$  depending on W/B and curing conditions but the differences were not large over the entire frequency range. In the case of the OPC specimen, the  $|Z|$  values of the rebars embedded in the air cured concrete and underwater cured concrete did not show differences. This suggests that the corrosion resistance performance of the air curing condition is not much different from that of the underwater curing condition. However, the lowest  $|Z|$  was observed at every experimental level and the  $|Z|$  was low at the low- and high-frequency ranges. This suggests that the  $|Z|(R_s)$  in the high-frequency range decreased due to low chloride ion penetration resistance of the concrete of the OPC specimen. This also affects the  $|Z|(R_s + R_p)$  in the low-frequency range and
+
+shows the same tendency as the measurement results of the concrete chloride diffusion coefficient in the previous experiment [53,54].
+
+![Figure 9: Bode plots showing modulus and phase of rebar impedance for different concrete compositions and curing conditions. (a) OPC: OPC_40_A, OPC_50_A, OPC_60_A (red triangles), OPC_40_W, OPC_50_W, OPC_60_W (blue triangles). (b) OPC 70% + GGBFS 30%: S3_40_A, S3_50_A, S3_60_A (red triangles), S3_40_W, S3_50_W, S3_60_W (blue triangles). (c) OPC 40% + GGBFS 60%: S6_40_A, S6_50_A, S6_60_A (red triangles), S6_40_W, S6_50_W, S6_60_W (blue triangles). All plots show |Z| (Ωcm²) on the left y-axis (0 to 1500) and Phase (deg) on the right y-axis (0 to 50) against Frequency (Hz) on a logarithmic x-axis (1.E-01 to 1.E+05).](ff2492be4fa814905acbad18f261b8a5_img.jpg)
+
+Figure 9: Bode plots showing modulus and phase of rebar impedance for different concrete compositions and curing conditions. (a) OPC: OPC\_40\_A, OPC\_50\_A, OPC\_60\_A (red triangles), OPC\_40\_W, OPC\_50\_W, OPC\_60\_W (blue triangles). (b) OPC 70% + GGBFS 30%: S3\_40\_A, S3\_50\_A, S3\_60\_A (red triangles), S3\_40\_W, S3\_50\_W, S3\_60\_W (blue triangles). (c) OPC 40% + GGBFS 60%: S6\_40\_A, S6\_50\_A, S6\_60\_A (red triangles), S6\_40\_W, S6\_50\_W, S6\_60\_W (blue triangles). All plots show |Z| (Ωcm²) on the left y-axis (0 to 1500) and Phase (deg) on the right y-axis (0 to 50) against Frequency (Hz) on a logarithmic x-axis (1.E-01 to 1.E+05).
+
+**Figure 9.** Bode modulus plot and phase plot of rebars embedded in concrete according to the curing condition. (a) OPC, (b) OPC 70% + GGBFS 30%, (c) OPC 40% + GGBFS 60%.
+
+However, as the GGBFS replacement ratio increased and W/B decreased, the impedance of the rebars embedded in the air cured specimen decreased compared to the underwater cured specimen. In the case of the S6-40 specimen, the impedance  $|Z|$  of the low-frequency range was  $1374.26 \text{ } \Omega\text{cm}^2$  for the underwater cured condition and  $1095.78 \text{ } \Omega\text{cm}^2$  for the air cured condition. Thus, the  $|Z|$  decreased by 20.26% by the curing condition. Furthermore, the impedance  $|Z|$  of the high-frequency range was  $864.38 \text{ } \Omega\text{cm}^2$  for the underwater cured condition and  $588.41 \text{ } \Omega\text{cm}^2$  for the air cured condition. Thus, the  $|Z|$  decreased by 31.93% by the curing condition. It is considered that the increase in the chloride ion penetration resistance of concrete caused by the increase in the GGBFS replacement ratio greatly increases the  $|Z|/R_s$  in the high-frequency range, which also affects the  $|Z|$  in the low-frequency
+
+range. Furthermore, the increase of  $|Z|$  of the underwater cured specimen relative to the air cured specimen seems to be due to the dense pore structure of concrete resulting from insufficient pore water for latent hydraulic activity of the GGBFS. As the W/B increases, the amount of pore water increases and the difference of  $|Z|$  according to the curing condition decreases. Therefore, this shows the same tendency as that of the chloride diffusion coefficient measurement results of concrete.
+
+Figure 11 shows the relationship between impedance and chloride ion diffusion coefficient.
+
+As the chloride ion diffusion coefficient increases, it was confirmed that the impedance decreased. Results of comparing and evaluating  $R_s$  and  $R_p$  confirmed that the change of  $R_s$  in  $|Z|$  is larger than the change of  $R_p$ . This is due to the decrease in the chloride ion diffusion coefficient that causes an increase of the solution resistance ( $R_s$ ) of the concrete. By measuring the impedances of the rebars embedded in concrete, the chloride ion diffusion coefficient of concrete can be determined [55,56]. This relationship is believed to be due to the difference in concrete pore structure according to curing conditions [31,54,55].
+
+**Table 7.** Result of EIS according to curing condition.
+
+| Name   |   | $ Z _{\max}$<br>( $\Omega\text{cm}^2$ ) | $ Z _{\min}$ ( $R_s$ )<br>( $\Omega\text{cm}^2$ ) | $ Z _{\max} -  Z _{\min}$ ( $R_p$ )<br>( $\Omega\text{cm}^2$ ) |
+|--------|---|-----------------------------------------|---------------------------------------------------|----------------------------------------------------------------|
+| OPC-40 | W | 418.463                                 | 181.009                                           | 237.454                                                        |
+|        | A | 382.322                                 | 166.431                                           | 215.891                                                        |
+| OPC-50 | W | 281.896                                 | 121.460                                           | 160.436                                                        |
+|        | A | 323.150                                 | 127.378                                           | 195.772                                                        |
+| OPC-60 | W | 223.554                                 | 87.651                                            | 135.903                                                        |
+|        | A | 263.696                                 | 94.007                                            | 169.689                                                        |
+| S3-40  | W | 668.187                                 | 365.856                                           | 302.331                                                        |
+|        | A | 697.065                                 | 329.151                                           | 367.914                                                        |
+| S3-50  | W | 598.828                                 | 353.875                                           | 244.953                                                        |
+|        | A | 478.571                                 | 252.401                                           | 226.170                                                        |
+| S3-60  | W | 460.889                                 | 270.274                                           | 190.615                                                        |
+|        | A | 421.707                                 | 191.777                                           | 229.930                                                        |
+| S6-40  | W | 1374.260                                | 864.382                                           | 509.878                                                        |
+|        | A | 1095.780                                | 588.412                                           | 507.368                                                        |
+| S6-50  | W | 1306.230                                | 800.663                                           | 505.567                                                        |
+|        | A | 1027.270                                | 593.435                                           | 433.835                                                        |
+| S6-60  | W | 990.183                                 | 601.283                                           | 388.900                                                        |
+|        | A | 857.888                                 | 458.342                                           | 399.546                                                        |
+
+![Figure 10. Cont. (a) and (b) showing impedance and resistance vs. GGBFS Replacement Ratio.](6279fafb3a874e174648eb907385c954_img.jpg)
+
+Figure 10. Cont. consists of two line graphs, (a) and (b), showing the relationship between GGBFS Replacement Ratio (%) and impedance or resistance.
+
+Graph (a) shows the maximum impedance  $|Z|$  ( $\Omega\text{m}^2$ ) on the y-axis (0 to 1,500) versus GGBFS Replacement Ratio (%) on the x-axis (0, 30, 60). The legend indicates six series: A-40% (dashed line, circles), A-50% (dashed line, triangles), A-60% (dashed line, squares), W-40% (solid line, circles), W-50% (solid line, triangles), and W-60% (solid line, squares). All series show an increasing trend in  $|Z|$  as the replacement ratio increases, with the air-cured (A) series generally having higher impedance than the water-cured (W) series.
+
+Graph (b) shows the solution resistance  $R_s$  ( $\Omega\text{m}$ ) on the y-axis (0 to 1,500) versus GGBFS Replacement Ratio (%) on the x-axis (0, 30, 60). The legend is the same as in (a). All series show an increasing trend in  $R_s$  as the replacement ratio increases, with the water-cured (W) series generally having lower resistance than the air-cured (A) series.
+
+Figure 10. Cont. (a) and (b) showing impedance and resistance vs. GGBFS Replacement Ratio.
+
+**Figure 10.** Cont.
+
+![Figure 10(c): Graph showing Rp (Ωm²) versus GGBFS Replacement Ratio (%). The graph includes six data series: A-40% (solid line with circles), A-50% (dashed line with triangles), A-60% (dashed line with squares), W-40% (solid line with circles), W-50% (dashed line with triangles), and W-60% (dashed line with squares). All series show an increasing trend in Rp as the GGBFS replacement ratio increases from 0% to 60%.](b05a8a3551db31147979064952179990_img.jpg)
+
+Figure 10(c): Graph showing Rp (Ωm²) versus GGBFS Replacement Ratio (%). The graph includes six data series: A-40% (solid line with circles), A-50% (dashed line with triangles), A-60% (dashed line with squares), W-40% (solid line with circles), W-50% (dashed line with triangles), and W-60% (dashed line with squares). All series show an increasing trend in Rp as the GGBFS replacement ratio increases from 0% to 60%.
+
+**Figure 10.** Impedance of rebars embedded in concrete according to the curing condition and GGBFS replacement ratio. (a)  $|Z|$  ( $Z_{\text{total}}$ ), (b)  $R_s$  ( $Z_{\text{min}}$ ) (c)  $R_p$  ( $Z_{\text{max}} - Z_{\text{min}}$ ).
+
+![Figure 11: Two graphs showing the relationship between impedance and chloride ion diffusion coefficient. Graph (a) shows |Z| (Ωm²) versus Chloride ion Diffusion Coefficient (×10⁻¹² m²/s) with a correlation coefficient R² = 0.7365. Graph (b) shows Resistance (Ωm²) versus Chloride ion Diffusion Coefficient (×10⁻¹² m²/s) with two data series: Rs (orange crosses, R² = 0.7398) and Rp (red diamonds, R² = 0.6762). Both graphs show a decreasing trend in resistance as the chloride ion diffusion coefficient increases.](e6b5ee67ac260b0a3ed3e3c5ad7ea19c_img.jpg)
+
+Figure 11: Two graphs showing the relationship between impedance and chloride ion diffusion coefficient. Graph (a) shows |Z| (Ωm²) versus Chloride ion Diffusion Coefficient (×10⁻¹² m²/s) with a correlation coefficient R² = 0.7365. Graph (b) shows Resistance (Ωm²) versus Chloride ion Diffusion Coefficient (×10⁻¹² m²/s) with two data series: Rs (orange crosses, R² = 0.7398) and Rp (red diamonds, R² = 0.6762). Both graphs show a decreasing trend in resistance as the chloride ion diffusion coefficient increases.
+
+**Figure 11.** Relationship between impedance and chloride ion diffusion coefficient. (a)  $|Z|$  ( $Z_{\text{total}}$ ), (b)  $R_s$  ( $Z_{\text{min}}$ ) and  $R_p$  ( $Z_{\text{max}} - Z_{\text{min}}$ ).
+
+## 5. Conclusions
+
+In this study, the effect of curing conditions on resistance to chloride ingress in concrete using GGBFS was investigated experimentally. Curing conditions were classified into air and underwater curing and cement type of concrete was classified as 0%, 30% and 60% according to the GGBFS replacement ratio. Resistance to chloride ingress was evaluated by measuring the chloride ion diffusion coefficient and impedance. The results are as follows.
+
+1. The evaluation results of the concrete compressive strength showed that the compressive strength of the air cured specimen decreased compared to the underwater cured specimen. As the GGBFS replacement ratio increased, the compressive strength reduction rate increased. The reason for this seems to be that when air curing is performed, pore water is not enough for sufficient exhibition of latent hydraulic activity of the GGBFS and thus, it decreases the generation of hydration products.
+2. The evaluation result of the concrete chloride ion diffusion coefficient showed that the chloride ion diffusion coefficient of the air cured specimen was higher than that of the underwater cured specimen. Furthermore, the higher the GGBFS replacement ratio, the lower is the chloride ion diffusion coefficient. The high fineness and latent hydraulic activity reaction of GGBFS decreased the concrete chloride ion diffusion coefficient compared to the OPC but when air curing was performed, the chloride ion diffusion coefficient increased relative to underwater curing.
+3. The impedance measurement results of rebars embedded in concrete showed that the  $|Z|$  of the air cured specimen decreased in every frequency range relative to the underwater cured one at all levels. As the GGBFS replacement ratio increased,  $|Z|$  increased in every frequency range.
+
+This showed the same tendency as the evaluation result of the concrete chloride ion diffusion coefficient. It is considered that the higher the chloride penetration resistance is, the higher is the  $|Z|$  value of the rebars embedded in concrete.
+
+4. As the GGBFS replacement rate increased, the performance of the underwater cured specimen was higher relative to the air cured specimen in every experiment. This suggests a high dependence on underwater curing. Therefore, when concrete is manufactured using GGBFS, special care should be devoted to the curing conditions.
+
+**Author Contributions:** Conceptualization, H.L. and C.P. and S.J.; methodology, H.L. and C.P.; software, J.P.; validation, H.L. and J.P.; formal analysis, J.P.; investigation, S.J.; resources, J.P.; data curation, J.P.; writing—original draft preparation, J.P.; writing—review and editing, H.L. and J.P.; visualization, J.P.; supervision, H.L.; project administration, J.P.; funding acquisition, H.L.
+
+**Funding:** This work was supported by a National Research Foundation of Korea (NRF) grant funded by the Korean government (MSIT) (No. 2015R1A5A1037548).
+
+**Conflicts of Interest:** The authors declare no conflict of interest.
+
+## References
+
+1. Watson, R. Spaghetti Junction lifts off £ 400m repairs. *New Civ. Eng.* **1990**, *28*, 7.
+2. Wallbank, E.J. *The Performance of Concrete in Bridges. A Survey of 200 Highway Bridges*; Department of Transport, HMSO: London, UK, 1989; p. 96.
+3. Rosenberg, A.; Hanson, C.M.; Andrade, C. Mechanisms of corrosion of steel in concrete. In *Material Science of Concrete*; Skalny, J., Ed.; American Ceramic Society: Westerville, OH, USA, 1989; pp. 285–313.
+4. Kumar, V. Protection of steel reinforcement for concrete—A review. *Corrosion Reviewer.* **1998**, *16*, 317–358. [\[CrossRef\]](#)
+5. Page, C.L.; Havdahl, J. Electrochemical monitoring of corrosion of steel in microsilica cement pastes. *Mater. Struct.* **1985**, *18*, 41–47. [\[CrossRef\]](#)
+6. Lomborg, B. *The Skeptical Environmentalist: Measuring the Real State of the World*; Cambridge University Press: Cambridge, UK, 2003.
+7. Shi, X.; Xie, N.; Fortune, K.; Gong, J. Durability of steel reinforced concrete in chloride environments: An overview. *Constr. Build. Mater.* **2012**, *30*, 125–138. [\[CrossRef\]](#)
+8. Jang, S.Y.; Karthick, S.; Kwon, S.J. Investigation on durability performance in early aged high-performance concrete containing GGBFS and FA. *Adv. Mater. Sci. Eng.* **2017**, *2017*, 3214696. [\[CrossRef\]](#)
+9. Page, C.; Short, N.R.; Tarras, A. Diffusion of chloride ions in hardened cement pastes. *Cem. Concr. Res.* **1981**, *11*, 395–406. [\[CrossRef\]](#)
+10. Hussain, S.E. In Mechanisms of High Durability Performance Plane and Blended Cements. Ph.D. Thesis, Department Civil Engineering, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia, 1991; pp. 221–228.
+11. Al-Amoudi, O.S.B.; Maslehuddin, M.; Al-Mana, A.I. Prediction of long-term corrosion resistance of plain and blended cement concretes. *Mater. J.* **1993**, *90*, 564–570.
+12. Fulton, F.S. *The Properties of Portland Cements Containing Milled Granulated Blast-Furnace Slag*; Portland Cement Institute: Johannesburg, South Africa, 1974.
+13. Boğa, A.R.; Topçu, I.B. Influence of fly ash on corrosion resistance and chloride ion permeability of concrete. *Constr. Build. Mater.* **2012**, *31*, 258–264. [\[CrossRef\]](#)
+14. Thomas, M.D.A.; Hooton, R.; Scott, A.; Zibara, H. The effect of supplementary cementitious materials on chloride binding in hardened cement paste. *Cem. Concr. Res.* **2012**, *42*, 1–7. [\[CrossRef\]](#)
+15. Lee, H.S.; Ismail, M.; Hussin, M.W. Durability Probabilistic Evaluation of RC Structures Subjected to Chloride Ion. *Renew. Energy Sustain. Dev.* **2015**, *1*, 160–166.
+16. Malhotra, V.M. Role of supplementary cementing materials in reducing greenhouse gas emissions. In *Concrete Technology for a Sustainable Development in the 21st Century*; E&FN Spon: London, UK, 2000; pp. 226–235.
+17. Berke, N.S. Resistance of Microsilica Concrete to Steel Corrosion Erosion and Chemical Attack. *Spec. Publ.* **1989**, *114*, 861–886.
+18. Swamy, R.N. *Blended Cements in Construction*; Elsevier Applied Science: London, UK, 1991.
+
+19. Hussain, S.E. Rasheeduzzafar. Corrosion resistance performance of fly ash blended cement concrete. *ACI Mater. J.* **1994**, *91*, 264–272.
+20. Ozyildirim, C.; Halstead, W.J. Improved concrete quality with combinations of fly ash and silica fume. *ACI Mater. J.* **1994**, *91*, 587–594.
+21. Güneyisi, E.; Özturan, T.; Gesoğlu, M. Laboratory investigation of chloride permeability for high performance concrete containing fly-ash and silica fume. In *Innovations and Developments in Concrete Materials and Construction: Proceedings of the International Conference Held at the University of Dundee, Scotland, UK, 9–11 September 2002*; Thomas Telford Publishing: Dundee, UK, 2002; pp. 295–305.
+22. Luo, R.; Cai, Y.; Walng, C.; Huang, X. Study of chloride binding and diffusion in GGBS concrete. *Cem. Concr. Res.* **2003**, *33*, 1–7. [\[CrossRef\]](#)
+23. Cheng, A.; Huang, R.; Wu, J.-K.; Chen, C.-H. Influence of GGBS on durability and corrosion behavior of reinforced concrete. *Mater. Chem. Phys.* **2005**, *93*, 404–411. [\[CrossRef\]](#)
+24. Song, H.W.; Saraswathy, V. Studies on the corrosion resistance of reinforced steel in concrete with ground granulated blast-furnace slag—An overview. *J. Hazard. Mater.* **2006**, *138*, 226–233. [\[CrossRef\]](#) [\[PubMed\]](#)
+25. Wei, J.; Dong, J.H.; Ke, W. Corrosion resistant performance of a chemical quenched rebar in concrete. *Constr. Build. Mater.* **2011**, *25*, 1243–1247. [\[CrossRef\]](#)
+26. Wang, Z.; Zeng, Q.; Wang, L.; Yao, Y.; Li, K. Corrosion of rebar in concrete under cyclic freeze–thaw and Chloride salt action. *Constr. Build. Mater.* **2014**, *53*, 40–47. [\[CrossRef\]](#)
+27. Topçu, İ.B.; Boğa, A.R. Effect of ground granulate blast-furnace slag on corrosion performance of steel embedded in concrete. *Mater. Des.* **2010**, *31*, 3358–3365. [\[CrossRef\]](#)
+28. Moreno, M.; Morris, W.; Alvarez, M.G.; Duffó, G.S. Corrosion of reinforcing steel in simulated concrete pore solutions: Effect of carbonation and chloride content. *Corros. Sci.* **2004**, *46*, 2681–2699. [\[CrossRef\]](#)
+29. Kim, E.K.; Kim, J.-K.; Lete, D.-H.; Kim, Y.-U.; Kim, Y.-C. A Study on Corrosion Resistance of the Reinforcement in Concrete Using Blast-Furnace Slag Powder. *J. Korea Concr. Inst.* **2004**, *16*, 1–9. [\[CrossRef\]](#)
+30. Wang, J.; Liu, E. The relationship between steady-state chloride diffusion and migration coefficients in cementitious materials. *Mag. Concr. Res.* **2019**, *223*, 595–604. [\[CrossRef\]](#)
+31. Ramezanianpour, A.A.; Malhotra, V.M. Effect of curing on the compressive strength, resistance to chloride-ion penetration and porosity of concretes incorporating slag, fly ash or silica fume. *Cem. Concr. Compos.* **1995**, *17*, 125–133. [\[CrossRef\]](#)
+32. Aldea, C.M.; Young, F.; Walng, K.; Shah, S.P. Effects of curing conditions on properties of concrete using slag replacement. *Cem. Concr. Res.* **2000**, *30*, 465–472. [\[CrossRef\]](#)
+33. Papadakis, V.G.; Vayenas, C.G.; Fardis, M.N. Fundamental modeling and experimental investigation of concrete carbonation. *Mater. J.* **1991**, *88*, 363–373.
+34. Ngala, V.T.; Page, C.L. Effects of carbonation on pore structure and diffusional properties of hydrated cement pastes. *Cem. Concr. Res.* **1997**, *27*, 995–1007. [\[CrossRef\]](#)
+35. Thiéry, M.; Faure, P.; Morandeau, A.; Platret, G.; Bouteloup, J.F.; Dangla, P.; Baroghel-Bouny, V. Effect of carbonation on the microstructure and moisture properties of cement-based materials. In *XII DBMC (12th International Conference on Building Materials and Components)*; Rilem: Porto, Portugal, 2011; Volume 3, pp. 1–8.
+36. Yokozuka, K.; Li, C.; Nakarai, K. Influence of carbonation at early ages on depth distribution of oxygen diffusion coefficient of hardened cement paste. *Cem. Sci. Concr. Technol.* **2010**, *64*, 370–376. [\[CrossRef\]](#)
+37. Bilim, C.; Karahan, O.; Atis, C.D.; Ilkentapar, S. Influence of admixtures on the properties of alkali-activated slag mortars subjected to different curing conditions. *Mater. Des.* **2013**, *44*, 540–547. [\[CrossRef\]](#)
+38. Mehta, P.K. Studies on blended Portland cements containing Santorin earth. *Cem. Concr. Res.* **1981**, *11*, 507–518. [\[CrossRef\]](#)
+39. Güneyisi, E.; Mermerdaş, K. Comparative study on strength, sorptivity, and chloride ingress characteristics of air-cured and water-cured concretes modified with metakaolin. *Mater. Struct.* **2007**, *40*, 1161–1171. [\[CrossRef\]](#)
+40. Mehta, P.K.; Monteiro, P.J. *Concrete: Microstructure, Properties, and Materials*; McGraw-Hill: New York, NY, USA, 2005.
+41. Goto, S.; Roy, D.M. The effect of w/c ratio and curing temperature on the permeability of hardened cement paste. *Cem. Concr. Res.* **1981**, *11*, 575–579. [\[CrossRef\]](#)
+42. Astm, C. 150, Standard specification for Portland cement. In *Annual Book of ASTM Standards*; ASTM International: West Conshohocken, PA, USA, 2001; Volume 4, p. 1.
+
+43. Astm, C. 989, Standard specification for ground granulated blast furnace slag for use in concrete and mortars. In *Annual Book of ASTM Standards*; ASTM International: West Conshohocken, PA, USA, 1999.
+44. Kim, J.-H.; Yoon, S.-C.; Jee, N.-Y. The effect of combined aggregates on fluidity of the high fluid concrete containing GGBFS. *J. Korea Inst. Build. Constr.* **2003**, *3*, 79–86.
+45. Kang, M.-J.; Lee, P.-K.; Youm, S.-J. Assessment of Environmental Contamination caused by the Stone-dust using Leaching Tests. *J. Soil Groundw. Environ.* **2010**, *15*, 52–60.
+46. Build, N.T. 492. Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments. *Nord. Method Finland* **1999**.
+47. Astm, A. C39. *Standard Test Method for Compressive Strength of Concrete*; ASTM International: West Conshohocken, PA, USA, 2012.
+48. Cao, C.N.; Zhang, J.Q. Introduction of electrochemical impedance spectra. *Beijing Sci.* **2002**, *21*, 37–44.
+49. Mansfeld, F. Electrochemical Impedance Spectroscopy (EIS) as a new tool for investigating methods of corrosion protection. *Electrochim Acta* **1990**, *35*, 1533–1544. [\[CrossRef\]](#)
+50. Lay, P.; Lawrence, P.F.; Wilkins, N.J.M.; Williams, D.E. An ac impedance study of steel in concrete. *J. Appl. Electrochem.* **1985**, *15*, 755–766. [\[CrossRef\]](#)
+51. Glass, G.K. An assessment of the coulometric method applied to the corrosion of steel in concrete. *Corros. Sci.* **1995**, *37*, 597–605. [\[CrossRef\]](#)
+52. Wang, W.; Chen, H.; Li, X.; Zhu, Z. Corrosion behavior of steel bars immersed in simulated pore solutions of alkali-activated slag mortar. *Constr. Build. Mater.* **2017**, *143*, 289–297. [\[CrossRef\]](#)
+53. Ismail, M.; Ohtsu, M. Corrosion rate of ordinary and high-performance concrete subjected to chloride attack by AC impedance spectroscopy. *Constr. Build. Mater.* **2006**, *20*, 458–469. [\[CrossRef\]](#)
+54. Ortega, J.M.; Sánchez, I.; Climent, M.A. Impedance spectroscopy study of the effect of environmental conditions in the microstructure development of OPC and slag cement mortars. *Arch. Civ. Mech. Eng.* **2015**, *15*, 569–583. [\[CrossRef\]](#)
+55. Sánchez, I.; López, M.P.; Ortega, J.M.; Climent, M.A. Impedance spectroscopy: An efficient tool to determine the non-steady-state chloride diffusion coefficient in building materials. *Mater. Corros.* **2011**, *62*, 139–145. [\[CrossRef\]](#)
+56. Vedalakshmi, R.R.; Devi, R.R.; Emmanuel, B.; Palaniswamy, N. Determination of diffusion coefficient of chloride in concrete: An electrochemical impedance spectroscopic approach. *Mater. Struct.* **2008**, *41*, 1315–1326. [\[CrossRef\]](#)
+
+![Creative Commons Attribution (CC BY) license logo](555df5c0300cb1fca5dc028fec5ec6be_img.jpg)
+
+The image shows the Creative Commons Attribution (CC BY) logo, which consists of two circular icons: one with 'cc' and another with a person symbol, followed by the text 'BY'.
+
+Creative Commons Attribution (CC BY) license logo

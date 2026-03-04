@@ -1,0 +1,412 @@
+
+
+# Studying effects of low-reactivity GGBFS on chloride resistance of conventional and high strength concretes
+
+A. A. Ramezaniapour · A. Kazemian · M. A. Moghaddam ·  
+F. Moodi · A. M. Ramezaniapour
+
+Received: 14 May 2014 / Accepted: 4 July 2015 / Published online: 10 July 2015  
+© RILEM 2015
+
+**Abstract** This paper presents the results of an experimental investigation on strength development and chloride resistance of low-reactivity ground granulated blast furnace slag (GGBFS) incorporated concretes. Fine and coarse GGBFS samples were used to replace the Portland cement at 20 %, and a series of tests were conducted to investigate the effects on conventional and high strength concretes. Compressive strength, RCMT, RCPT and electrical resistivity tests were carried out at different ages up to 180 days. Furthermore, half-cell potential test was conducted weekly on steel reinforced specimens exposed to wet–dry cycles for 30 weeks. The results imply that despite the low activity index of the local GGBFS, it could be used at low levels of Portland cement replacement. Of
+
+note, however, is that despite its positive effect on the chloride resistance of concrete, a reduction in compressive strength (mainly at early ages and for conventional concrete mixes) should be expected. Furthermore, the test results indicate that increasing fineness of low-reactivity local GGBFS (within the studied range) does not lead to higher resistance of concrete against chloride attack.
+
+**Keywords** GGBFS · Low-reactivity · Strength development · Chloride resistance · RCMT · Half-cell
+
+## 1 Introduction
+
+Blast furnace slag is a by-product of pig iron production which is, in turn, a stage process in steel production. It is estimated that approximately 300 kg of slag are produced per ton of pig iron [1]. Ground granulated blast furnace slag (GGBFS) has been used since late 1800s, but its current use as a cement replacement material was pioneered in South Africa more than 50 years ago. The concept was then spread to the United Kingdom (1960s), Canada (1970s) and then to the United States (1980s) [2]. Nowadays, use of GGBFS as cement replacement in concrete is widespread due to its technological, economical, and environmental advantages. Improvement in mechanical properties and resistance to scaling and chloride ion penetration is frequently reported as a result of GGBFS use in binary and ternary blended cement
+
+A. A. Ramezaniapour · F. Moodi  
+Concrete Technology and Durability Research Center  
+(CTDRC), Amirkabir University of Technology, Tehran,  
+Iran
+
+A. Kazemian (✉)  
+The Sonny Astani Department of Civil and Environmental  
+Engineering, University of Southern California,  
+Los Angeles, CA, USA  
+e-mail: ak\_civil85@hotmail.com
+
+M. A. Moghaddam  
+Department of Civil and Environmental Engineering,  
+University of California, Irvine, CA, USA
+
+A. M. Ramezaniapour  
+Department of Civil Engineering, College of Engineering,  
+University of Tehran, Tehran, Iran
+
+concretes [3–6]. Also, it is proven that properly proportioned and cured slag concretes will control deleterious alkali-silica reactions and develop high sulfate resistance [2]. The superior performance of GGBFS concrete is associated with the micro aggregates filling and pozzolanic effect of slag, which lead to a decrease in the total pore volume of concrete and modification of pore size distribution [7].
+
+On the other hand, the results of many studies have proven that the early strength of GGBFS incorporated concrete can be substantially decreased; yet, the strength development improves at later ages, often becoming similar to the compressive strength of Portland cement concrete at 56-day age onwards [8–10]. It should be mentioned that most of these studies are carried out on moderate to high reactivity GGBFS.
+
+The main constituents of GGBFS include  $\text{CaO}$ ,  $\text{SiO}_2$ , and  $\text{Al}_2\text{O}_3$ . It also contains small amounts of  $\text{MgO}$ ,  $\text{FeO}$ , and sulphide as  $\text{CaS}$ ,  $\text{MnS}$ , and  $\text{FeS}$  [5]. GGBFS reacts with water in alkali environment and then with  $\text{Ca}(\text{OH})_2$  to form cement hydration products through pozzolanic reaction to form additional C–S–H gel in the paste [11, 12]. The GGBFS hydration process typically generates heat at a slower rate than that of Portland cement. Consequently, an increase in cement replacement level by GGBFS can be beneficial in limiting both the rate of heat generation and the maximum temperature attained within concrete [13]. In most cases, GGBFS has been used in proportions of 25–70 % (by weight) of total cementitious materials [6, 14].
+
+In general, the influence of supplementary cementitious materials such as GGBFS on mechanical properties and durability of concrete has been the subject of numerous international research works [3, 4, 15–19]. For Instance, considering the severe environmental conditions and significant repair cost which is spent annually in the Persian Gulf region, “chloride attack” has always been the main challenge for Iranian civil engineers, and many research works are carried out to find suitable local materials and propose preventive measures for durable concrete construction in this harsh environment [20–24]. As mentioned earlier, high quality GGBFS has already proven to reduce diffusion rates of both chlorides and oxygen, which consequently delays the electrochemical process of steel corrosion [2, 25]. Nonetheless, limited research has been performed and published about the
+
+influence of partial cement replacement by local low-reactivity GGBFS (which is largely available) on chloride resistance of concrete mixtures.
+
+This paper presents the results of part of an ongoing comprehensive research project on different aspects of low-reactivity GGBFS incorporation in concrete mixtures. To this aim, two low-reactivity GGBFS samples were used to replace the Portland cement at low percentage (20 %), and different tests were conducted to investigate the effects on the strength development and chloride resistance of conventional and high strength concretes.
+
+## 2 Experimental program
+
+### 2.1 Materials properties
+
+The cement used in this study was ASTM C150 [26] Type I Portland cement. Coarse and fine GGBFS samples (called S1 and S2, respectively) were used; both from the same granulated slag and mass-produced by a local cement factory. Therefore, all S1 and S2 characteristics (except particle size distribution) were similar. The physical properties and chemical composition of the cementitious materials are summarized in Table 1. Using X-ray diffraction (XRD) analysis, the glass content of GGBFS was also measured to be 87 % according to BS 6699 [13].
+
+Furthermore, activity index was measured for both GGBFS samples according to ASTM C989 [27] and the results are presented in Table 2. As observed, the coarse slag (S1) does not satisfy the requirement for low-quality acceptable GGBFS (Grade 80), while the fine slag (S2) marginally surpasses the required minimum 28-day index. The activity index measurements for two samples demonstrate the low reactivity of both samples in terms of compressive strength.
+
+In order to maintain the required workability of fresh concrete, a polycarboxylate-ether type high-range water reducer admixture (HRWRA) with specific gravity of 1.08, solids content of 28 % and pH of 6.6 was used.
+
+Natural sand and crushed gravel were used as aggregates. The coarse aggregates had nominal maximum size of 12.5 mm, specific gravity of 2.57, and water absorption of 1.6 %.
+
+The specific gravity and water absorption of fine aggregates were 2.56 and 2.6 %, respectively. The
+
+**Table 1** Cementitious materials properties
+
+|                                                  | Portland cement | GGBFS                |
+|--------------------------------------------------|-----------------|----------------------|
+| Chemical composition (%)                         |                 |                      |
+| SiO <sub>2</sub>                                 | 20.8            | 37.5                 |
+| Al <sub>2</sub> O <sub>3</sub>                   | 4.3             | 6.4                  |
+| Fe <sub>2</sub> O <sub>3</sub>                   | 2.2             | 0.51                 |
+| CaO                                              | 65.3            | 34.8                 |
+| Na <sub>2</sub> O                                | 0.36            | 0.38                 |
+| K <sub>2</sub> O                                 | 0.63            | 0.9                  |
+| MgO                                              | 2.17            | 8.6                  |
+| TiO <sub>2</sub>                                 | 0.26            | –                    |
+| SO <sub>3</sub>                                  | 2.57            | –                    |
+| C <sub>3</sub> S                                 | 68.3            | –                    |
+| C <sub>3</sub> A                                 | 8.18            | –                    |
+| C <sub>4</sub> AF                                | 7.68            | –                    |
+| Chemical modulus (CaO + MgO)/(SiO <sub>2</sub> ) | –               | 1.16                 |
+| Chemical modulus (CaO)/(SiO <sub>2</sub> )       | –               | 0.93                 |
+| Physical properties                              |                 |                      |
+| Specific gravity                                 | 3.15            | 2.85                 |
+| Blaine (m <sup>2</sup> /kg)                      | 320             | S1: 380<br>S2: 450   |
+| Median particle size (µm)                        | –               | S1: 20.8<br>S2: 12.6 |
+
+**Table 2** Slag activity index measurements and requirements according to ASTM C989 [27]
+
+| GGBFS type           | 7-day index (%) | 28-day index (%) |
+|----------------------|-----------------|------------------|
+| S1                   | 59              | 69               |
+| S2                   | 58              | 73               |
+| Grade 80 slag (min)  | –               | 70               |
+| Grade 100 slag (min) | 70              | 90               |
+| Grade 120 slag (min) | 90              | 110              |
+
+sieve analyses of fine, coarse and final mixture of aggregates used in the concrete are listed in Table 3.
+
+### 2.2 Mixture proportions
+
+A total number of nine concrete mixtures were designed to investigate the effects of low-reactivity slags on the compressive strength and chloride resistance of concrete. The total cementitious materials content was kept constant at 375 kg/m<sup>3</sup>, while *w/cm* ratio was set at 0.35, 0.4 and 0.5. Portland cement was
+
+**Table 3** Sieve analysis of aggregates (cumulative percentage passing)
+
+| Sieve size (mm) | River sand | Gravel | Aggregate mixture |
+|-----------------|------------|--------|-------------------|
+| 12.5            | 100        | 100    | 100               |
+| 9.5             | 100        | 70     | 88                |
+| 4.75            | 79.5       | 30     | 59.7              |
+| 2.38            | 56.6       | 0      | 33.9              |
+| 1.19            | 37.4       | 0      | 22.4              |
+| 0.6             | 26.9       | 0      | 16.1              |
+| 0.3             | 12.2       | 0      | 7.3               |
+| 0.15            | 1.5        | 0      | 0.9               |
+
+replaced by GGBFS at 20 % of total cementitious materials, by weight. Earlier research work by authors [28] indicated that higher replacement levels of the local GGBFS leads to severe compressive strength loss. The mixture proportions are listed in Table 4. It should be mentioned that slump value for all mixtures was kept in the range of 70–100 mm by addition of sufficient HRWRA dosages.
+
+**Table 4** Mixture proportions
+
+| Mix ID      | Portland cement (kg/m <sup>3</sup> ) | GGBFS (S1) (kg/m <sup>3</sup> ) | GGBFS (S2) (kg/m <sup>3</sup> ) | w/cm | Sand (kg/m <sup>3</sup> ) | Gravel (kg/m <sup>3</sup> ) | HRWRA (%)* |
+|-------------|--------------------------------------|---------------------------------|---------------------------------|------|---------------------------|-----------------------------|------------|
+| CTL0.5      | 375                                  | 0                               | 0                               | 0.5  | 959                       | 785                         | 0          |
+| CTL0.4      | 375                                  | 0                               | 0                               | 0.4  | 1012                      | 828                         | 0.36       |
+| CTL0.35     | 375                                  | 0                               | 0                               | 0.35 | 1038                      | 850                         | 0.52       |
+| S1-0.5(20)  | 300                                  | 75                              | 0                               | 0.5  | 955                       | 782                         | 0          |
+| S1-0.4(20)  | 300                                  | 75                              | 0                               | 0.4  | 1008                      | 825                         | 0.30       |
+| S1-0.35(20) | 300                                  | 75                              | 0                               | 0.35 | 1035                      | 847                         | 0.52       |
+| S2-0.5(20)  | 300                                  | 0                               | 75                              | 0.5  | 955                       | 782                         | 0.12       |
+| S2-0.4(20)  | 300                                  | 0                               | 75                              | 0.4  | 1008                      | 825                         | 0.40       |
+| S2-0.35(20) | 300                                  | 0                               | 75                              | 0.35 | 1035                      | 847                         | 0.57       |
+
+\* HRWRA percentage is presented by total cementitious materials mass
+
+The concrete mixtures were produced in a 60-l horizontal pan mixer. Mixing sequence was initiated by dry mixing of aggregates for 1 min. Then the GGBFS, cement and two-thirds of the mixing water were added to the dry mixture and mixed for 2 min. Finally, the remaining mixing water containing the HRWRA was introduced to the mixture and mixed for a final 6 min. The specimens were demolded after 24 h and then kept in a water tank (23 °C) until the test age.
+
+### 2.3 Testing plan
+
+At 7, 28, 90, and 180-day ages, three 100 mm cube specimens of each concrete mixture were tested to investigate the effect of GGBFS on strength development of concrete. In order to evaluate the ability of concrete mixtures to resist chloride ion penetration, the test method described in ASTM C1202 [29] was conducted at different ages up to 180-day. Also, the resistivity meter was used to measure the surface resistivity of specimens at the ages of 7, 28, 90, and 180-day. Three saturated 100 × 200 mm cylinders were tested at each age by the four-point Wenner array probe technique. Chloride migration coefficient was also determined according to the NordTest Build 492 [30] method at the ages of 28, 90, and 180-day with RCMT apparatus (Fig. 1).
+
+In order to simulate the corrosion process in sea water environment, steel-reinforced 75 × 200 mm concrete cylinders (two per mixture) were exposed to wet-dry cycles after 7 days of standard water curing. Each cycle included 8 h of dry situation followed by 8 h of immersion in 3.5 % NaCl solution.
+
+Corrosion potentials were measured weekly up to 30 weeks (total 315 wet-dry cycles). Each potential value was calculated as the mean value measured for two specimens, while four measurements were performed for each cylinder. Rust-free threaded steel bars were used. As shown in Fig. 2, steel reinforcement bars ( $\phi 14$ - ST52 grade) were coated with epoxy, in upper section, to prevent initiation of corrosion from exposed steel. In general, since reinforced specimens are used for half-cell potential measurements, the trend observed for potential values over time could be a reliable indicator of concrete resistance against chloride attack.
+
+### 2.4 Discussion of test methods (involved mechanisms)
+
+Concrete penetration by chloride ions is a slow process. Consequently, the test methods which are employed to assess chloride penetration, often accelerate this process by different means. This process simulation leads to some loss of precision, while some other parameters become influential during the evaluation process. Therefore, it is important to consider the involved mechanisms and influential parameters in these tests methods. ASTM C1202 RCPT provides an electrical indication (the total passed charge in coulombs) of concrete ability to resist chloride ion penetration [29]. This test is commonly referred to as “rapid chloride permeability test”, which is not accurate, since it is ionic movement that is measured during the process, rather than concrete permeability [31].
+
+![Figure 1: RCMT apparatus. The setup includes a transparent container holding a specimen, connected by red and black wires to a power supply unit and a digital multimeter. The multimeter displays various readings, including voltage and current.](edd10d3006553f0a7a5a7f844ed8cd01_img.jpg)
+
+Figure 1: RCMT apparatus. The setup includes a transparent container holding a specimen, connected by red and black wires to a power supply unit and a digital multimeter. The multimeter displays various readings, including voltage and current.
+
+**Fig. 1** RCMT apparatus
+
+![Figure 2: Two cylindrical concrete specimens for half-cell potential test. Each specimen has a white cylindrical electrode inserted into its top surface. A green cable connects the two electrodes.](8e065eabc40a3645a569db7e9cd0da32_img.jpg)
+
+Figure 2: Two cylindrical concrete specimens for half-cell potential test. Each specimen has a white cylindrical electrode inserted into its top surface. A green cable connects the two electrodes.
+
+**Fig. 2** Cylinder specimens for half-cell potential test
+
+Surface resistivity is a non-destructive test method which measures resistivity of water saturated concrete (i.e. resistance against ions movement inside concrete [32]) to provide an indication of its permeability. Electrical resistivity is a function of the moisture and electrolyte content and has a significant relevance to the corrosion rate of embedded reinforcing steel. As shown in Table 5, FM 5-578 test method [33] defines chloride ion permeability ratings according to surface resistivity measurements.
+
+It is to be mentioned that existence of a relationship between electrical resistivity of concrete and corrosion rate of reinforcing steel is reported by different studies [34–37], though one single relationship cannot be established. A detailed review of research concerning the relationship between corrosion rate and concrete resistivity and the influence of different factors can be found at [38].
+
+During rapid chloride migration test, each specimen is exposed to a 10 % NaCl solution on one side and a 0.3 M NaOH solution on the other side. An external voltage (which is selected according to initial current with 30 V [30]) is applied across the specimen for 24 h. Then, the specimen is split lengthwise into two halves. The split surfaces were then sprayed with 0.1 N AgNO<sub>3</sub> solution to determine chloride penetration depth, which was then used to calculate migration coefficient according to Eq. 1 [30, 39].
+
+$$D_{\text{nmssm}} = \frac{0.0239(273 + T)L}{(U - 2)t} \times \left( x_d - 0.0238\sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right) \quad (1)$$
+
+where  $D_{\text{nmssm}}$  is non-steady state migration coefficient ( $\times 10^{-12}$  m<sup>2</sup>/s),  $U$  is the absolute value of applied voltage,  $T$  is the average value of initial and final temperatures in the anolyte solution (°C),  $L$  is the thickness of the specimen (mm),  $x_d$  is the average value of penetration depths (mm), and  $t$  is the test duration (hours).
+
+Half-cell potential test is generally carried out to estimate the electrical corrosion potential of uncoated
+
+**Table 5** Permeability classes based on surface resistivity by FM 5-578
+
+| Chloride ion permeability | Surface resistivity (kΩ cm) |
+|---------------------------|-----------------------------|
+| High                      | <12                         |
+| Moderate                  | 12–21                       |
+| Low                       | 21–37                       |
+| Very low                  | 37–254                      |
+| Negligible                | >254                        |
+
+reinforcing steel in field and laboratory concrete, in order to determine the corrosion activity of the embedded steel [40]. A major application of the test is generating a potential history of the reinforced concrete structure over time. In fact, time-potential trends can be a reliable evidence regarding corrosion activity of reinforcing steel in undamaged concrete. This approach has been widely used to investigate the probability and severity of active corrosion of uncoated reinforcing steel in both field and laboratory concrete [34, 41].
+
+According to ASTM C876 suggestions for interpretation of potential readings, if potentials over an area are more negative than  $-350$  mV, there is a greater than 90 % probability that reinforcing steel corrosion is occurring in that area at the time of measurement. These suggestions are based on laboratory investigation (partial immersion in chloride solutions) and outdoor exposure of various reinforced concretes. Also, these criteria are referenced to the copper–copper sulfate electrode which was utilized in the current research.
+
+In general, different involved mechanisms and influential parameters must be noted when discussing the results obtained through different test methods. For electrical resistivity and RCPT, both pore solution composition (ionic concentration of pore fluid) and pores structure of the binder affect the test results. Also, it is widely accepted that the high voltage used in RCPT increases the temperature during the test, which increases the amount of passed charge. Another major
+
+flaw regarding RCPT is that the current passed during the test is related to all ions in the pore solution, not just chloride ions [31]. On the other hand, this is not an issue for RCMT, since in this test the chloride penetration depth is measured rather than passed charge. Nevertheless, it has been reported that during RCMT the properties of concrete specimens and the electrolytes change. Specifically, the pH of the catholyte solution increases significantly [42], which could result in “artificially” low non-steady state migration coefficients.
+
+## 3 Test results and discussion
+
+### 3.1 Compressive strength
+
+The compressive strength test was conducted on 100 mm cube specimens at different ages and the results are presented in Fig. 3. The average coefficient of variation for the 36 strength measurements is 2.2 %, while the maximum value is 2.9 %.
+
+The results indicate that at the age of 7-day, cement replacement by both GGBFS samples caused severe compressive strength loss, which was generally more significant at higher  $w/cm$  ratios. For instance, S1-0.5(20) mix developed 25 % lower 7-day compressive strength comparing to CTL0.5. This could be explained by slow GGBFS reactions, which accordingly provide lower rates of heat liberation and gradual
+
+![Bar chart showing Compressive strength (MPa) at different ages (7-day, 28-day, 90-day, 180-day) for various concrete mixtures. The mixtures are labeled on the x-axis: CTL0.5, CTL0.4, CTL0.35, S1-0.5(20), S1-0.4(20), S1-0.35(20), S2-0.5(20), S2-0.4(20), and S2-0.35(20). The y-axis ranges from 0 to 80 MPa. The chart shows that compressive strength generally increases with age, and CTL mixtures consistently show higher strength than S1 and S2 mixtures, especially at 7 days.](29ac39bfd74e57a92045649f83cad949_img.jpg)
+
+| Mixture     | 7-day (MPa) | 28-day (MPa) | 90-day (MPa) | 180-day (MPa) |
+|-------------|-------------|--------------|--------------|---------------|
+| CTL0.5      | 31          | 44           | 49           | 52            |
+| CTL0.4      | 42          | 51           | 59           | 63            |
+| CTL0.35     | 53          | 60           | 65           | 74            |
+| S1-0.5(20)  | 23          | 38           | 42           | 47            |
+| S1-0.4(20)  | 32          | 43           | 52           | 58            |
+| S1-0.35(20) | 45          | 57           | 65           | 72            |
+| S2-0.5(20)  | 25          | 40           | 43           | 48            |
+| S2-0.4(20)  | 33          | 49           | 55           | 62            |
+| S2-0.35(20) | 45          | 59           | 67           | 74            |
+
+Bar chart showing Compressive strength (MPa) at different ages (7-day, 28-day, 90-day, 180-day) for various concrete mixtures. The mixtures are labeled on the x-axis: CTL0.5, CTL0.4, CTL0.35, S1-0.5(20), S1-0.4(20), S1-0.35(20), S2-0.5(20), S2-0.4(20), and S2-0.35(20). The y-axis ranges from 0 to 80 MPa. The chart shows that compressive strength generally increases with age, and CTL mixtures consistently show higher strength than S1 and S2 mixtures, especially at 7 days.
+
+**Fig. 3** Compressive strength of mixtures at different ages up to 180 days
+
+**Table 6** RCPT results at different ages up to 180 days (coulombs)
+
+| w/cm | Mix ID      | 28-day      | Chloride ion penetrability | 90-day     | Chloride ion penetrability | 180-day    | Chloride ion penetrability |
+|------|-------------|-------------|----------------------------|------------|----------------------------|------------|----------------------------|
+| 0.5  | CTL0.5      | 5160 (485)* | High                       | 3893 (304) | Moderate                   | 3346 (224) | Moderate                   |
+|      | S1-0.5(20)  | 4244 (352)  | High                       | 3092 (198) | Moderate                   | 2274 (166) | Moderate                   |
+|      | S2-0.5(20)  | 4349 (387)  | High                       | 2913 (274) | Moderate                   | 2311 (229) | Moderate                   |
+| 0.4  | CTL0.4      | 3690 (262)  | Moderate                   | 3402 (350) | Moderate                   | 2923 (181) | Moderate                   |
+|      | S1-0.4(20)  | 3494 (342)  | Moderate                   | 2484 (201) | Moderate                   | 1763 (93)  | Low                        |
+|      | S2-0.4(20)  | 3513 (299)  | Moderate                   | 2249 (119) | Moderate                   | 1604 (101) | Low                        |
+| 0.35 | CTL0.35     | 3042 (186)  | Moderate                   | 1887 (164) | Low                        | 1698 (78)  | Low                        |
+|      | S1-0.35(20) | 3120 (284)  | Moderate                   | 1351 (70)  | Low                        | 1132 (97)  | Low                        |
+|      | S2-0.35(20) | 3211 (222)  | Moderate                   | 1395 (100) | Low                        | 1075 (66)  | Low                        |
+
+\* The values in parenthesis represent the SD of the three samples
+
+strength development. Early age strength reduction of slag incorporated mixtures was previously reported by other researchers as well [16, 41, 43].
+
+From 7 to 28 days of curing, a higher strength gain was observed for slag incorporated mixtures, compared to control mixes. However, all strength values for these mixtures were still lower than corresponding values for control mixes. In fact, this pattern was also observed at later ages up to 180-day, except for S2-0.35(20) which demonstrated marginally higher strength values after 90 days of curing.
+
+Considering compressive strength results at different ages, it is inferred that the negative effect of GGBFS incorporation is less evident for mixtures with lower  $w/c$  ratios. For example, S2 incorporation brought about an average 11.9, 7.8, and 2.5 % strength loss (at different ages) at  $w/c$  of 0.5, 0.4, and 0.35, respectively. This observation might be a result of dense microstructure and strong cement paste matrix forming at low  $w/c$  ratios, compensating for the delay in strength development caused by low-activity GGBFS.
+
+Also, the results indicate that S2 incorporation, compared to S1 slag, results in superior strength-related performance at different ages. Considering the same origin of both slag samples, it can be concluded that the observed dual performance is directly related to the fineness of slag samples. In fact, finer particles and greater surface area of S2 led to increased hydration reactions rate and development of higher strength values from 7-day age onward.
+
+### 3.2 RCPT results
+
+Rapid chloride penetration test results and chloride ion penetrability class (according to ASTM C1202) for all mixtures are presented in Table 6. The test was carried out at the ages of 28, 90 and 180-day.
+
+After 28 days of curing, three mixtures with  $w/c$  = 0.5 exhibited “high” chloride ion penetrability, while the other six mixtures were rated as “moderate” at the same age. At ages beyond 28 days, all GGBFS-free mixtures had the lowest resistance against chloride ions amongst the other mixtures with similar  $w/c$ . The positive effect of GGBFS incorporation on impermeability of conventional and high strength concretes was evident after 90 days of curing, and was intensified at 180-day age.
+
+Considering the 90 and 180-day results, it is observed that there is no significant distinction between effects of two slag samples, since an average of 32 % decrease occurred in permeability value of S2 incorporated mixtures, while the average decrease was measured 26 % for S1 incorporated mixtures, compared to their companion plain mixtures.
+
+### 3.3 Surface resistivity test results
+
+Surface resistivity test was conducted at the ages of 7, 28, 90 and 180-day and the results are presented in Fig. 4. The average coefficient of variation for all the resistivity measurements is 5.1 %, while the
+
+![Figure 4: Three bar charts (A, B, C) showing Surface Resistivity (kΩ·cm) at different ages (7, 28, 90, 180 days) for mixes with w/cm ratios of 0.5, 0.4, and 0.35 respectively. The y-axis ranges from 0 to 35 kΩ·cm. The x-axis shows control mixes (CTL) and mixes with 20% GGBFS (S1, S2). Resistivity generally increases with age and decreases with lower w/cm ratios.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+| Chart           | Mix            | 7 day       | 28 day | 90 day | 180 day |     |
+|-----------------|----------------|-------------|--------|--------|---------|-----|
+| (A) w/cm = 0.5  | CTL0.5         | ~7          | ~8     | ~13    | ~14     |     |
+|                 | S1-0.5(20)     | ~8          | ~9     | ~19    | ~23     |     |
+|                 | S2-0.5(20)     | ~8          | ~10    | ~19    | ~23     |     |
+|                 | (B) w/cm = 0.4 | CTL0.4      | ~8     | ~12    | ~17     | ~18 |
+|                 |                | S1-0.4(20)  | ~8     | ~13    | ~23     | ~27 |
+|                 |                | S2-0.4(20)  | ~8     | ~13    | ~23     | ~28 |
+| (C) w/cm = 0.35 |                | CTL0.35     | ~9     | ~14    | ~22     | ~24 |
+|                 |                | S1-0.35(20) | ~9     | ~15    | ~29     | ~31 |
+|                 |                | S2-0.35(20) | ~8     | ~15    | ~29     | ~31 |
+
+Figure 4: Three bar charts (A, B, C) showing Surface Resistivity (kΩ·cm) at different ages (7, 28, 90, 180 days) for mixes with w/cm ratios of 0.5, 0.4, and 0.35 respectively. The y-axis ranges from 0 to 35 kΩ·cm. The x-axis shows control mixes (CTL) and mixes with 20% GGBFS (S1, S2). Resistivity generally increases with age and decreases with lower w/cm ratios.
+
+**Fig. 4** Surface resistivity at different ages up to 180 days for mixes with (A)  $w/cm = 0.5$ , (B)  $w/cm = 0.4$ , and (C)  $w/cm = 0.35$
+
+maximum value is 6.8 %. The lowest electrical resistivity values were obtained for control mixes after 28 days of curing, while the GGBFS incorporated mixtures exhibited increased electrical resistivity values. For instance, 20 % cement replacement by coarse GGBFS resulted in a significant 41 % increase in resistivity value at the age of 90-day and  $w/cm$  of 0.5. Also, according to the chloride ion permeability classes defined by FM 5-578 [33], the permeability of all slag incorporated mixtures is rated as “very low” after 180 days of curing.
+
+Considering the resistivity values at ages beyond 28 days, it was observed that incorporation of either coarse or fine low-activity slag led to approximately the same results. At these ages, cement replacement by S1 caused an average 43 % increase in resistivity value, while S2 incorporation led to an average 45 % increase.
+
+Another finding is that the positive influence of low-activity GGBFS incorporation was more significant in conventional concrete, compared to high strength one. For example, after 180 days of curing, S1-0.5(20) developed 66 % higher surface resistivity than CTL0.5; while at the same age, S1-0.35(20)
+
+developed 30 % higher resistivity value, compared to CTL0.35.
+
+### 3.4 RCMT results
+
+RCMT was carried out according to NordTest Build 492 [30] method at the ages of 28, 90, and 180-day. Table 7 shows the non-steady state chloride migration coefficients calculated for each mix at different ages up to 180-day. It is to be mentioned that the coefficient of variation of repeatability for this test is reported as 9 % [30].
+
+As reported in Table 7, the results are in agreement with well-established knowledge that penetrability decreases by lowering  $w/cm$  ratio. Also, the highest migration coefficient is recorded for CTL0.5 ( $1.82\text{E}-11\text{ m}^2/\text{s}$ ) while the minimum migration coefficient is measured for S2-0.35(20). According to the classification suggested by Nilsson et al. [44] which is based on 28-day migration coefficients, the chloride penetration resistance of the three mixes with  $w/cm = 0.35$  is “moderate”, while the other six mixtures are classified as “low”. Still, it seems that 28-day result is an inappropriate criterion for judgment on
+
+**Table 7** Migration coefficients ( $\text{m}^2/\text{s}$ ) obtained from RCMT at different ages up to 180 days
+
+| w/cm | Mix ID      | 28-day   | 90-day   | 180-day  |
+|------|-------------|----------|----------|----------|
+| 0.5  | CTL0.5      | 1.82E-11 | 1.32E-11 | 1.22E-11 |
+|      | S1-0.5(20)  | 1.79E-11 | 1.29E-11 | 1.16E-11 |
+|      | S2-0.5(20)  | 1.81E-11 | 1.26E-11 | 1.12E-11 |
+| 0.4  | CTL0.4      | 1.62E-11 | 1.18E-11 | 1.14E-11 |
+|      | S1-0.4(20)  | 1.60E-11 | 1.09E-11 | 9.89E-12 |
+|      | S2-0.4(20)  | 1.62E-11 | 1.07E-11 | 9.61E-12 |
+| 0.35 | CTL0.35     | 1.39E-11 | 9.29E-12 | 7.64E-12 |
+|      | S1-0.35(20) | 1.36E-11 | 7.86E-12 | 6.94E-12 |
+|      | S2-0.35(20) | 1.33E-11 | 7.64E-12 | 6.18E-12 |
+
+durability impact of low-activity GGBFS. In fact, at the three w/cm ratios, superior performance of low-reactivity GGBFS incorporated mixtures marginally emerged after 28 days of curing and was evident at later ages. At ages beyond 28 days, with further progressing of hydration reactions, S2 incorporated mixtures (compared to S1 incorporated ones) demonstrated approximately the same resistance against chloride penetration as S1 incorporated mixtures.
+
+Comparing the results of RCMT to electrical resistivity and RCPT, it is revealed that the influence of GGBFS inclusion is more significantly reflected in the results obtained by the two latter tests. As an
+
+instance, 20 % S1 inclusion in CTL0.5 mixture led to more than 30 % improvement in RCPT and electrical resistance test results, while only a statistically insignificant 4 % change was observed in RCMT migration coefficient. This could be justified by the different mechanisms which are involved in each test method (discussed in Sect. 2.4). Furthermore, it should be noted that the influence of pore solution chemistry on the chloride resistance of concrete was not considered explicitly in these test methods, and for that reason the same criteria were used for both plain and GGBFS incorporated mixtures.
+
+### 3.5 Half-cell potential test under wet–dry cycles
+
+Corrosion potential readings during 30 weeks for mixes with w/cm ratio of 0.5, 0.4 and 0.35 are illustrated in Figs. 5, 6 and 7, respectively. It should be mentioned that variations in potential readings are common and the general trend should be considered for interpretation of half-cell potential results.
+
+As an upper limit of “high corrosion probability” zone,  $-350 \text{ mV}$  is highlighted by a red line in the three figures. As shown in Fig. 5, CTL0.5 mixture introduced the lowest resistance to wet–dry cycles, and the recorded half-cell potentials for this mixture were more negative than the threshold value after about 15 weeks. The two other GGBFS incorporated
+
+![Line graph showing Half-cell potential (mV) versus Number of weeks (0 to 30) for three mixtures: CTL0.5 (blue line with diamonds), S1-0.5(20) (red line with squares), and S2-0.5(20) (green line with triangles). A horizontal red line at -350 mV indicates the 'High probability of corrosion' zone. CTL0.5 shows the most negative potential, crossing the -350 mV threshold around week 15. S1-0.5(20) and S2-0.5(20) remain above the threshold throughout the 30 weeks.](4495fbec19aac6861f1a0b35c4dc38bc_img.jpg)
+
+| Week | CTL0.5 (mV) | S1-0.5(20) (mV) | S2-0.5(20) (mV) |
+|------|-------------|-----------------|-----------------|
+| 0    | -120        | -250            | -220            |
+| 5    | -150        | -220            | -180            |
+| 10   | -220        | -180            | -120            |
+| 15   | -320        | -180            | -220            |
+| 20   | -450        | -350            | -380            |
+| 25   | -520        | -400            | -420            |
+| 30   | -520        | -400            | -420            |
+
+Line graph showing Half-cell potential (mV) versus Number of weeks (0 to 30) for three mixtures: CTL0.5 (blue line with diamonds), S1-0.5(20) (red line with squares), and S2-0.5(20) (green line with triangles). A horizontal red line at -350 mV indicates the 'High probability of corrosion' zone. CTL0.5 shows the most negative potential, crossing the -350 mV threshold around week 15. S1-0.5(20) and S2-0.5(20) remain above the threshold throughout the 30 weeks.
+
+**Fig. 5** Corrosion potentials for mixtures with w/cm = 0.5
+
+![Figure 6: A line graph showing the half-cell potential (mV) versus the number of weeks (0 to 30) for three mixtures with w/cm = 0.4. The y-axis ranges from 0 to -550 mV. A horizontal red line at -350 mV indicates the 'High probability of corrosion' threshold. The three series are CTL0.4 (blue diamonds), S1-0.4(20) (red squares), and S2-0.4(20) (green triangles). All three series start between -150 and -200 mV and show a general downward trend over time, eventually crossing the -350 mV threshold between 18 and 25 weeks.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 6: A line graph showing the half-cell potential (mV) versus the number of weeks (0 to 30) for three mixtures with w/cm = 0.4. The y-axis ranges from 0 to -550 mV. A horizontal red line at -350 mV indicates the 'High probability of corrosion' threshold. The three series are CTL0.4 (blue diamonds), S1-0.4(20) (red squares), and S2-0.4(20) (green triangles). All three series start between -150 and -200 mV and show a general downward trend over time, eventually crossing the -350 mV threshold between 18 and 25 weeks.
+
+Fig. 6 Corrosion potentials for mixtures with  $w/cm = 0.4$
+
+![Figure 7: A line graph showing the half-cell potential (mV) versus the number of weeks (0 to 30) for three mixtures with w/cm = 0.35. The y-axis ranges from 0 to -550 mV. A horizontal red line at -350 mV indicates the 'High probability of corrosion' threshold. The three series are CTL0.35 (blue diamonds), S1-0.35(20) (red squares), and S2-0.35(20) (green triangles). All three series start between -150 and -200 mV and show a general downward trend over time, eventually crossing the -350 mV threshold between 18 and 25 weeks.](6b32b7b928d34eeccb15c29cdf9d2cb3_img.jpg)
+
+Figure 7: A line graph showing the half-cell potential (mV) versus the number of weeks (0 to 30) for three mixtures with w/cm = 0.35. The y-axis ranges from 0 to -550 mV. A horizontal red line at -350 mV indicates the 'High probability of corrosion' threshold. The three series are CTL0.35 (blue diamonds), S1-0.35(20) (red squares), and S2-0.35(20) (green triangles). All three series start between -150 and -200 mV and show a general downward trend over time, eventually crossing the -350 mV threshold between 18 and 25 weeks.
+
+Fig. 7 Corrosion potentials for mixtures with  $w/cm = 0.35$
+
+mixtures exhibited relatively similar behavior, by their potential readings entering the high corrosion probability zone after 18 weeks of exposure to wet-dry cycles.
+
+The same pattern was observed for the three mixtures with  $w/cm = 0.4$ , where the weekly potential readings for control mixture became less than  $-350\text{ mV}$  after 18 weeks, while this happened for
+
+the two slag incorporated mixtures after about 21 weeks of exposure to wet–dry cycles. However, the higher chloride resistance of GGBFS incorporated steel-reinforced concrete specimens was not observed for mixtures with  $w/cm = 0.35$ . The potential readings for the three mixtures entered the high corrosion probability zone after about 23 weeks of wet–dry cycles.
+
+In general, it is known that GGBFS can reduce the permeability and porosity of concrete by three actions: modification of hydrates, modification of pore structure, and formation of dense transition zone surrounding aggregate particles [2]. The filler effect, i.e. the influence of physical presence of GGBFS on the rate of hydration of the clinker phases, is also recognized [45]. It contributes to a higher degree of reaction through providing more nucleation sites and due to the extra space which will be available for the clinker hydrates as the filler does not react [45]. It could be anticipated that the filler effect is more significant in the case of low-reactivity GGBFS comparing to the more reactive supplementary cementitious materials commonly used in concrete. Further microstructural studies are needed to investigate the contribution of different parameters.
+
+In this study, the results of half-cell potential test, together with other chloride attack resistance tests, suggest that inclusion of low-reactivity GGBFS can also impart such a modified microstructure in some cases. For some mixtures, no significant change in chloride resistance was observed while positive effect is evident at higher  $w/cm$  ratios.
+
+## 4 Conclusions
+
+This research aimed at studying the feasibility of local GGBFS consumption in conventional and high strength concretes. The results imply that despite low activity index of local GGBFS, it could be used at low Portland cement replacement level. However, it should be noted that despite its positive effect on chloride resistance of concrete, a reduction in compressive strength (mainly at early ages) should be expected. The other major conclusions are as follows:
+
+- Results indicate that at the age of 7-day, cement replacement by both GGBFS samples caused severe compressive strength reduction up to
+
+25 %, which was more significant at higher  $w/cm$  ratios. Generally, it is inferred that use of low-reactivity GGBFS in high strength concretes (lower  $w/cm$  ratios) reduces its negative effect on early and long term compressive strength.
+
+- The half-cell potential readings for steel reinforced specimens under wet–dry cycles demonstrated the positive effect of local GGBFS inclusion on chloride resistance of concrete at  $w/c$  of 0.5 and 0.4. An almost similar behavior was observed for mixtures made with  $w/cm = 0.35$ .
+- Comparing the results of RCMT to electrical resistivity and RCPT, it is revealed that the influence of GGBFS inclusion is more significantly reflected in the results obtained by the two latter tests. This is caused by the different mechanisms involved in each test method. In fact, various parameters (such as pore solution chemistry and chloride binding capacity) affect the results of these tests up to different degrees.
+- Considering the test results at different ages up to 180 days, it is concluded that low-reactivity GGBFS can improve the chloride resistance of concrete mixtures; while the positive effect is more evident in conventional concretes (higher  $w/cm$  ratios). Modification of hydrates, modification of pore structure, formation of dense transition zone surrounding aggregate particles, and filler effect are the possible mechanisms for improvement in chloride resistance of GGBFS included concrete.
+- When compared to S1, the fine slag sample (S2) incorporation led to superior strength-related performance from 7-day age onward, while the influence on chloride resistance of concrete was approximately similar. The results hint that increasing fineness of low-reactivity local GGBFS does not lead to higher durability of concrete against chloride attack.
+
+## References
+
+1. Neville AM (1997) Properties of concrete. Wiley, New York
+2. Hooton RD (2000) Canadian use of ground granulated blast-furnace slag as a supplementary cementing material for enhanced performance of concrete. Can J Civ Eng 27(4):754–760
+
+3. Chidiac SE, Panesar DK (2008) Evolution of mechanical properties of concrete containing ground granulated blast furnace slag and effects on the scaling resistance test at 28 days. *Cem Concr Compos* 30(2):63–71
+4. Sharfuddin Ahmed M, Kayali O, Anderson W (2008) Chloride penetration in binary and ternary blended cement concretes as measured by two different rapid methods. *Cem Concr Compos* 30(7):576–582
+5. Kumar S, Kumar R, Bandopadhyay A, Alex TC, Kumar R, Das SK, Mehrotra SP (2008) Mechanical activation of granulated blast furnace slag and its effect on the properties and structure of Portland slag cement. *Cem Concr Compos* 30(8):679–685
+6. Topçu İB, Boğa AR (2010) Effect of ground granulate blast-furnace slag on corrosion performance of steel embedded in concrete. *Mater Des* 31(7):3358–3365
+7. Duana P, Shuia Z, Chena W, Shenb C (2013) Enhancing microstructure and durability of concrete from ground granulated blast furnace slag and metakaolin as cement replacement materials. *J Mater Res Technol* 2(1):52–59
+8. Binici H, Temiz H, Köse MM (2007) The effect of fineness on the properties of the blended cements incorporating ground granulated blast furnace slag and ground basaltic pumice. *Constr Build Mater* 21(5):1122–1128
+9. Gopalakrishnan S, Balasubramanian K, Krishnamoorthy TS, Bharatkumar BH (2001) Investigation on the flexural behaviour of reinforced concrete beams containing supplementary cementitious materials. *ACI Mater J* 199:643–645
+10. Megat Johari MA, Brooks JJ, Kabir Sh, Rivard P (2011) Influence of supplementary cementitious materials on engineering properties of high strength concrete. *Constr Build Mater* 25(5):2639–2648
+11. Song HW, Saraswathy V (2006) Studies on the corrosion resistance of reinforced steel in concrete with ground granulated blast-furnace slag—an overview. *J Hazard Mater* 138(2):226–233
+12. Tsai C, Huang R, Lin W-T, Wang H-N (2014) Mechanical and cementitious characteristics of ground granulated blast furnace slag and basic oxygen furnace slag blended mortar. *Mater Des* 60:267–273
+13. BS6699:1992 (1992) Specification for ground granulated blastfurnace slag for use with Portland cement. British Standards Institution (BSI)
+14. Song S (1998) Hydration of ground granulated blast-furnace slag. PhD, Materials Science and Engineering, Northwestern University
+15. Arya C, Xu Y (1995) Effect of cement type on chloride binding and corrosion of steel in concrete. *Cem Concr Res* 25(4):893–902
+16. Beushausen H, Alexander M, Ballim Y (2012) Early-age properties, strength development and heat of hydration of concrete containing various South African slags at different replacement ratios. *Constr Build Mater* 29:533–540
+17. Yean K, Kim E (2005) An experimental study on corrosion resistance of concrete with ground granulate blast-furnace slag. *Cem Concr Res* 35(7):1391–1399
+18. Irassar EF, Gonzalez V, Rahhal V (2000) Sulphate resistance of type V cements with limestone filler and natural pozzolana. *Cem Concr Compos* 22(5):361–368
+19. Gholizade Vayghan A, Khhaloo AR, Nasiri S, Rajabipour F (2011) Studies on the effect of retention time of rice husk combustion on the ash's chemo-physical properties and performance in cement mixtures. *J Mater Civ Eng* 24(6):691–697
+20. Sobhani J, Ramezaniapour AA (2011) Service life of the reinforced concrete bridge deck in corrosive environments: a soft computing system. *Appl Soft Comput* 11(4):3333–3346
+21. Dousti A, Shekarchi M, Alizadeh R, Taheri-Motlagh A (2011) Binding of externally supplied chlorides in micro silica concrete under field exposure conditions. *Cem Concr Compos* 33(10):1071–1079
+22. Shekarchi M, Rafiee A, Layssi H (2009) Long-term chloride diffusion in silica fume concrete in harsh marine climates. *Cem Concr Compos* 31(10):769–775
+23. Ramezaniapour AA, Pilvar A, Mahdikhani M, Moodi F (2011) Practical evaluation of relationship between concrete resistivity, water penetration, rapid chloride penetration and compressive strength. *Constr Build Mater* 25(5):2472–2479
+24. Ramezaniapour AA, Kazemian A, Sarvari M, Ahmadi B (2013) Use of natural zeolite to produce self-consolidating concrete with low Portland cement content and high durability. *Mater Civ Eng* 25(5):589–596
+25. Mehta PK, Monteiro PJ (2006) Concrete: microstructure, properties, and materials. McGraw-Hill, New York
+26. ASTM C150, C150M-11 (2011) Standard specification for portland cement. ASTM, West Conshohocken
+27. ASTM C989/C989M-12 (2012) Standard specification for slag cement for use in concrete and mortars. ASTM International, West Conshohocken, PA
+28. Ramezaniapour AA, Kazemian A, Radaei E, Moghadam M, Tavakkol S (2012) Studying effect of different parameters on slag cement mortar compressive strength using Taguchi method. Presented at the 10th international congress on advances in civil engineering, Ankara, Turkey
+29. ASTM C1202-12 (2012) Standard test method for electrical indication of concrete's ability to resist chloride ion penetration. ASTM International, West Conshohocken, PA
+30. NT Build 492 (1999) Concrete, mortar and cement-based repair materials – chloride migration coefficient from non-steady-state, migration experiments. NordTest
+31. Stanish KD, Hooton RD, Thomas MDS (1997) Testing the chloride penetration resistance of concrete: a literature review. FHWA
+32. Gastaldini A, Isaiia G, Hoppe T, Missau F, Sacilotto A (2009) Influence of the use of rice husk ash on the electrical resistivity of concrete: a technical and economic feasibility study. *Constr Build Mater* 23(11):3411–3419
+33. FM5-578 (2004) Florida method of test for concrete resistivity as an electrical indicator of its permeability. Florida Department of Transportation (FDOT), Tallahassee
+34. ACI 222R-01 (2001) Protection of metals in concrete against corrosion, ACI Committee 222. American Concrete Institute, Farmington Hills
+35. Alonso C, Andrade C, Gonzalez JA (1988) Relation between resistivity and corrosion rate of reinforcements in carbonated mortar made with several cement types. *Cem Concr Res* 18(5):687–698
+
+36. Flis J, Sabol S, Pickering HW, Sehgal A, Osseo-Asare K, Cady PD (1993) Electrochemical measurements on concrete bridges for evaluation of reinforcement corrosion rates. *Corrosion* 49(7):601–613
+37. Deus JM, Díaz B, Freire L, Nóvoa XR (2014) The electrochemical behaviour of steel rebars in concrete: an electrochemical impedance spectroscopy study of the effect of temperature. *Electrochim Acta* 131:106–115
+38. Hornbostel K, Larsen CK, Geiker MR (2013) Relationship between concrete resistivity and corrosion rate—a literature review. *Cem Concr Compos* 39:60–72
+39. Teng S, Lim TYD, Divsholi BS (2013) Durability and mechanical properties of high strength concrete incorporating ultra fine ground granulated blast-furnace slag. *Constr Build Mater* 40:875–881
+40. ASTM C876–09 (2009) Standard test method for corrosion potentials of uncoated reinforcing steel in concrete. ASTM International, West Conshohocken, PA
+41. Zhao H, Sun W, Wu X, Gao B (2015) The properties of the self-compacting concrete with fly ash and ground granulated blast furnace slag mineral admixtures. *J Clean Prod* 95:66–74
+42. Spiesz P, Brouwers HJH (2012) Influence of the applied voltage on the rapid chloride migration (RCM) test. *Cem Concr Res* 42(8):1072–1082
+43. Kuder K, Lerman D, Berman J, Hannesson G, Shogren R (2012) Mechanical properties of self consolidating concrete blended with high volumes of fly ash and slag. *Constr Build Mater* 34:285–295
+44. Nilsson L, Ngo MH, Gjørve OE (1998) High-performance repair materials for concrete structures in the port of Gothenburg. Presented at the second international conference on concrete under severe conditions: environment and loading
+45. Kocaba V, Gallucci E, Scrivener KL (2012) Methods for determination of degree of reaction of slag in blended cement pastes. *Cem Concr Res* 42(3):511–525

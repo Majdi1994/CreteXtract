@@ -1,0 +1,18 @@
+VALIDATION WARNING FOR: 123.pdf
+============================================================
+
+Status: PARTIAL (data extracted but has quality issues)
+
+Quality Flags: VALIDATION_INCOMPLETE
+
+Validation Issues:
+- C1_reference_missing: Reference Required: 0/24 rows passed
+- C2_mixid_missing: Mix ID Required: 0/24 rows passed
+- C3_cementtype_missing: Cement Type Format: 0/24 rows passed
+- C5_strength_type_invalid: Compressive Strength Specimen Type: 0/24 rows passed
+- C6_avg_ind_invalid: Result Type Format: 0/24 rows passed
+- R1_wb_invalid: Water Binder Ratio Hard Limits: 0/24 rows passed
+- R1_wb_soft_high: Water Binder Ratio Soft Check: 0/24 rows passed
+- R2_cube_cyl_out: Strength Conversion Factor: 0/24 rows passed
+- R3_vfa_invalid: Aggregate Volume Fraction Hard: 0/24 rows passed
+- KG1_water_soft: Water Content Soft Band: 0/24 rows passed

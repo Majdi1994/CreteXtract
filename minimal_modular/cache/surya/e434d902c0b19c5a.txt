@@ -1,0 +1,355 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# A model to estimate the durability performance of both normal and light-weight concrete
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Xuemei Liu<sup>a,\*</sup>, Hongjian Du<sup>b</sup>, Min-Hong Zhang<sup>b</sup>
+
+<sup>a</sup>School of Civil Engineering and Built Environment, Queensland University of Technology, Brisbane 4001, Australia
+
+<sup>b</sup>Department of Civil and Environmental Engineering, National University of Singapore, Singapore 117576, Singapore
+
+## H I G H L I G H T S
+
+- Water accessible porosity is more indicative for durability than total porosity.
+- Concrete becomes less durable with the increase of water accessible porosity.
+- A best-fit model is developed to estimate the durability performance of concrete.
+- The model is validated and viable for both normal and light-weight concrete.
+- The model is applicable for both existing and new structural concrete.
+
+## A R T I C L E I N F O
+
+### Article history:
+
+Received 24 July 2014
+
+Received in revised form 8 October 2014
+
+Accepted 12 November 2014
+
+Available online 14 February 2015
+
+### Keywords:
+
+Chloride
+
+Strength
+
+Concrete
+
+Durability
+
+Lightweight
+
+Model
+
+Sorptivity
+
+Unit weight
+
+Water accessible porosity
+
+## A B S T R A C T
+
+There has been an increasing focus on the development of test methods to evaluate the durability performance of concrete. This paper contributes to this focus by presenting a study that evaluates the effect of water accessible porosity and oven-dry unit weight on the resistance of both normal and light-weight concrete to chloride-ion penetration. Based on the experimental results and regression analyses, empirical models are established to correlate the total charge passed and the chloride migration coefficient with the basic properties of concrete such as water accessible porosity, oven dry unit weight, and compressive strength. These equations can be broadly applied to both normal and lightweight aggregate concretes. The model was also validated by an independent set of experimental results from two different concrete mixtures. The model provides a very good estimate on the concrete's durability performance in respect to the resistance to chloride ion penetration.
+
+© 2014 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+According to ACI 201.2R-08 [1], the durability of concrete is determined by its ability to resist weathering action, chemical attack, abrasion, or any other process of deterioration. Many concrete durability problems are related to the transport of water and harmful substances in capillary pores and cracks, which leads to various forms of deterioration. The rate and extent of this transport depend primarily on the existence of cracks and the pore structure of the concrete, including porosity, pore size distribution, and pore continuity. Depending on the concrete's moisture condition and environmental exposure, water and harmful substances
+
+can be transported into it by various mechanisms such as absorption, permeation, and diffusion.
+
+Durability of reinforced concrete (RC) structures is a pervasive problem. Many concrete structures deteriorate prematurely, and repair and maintenance costs substantial amount of budget. Concrete's durability problems are often related to environmental causes include attack by external destructive agents (e.g. sulfates), internal material incompatibilities (e.g. alkali-aggregate reaction), and aggressive environments such as freeze-thaw. Nevertheless, the greatest threat to the durability undoubtedly is corrosion of embedded reinforcing steel, leading to cracking, staining, and spalling of the cover, which largely related to the ingress of chloride ions from a saline environment. There has been an increasing focus in recent years on the development of test methods which can be used for durability evaluation. If such tests can be easily
+
+\* Corresponding author. Tel.: +61 7 3138 0686.
+
+E-mail addresses: [x51.liu@qut.edu.au](mailto:x51.liu@qut.edu.au) (X. Liu), [ceedh@nus.edu.sg](mailto:ceedh@nus.edu.sg) (H. Du).
+
+performed, and their results correlated to concrete's resistance to water and chloride-ion penetration, the quality of the concrete can be conveniently estimated for the design and maintenance of new and existing structures.
+
+A number of factors – including water/cement (w/c) ratio, cement content, the degree of cement hydration, the type and content of Supplementary cementitious materials (SCM), the curing duration, and characteristics of aggregates – influence the penetration of water and harmful substances into concrete. However, information on such parameters might not be available, particularly for existing concrete, nor might they be easily determined in the laboratory.
+
+The effect of porosity on chloride penetration has been investigated by many researchers, and various correlations have been proposed; for example, correlations between porosity and the chloride diffusivities of cement paste [1] and normal weight concrete (NWC) [2], between chloride migration rate and charge passed for NWC [3], and between chloride ion diffusion and sand content and critical pore diameter for cement mortars [4]. For instance, Claisse et al. [5] propose the use of porosity as a predictor of the durability performance of concrete. Their study employed three techniques – namely, mercury intrusion, Helium intrusion and weight loss methods – to calculate the porosity of paste, and extrapolated the results to concrete. Although clear correlations between transport parameters and the measured porosity were found, the study's measuring methods are neither readily implemented in the laboratory, nor applicable to old concrete. Furthermore, while all relationships were established for cement paste, mortar, and NWC, none was established with respect to lightweight concrete (LWC).
+
+For LWC, the penetration of water and harmful substances is affected not only by capillary pores in cement paste, but also by pores in the porous aggregate and by other factors. Thus, comprehensive parameters, such as water accessible porosity, might be more useful in evaluating the LWC's resistance to the penetration of water and harmful substances. More importantly, the water accessible porosity can be easily determined in the laboratory.
+
+The study presented here had two objectives: (1) to evaluate the effect of water accessible porosity on concrete resistance to water and chloride ion penetration; and (2) to develop empirical equations to estimate the water and chloride ion penetration in the concrete – equations which might also be used to estimate the transport properties and durability of the LWC.
+
+## 2. Experimental details
+
+### 2.1. Materials and mixtures used for model development
+
+A wide range of concrete mixtures were included in order to develop a more comprehensive model. In addition to nine LWC mixtures, eight NWC mixtures were included, and some of these incorporated a small amount of lightweight aggregate (LWA) for internal curing. The detailed mixture proportions are summarized in Table 1. ASTM Type I Portland cement was used for all concretes. A dark brown Naphthalene-based superplasticizer, containing 40% solids and with a specific gravity of 1.2, was used for workability purpose. The slump of the concretes was controlled to be  $100 \pm 30$  mm, with the exception of Mixture N4, which had a slump of 60 mm without using any superplasticizer.
+
+The normal weight aggregates (NWA) included both coarse aggregates and sands. Coarse aggregates were granite with a maximum size of 9.5 mm and a density of  $2610 \text{ kg/m}^3$ . The natural sands had a density of  $2560 \text{ kg/m}^3$ . All the lightweight aggregates (LWA) used were commercially available expanded clay. The gradings of the NWA and LWA satisfied ASTM C 33 [6] and ASTM C 330 [7] requirements, respectively. Further information about the materials and mixtures can be referred by Ref. [8].
+
+The w/c of the mixtures ranged from 0.30 to 0.54. Because of the high temperatures in Singapore's tropical climate and the possibility of higher diffusivities of harmful substances (such as chloride ions), Singapore standard SS-EN 544-1:2009 specifies: to cater to the higher ambient temperatures in Singapore, consider the required concrete for at least one class higher than that based on exposure
+
+conditions in accordance with the requirements in BS EN 206 in concrete mix design. This "...at least one class higher..." clause requires lower w/c, higher minimum strength, and higher cement content for concretes.
+
+### 2.2. Materials and mixtures used for model validation
+
+Two concrete mixtures in Table 2 were used for model validation. The same types of cement, natural aggregates and superplasticizers as the above-mentioned mixtures were used. Mixture V1 had a w/c of 0.49, and mixture V2 had a w/c of 0.39.
+
+### 2.3. Test methods
+
+Water accessible porosity, oven dry unit weight, water absorption, and chloride-ion penetration were tested on three concrete specimens of  $\phi 100 \times 50$  mm for each mixture. The specimens were cut from  $\phi 100 \times 200$  mm cylinders, with about 10 mm removed from the top and bottom. The specimens were moist cured (RH = 100%) for 7 days at a temperature of about 28 °C. This was followed by exposure to the laboratory air (RH = 80–85%), maintaining a similar temperature for 21 days. For each mixture, the 28-day compressive strength was tested on three  $100 \times 100 \times 100$  mm cubes.
+
+#### 2.3.1. Total porosity of concrete
+
+The total porosity of the concretes was estimated from the mixture proportion of the concretes and porosity of aggregates and cement pastes. The porosity of the LWAs was determined based on the density of aggregate particles and the density of the solid materials. The porosity of the cement pastes was determined by a mercury intrusion porosimeter. The porosity of the granite coarse aggregate and natural sand was considered negligible. No interface transition zone (ITZ) between aggregate and cement paste was considered in the calculation of the total porosity of concrete.
+
+#### 2.3.2. Water accessible porosity and oven dry unit weight of concrete
+
+The water accessible porosity of the concretes was determined by a water saturation method similar to the one described in RILEM CPC 11.3 [9]. From the mass of 'saturated surface dry' specimens determined in air and in water, and the mass of specimens oven dried at 105 °C, the water accessible porosity  $P$  (in volume of the concrete) was calculated according to Eq. (1). The oven dry unit weight  $D$  of the concretes can be calculated as below:
+
+$$P = \frac{(m_s - m_0)/\rho}{(m_s - m_a)/\rho} \times 100\% \quad (1)$$
+
+where  $m_a$  = apparent weight of the saturated specimen immersed in water (kg),  $m_0$  = oven dry mass of the specimen in air (kg),  $m_s$  = 'saturated surface-dry mass' of the specimen in air (kg),  $\rho$  = density of water,  $\sim 1000 \text{ kg/m}^3$ .
+
+The size of the concrete specimens used for determining the water accessible porosity is also important. For the LWC, the cut surface exposes closed pores within LWA. The area of the cut surface relative to the thickness and volume of the specimen thus influences the water accessible porosity of the concrete. For a thin specimen, for example, the cut surface with exposed internal pores of the LWA would have a more significant influence on the water accessible porosity than for a thicker specimen. In addition, the thickness and volume of the specimens are critical considerations: it is more difficult to achieve saturation for thicker specimens, and this will affect the accuracy of the determined water accessible porosity of the concrete.
+
+In this study, the specimens for determining the oven dry unit weight and water accessible porosity had the same specimen size as those for the water absorption and chloride ion penetration tests. These specimens had a diameter of 100 mm and a thickness of 50 mm cut from a  $\phi 100 \times 200$  mm cylinder.
+
+#### 2.3.3. Water sorptivity
+
+Sorptivity of the concretes was tested according to ASTM C 1585 [10] by measuring the increase in the mass of the specimens resulting from the absorption of water as a function of time when one surface of the specimen was exposed to water. The end-surfaces of the specimens were ground before the test. The specimens were then placed in an environmental chamber at a temperature of 50 °C and relative humidity of 80% for 3 days, before being stored in a sealable plastic bag at  $23 \pm 2$  °C for 15 days. Finally, the specimens were coated with epoxy on the side surfaces before the absorption test to ensure one-dimensional absorption. The top surface was covered to prevent evaporation during the test. The specimens' increase in mass over time was monitored. After the test, the sorptivity ( $\text{kg/m}^2 \text{h}^{0.5}$ ), according to Buyle-Bodin and Hadjieva-Zaharieva [11], was calculated as the slope of the regression curve of the quantity of water absorbed by a unit surface area versus the square root of the elapsed time from 1 to 24 h.
+
+#### 2.3.4. Resistance to chloride ion penetration
+
+A rapid chloride penetrability test was carried out at 28 days, according to ASTM C 1202 [12]. The total charge passed (C) after 6 h was obtained from the integration of current over the time duration.
+
+**Table 1**
+
+Mixture proportions of concretes for model development.
+
+| Mix   | w/c  | Cement (kg/m <sup>3</sup> ) | Water (kg/m <sup>3</sup> ) | NWA (kg/m <sup>3</sup> ) |      | LWA (kg/m <sup>3</sup> ) |      | Superplasticizer (L/m <sup>3</sup> ) |
+|-------|------|-----------------------------|----------------------------|--------------------------|------|--------------------------|------|--------------------------------------|
+|       |      |                             |                            | Coarse                   | Fine | Coarse                   | Fine |                                      |
+| N1    | 0.30 | 471                         | 141                        | 957                      | 823  | –                        | –    | 7.2                                  |
+| N2    | 0.38 | 500                         | 188                        | 850                      | 765  | –                        | –    | 2.5                                  |
+| N3    | 0.45 | 414                         | 186                        | 1064                     | 699  | –                        | –    | –                                    |
+| N4    | 0.54 | 400                         | 215                        | 850                      | 765  | –                        | –    | –                                    |
+| S1    | 0.38 | 500                         | 189                        | 271                      | 765  | 269                      | –    | 1.4                                  |
+| S2    | 0.39 | 500                         | 193                        | 850                      | 413  | –                        | 187  | 1.6                                  |
+| S3    | 0.40 | 500                         | 200                        | 850                      | 574  | –                        | 117  | 1.9                                  |
+| L1    | 0.30 | 480                         | 144                        | –                        | 874  | 395                      | –    | 5.0                                  |
+| L3    | 0.38 | 500                         | 188                        | –                        | 765  | 255                      | –    | 1.8                                  |
+| L4    | 0.45 | 450                         | 203                        | –                        | 753  | 395                      | –    | 0.7                                  |
+| L5    | 0.38 | 500                         | 190                        | –                        | 765  | 395                      | –    | 2.7                                  |
+| L6    | 0.38 | 500                         | 191                        | –                        | 689  | 395                      | 40   | 2.3                                  |
+| L7    | 0.38 | 500                         | 190                        | –                        | 517  | 395                      | 123  | 2.3                                  |
+| L8-25 | 0.38 | 500                         | 190                        | –                        | –    | 395                      | 444  | 2.1                                  |
+| L8-30 | 0.38 | 500                         | 188                        | –                        | –    | 395                      | 444  | –                                    |
+| L9    | 0.38 | 500                         | 190                        | –                        | –    | 395                      | 235  | 3.6                                  |
+
+**Table 2**
+
+Mixture proportions of concretes for model validation.
+
+| Mix             | w/c  | Cement (kg/m <sup>3</sup> ) | Water (kg/m <sup>3</sup> ) | Coarse aggregate (kg/m <sup>3</sup> ) | Sand (kg/m <sup>3</sup> ) | Superplasticizer (L/m <sup>3</sup> ) |
+|-----------------|------|-----------------------------|----------------------------|---------------------------------------|---------------------------|--------------------------------------|
+| V1              | 0.49 | 380                         | 185                        | 825                                   | 960                       | 2.6                                  |
+| V2 <sup>Δ</sup> | 0.39 | 500                         | 188                        | 850                                   | 761                       | 1.7                                  |
+
+<sup>Δ</sup> About 8.0 L/m<sup>3</sup> shrinkage reducing admixture was used.
+
+The migration coefficient of chloride ( $D_m$ ) was determined based on the chloride penetration depth according to the NT Build 492 [13] method, using three  $\phi 100 \times 50$  mm specimens. The concrete specimens were exposed to a 10% NaCl solution on one side, and a 0.3 M NaOH solution on the other. The external potential of 30 V was applied across the specimen for 24 h. The specimen was then split into halves across its circular cross section. The split open surfaces were sprayed with a controlled amount of 0.1 N AgNO<sub>3</sub> solution [14] to determine the chloride penetration depth, which was then used to calculate the migration coefficient according to the standard.
+
+## 3. Results and discussion of significant parameters
+
+The experimental results of the concretes for model development, including unit weight, 28-day compressive strength, porosities, water sorptivity, and resistance to chloride ion penetration are summarized in Table 3. Each result is the average from the three specimens. The oven dry unit weight of the concretes (determined at 28 days) ranged from 1360 kg/m<sup>3</sup> of LWC to 2365 kg/m<sup>3</sup> of NWC. The 28-day compressive strength of the concretes is strongly related to their oven dry unit weight (see Fig. 1).
+
+As indicated by the results in Table 3, the w/c generally influences trends in durability performance, including sorptivity, total charge passed and migration coefficient. In the following sections, results for concrete's water accessible porosity, total porosity, water sorptivity, and resistance to chloride ion penetration, and the correlations of these factors, are briefly discussed.
+
+### 3.1. Water accessible porosity in comparison to total porosity of the concrete
+
+Although concrete with LWA particles had higher total porosity than NWC, many pores in the LWA particles are closed; these, in principle, do not affect the transport of water and ions in concrete. A material can be porous but still have low permeability, as long as the pores are not interconnected. On the other hand, a material can have lower total porosity but higher permeability if the pores are interconnected and open to the surface [15]. Thus, the total poros-
+
+ity, including both connected and discrete pores, might not be a suitable parameter to correlate to the permeability and chloride-ion penetration in concrete. For concrete exposed to severe environments, water accessible porosity is a more realistic and more appropriate property than total porosity to correlate to transport properties such as water and chloride-ion penetration.
+
+As shown in Table 3, the water accessible porosities of the concrete with LWA particles were significantly lower than their total porosity, particularly for the LWC. For the NWC, however, the water accessible porosity was comparable to, or higher than the total porosity. This could be attributed to the higher porosity in the ITZ between aggregate and cement paste in the NWC (Fig. 2), which was not considered in the estimation of the total porosity.
+
+In comparing the concrete with a given w/c of about 0.38, it seems that the water accessible porosity of the concretes with LWA particles (including NWC with LWA for internal curing, and LWC) increased with the increase in content and porosity of the LWA. However, the extent of the increase in the water accessible porosity was less significant compared with that of the total porosity. This confirmed that many pores in the concrete with LWA particles were discrete, and did not contribute to water penetration.
+
+### 3.2. Effects of water-to-cement ratio
+
+Water to cement ratio (w/c) has been found to have a major influence on the kinetics of degradation of concrete, and low w/c has been an important consideration in increasing the durability of cement-based materials to chemical attack. This is because the w/c can influence durability by influencing the porosity and pore structures of the cement matrix. Hence, the w/c would have an influence on the water accessible porosity in some way. This was the case in this study where, with the increased w/c from 0.30 to 0.54, the water accessible porosity for the NWC was increased from 5.8% to 16.1% as expected. The same phenomenon of increased water accessible porosity was also observed for the LWC with the increase in the w/c (Mixtures L1, L3, and L4).
+
+When considering both normal and lightweight concretes, the w/c will not be directly related to the water accessible porosity of concrete. This is because both aggregates and cement matrix contribute to the porosity of concrete as a whole. Therefore, the w/c and the water accessible porosity might not be correlated. However, it need to be mentioned here that, w/c is not always available for concrete structures especially for existing structures. The use of w/c as one of the predictors to evaluate the durability performance of concrete may be ignored.
+
+**Table 3**  
+Summary of results.
+
+| Mix   | w/c  | 28-Day unit weight (kg/m <sup>3</sup> ) | Oven dry unit weight, D (kg/m <sup>3</sup> ) | $f_{cu28}$ (MPa) | Water accessible porosity, P (%) | Estimated total porosity <sup>a</sup> (%) | Sorptivity, S (kg/m <sup>2</sup> h <sup>0.5</sup> ) | Total charge passed, C, (Coulombs) | Migration coefficient $D_m$ ( $\times 10^{-12}$ m <sup>2</sup> /s) |
+|-------|------|-----------------------------------------|----------------------------------------------|------------------|----------------------------------|-------------------------------------------|-----------------------------------------------------|------------------------------------|--------------------------------------------------------------------|
+| N1    | 0.30 | 2346                                    | 2271                                         | 81               | 5.8                              | –                                         | 0.041                                               | 1159                               | 5.2                                                                |
+| N2    | 0.38 | 2365                                    | 2267                                         | 71               | 10.0                             | 8.8                                       | 0.048                                               | 2528                               | 8.8                                                                |
+| N3    | 0.45 | 2338                                    | 2228                                         | 68               | 10.2                             | –                                         | 0.083                                               | 2890                               | 14.5                                                               |
+| N4    | 0.54 | 2273                                    | 2188                                         | 49               | 16.1                             | 12.7                                      | 0.098                                               | 6199                               | 19.1                                                               |
+| S1    | 0.38 | 2016                                    | 1933                                         | 53               | 10.6                             | 22.0                                      | 0.043                                               | 2977                               | 8.2                                                                |
+| S2    | 0.39 | 2162                                    | 2189                                         | 57               | 9.8                              | 15.8                                      | 0.026                                               | 3111                               | 9.2                                                                |
+| S3    | 0.40 | 2276                                    | 2210                                         | 56               | 9.4                              | 15.1                                      | 0.047                                               | 2987                               | 10.1                                                               |
+| L1    | 0.30 | 1916                                    | 1847                                         | 54               | 9.6                              | –                                         | 0.053                                               | 1284                               | 4.9                                                                |
+| L3    | 0.38 | 1759                                    | 1682                                         | 30               | 13.0                             | 32.7                                      | 0.058                                               | 3676                               | 10.4                                                               |
+| L4    | 0.45 | 1824                                    | 1686                                         | 49               | 14.9                             | –                                         | 0.155                                               | 3486                               | 13.3                                                               |
+| L5    | 0.38 | 1877                                    | 1780                                         | 50               | 11.0                             | 28.2                                      | 0.057                                               | 2385                               | 6.5                                                                |
+| L6    | 0.38 | 1841                                    | 1762                                         | 47               | 10.9                             | 29.8                                      | 0.045                                               | 2496                               | 7.6                                                                |
+| L7    | 0.38 | 1708                                    | 1624                                         | 42               | 12.6                             | 33.5                                      | 0.076                                               | 3278                               | 8.8                                                                |
+| L8-25 | 0.38 | 1556                                    | 1402                                         | 38               | 21.5                             | ~42.2                                     | 0.071                                               | 2559                               | 6.6                                                                |
+| L8-30 | 0.38 | 1572                                    | 1413                                         | 34               | 20.7                             | ~42.2                                     | 0.083                                               | 3620                               | 8.9                                                                |
+| L9    | 0.38 | 1364                                    | 1225                                         | 24               | 17.1                             | 49.0                                      | 0.037                                               | 1581                               | 5.2                                                                |
+
+<sup>a</sup> Calculated based on mixture proportion of concrete, total porosity of LWA, and porosity of cement paste determined by mercury intrusion porosimeter.
+
+![Figure 1: Scatter plot showing the relationship between 28-day compressive strength (MPa) on the y-axis (0 to 90) and oven dry unit weight of concrete (kg/m³) on the x-axis (1000 to 2500). The data points show a positive linear correlation, with a regression line and the equation y = 0.039x - 21.23 and R² = 0.78.](09af5b86cf9391543d22db5f2129b3ca_img.jpg)
+
+Figure 1: Scatter plot showing the relationship between 28-day compressive strength (MPa) on the y-axis (0 to 90) and oven dry unit weight of concrete (kg/m³) on the x-axis (1000 to 2500). The data points show a positive linear correlation, with a regression line and the equation y = 0.039x - 21.23 and R² = 0.78.
+
+**Fig. 1.** Relationship between 28-day compressive strength and oven dry unit weight of concrete.
+
+![Figure 3: Scatter plot showing the influence of water accessible porosity (%) on sorptivity (kg/m²h⁰·⁵) on the y-axis (0 to 0.18) for three mix types: NWC (blue diamonds), Sand LWC (red squares), and All LWC (green circles). Each mix type shows a positive linear correlation with its own regression line.](a30a7877bf2f45b837a9382e22067ad0_img.jpg)
+
+Figure 3: Scatter plot showing the influence of water accessible porosity (%) on sorptivity (kg/m²h⁰·⁵) on the y-axis (0 to 0.18) for three mix types: NWC (blue diamonds), Sand LWC (red squares), and All LWC (green circles). Each mix type shows a positive linear correlation with its own regression line.
+
+**Fig. 3.** Influence of water accessible porosity on sorptivity (sand LWC refers to concrete with coarse LWA and normal weight fine aggregate; all LWC refers to concrete with both coarse and fine LWA).
+
+![Figure 2: SEM image showing the porous interface transition zone around a coarse aggregate (granite) in a typical NWC. The image shows a dark, porous matrix surrounding a lighter, crystalline aggregate. Technical data at the bottom: 15kV, X250, 100µm.](4b9457ad2400572dbf0c0c9f7c825643_img.jpg)
+
+Figure 2: SEM image showing the porous interface transition zone around a coarse aggregate (granite) in a typical NWC. The image shows a dark, porous matrix surrounding a lighter, crystalline aggregate. Technical data at the bottom: 15kV, X250, 100µm.
+
+**Fig. 2.** SEM images on porous interface transition zone around a coarse aggregate (granite) in a typical NWC.
+
+![Figure 4: Scatter plot showing the influence of water accessible porosity (%) on total charges passed (Coulombs) on the y-axis (0 to 7000) for three mix types: NWC (blue diamonds), Sand LWC (red squares), and All LWC (green circles). Each mix type shows a positive linear correlation with its own regression line.](61d9180e505c3366d5ad3dd72408f6fe_img.jpg)
+
+Figure 4: Scatter plot showing the influence of water accessible porosity (%) on total charges passed (Coulombs) on the y-axis (0 to 7000) for three mix types: NWC (blue diamonds), Sand LWC (red squares), and All LWC (green circles). Each mix type shows a positive linear correlation with its own regression line.
+
+**Fig. 4.** Influence of water accessible porosity on total charges passed determined based on ASTM C 1202 test.
+
+### 3.3. Influence of water accessible porosity on concrete's resistance to water and chloride ion penetration
+
+Figs. 3–5 present the sorptivity, the total charge passed, and the migration coefficient of the concretes and the water accessible
+
+porosity, respectively. It seems that the concrete resistance to water and chloride ion penetration is correlated to their water accessible porosity. The sorptivity, total charge passed, and migration coefficient of the concrete increased with the increase in the water accessible porosity. However, the all-LWC (both coarse and
+
+![Figure 5: Scatter plot showing the influence of water accessible porosity on the migration coefficient of concrete. The x-axis is 'Water accessible porosity, %' ranging from 0 to 25. The y-axis is 'Migration coefficient, ×10⁻¹² m²/s' ranging from 0 to 25. Three data series are plotted: NWC (blue diamonds), Sand LWC (red squares), and All LWC (green circles). Two linear regression lines are shown: a steeper line for NWC and a shallower line for All LWC. The data points for NWC are approximately (8, 10), (9, 14), (10, 9), (11, 15), (15, 13). The data points for Sand LWC are approximately (8, 5), (9, 8), (10, 7), (11, 10), (12, 11). The data points for All LWC are approximately (17, 5), (20, 9), (21, 6).](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 5: Scatter plot showing the influence of water accessible porosity on the migration coefficient of concrete. The x-axis is 'Water accessible porosity, %' ranging from 0 to 25. The y-axis is 'Migration coefficient, ×10⁻¹² m²/s' ranging from 0 to 25. Three data series are plotted: NWC (blue diamonds), Sand LWC (red squares), and All LWC (green circles). Two linear regression lines are shown: a steeper line for NWC and a shallower line for All LWC. The data points for NWC are approximately (8, 10), (9, 14), (10, 9), (11, 15), (15, 13). The data points for Sand LWC are approximately (8, 5), (9, 8), (10, 7), (11, 10), (12, 11). The data points for All LWC are approximately (17, 5), (20, 9), (21, 6).
+
+Fig. 5. Influence of water accessible porosity on migration coefficient of concrete.
+
+fine aggregate are lightweight) had much higher water accessible porosity (corresponding to lower unit weight), even though their resistance to water and chloride-ion penetration can be comparable to other concretes. This indicates that the unit weight of the concrete could also be a factor that influences the concrete's resistance to water and chloride-ion penetration.
+
+It should be noted that the results of the rapid chloride penetrability test are affected not only by the pore structure, but also by the pore solution chemistry. The presence of other ions, such as hydroxide and sodium ions, in the pore solutions also influences the charge passed. No mineral admixture was used in this study, however, as mineral admixtures could have a significant influence on the chemistry of pore solution. For relative comparison, water accessible porosity and unit weight could be considered as primary factors that influence the charge passed. A similar analogy can be made for the migration coefficient of the chloride.
+
+## 4. Model development
+
+### 4.1. Variable selections
+
+Based on the observations of experimental results and those as discussed above, several variables were selected as candidate variables in the durability model. These included the w/c ratio, water accessible porosity, and the oven dry unit weight. As discussed earlier, the w/c ratio could be another important parameter that could directly impact durability performance, and therefore needs to be considered as a factor in predicting the durability performance of concretes. However, such information could be ambiguous or even unavailable when related to most of the existing or old concrete structures which, in most cases, are required to be evaluated in terms of durability performance.
+
+The determination of the w/c or concrete is neither convenient nor accurate. In this case, the determination of strength by a standard procedure will provide a valuable indication of the w/c. Therefore, in addition to the water accessible porosity, the compressive strength of the concrete would be another meaningful predictor of the durability performance of concrete. Herein, the variables would include compressive strength in addition to the water accessible porosity and oven-dry unit weight.
+
+### 4.2. Regression analysis
+
+Minitab 16<sup>1</sup> was used for statistical analyses. During the model's development, various combinations of the independent variables were screened for the most relevant parameters by fitting them to
+
+the experimental data, and then ranking them according to the coefficient of determination  $R^2$ . The best subset regression method was used to identify the subset models that produced the highest  $R^2$  values from the full set of predictor variables. All possible subsets of the predictors were examined, beginning with all models containing one predictor, followed by all models containing two predictors, and so on. The main criterion for the selection of significant predictors is based on the adjusted  $R^2$ , which is defined as:
+
+$$\bar{R}^2 = 1 - \frac{n-1}{n-v} (1 - R^2) \quad (2)$$
+
+where  $n$  = the number of observations,  $v$  = the number of independent variables, and  $R^2$  = the coefficient of determination; that is, the regression sum of squares divided by the total sum of squares.
+
+The selection criterion was used to determine the model that approximately maximizes the adjusted  $R^2$  among possible subset models that were based on an identified set of predictors. However, in some cases, the model with all the variables has the highest adjusted  $R^2$ . In such a case, Mallows'  $C_p$  value and standard error of the regression ( $S$ ) value are used as additional criteria to determine a more fitful model. Mallows'  $C_p$  compares the precision and bias of the full model to models with the best subsets of predictors. It helps strike an important balance in the number of predictors in the model. A model with too many predictors can be relatively imprecise, while one with too few can produce biased estimates. A small Mallows'  $C_p$  value that is close to the number of predictors plus the constant ( $p$ ), indicates that the model is relatively precise and unbiased in estimating the true regression coefficients and in predicting future responses.
+
+The  $S$  value is usually used as a measure of model fit in regression and ANOVA.  $S$  is measured in the units of the response variable, and represents the standard distance that data values fall from the regression line, or the standard deviation of the residuals. For a given study, the more accurately the equation predicts the response, the lower the value of  $S$ . Therefore, with the highest adjusted  $R^2$ , a proper  $C_p$ , and/or the lowest  $S$  values, the best-fit model was selected for estimating  $S$ ,  $C$ , and  $D_m$ . Multiple linear regression analyses were then carried out to determine the co-relations between  $S$ ,  $C$  and  $D_m$  and the selected subset of predictors.
+
+### 4.3. Models to predict the resistance to chloride ion penetration
+
+Based on the statistical analyses, models were developed to estimate the total charge passed ( $C$ ) and the rapid migration coefficient ( $D_m$ ). The models used to predict  $C$  and  $D_m$  are shown in Eqs. (3) and (4), respectively.
+
+$$C = 1252 - 38f + 8.44 \times 10^4 P_w - 9.66 \times 10^7 P_w / D \quad (3)$$
+
+$$D_m = -25.1 + 242 P_w + 7.07 \times 10^{-3} D - 8.71 \times 10^5 P_w^2 / D \quad (4)$$
+
+where  $C$  (Coulombs) is the estimated chloride ion resistance parameter – the total charge passed;  $D_m$  ( $\times 10^{-12}$  m<sup>2</sup>/s) is the estimated migration coefficient;  $D$  (kg/m<sup>3</sup>) is the oven dry unit weight of concrete;  $P_w$  is the water accessible porosity (in volume) of concrete; and  $f$  (MPa) is the compressive strength at the time of testing.
+
+The parameters for the models are summarized in Table 4, together with corresponding regression coefficients,  $R^2$  and the adjusted  $R^2$ . The regression coefficients  $R^2$  (adjusted  $R^2$ ) for the total charge passed ( $C$ ), and the migration coefficient ( $D_m$ ) were 88.5% (85.6%) and 83.2% (79.0%), respectively. The data include the oven dry unit weight ranging from 1360 to 2370 kg/m<sup>3</sup>, and the water accessible porosity ranging from 5.8% to 21.5%. A plot of the normal distribution of residuals for both regression models is presented in Fig. 6 as an example of the residual model diagnosis. It can be seen in the normal plot of residuals that the difference
+
+<sup>1</sup> Minitab Inc., United States.
+
+**Table 4**  
+C and  $D_m$  calculated from Eqs. (3) and (4).
+
+| Mix | w/c  | $f_{cu}$ (MPa) | P (%) | D ( $\text{kg}/\text{m}^3$ ) | $C_{\text{exp}}$ (Coulombs) | Eq. (3) C (Coulombs) | $C_{\text{model}}/C_{\text{exp}}$ | $D_{m,\text{exp}} (\times 10^{-12} \text{ m}^2/\text{s})$ | Eq. (4), $D_m (\times 10^{-12} \text{ m}^2/\text{s})$ | $D_{m,\text{model}}/D_{m,\text{exp}}$ |
+|-----|------|----------------|-------|------------------------------|-----------------------------|----------------------|-----------------------------------|-----------------------------------------------------------|-------------------------------------------------------|---------------------------------------|
+| V1  | 0.49 | 47             | 11.7  | 2168                         | 4582                        | 4337                 | 0.90                              | 19.8                                                      | 13.0                                                  | 0.66                                  |
+| V2  | 0.39 | 63             | 8.5   | 2287                         | 2012                        | 2442                 | 1.21                              | 9.7                                                       | 8.9                                                   | 0.92                                  |
+
+![Figure 6: Normal plot of residuals for (a) C and (b) Dm. Both plots show a linear relationship between Percent (y-axis, 1 to 99) and Residual (x-axis). Plot (a) for C has residuals from -1000 to 1000. Plot (b) for Dm has residuals from -4 to 4. Data points are represented by red dots, and a blue line indicates the normal distribution fit.](ac99eff233b8fe51d30f499e7413c345_img.jpg)
+
+Figure 6: Normal plot of residuals for (a) C and (b) Dm. Both plots show a linear relationship between Percent (y-axis, 1 to 99) and Residual (x-axis). Plot (a) for C has residuals from -1000 to 1000. Plot (b) for Dm has residuals from -4 to 4. Data points are represented by red dots, and a blue line indicates the normal distribution fit.
+
+Fig. 6. Normal plot of residuals for (a) C and (b)  $D_m$ .
+
+between the modeled and fitted values appears to be random and unbiased in nature.
+
+With all available experimental results, the empirical relationships established provide indications of the transport properties of the concretes – both normal weight and lightweight – based on their unit weight and water accessible porosity. This will enable the estimation of concrete resistance to the penetration of water and harmful substances. Although the LWC varies from NWC in a number of aspects that might influence the penetration of chloride ions in the concrete – for example, porosity, interfacial transition zone, internal curing effect, and micro-cracking – the oven dry unit weight and water accessible porosity are parameters that can reflect such aspects.
+
+The empirical model for water sorptivity by using water accessible porosity and oven dry unit weight was attempted and obtained. However, the  $R^2$  of the regression equations was obtained at about 41%, and thus not adequate for estimating the sorptivity of the concrete and hence not presented here. Different from the chloride ion penetration, the dependence of water sorptivity on water accessible porosity and oven dry unit weight was not that strong. The sorptivity expresses the tendency of a material to absorb and transport water and other liquids by capillarity [16]; however, the water accessible porosity includes capillary pores and air voids. According to the ASTM C 1585 test, the sorptivity is
+
+affected by the characteristics of the concrete near the surface, whereas the oven dry unit weight and water accessible porosity are properties obtained from the bulk of the concrete. Such information suggests that future improvements to the model should be based on the difference between the capillary pore and large pores (including air voids and cavities), not the bulk property indicators. It is also expected that, better pore size and pore structure characterization techniques are needed and would improve the model's predictive ability for sorptivity.
+
+### 4.4. Model validation
+
+The regression models [Eqs. (3) and (4)] were proposed based on the mechanism of the chloride migration from the physics point of view, and on significance testing from the statistic point of view. The variables used for prediction in the model include the compressive strength, water accessible porosity, and oven dry unit weight, and these are all readily accessible for concrete in either new or existing structures. The C and  $D_m$  values calculated from Eqs. (3) and (4) for a separate set of mixtures are used for the model validation. The mixtures and the experimental results are shown in Table 4. The comparison between the prediction and the experimental results are also presented in Table 4. The difference varies from about 30% to less than 10%. In fact, the models provide agreeable results in comparison to the experimental results. As for the total charge passed, both provide the same “Moderate” chloride ion penetrability rating as classified in ASTM C 1202. For the chloride migration coefficient, both results are in the same order of magnitude. Overall, both water accessible porosity and oven dry unit weight could provide reliable prediction for the durability performance of concrete in respect to the resistance to chloride ion penetration.
+
+## 5. Conclusions
+
+This study has developed respective model for the total charge passed and the migration coefficient that account for the durability performance of concrete. The water accessible porosity and oven dry unit weight are important parameters that are correlated to the total charge passed and the chloride migration coefficient of the concrete.
+
+The results of the model are presented in Eqs. (3) and (4), which are the models that best fit the total charge passed and the migration coefficient while using the variables that meet the requirements for statistical significance. The models from regression analyses (as opposed to purely theoretical models) are inherently limited by the range of variables and the need to ensure that the results of the model confirms the experimental results with respect to the total charge passed and the migration coefficient; however, the results should be broadly applicable.
+
+Both models use the readily available physical properties of water accessible porosity and oven dry unit weight as variables. Eq. (3) also adopts compressive strength as a significant variable, as it usually gives an overall picture of the quality of the concrete and is directly related to the structure of the hydrated cement paste. All variables can be easily determined for both new and existing concrete structures.
+
+Finally, the models are limited to the normal vibrated concrete with type I cement without using any SCM. More in-depth studies accounting for the SCM type, replacement percentage that influences the resistance to chloride ion penetration could benefit future model development. The correlation between the water sorptivity and water accessible porosity and oven dry unit weight was found to be very slight, and future research will focus on developing suitable model to estimate sorptivity. Nevertheless, to the best knowledge of authors, the models presented in this paper take into account more reasonable and practically available variables than any other models and provide a very good estimate on the chloride ion resistance, as shown by the good prediction of  $C$  and  $D_m$  for the model validation. Moreover, the models can be used for structural lightweight concretes. Different grades of expanded clay aggregates have been used to derive the model for structural concretes. However, the model may not be limited to those lightweight concretes only using expanded clay aggregates.
+
+## Acknowledgements
+
+Grateful acknowledgement is made to the National University of Singapore for providing a scholarship to the first author with a support for this study.
+
+## Appendix A. Supplementary data
+
+Supplementary data associated with this article can be found, in the online version, at <http://dx.doi.org/10.1016/j.conbuildmat.2014.11.033>.
+
+## References
+
+- [1] Hossain KMA. Correlations between porosity, chloride diffusivity and electrical resistivity in volcanic pumice-based blended cement pastes. *Adv Cem Res* 2005;17(1):29–37.
+- [2] Yang CC, Cho WW, Wang LC. The relationship between pore structure and chloride diffusivity from ponding test in cement-based materials. *Mater Chem Phys* 2006;100:203–10.
+- [3] Weng TL, Yang CC. The relationship between chloride migration rate for concrete and charge passed rate in accelerated chloride migration test. *J Chin Inst Eng* 2004;27(5):731–6.
+- [4] Halamickova P, Detwiler RJ, Bentz DP, Garboczi EJ. Water permeability and chloride ion diffusion in Portland cement mortars: relationship to sand content and critical pore diameter. *Cem Concr Res* 1995;25(4):790–802.
+- [5] Claisse PA, Cabrera JG, Hunt DN. Measurement of porosity as a predictor of the durability performance of concrete with and without condensed silica fume. *Adv Cem Res* 2001;13(4):165–74.
+- [6] ASTM. C 33-03, standard specification for concrete aggregates. West Conshohocken, PA: ASTM International; 2006.
+- [7] ASTM. C 330-05, standard specification for lightweight aggregates for structural concrete. West Conshohocken, PA: ASTM International; 2006.
+- [8] Liu X. Transport properties of concrete with lightweight aggregates [Ph.D. thesis]. National University of Singapore; 2009.
+- [9] CPC11.3, 1984. Absorption of water by concrete by immersion under vacuum'. In: 'RILEM Recommendations for the Testing and Use of Constructions Materials, RILEM, Editor (E & FN SPON), pp. 36–37.
+- [10] ASTM. C1585-04. Standard test method for measurement of rate of absorption of water by hydraulic-cement concretes. West Conshohocken, PA: ASTM International; 2006.
+- [11] Buyle-Bodin F, Hadjieva-Zaharieva R. Influence of industrially produced recycled aggregates on flow properties of concrete. *Mater Struct/Mater Construct* 2002;35(252 SPEC.):504–9.
+- [12] ASTM. C 1202-05, Standard test method for electrical indication of chloride's ability to resist chloride. West Conshohocken, PA: ASTM International; 2006.
+- [13] NT BUILD 492, 1999. Concrete, Mortar and Cement-Based Repair Materials: Chloride Migration Coefficient from Non-Steady-State Migration Experiments. NT BUILD Espoo. Finland.
+- [14] He F, Shi C, et al. Calculation of chloride concentration at colour change boundary of  $\text{AgNO}_3$  colorimetric measurement. *Cem Concr Res* 2011;41:1095–103.
+- [15] Liu X, Chia KS, Zhang M-H. Water absorption, permeability, and resistance to chloride-ion penetration of lightweight aggregate concrete. *Constr Build Mater* 2011;2:335–43.
+- [16] Hall C, Hoff WD. Water transport in brick, stone and concrete. London: Spon Press; 2002.

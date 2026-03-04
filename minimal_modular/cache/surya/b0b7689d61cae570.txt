@@ -1,0 +1,680 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Journal of Building Engineering cover image showing a stylized building structure.](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Journal of Building Engineering cover image showing a stylized building structure.
+
+![Check for updates button with a red book icon.](0538daaa5583c23e17db3a12f2281a55_img.jpg)
+
+Check for updates button with a red book icon.
+
+# Evaluation of test procedures for durability and permeability assessment of concretes containing calcined clay
+
+Amir Hossein Yadak Yaraghi<sup>a,\*</sup>, Amir Mohammad Ramezaniapour<sup>b</sup>,  
+Ali Akbar Ramezaniapour<sup>a</sup>, Farnaz Bahman-Zadeh<sup>a</sup>, Arash Zolfagharnasab<sup>a</sup>
+
+<sup>a</sup> Department of Civil and Environmental Engineering, Amirkabir University of Technology, Tehran, Iran
+
+<sup>b</sup> School of Civil Engineering, College of Engineering, University of Tehran, Tehran, Iran
+
+## ARTICLE INFO
+
+### Keywords:
+
+Calcined clay  
+Limestone calcined clay cement (LC<sup>3</sup>)  
+Permeability  
+Chloride ions  
+Durability
+
+## ABSTRACT
+
+The durability and permeability of concrete could be investigated by different test methods that evaluate various transport mechanisms of water and ions in cement-based materials. This research has investigated the suitability of conventional permeability and durability assessment test methods for evaluating the properties of concrete mixtures containing calcined clays and limestone calcined clay cements (LC<sup>3</sup>). The water absorption, capillary water sorptivity, water penetration, surface electrical resistivity, rapid chloride ions migration coefficient, chloride ions' penetration profile, and diffusion coefficient were examined in concrete mixtures. A rapid approximation method has also been proposed to estimate the kaolinite content of clays based on the chemical composition data. According to the results, water absorption test based on BS 1881-122 could not accurately specify the permeability properties of binary and LC<sup>3</sup> blends. Further, the initial rate of capillary water absorption had an appropriate correlation with the results of water penetration and electrical resistivity test methods.
+
+## 1. Introduction
+
+Since concrete is widely used in the construction industry, it is exposed to various environmental conditions that cause different deteriorations in this material. Improving the durability of concrete in these environments can enhance the service life of structures and reduce the need for repair and retrofitting of concrete structures. By controlling the transport of water or different dissolved species into concrete, the durability of structures may improve in many severe environments [1]. Permeation, diffusion, capillary suction, and ionic migration are among the most important transfer phenomena in concrete [2]. These transport mechanisms are mainly associated with microstructure of concrete, tortuosity of capillaries, and connectivity of voids which may be controlled by reducing the water to cement ratio, proper curing of concrete, and using supplementary cementing materials (SCMs) [1,3]. Although the structures in field conditions do not usually experience a single phenomenon, the different transport properties of concrete are generally controlled by the above-mentioned solutions and the general term of "permeability" is commonly used to express the water transport in concrete.
+
+The permeability of cement-based materials could be evaluated by investigating the transport of gas or water and measuring the electrical conduction through the pore solution. The gas permeability tests measure permeability of material via the flow of gas in gel and capillary pores [4]. As the median pore size decreases in low permeable materials, calculation of permeability would be more
+
+\* Corresponding author.
+
+E-mail address: [amirhyaraghi@aut.ac.ir](mailto:amirhyaraghi@aut.ac.ir) (A.H. Yadak Yaraghi).
+
+affected by gas slippage phenomena [5]. Besides, the gas permeability is influenced by the presence of moisture in sample which reduces the permeability of gas [6]. On the other hand, using water as permeation agent in permeability assessment tests would lead to an alteration in microstructure by interactions of water with binder through hydration of unreacted particles and precipitating of dissolved solids in pores [6]. In addition, according to larger molecular size of water compared to gases (commonly  $N_2$ ,  $O_2$  or air), the range of pores assessing by water permeability tests are greater than those measured by gas permeability tests [4]. The water transport parameters are usually well correlated with durability of concrete against chloride ions ingress [2]. The depth of water penetration under constant pressure for a period of time, rate of water absorption by capillary water sorptivity, and bulk water absorption are common permeability parameters that could be determined through standard methods, e.g. BS EN 12390-8, ASTM C1585, and BS EN 1881-122 tests, respectively [7–9]. However, the sample preparation and drying of specimens, inner humidity of samples, and ambient temperature affect the water transport assessment tests results [10,11].
+
+In addition, the durability of concrete against different deterioration and transport properties of mixtures regularly assessed through accelerated methods. Durability could be determined either by electrical methods such as rapid chloride penetration test (RCPT-ASTM C1202 [12]), rapid chloride migration test (RCMT-NT Build 492 [13]), and surface electrical resistivity (AASHTO T 358 [14]), or salt ponding tests (e.g. NT Build 443 [15]). The electrical methods are based on the ionic transport through the capillaries of hardened concrete where the ionic composition of pore solution has a significant effect on the assessment of durability by these tests. Thus, utilization of SCMs could alter the chemical composition of pore solution through consuming alkalis in pozzolanic reactions [16].
+
+Odriozola and Gutiérrez [17] compared different test methods for assessment of chloride permeation resistance of concrete. They stated that water porosity, water absorption, and oxygen permeability test methods did not show the effect of using SCMs or exposure condition. On the other hand, capillary water absorption, water permeability, and water penetration depth tests showed appropriate correlations with apparent chloride ions diffusion coefficients of concretes. However, as Hedayat and Baniasadizade [18] have reported, the water absorption test could accurately evaluate the durability of concretes against chloride ions ingress, while the water permeability test is not suitable for this purpose. Ramezanianpour et al. [16] concluded that the electrical resistivity in an appropriate index to assess the durability of concrete against chloride ions ingress which shows a good correlation with water penetration test results. Although, the use of SCMs could bring about errors in evaluating concrete durability by electrical resistivity test methods [16, 19].
+
+Limestone Calcined Clay Cement ( $LC^3$ ) is an innovative ternary blended cement which is produced by incorporating limestone powder, calcined clay, and Portland cement. In addition to the pozzolanic reaction of calcined clay, the aluminate phases in calcined clay react with carbonate from limestone powder and  $Ca(OH)_2$  to form calcium mono-carboaluminate and calcium hemi-carbaluminate [20]. These reactions, along with the pozzolanic reaction of calcined clay, are the main reasons for the improved performance of  $LC^3$ . In addition, the ettringite has high stability in  $LC^3$  mixtures due to formation of  $CO_3$ -AFms and low ratio of unreacted aluminate phases to available sulfates in paste [21]. Thus, the chemical composition of  $LC^3$  blends is different than from binders to some extent.
+
+Dhandapani et al. [22] investigated the durability parameters of  $LC^3$  mixtures. They found that  $LC^3$  binders exhibited significantly better electrical resistivity and lower chloride ions ingress (evaluated by RCPT and RCMT methods) compared to the Portland cement binder. Furthermore, improvement in capillary absorption and reduction of pore sizes were reported in the  $LC^3$  mixtures. Sui et al. [23] have reported that durability parameters, including chloride ion penetration depth and apparent diffusion coefficient of concrete mixtures containing calcined clays were superior than all other studied mixtures. Shui et al. [24] investigated the effect of cement substitution by calcined clay and limestone powder on durability specifications and microstructure of concrete. Based on this research, utilizing metakaolin based admixtures led to reduction in chloride diffusion coefficient compared to the reference specimen. Besides, the microstructure analysis confirmed that utilizing these admixtures could help densify the Interface Transition Zone (ITZ) and refine the hydrated cement's pore structure. Elsewhere, the durability of binary (Portland cement + calcined clay) and ternary ( $LC^3$ ) blended mortars containing calcined clay with various kaolinite contents (17–95%) was investigated by Maraghechi et al. [25]. Partial replacement of Portland cement with low-grade calcined kaolinite clays (kaolinite content of less than 40%) in both binary and ternary mixtures resulted in reduced or nearly equal compressive strength of the specimens compared to the control mixture. Also, the kaolinite content of calcined clays had a significant effect on porosity and chloride ingress. An increment in kaolinite content led to improved microstructure, blocked pore connection, and diminished chloride penetration depth. These findings were also confirmed by Scrivener [20] and Marangu [26]. Pillai et al. [27] reported that concrete structures containing  $LC^3$  binder had a remarkably longer service life than concretes containing fly ash and OPC binder. Du and Dai Pang [28] studied the durability of various concrete mixtures with different amounts of cement replacement by calcined clay and limestone powder. Water sorptivity, RCMT, electrical conductivity, and permeability of  $LC^3$  mixtures were reduced compared to those of the reference mixture.
+
+As stated, the properties of mixtures containing calcined clay and  $LC^3$  mixtures have been investigated through different permeability and durability assessment techniques. These methods examine the durability properties through evaluating various transport mechanisms of water and ions into cement-based materials. The diversities in conclusions of different studies may be due to the drawbacks and limitations of evaluation techniques. According to studies inspecting the permeability of calcined clay containing mixtures through different test methods [29–31], the trend of results may vary from one test to another. This indicates the dependency of results on the variation of sample preparations and test procedures, emphasizing the point that suitability of permeability assessment methods should be investigated for calcined clay containing blends.
+
+Therefore, there is a need for researches to focus on the appropriateness of test methods with different procedures for assessing the permeability and durability of calcined clay containing blends and mixtures prepared by  $LC^3$ . In this regard, this paper emphasizes on the permeability and durability of calcined clay containing and  $LC^3$  mixtures through different common test methods to illustrate that
+
+which procedure may have significant error in evaluating these properties.
+
+Accordingly, in this investigation, three clay samples were collected from domestic sources of kaolin, and calcined clays were prepared with laboratory equipment. Concrete mixtures were prepared by partial replacement of Portland cement with calcined clays and limestone powder. The mechanical properties, permeability, and durability of concrete mixtures against chloride ions ingress have been studied. Further, an innovative approximation method has been proposed to estimate the kaolinite content of clays based on the chemical composition data using a mass balance model. Ultimately, the results of permeability assessment methods have been compared, and suitability of them for LC<sup>3</sup> blends has been discussed.
+
+## 2. Materials and methods
+
+The experimental program of this study has been designed to investigate the mechanical properties, permeation and durability of concrete mixtures containing low-grade calcined clays. Besides, the quantitative comparison between the results of different test procedures illustrated the suitability of permeability assessment methods for examining the studied mixtures. In this section, the properties of materials, mixture proportions and mixing procedure, experimental methods and statistical analysis method have been expressed in detail.
+
+### 2.1. Properties of materials
+
+In this study, a Type 2 Portland cement produced by Kordestan cement Co. was used. The physical properties and chemical compositions of the cement were found to be in accordance with the requirements of ASTM C150 [32].
+
+In addition, three low-grade kaolinitic clays were obtained from domestic deposits located in north-western parts of Iran. The clays were calcined in a fixed-bed electrical furnace at 800 °C for 1 h. The calcination temperature profile is shown in Fig. 1. The kaolinite contents of clay samples were determined by measuring the weight loss within ~400–600 °C via thermogravimetric analysis (TGA) using the tangential method [33]. TGA was conducted using STA 504 instrument under Ar gas with a heating rate of 10 °C/min.
+
+The utilized limestone powder (LS) in concrete mixtures was 87.7% pure calcium carbonate. The LS source was located in Saveh, Iran. The dried limestone powder at 100 °C, as well as the calcined clays, were ground in a laboratory ball mill to achieve the desired fineness (retaining on 45 µm sieve of ~12 ± 2.5 wt%).
+
+Tables 1 and 2 present the chemical composition and physical properties of the Portland cement, calcined clays, and limestone powder. Considering the pozzolanic activity indices of the calcined clays (Table 2), all low-grade kaolinitic clays of this investigation had appropriate reactivity and could be used as SCMs in cement-based materials [34].
+
+X-ray diffraction analysis (XRD) was performed to determine the mineralogical composition of raw clays and to inspect the calcination of clays. In this regard, an Inel Inc EQUINOX 3000 device was utilized with CuK $\alpha$  radiation generated at 40 kV and 30 mA, and scanning step size of 0.03° 2 $\theta$  at the rate of 1.8° per minute. Fig. 2 displays the XRD patterns of the raw and calcined clays. According to the results, these clays mainly consisted of kaolinite (K) and quartz (Q). The peaks attributed to kaolinite diminished after calcination and no peaks related to the formation of mullite were detected. This result confirms the complete calcination of clays without overheating the samples which could lead to the formation of crystalline compounds (e.g. mullite) and decrement in pozzolanic activity. Nevertheless, supplementary assessments may be required to determine the calcination degree of clays.
+
+To study the crystallinity of clays, Fourier transform infrared analysis (FTIR) was conducted on raw clay samples employing BOMEM MB series spectrometer. Disordered kaolinite structure could mainly be clarified by the absence of two bands around 3650 and 3670 cm<sup>-1</sup> and replacement of these characteristic bands with a single broad band at 3650 cm<sup>-1</sup> [35]. Further, P<sub>0</sub> and P<sub>2</sub> indices were defined as the ratio between intensities of bands at 3620 and 3700 cm<sup>-1</sup>, and 3670 and 3650 cm<sup>-1</sup>, respectively [36]. According to the IR spectrum of samples (Fig. 3) and crystallinity indices (presented in Table 3), the K1 and K3 clays have disordered structures, while K2 shows an ordered crystalline structure [36]. This could justify the higher pozzolanic activity of K1 than K2 even with the lower kaolinite content (see Table 2).
+
+The aggregates used in concrete mixtures included natural sand with the saturated surface dry (SSD) density of 2540 kg/m<sup>3</sup> and water absorption of 3.2%, as well as crushed gravel with a maximum aggregate size of 19 mm, SSD density of 2550 kg/m<sup>3</sup>, and water absorption of 2.18%. The aggregates grading curve is shown in Fig. 4. These aggregates were provided from Shahriar, Iran.
+
+A superplasticizer (SP) with modified polycarboxylate ether base was used to achieve a slump of 100–150 mm. The utilized SP was complied with ASTM C494 [37] type G classification. The chemical and physical specifications are indicated in Table 4.
+
+The water used for preparing concrete mixtures was the drinking water of Tehran.
+
+### 2.2. Mixture proportions and mixing procedure
+
+Seven concrete mixtures with water to binder ratio of 0.4 and total cementitious materials of 400 kg/m<sup>3</sup> were considered. The water to binder ratio of 0.4 was selected based on the requirements for durable concrete in severe marine environments, presented by Iranian concrete code (ABA),<sup>1</sup> ACI 318-19, and IS 456-2000 [38–40]. The mixture proportions are detailed in Table 5. In binary blends, the replacement level of Portland cement by calcined clays was 30% and in ternary blends, the replacement levels of Portland cement by calcined clays and limestone powder were 20% and 10%, respectively. The slumps of all mixtures were adjusted between 100 and 150 mm by using SP. The SP dosages have been presented as wt.% of binders. It should be mentioned that as the differences
+
+<sup>1</sup> As a requirement for durable concrete structures, Iranian concrete code (ABA) recommended the maximum water to binder ratio of 0.4 and 0.37 for concretes submerged in sea water and concretes in tidal or splash zone, respectively [38].
+
+![Figure 1: Calcination temperature profile. The graph shows Temperature (°C) on the y-axis (0 to 900) versus Time (Hours) on the x-axis (0 to 4). The profile starts at 0°C at 0 hours, rises linearly to 800°C at 2.5 hours (labeled 'Rate of Temperature Rise: 300 °C/h'), remains constant at 800°C for 1 hour (labeled '1 h calcination at 800 °C'), and then drops sharply to 0°C at 4 hours.](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+Figure 1: Calcination temperature profile. The graph shows Temperature (°C) on the y-axis (0 to 900) versus Time (Hours) on the x-axis (0 to 4). The profile starts at 0°C at 0 hours, rises linearly to 800°C at 2.5 hours (labeled 'Rate of Temperature Rise: 300 °C/h'), remains constant at 800°C for 1 hour (labeled '1 h calcination at 800 °C'), and then drops sharply to 0°C at 4 hours.
+
+Fig. 1. Calcination temperature profile.
+
+Table 1
+
+Chemical composition of cementing materials.
+
+|                                | Portland cement | Calcined clays |       |       | LS    |
+|--------------------------------|-----------------|----------------|-------|-------|-------|
+|                                |                 | K1             | K2    | K3    |       |
+| SiO <sub>2</sub>               | 21.44           | 78.71          | 77.11 | 71.30 | 3.31  |
+| CaO                            | 63.98           | 0.04           | 1.71  | 2.70  | 49.1  |
+| Al <sub>2</sub> O <sub>3</sub> | 4.73            | 19.40          | 19.10 | 22.60 | 0.73  |
+| Fe <sub>2</sub> O <sub>3</sub> | 4.25            | 0.23           | 0.18  | 0.28  | 0.24  |
+| MgO                            | 1.40            | –              | 0.09  | 0.09  | 2.83  |
+| Na <sub>2</sub> O              | 0.23            | 0.04           | 0.04  | 0.05  | –     |
+| K <sub>2</sub> O               | 0.65            | 0.74           | 0.18  | 0.33  | 0.08  |
+| TiO <sub>2</sub>               | –               | 0.15           | 0.05  | 0.03  | –     |
+| P <sub>2</sub> O <sub>5</sub>  | –               | 0.03           | 0.04  | 0.04  | 0.08  |
+| SO <sub>3</sub>                | 2.35            | 0.06           | 0.08  | 0.01  | 0.1   |
+| L.O.I.                         | 0.93            | 0.6            | 1.42  | 2.57  | 43.41 |
+| Kaolinite content of clay (%)  | –               | 19.4           | 20.8  | 28.7  | –     |
+
+Table 2
+
+Physical properties of cementing materials.
+
+| Properties                           | Test Method | Portland Cement | K1   | K2   | K3   | LS   |
+|--------------------------------------|-------------|-----------------|------|------|------|------|
+| Density (gr/cm <sup>3</sup> )        | ASTM C188   | 3.02            | 2.57 | 2.57 | 2.55 | 2.62 |
+| Initial Setting (min)                | ASTM C266   | 172             | –    | –    | –    | –    |
+| Final Setting (min)                  | ASTM C266   | 219             | –    | –    | –    | –    |
+| Retaining on 45 µm sieve (wt.%)      |             | 9.62            | 11.2 | 14.6 | 14.5 | 10.1 |
+| 7-day pozzolanic activity index (%)  | ASTM C618   | –               | 69.4 | 68.3 | 74.7 | –    |
+| 28-day pozzolanic activity index (%) |             | –               | 89.0 | 85.6 | 90.3 | –    |
+
+between measured and theoretical densities of all fresh concrete mixtures were negligible (<2%), the actual mixture proportions have been assumed to be equal to the values reported in Table 5.
+
+- Mixing of concretes was carried out using a 60 liter pan mixer. The sequence of mixing the materials and preparing concrete samples was as follows: Mixing gravel and a half of sand with 1/3 of water for 1 min;
+- Preparing slurry by mixing SCMs in a part of water and a 0.1 wt% of SP;
+- Adding cement, the rest of fine aggregate, the remaining water, and SCMs' slurry;
+- Adjustment of slump by adding SP and final mixing for 6 min;
+- Molding concrete specimens and curing for 24 h under plastic sheet at room temperature;
+- Demolding specimens and curing until testing days in saturated limewater.
+
+### 2.3. Experimental methods
+
+In order to assess the compressive strength of concrete mixtures, three specimens with dimensions of 100 mm × 100 mm × 100 mm were tested after 7, 28, 90, 180, and 360 days of curing. This experiment was performed by a 2000 kN concrete compression testing machine with a loading rate of 0.25 N/mm<sup>2</sup>·s according to the ASTM C39/39 M [41].
+
+To determine concrete specimens' water absorption, the BS1881-122 [9] test method was carried out after 28, 90, and 180 days of curing. In this regard, three cylindrical specimens of 100 mm diameter and 50 mm thickness were kept in 105 °C oven for 72 h. Subsequently, the samples were placed in an airtight container at ambient temperature for 24 h. At the end, they were immersed in water for 30 min. Finally, the water absorption was calculated from the ratio between the absorbed water and the sample's dry weight
+
+![XRD patterns of raw and calcined clays. The figure shows six stacked XRD patterns for samples K1, K2, and K3 in both raw and calcined states. The x-axis is labeled 2θ° and ranges from 5 to 40. The y-axis represents intensity. The patterns show characteristic peaks labeled K, Q, and Q. The calcined samples (K1-Calcined, K2-Calcined, K3-Calcined) exhibit more defined peaks compared to their raw counterparts (K1-Raw, K2-Raw, K3-Raw).](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+XRD patterns of raw and calcined clays. The figure shows six stacked XRD patterns for samples K1, K2, and K3 in both raw and calcined states. The x-axis is labeled 2θ° and ranges from 5 to 40. The y-axis represents intensity. The patterns show characteristic peaks labeled K, Q, and Q. The calcined samples (K1-Calcined, K2-Calcined, K3-Calcined) exhibit more defined peaks compared to their raw counterparts (K1-Raw, K2-Raw, K3-Raw).
+
+Fig. 2. XRD patterns of raw and calcined clays.
+
+![FTIR test spectra of clays. The figure shows three stacked FTIR spectra for samples K1, K2, and K3. The x-axis is labeled Wavenumber (cm⁻¹) and ranges from 3750 to 3550. The y-axis is labeled Transmittance (%). The spectra show absorption bands at wavenumbers 3696, 3670, 3650, and 3621. The K3 spectrum (green) shows the highest transmittance, while the K1 spectrum (red) shows the lowest transmittance in the 3600-3550 cm⁻¹ region.](b15e3860e0c96ed16ce77f032da6f107_img.jpg)
+
+FTIR test spectra of clays. The figure shows three stacked FTIR spectra for samples K1, K2, and K3. The x-axis is labeled Wavenumber (cm⁻¹) and ranges from 3750 to 3550. The y-axis is labeled Transmittance (%). The spectra show absorption bands at wavenumbers 3696, 3670, 3650, and 3621. The K3 spectrum (green) shows the highest transmittance, while the K1 spectrum (red) shows the lowest transmittance in the 3600-3550 cm⁻¹ region.
+
+Fig. 3. FTIR test spectrums of clays.
+
+**Table 3**  
+Crystallinity indices of clays.
+
+| Clay | $P_0$ | $P_2$ |
+|------|-------|-------|
+| K1   | 0.84  | –     |
+| K2   | 1.25  | 0.73  |
+| K3   | 0.96  | –     |
+
+by considering the correction factor (surface ( $\text{mm}^2$ ) to volume ( $\text{mm}^3$ ) ratio of specimen divided by 12.5) in accordance with the BS 1881-122 standard.
+
+Water penetration experiment was performed on three  $150 \text{ mm} \times 150 \text{ mm} \times 150 \text{ mm}$  cubic specimens after 28, 90, and 180 days of curing based on BS EN 12390-8: 2019 [7] standard test method. The specimens were subjected to water pressure of  $500 (\pm 50) \text{ kPa}$  for
+
+![Figure 4: Particle size distribution of aggregates. A log-log plot showing the percentage of aggregate passing through different sieve sizes. The x-axis is 'Size (mm)' ranging from 0.01 to 10.00. The y-axis is 'Passing (wt.%)' ranging from 0 to 100. The curve shows that approximately 5% of the aggregate is finer than 0.075 mm, and the majority (around 95%) is coarser than 0.6 mm.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 4: Particle size distribution of aggregates. A log-log plot showing the percentage of aggregate passing through different sieve sizes. The x-axis is 'Size (mm)' ranging from 0.01 to 10.00. The y-axis is 'Passing (wt.%)' ranging from 0 to 100. The curve shows that approximately 5% of the aggregate is finer than 0.075 mm, and the majority (around 95%) is coarser than 0.6 mm.
+
+Fig. 4. Particle size distribution of aggregates.
+
+Table 4
+
+Chemical and physical specifications of superplasticizer.
+
+| Specification    | Description                           |
+|------------------|---------------------------------------|
+| Ionic nature     | Anionic                               |
+| Appearance       | Opaque greenish liquid                |
+| Specific gravity | $1.1 \pm 0.02$ at $20^\circ\text{C}$  |
+| Chlorides (PPM)  | max 500                               |
+| Dosage           | 0.1%–1.6% percent by weight of binder |
+
+Table 5
+
+Mixture proportions.
+
+|                                                                   | OPC  | Binary mixtures |      |      | Ternary mixtures   |                    |                    |
+|-------------------------------------------------------------------|------|-----------------|------|------|--------------------|--------------------|--------------------|
+|                                                                   |      | CC-1            | CC-2 | CC-3 | LC <sup>3</sup> -1 | LC <sup>3</sup> -2 | LC <sup>3</sup> -3 |
+| Cement ( $\text{kg}/\text{m}^3$ )                                 | 400  | 280             | 280  | 280  | 280                | 280                | 280                |
+| Calcined K1 ( $\text{kg}/\text{m}^3$ )                            | -    | 120             | -    | -    | 80                 | -                  | -                  |
+| Calcined K2 ( $\text{kg}/\text{m}^3$ )                            | -    | -               | 120  | -    | -                  | 80                 | -                  |
+| Calcined K3 ( $\text{kg}/\text{m}^3$ )                            | -    | -               | -    | 120  | -                  | -                  | 80                 |
+| Limestone powder ( $\text{kg}/\text{m}^3$ )                       | -    | -               | -    | -    | 40                 | 40                 | 40                 |
+| Water ( $\text{kg}/\text{m}^3$ )                                  | 160  | 160             | 160  | 160  | 160                | 160                | 160                |
+| Fine aggregate ( $\text{kg}/\text{m}^3$ )                         | 1050 | 1039            | 1039 | 1039 | 1040               | 1039               | 1040               |
+| Coarse aggregate ( $\text{kg}/\text{m}^3$ )                       | 703  | 695             | 695  | 695  | 696                | 695                | 696                |
+| SP (wt.%)                                                         | 0.21 | 0.37            | 0.3  | 0.33 | 0.38               | 0.35               | 0.31               |
+| Slump (mm)                                                        | 140  | 110             | 100  | 125  | 120                | 105                | 130                |
+| Measured unit weight of fresh concrete ( $\text{kg}/\text{m}^3$ ) | 2313 | 2272            | 2268 | 2291 | 2251               | 2248               | 2318               |
+
+72 ( $\pm 2$ ) hours. Afterwards, specimens were split and the water penetration fronts were marked. As a result, the average water penetration depth has been reported.
+
+ASTM C1585 [8] test method was carried out to evaluate the capillary water absorption (sorptivity) of concrete specimens. Upon reaching the testing age, three cylindrical specimens with a diameter of 100 mm and a thickness of 50 mm were dried in  $50^\circ\text{C}$  oven for 14 days. Subsequently, the specimens were sealed and a surface of the specimen was exposed to water following the ASTM C1585 instructions. After measuring the weight of the specimens at the specified intervals, water absorption values ( $I \text{ mm}^3/\text{mm}^2$ ) were plotted as a function of the square root of time ( $\sqrt{t}$ ). The slopes of the fitted lines (Eq. (1)) until 6 h as well as between 24 and 72 h were measured as initial and secondary rates of water absorption, respectively ( $S_i$  and  $S_s$ ).
+
+$$\begin{cases} I = S_i \sqrt{t}, & 0 < t \le 6 \text{ hours} \\ I = S_s \sqrt{t} + b, & 24 \le t \le 72 \text{ hours} \end{cases} \quad (1)$$
+
+The surface electrical resistivity of saturated cylindrical concrete specimens with 200 mm height and 100 mm diameter was evaluated by Wenner 4-point testing method. A total of 24 readings were obtained from three specimens for each concrete mixture and the average was recorded as surface electrical resistivity. As drying of specimen may cause error, data were collected immediately after removing specimens from the curing tank and drying the surface of specimens with a cloth. This test was according to AASHTO T 358-15 [14].
+
+One of the most common accelerated experiments for assessing the resistance of concrete to chloride ions ingress is Rapid Chloride Migration Test (RCMT). In this regard, three cylindrical specimens of 100 mm diameter and 50 mm thickness were tested for each mixture as described by NT BUILD 492 [13] method. The non-steady-state migration diffusion coefficient ( $D_{nssm}$ ) was calculated according to Eq. (2).
+
+$$D_{nssm} = \frac{0.0239 (273 + T) L}{(U - 2) t} \left( x_d - 0.0238 \sqrt{\frac{(273 + t) L x_d}{U - 2}} \right) \quad (2)$$
+
+where,  $D_{nssm}$  is the non-steady-state migration coefficient ( $\times 10^{-12}$  m<sup>2</sup>/s),  $U$  denotes the value of applied voltage (v),  $T$  represents the average of the initial and final temperature of NaOH solution of test setup (°C),  $L$  shows the specimen's thickness (mm),  $x_d$  is the average value of chloride ions penetration depth (mm), and  $t$  reflects the duration of experiment (h).
+
+In addition, the chloride ions diffusion in concretes was investigated through immersing the samples in 165 g/L NaCl solution (salt ponding method). In this regard, three 150 mm  $\times$  150 mm  $\times$  150 mm cubic specimens were cured for 28 days in limewater. Afterwards, all except one surface of specimen were coated with epoxy resin and the prepared samples immersed in 165 g/L NaCl solution for 42 days. Subsequently, powder samples were obtained from concretes at  $\sim 2.5$  mm tick layers and the total chloride content in the powders was analyzed according to the procedure suggested by ASTM C1152 [42]. The potentiometric titration against 0.1 M AgNO<sub>3</sub> solution was carried out using a KEM (AT-500 N) device and the apparent diffusion coefficient of chloride ions ( $D_{app}$ ) was measured according to Fick's 2nd law of diffusion using Eq. (3).
+
+$$C(x, t) = C_s - (C_s - C_i) \cdot \text{erf} \left( \frac{x}{\sqrt{4 \cdot D_{app} \cdot t}} \right) \quad (3)$$
+
+where,  $C(x, t)$  is the concentration of chloride ions in concrete powder (wt.%) at a depth of  $x$  after an exposure time of  $t$ ,  $C_s$  denotes the concentration of chloride ions in surface layer of concrete (wt.%),  $C_i$  shows the initial concentration of chloride ions in concrete specimen before immersion in saline solution ( $\le 0.001$  wt%), and the  $\text{erf}$  is error function described in Eq. (4).
+
+$$\text{erf}(z) = 2 \int_{0}^{z} \sqrt{\pi} \cdot \exp(-u^2) du \quad (4)$$
+
+### 2.4. Statistical analysis method
+
+In this study, a statistical procedure named the paired two sample  $t$ -test was employed to clarify that either the mean of differences between two sets of data are equal to zero or not. Paired two sample  $t$ -test for samples with equal sizes and similar variances defined as follows [43]:
+
+$$\text{Assumptions} : \begin{cases} H_0 : \mu_1 - \mu_2 = 0 \\ H_a : \mu_1 - \mu_2 \neq 0 \end{cases} , \quad \text{Test Statistic} : T = \frac{\bar{X}_1 - \bar{X}_2}{\sqrt{\frac{S_1^2 + S_2^2}{n}}} \quad (5)$$
+
+where  $\mu$  is populations means,  $\bar{X}$  shows samples means,  $S$  denotes samples variances and  $n$  represents samples size.
+
+## 3. Results
+
+### 3.1. Estimation of kaolinite content
+
+According to Scrivener et al. [33], the kaolinite content of clays could be determined using Eq. (6).
+
+$$\text{Kaolinite content (wt.\%)} = \Delta M_{DH} \times M_K / 2 M_H \quad (6)$$
+
+where,  $\Delta M_{DH}$  represents the mass loss attributed to dehydroxylation of kaolinite (wt.%),  $M_K$  shows the molar mass of kaolinite (258 g/mol), and  $M_H$  is the molar mass of water (18 g/mol). Based on Eq. (6), Avet and Scrivener [44] proposed a simple method using an oven for determining the mass loss attributed to dehydroxylation of kaolinite and quantifying this mineral in clays. However, this method is an approximate approach based on the chemical composition of clays and does not provide straight quantification of kaolinite.
+
+On the other hand, loss on ignition value (LOI) is typically calculated by measuring the mass loss of specimens at 950 °C (or higher temperatures). In the case of clay soils, the LOI would be associated with organic carbon, dehydroxylation of clay minerals, and decomposition of compounds. Eq. (7) could provide an approximate amount of kaolinite based on the chemical composition of kaolinitic clay by considering the following assumptions:
+
+- Neglecting the error related to the presence of organic materials;
+- Considering the total amounts of CaO and MgO as CaCO<sub>3</sub> and MgCO<sub>3</sub>;
+- Assuming the iron source as FeO(OH) in which it decomposes to Fe<sub>2</sub>O<sub>3</sub> and H<sub>2</sub>O at 500 °C [45];
+- The soil contains only kaolinite as a clay mineral.
+
+$$\text{Kaolinite content (wt.\%)} = \left( [LOI] - [CaO] \times M_{CO_2} / M_{CaO} - [MgO] \times M_{CO_2} / M_{MgO} - [Fe_2O_3] \times M_H / M_{Fe_2O_3} \right) \times M_K / 2 M_H \quad (7)$$
+
+where,  $[LOI]$ ,  $[CaO]$ ,  $[MgO]$ , and  $[Fe_2O_3]$  are the oxide contents in chemical analysis of kaolinitic clay (wt.%),  $M_{CO_2}$  is the molar mass of carbon dioxide (44 g/mol),  $M_{CaO}$  shows the molar mass of calcium oxide (56 g/mol),  $M_{MgO}$  denotes the molar mass of magnesium
+
+oxide (40.3 g/mol), and  $M_{Fe2O3}$  represents the molar mass of iron (III) oxide (159.7 g/mol). Note that Eq. (7) only provides an approximate content of kaolinite, and presence of other clay minerals (e.g. illite and montmorillonite), kaolinite polymorphs (e.g. dickite and nacrite), and other compounds (e.g. alunite) in significant amounts could cause error in kaolinite content approximation. Thus, in order to validate the presented method, the contents of kaolinite, LOI, CaO, MgO, and Fe<sub>2</sub>O<sub>3</sub> in the studied clays, other clay samples of domestic sources, and clays examined by other researchers were also considered (Table 6). To validate the kaolinite values of clays studied by other researchers (Eq. (8)), it was assumed that the entire Al<sub>2</sub>O<sub>3</sub> is participating in kaolinite. Hence, a kaolinite content higher than the “maximum possible content of kaolinite” provided by Eq. (8) could not be possible.
+
+$$\text{Kaolinite content (wt.\%)} \le [\text{Al}_2\text{O}_3] \times M_K/M_{\text{Al}_2\text{O}_3} \quad (8)$$
+
+where,  $[\text{Al}_2\text{O}_3]$  is the aluminium oxide content of clay (wt.%) and  $M_{\text{Al}_2\text{O}_3}$  shows the molar mass of aluminium oxide (102 g/mol). The  $[\text{Al}_2\text{O}_3] \times M_K/M_{\text{Al}_2\text{O}_3}$  gives the “maximum possible content of kaolinite” (wt.%). The soils whose kaolinite contents were not consistent with Eq. (8) and soils containing different clay minerals were omitted from Table 6. The reasons for these considerations are as follow:
+
+**Table 6**
+
+The kaolinite content and chemical composition of clays (wt.%).
+
+| Investigation           | Clay ID            | Kaolinite content <sup>a</sup> | CaO   | MgO  | Fe <sub>2</sub> O <sub>3</sub> | Al <sub>2</sub> O <sub>3</sub> | LOI   |
+|-------------------------|--------------------|--------------------------------|-------|------|--------------------------------|--------------------------------|-------|
+| Present study           | K1                 | 19.4                           | 2.69  | 0.24 | 0.45                           | 14.59                          | 4.45  |
+|                         | K2                 | 20.8                           | 0.25  | 0.13 | 0.85                           | 23.38                          | 5.87  |
+|                         | K3                 | 28.7                           | 4.49  | 0.31 | 0.89                           | 22.85                          | 6.7   |
+| Other domestic clays    | DK1                | 66.0                           | 11.76 | 1.22 | 10.7                           | 31.8                           | 18.94 |
+|                         | DK2                | 58.1                           | 1.83  | 0.13 | 0.6                            | 34.12                          | 9.93  |
+|                         | DK3                | 31.5                           | 7.02  | 0.20 | 0.47                           | 20.06                          | 9.01  |
+|                         | DK4                | 22.2                           | 2.95  | 0.62 | 0.45                           | 25.74                          | 5.19  |
+| Liu et al. [46]         | KL                 | 84                             | 0.07  | 0    | 0.93                           | 33.89                          | 14.07 |
+|                         | KH                 | 85                             | 0.11  | 0    | 0.31                           | 33.51                          | 13.63 |
+| Yanguatin et al. [47]   | A2                 | 21                             | 0.5   | 0.9  | 2.7                            | 16.6                           | 3.4   |
+|                         | A5                 | 31                             | 2.3   | 0.7  | 5                              | 18.4                           | 7.3   |
+|                         | K1                 | 38                             | 0.4   | 0.03 | 0                              | 18.04                          | 8.1   |
+| Badogiannis et al. [48] | K2                 | 38                             | 0.35  | 0.03 | 0                              | 18.40                          | 8     |
+|                         | K4                 | 52                             | 0.36  | 0    | 0                              | 22.56                          | 8.6   |
+|                         | KC                 | 96                             | 0.32  | 0    | 0.6                            | 38.20                          | 12.3  |
+|                         | –                  | 48.47                          | 1.73  | 0.93 | 12.6                           | 27.33                          | 10.17 |
+|                         | Tironi et al. [50] | A1                             | 94    | 0.08 | 0.12                           | 0.77                           | 37.0  |
+| Almenares et al. [49]   | A2                 | 76                             | 0.4   | 0.19 | 0.92                           | 31.3                           | 12.15 |
+|                         | A3                 | 65                             | 0.15  | 0.12 | 0.76                           | 27.1                           | 9.65  |
+|                         | A4                 | 48                             | 0.26  | 0.22 | 0.85                           | 21.1                           | 7.77  |
+|                         | A5                 | 16                             | 0.3   | 0.26 | 1.1                            | 14.8                           | 3.44  |
+|                         | Kaol               | 64                             | 0.7   | 0.2  | 7.5                            | 25                             | 12    |
+|                         | Felhi et al. [52]  | SB1 clay                       | 59    | 1.07 | 0.62                           | 1.63                           | 22.32 |
+| Habert et al. [53]      | Ar-A               | 24                             | 0.05  | 0.23 | 6.9                            | 11.79                          | 6.13  |
+|                         | Ar-B               | 36                             | 0.05  | 0.4  | 7.47                           | 18.14                          | 8.35  |
+|                         | Clay 1             | 38                             | 0.1   | 0.11 | 4.99                           | 20.52                          | 8.97  |
+| Halder and Maity [54]   | Clay 2             | 57                             | 0.09  | 0.19 | 5.08                           | 24.95                          | 9.58  |
+|                         | Clay 3             | 45                             | 0.09  | 0.12 | 0.86                           | 21.45                          | 7.26  |
+|                         | Clay 4             | 50                             | 0.03  | 0.09 | 0.49                           | 22.89                          | 8.09  |
+|                         | Clay 5             | 71                             | 0.1   | 0.14 | 1.39                           | 37.13                          | 14.37 |
+|                         | Reyes et al. [55]  | LL                             | 42.16 | 0.07 | 0.15                           | 9.61                           | 18.86 |
+| Tongbo et al. [56]      | LS                 | 57.78                          | 0.28  | 0.95 | 12.58                          | 25.23                          | 8.39  |
+|                         | YG                 | 46.13                          | 2.94  | 0.74 | 14.41                          | 20.06                          | 12.74 |
+|                         | CG                 | 81.06                          | 0.05  | 0.53 | 12.68                          | 31.58                          | 14.37 |
+| Reyes et al. [57]       | G-3                | 46.64                          | 0.09  | 0.47 | 1.6                            | 31.9                           | 9.8   |
+| Avet and Scrivener [44] | C1                 | 47                             | 0.12  | 0.39 | 16.98                          | 21.27                          | 10.81 |
+|                         | C2                 | 75                             | 0.04  | 0.19 | 12.05                          | 33.52                          | 12.04 |
+|                         | C3                 | 80                             | 0.03  | 0.48 | 13.03                          | 30.25                          | 14.33 |
+|                         | 2                  | 17.5                           | 0.7   | 0.6  | 9.3                            | 17.3                           | 6.2   |
+|                         | 3                  | 28                             | 0.2   | 0.6  | 9.6                            | 21.1                           | 6.8   |
+|                         | 4                  | 33.2                           | 8.6   | 0.7  | 12.2                           | 18.7                           | 14.3  |
+|                         | 5                  | 39.1                           | 2.2   | 0.1  | 1.5                            | 24.4                           | 9.8   |
+|                         | 6                  | 41.6                           | 0.4   | 0.6  | 7.2                            | 24.3                           | 9.4   |
+|                         | 7                  | 45.7                           | 1.6   | 0.7  | 14                             | 23.3                           | 11.5  |
+|                         | 8                  | 53.1                           | 0.1   | 0.6  | 17                             | 26.1                           | 12.6  |
+|                         | 9                  | 53.8                           | 1.3   | 0.6  | 12.6                           | 31                             | 10.8  |
+|                         | 10                 | 63.3                           | 0.1   | 0.1  | 6.4                            | 24.6                           | 10.3  |
+|                         | 11                 | 63.6                           | 1.5   | 0.3  | 0.8                            | 29.1                           | 11.6  |
+|                         | 12                 | 72                             | 0.5   | 0.6  | 1.1                            | 34.6                           | 12.4  |
+| 13                      | 83.9               | 0.1                            | 0     | 1.5  | 39.7                           | 11.7                           |       |
+| 14                      | 93.4               | 0                              | 0.1   | 0.4  | 38.4                           | 13.6                           |       |
+
+<sup>a</sup> The kaolinite content was measured by experimental method used in each referred research.
+
+- 1) As the “maximum possible content of kaolinite” is a theoretical value based on chemical composition of clay, when the kaolinite content measured by experimental methods (e.g. thermogravimetry) exceeds the “maximum possible content of kaolinite”, it could be concluded that either the chemical analysis or the kaolinite measurement are not precise and reliable.
+- 2) The calcination temperature range of illite and montmorillonite have overlaps with the temperature range of kaolinite’s calcination temperature range [33]. Therefore, measurement of kaolinite content either by thermogravimetric methods or using Eq. (7) would have error if the mentioned minerals exist in the clay besides kaolinite. Consequently, the kaolinite content of clays containing several minerals could not be estimated by Eq. (7) and the data of these type of clays were not mentioned in Table 6.
+
+Fig. 5 depicts the estimated values of kaolinite against the experimental data of Table 6. Accordingly, it could be concluded that the equation presented for estimating the kaolinite content gives  $\sim 9\%$  higher values than the actual kaolinite contents of soils. Further, at a significance level of  $\alpha = 0.05$ , the paired two sample *t*-test shows that estimated values are significantly different from the actual values of kaolinite. However, considering an acceptable  $R^2$  value of the fitted line (0.81) in Fig. 5 and the fact that the slope of the trendline is close to 1 (1.089), it could be concluded that Eq. (7) could be used for estimation (not accurate measurement) of kaolinite contents of clay soils.
+
+### 3.2. Compressive strength
+
+The compressive strengths of concrete samples are indicated in Fig. 6. The highest and lowest 28-day compressive strength of concretes were 55.2 MPa (OPC mixture) and 38.4 MPa (LC<sup>3</sup>-2 mixture), respectively. In addition, the increase in the curing period obviously improved the compressive strength of concrete samples. According to the results, the compressive strengths of SCM containing concretes were lower than those of control mixtures, which could be related to the dilution effect. However, the 360-day compressive strength of binary and ternary blends were between 9.0–14.3% and 18.2–28.7% lower than that of OPC mixture. In SCM-containing concretes, the compressive strengths increased as the pozzolanic activity of calcined clays was enhanced. In addition, the compressive strength of ternary blends was generally lower than that of binary mixtures. This is mainly attributed to the higher metakaolin content of binders of binary blends (see Table 5) and hence the formation of more pozzolanic hydrates.
+
+### 3.3. Water absorption, sorptivity, and penetration
+
+In the present investigation, the water permeability of concrete mixtures was assessed through water absorption, capillary water sorptivity, and water penetration test methods. According to the results (Figs. 7–9), as a general deduction, it could be concluded that the incorporation of calcined clays (either in binary or ternary blends) led to reduced permeability. The pozzolanic reactions of calcined clays and synergic reactions of these materials with limestone powder produced secondary hydrates, which lowered the connectivity of capillaries and refined the pore structure of binders. In addition, by incorporating calcined clays with higher pozzolanic reaction, further reduction in permeability was observed. The permeability of binary and ternary blends containing calcined K1 was slightly lower than that of CG-2 and LC<sup>3</sup>-2, and the incorporation of calcined K3 led to a significant reduction in permeability. The higher permeability of ternary blends than binary mixtures is mainly attributed to higher amounts of calcined clays in these concretes
+
+![Figure 5: A scatter plot showing the relationship between Estimated kaolinite content (wt.%) - Est.K (Y-axis) and Measured kaolinite content (wt.%) - Meas.K (X-axis). The plot includes experimental data from researches (black dots), Studied Clay (red squares), and Domestic Clays (blue diamonds). A solid black trendline is fitted to the data, with the equation Est.K = 1.089 Meas.K and R^2 = 0.81. Two red solid lines represent the 10% confidence interval around the trendline. The axes range from 0 to 100.](0d5fdb87a392819c7d2e3b6230912a0b_img.jpg)
+
+Figure 5: A scatter plot showing the relationship between Estimated kaolinite content (wt.%) - Est.K (Y-axis) and Measured kaolinite content (wt.%) - Meas.K (X-axis). The plot includes experimental data from researches (black dots), Studied Clay (red squares), and Domestic Clays (blue diamonds). A solid black trendline is fitted to the data, with the equation Est.K = 1.089 Meas.K and R^2 = 0.81. Two red solid lines represent the 10% confidence interval around the trendline. The axes range from 0 to 100.
+
+Fig. 5. Estimated values of kaolinite content against actual kaolinite content of clays (the 10% confidence interval has been demonstrated by red solid lines). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)
+
+![Figure 6: Bar chart showing Compressive strength (MPa) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at different curing durations (7, 28, 90, 180, 360 days).](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 6 is a bar chart showing the compressive strength (MPa) of various concrete mixtures at different curing durations. The y-axis represents Compressive strength (MPa) from 0 to 70. The x-axis lists the mixtures: OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, and LC³-3. For each mixture, five bars represent curing durations of 7, 28, 90, 180, and 360 days. Error bars are included for each data point.
+
+| Mixture | 7-Days (MPa) | 28-Days (MPa) | 90-Days (MPa) | 180-Days (MPa) | 360-Days (MPa) |
+|---------|--------------|---------------|---------------|----------------|----------------|
+| OPC     | ~43          | ~55           | ~56           | ~60            | ~63            |
+| CC-1    | ~32          | ~45           | ~48           | ~52            | ~55            |
+| LC³-1   | ~29          | ~39           | ~41           | ~44            | ~46            |
+| CC-2    | ~31          | ~43           | ~45           | ~49            | ~52            |
+| LC³-2   | ~29          | ~38           | ~40           | ~43            | ~45            |
+| CC-3    | ~33          | ~48           | ~49           | ~53            | ~56            |
+| LC³-3   | ~32          | ~42           | ~44           | ~48            | ~50            |
+
+Figure 6: Bar chart showing Compressive strength (MPa) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at different curing durations (7, 28, 90, 180, 360 days).
+
+Fig. 6. Compressive strength test results.
+
+![Figure 7: Bar chart showing Water absorption (wt.%) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at different curing durations (28, 90, 180 days).](6b32b7b928d34eeccb15c29cdf9d2cb3_img.jpg)
+
+Figure 7 is a bar chart showing the water absorption (wt.%) of various concrete mixtures at different curing durations. The y-axis represents Water absorption (wt.%) from 2.00 to 3.40. The x-axis lists the mixtures: OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, and LC³-3. For each mixture, three bars represent curing durations of 28, 90, and 180 days. Error bars are included for each data point.
+
+| Mixture | 28-Days (wt.%) | 90-Days (wt.%) | 180-Days (wt.%) |
+|---------|----------------|----------------|-----------------|
+| OPC     | ~3.30          | ~3.25          | ~3.20           |
+| CC-1    | ~3.15          | ~3.10          | ~2.95           |
+| LC³-1   | ~3.25          | ~3.15          | ~3.10           |
+| CC-2    | ~3.25          | ~3.15          | ~2.90           |
+| LC³-2   | ~3.30          | ~3.25          | ~3.15           |
+| CC-3    | ~3.10          | ~2.85          | ~2.55           |
+| LC³-3   | ~3.10          | ~2.85          | ~2.60           |
+
+Figure 7: Bar chart showing Water absorption (wt.%) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at different curing durations (28, 90, 180 days).
+
+Fig. 7. Water absorption test results.
+
+and the formation of more pozzolanic hydrates. Extended curing duration reduced the permeability of mixtures in all test methods.
+
+Considering the water absorption test results (Fig. 7), the permeability of CC-1, CC-3, and LC³-3 mixtures was considerably lower than that of OPC, while LC³-1, CC-2, LC³-2, and CC-3 concretes revealed slightly lower and nearly similar water absorption values to OPC. Thus, it seems that the water absorption test could not correctly evaluate the permeability of LC³ mixtures. This matter is further discussed in Section 4.
+
+According to Fig. 8 and Table 7, the volume and connectivity of capillary voids were reduced by partial replacement of calcined clays in binary and ternary mixtures. The total capillary water absorption content after 72 h was lower in SCM-containing mixtures, and the  $S_i$  and  $S_s$  of binary and LC³ concretes were 7.8–43.1% and 17.1–60.0% lower than those of the OPC mixture after 180 days of curing. In addition, regarding the water penetrating test result (demonstrated in Fig. 9), the permeation of water under hydraulic pressure was lower in SCM-containing mixtures. The water penetration depth of CC-3 and LC³-3 concretes was 20.8% and 18.1% lower than that of OPC after 180 days of curing. The difficulty in detecting wetting front depth and water penetration depth led to relatively high measurement errors in this test.
+
+Considering Table 7 and Fig. 9, the water sorptivity and penetration depth significantly diminished between 28 and 90 days of curing, yet, this improvement became less significant after this period. The slowing down of pore structure refinement is mainly attributed to the lack of large pores and required free space for growing hydration and pozzolanic products [58] as well as the reduction of internal relative humidity in such pores [59].
+
+![Figure 8: Capillary water sorptivity test results. Six graphs showing water absorption (mm³/mm²) vs. square root of time (vs) for OPC, CC-1, CC-2, CC-3, LC³-1, LC³-2, and LC³-3 at 28, 90, and 180 days.](10c82dcc5f2c237961329dd29d65859c_img.jpg)
+
+Figure 8 consists of six subplots arranged in a 3x2 grid, showing the results of the capillary water sorptivity test. The y-axis for all plots is 'Water absorption (mm³/mm²)' ranging from 0 to 7. The x-axis for all plots is 'Square root of time (vs)' ranging from 0 to 500. The plots are labeled with the curing age: 28-Days, 90-Days, and 180-Days. Each plot contains seven data series: OPC (black line with circles), CC-1 (orange line with triangles), CC-2 (blue line with circles), CC-3 (pink line with squares), LC³-1 (orange line with triangles), LC³-2 (blue line with circles), and LC³-3 (pink line with squares). In all cases, water absorption increases with the square root of time, and OPC consistently shows the highest absorption, followed by the LC³ series, and then the CC series.
+
+| Age (Days) | Material | Water absorption (mm³/mm²) at vs = 0 | Water absorption (mm³/mm²) at vs = 500 |
+|------------|----------|--------------------------------------|----------------------------------------|
+| 28-Days    | OPC      | 0.0                                  | 6.2                                    |
+|            | CC-1     | 0.0                                  | 3.8                                    |
+|            | CC-2     | 0.0                                  | 4.7                                    |
+|            | CC-3     | 0.0                                  | 2.8                                    |
+|            | LC³-1    | 0.0                                  | 4.8                                    |
+|            | LC³-2    | 0.0                                  | 5.1                                    |
+|            | LC³-3    | 0.0                                  | 3.7                                    |
+| 90-Days    | OPC      | 0.0                                  | 4.5                                    |
+|            | CC-1     | 0.0                                  | 2.9                                    |
+|            | CC-2     | 0.0                                  | 3.3                                    |
+|            | CC-3     | 0.0                                  | 2.5                                    |
+|            | LC³-1    | 0.0                                  | 3.8                                    |
+|            | LC³-2    | 0.0                                  | 4.0                                    |
+|            | LC³-3    | 0.0                                  | 3.2                                    |
+| 180-Days   | OPC      | 0.0                                  | 4.1                                    |
+|            | CC-1     | 0.0                                  | 2.7                                    |
+|            | CC-2     | 0.0                                  | 2.9                                    |
+|            | CC-3     | 0.0                                  | 2.3                                    |
+|            | LC³-1    | 0.0                                  | 3.5                                    |
+|            | LC³-2    | 0.0                                  | 3.7                                    |
+|            | LC³-3    | 0.0                                  | 3.0                                    |
+
+Figure 8: Capillary water sorptivity test results. Six graphs showing water absorption (mm³/mm²) vs. square root of time (vs) for OPC, CC-1, CC-2, CC-3, LC³-1, LC³-2, and LC³-3 at 28, 90, and 180 days.
+
+Fig. 8. Capillary water sorptivity test results.
+
+### 3.4. Electrical resistivity
+
+The electrical resistivity of concrete directly depends on the permeability, interconnectivity of pores in concrete microstructure, and ionic composition of pore solution [16]. The lower the electrical resistivity of concrete, the higher the rate of ionic transport inside the concrete. In contrast, high electrical resistivity would lead to better performance of concrete against destructive ions penetration (e.g.  $\text{Cl}^-$ ), whereby the corrosion initiation in rebars could be impeded.
+
+![Bar chart showing Water penetration depth (mm) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at 28, 90, and 180 days of curing. The y-axis ranges from 0 to 8 mm. OPC consistently shows the highest penetration depth, while mixtures with calcined clay and limestone show significantly lower penetration depths.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+| Mixture | 28-Days (mm) | 90-Days (mm) | 180-Days (mm) |
+|---------|--------------|--------------|---------------|
+| OPC     | 8.2          | 6.2          | 5.9           |
+| CC-1    | 5.1          | 3.5          | 3.1           |
+| LC³-1   | 5.6          | 4.5          | 4.1           |
+| CC-2    | 5.4          | 4.0          | 3.6           |
+| LC³-2   | 5.7          | 4.8          | 4.4           |
+| CC-3    | 4.4          | 3.2          | 2.7           |
+| LC³-3   | 4.9          | 3.5          | 2.9           |
+
+Bar chart showing Water penetration depth (mm) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at 28, 90, and 180 days of curing. The y-axis ranges from 0 to 8 mm. OPC consistently shows the highest penetration depth, while mixtures with calcined clay and limestone show significantly lower penetration depths.
+
+Fig. 9. Water penetration test results.
+
+Table 7
+
+Initial and secondary rates of water absorption ( $S_i$  and  $S_s$ ).
+
+| Age   | 28-Days                        |                                | 90-Days                      |                              | 180-Days                     |                              |
+|-------|--------------------------------|--------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
+|       | $S_i \times 10^{-4}$ (mm/√min) | $S_s \times 10^{-4}$ (mm/√min) | $S_i \times 10^{-4}$ (mm/√s) | $S_s \times 10^{-4}$ (mm/√s) | $S_i \times 10^{-4}$ (mm/√s) | $S_s \times 10^{-4}$ (mm/√s) |
+| OPC   | 1.521                          | 0.590                          | 1.338                        | 0.34                         | 1.294                        | 0.271                        |
+| CC-1  | 1.245                          | 0.238                          | 1.012                        | 0.149                        | 0.981                        | 0.122                        |
+| LC³-1 | 1.455                          | 0.397                          | 1.270                        | 0.249                        | 1.161                        | 0.209                        |
+| CC-2  | 1.353                          | 0.299                          | 1.067                        | 0.153                        | 1.008                        | 0.137                        |
+| LC³-2 | 1.500                          | 0.394                          | 1.284                        | 0.266                        | 1.189                        | 0.226                        |
+| CC-3  | 1.063                          | 0.137                          | 0.835                        | 0.140                        | 0.734                        | 0.106                        |
+| LC³-3 | 1.242                          | 0.224                          | 1.081                        | 0.155                        | 0.972                        | 0.128                        |
+
+Fig. 10 displays variations of the electrical resistivity of different binary and ternary concrete mixtures studied after 28, 90, 180, and 360 days of curing. The electrical resistivity of all concrete mixtures continuously increased during the curing period due to the hydration of cement and pozzolanic reactions. At all ages, OPC mixture exhibited the lowest electrical resistivity. However, replacement of Portland cement with calcined clay and limestone in both binary and ternary systems enhanced the surface electrical
+
+![Bar chart showing Surface electrical resistivity (kΩ.cm) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at 28, 90, 180, and 360 days of curing. The y-axis ranges from 0 to 70 kΩ.cm. OPC consistently shows the lowest resistivity, while mixtures with calcined clay and limestone show significantly higher resistivity.](624d9669faa18991d525fea5f0e03269_img.jpg)
+
+| Mixture | 28-Days (kΩ.cm) | 90-Days (kΩ.cm) | 180-Days (kΩ.cm) | 360-Days (kΩ.cm) |
+|---------|-----------------|-----------------|------------------|------------------|
+| OPC     | 10.5            | 23.5            | 28.5             | 29.0             |
+| CC-1    | 24.5            | 34.5            | 41.5             | 46.5             |
+| LC³-1   | 22.5            | 29.5            | 38.5             | 41.5             |
+| CC-2    | 23.5            | 32.5            | 40.5             | 45.5             |
+| LC³-2   | 20.5            | 28.0            | 37.0             | 40.5             |
+| CC-3    | 36.5            | 51.5            | 57.5             | 61.5             |
+| LC³-3   | 31.5            | 42.5            | 53.5             | 57.5             |
+
+Bar chart showing Surface electrical resistivity (kΩ.cm) for various concrete mixtures (OPC, CC-1, LC³-1, CC-2, LC³-2, CC-3, LC³-3) at 28, 90, 180, and 360 days of curing. The y-axis ranges from 0 to 70 kΩ.cm. OPC consistently shows the lowest resistivity, while mixtures with calcined clay and limestone show significantly higher resistivity.
+
+Fig. 10. Surface electrical resistivity of concrete mixtures.
+
+resistivity significantly. This increment is mainly attributed to concrete pore structure refinement as well as more tortuous path lengths with respect to transport of ions in the concrete pore structure solution [28]. In comparison with binary and ternary mixtures, the results revealed that binary blends attained higher resistivity than ternary concretes. Two major inferences can be drawn from test results when comparing OPC mix with binary and ternary mixes. Firstly, the formation of hydration products after 28 days does not significantly influence the compressive strength, but it has a notable effect on the connectivity of pores and reduction in pore size distribution [60]. Secondly, the utilization of SCMs resulted in lowering concentration of ions in the pore solution and reduction of electrical conductivity which could be a source of error in evaluating the permeability of concrete by electrical-based methods [16,58]. As a result, the synergism of these two phenomena causes a sharp elevation in electrical resistivity in blended mixtures [61,62]. As mentioned in Section 3.3, the kaolinite content and pozzolanic reactivity of calcined clays have a prominent role in permeability reduction and electrical resistivity. At the age of 360 days, the electrical resistivity of CC-1, LC<sup>3</sup>-1, CC-2, LC<sup>3</sup>-2, CC-3, and LC<sup>3</sup>-3 mixtures was 59%, 44%, 57%, 41%, 110%, and 100% higher than that of OPC mixture, respectively. According to the obtained results, the electrical resistivities of LC<sup>3</sup> systems were lower than the values for the corresponding binary blends. This could be mainly attributed to the higher kaolinite content of binders in binary concretes as opposed to ternary mixtures.
+
+### 3.5. Rapid chloride migration test (RCMT)
+
+Non-steady-state chloride ion diffusion coefficient in RCMT gives a direct estimate of the chloride ingress resistance of a mixture through accelerated test method. This test is considered a reliable experiment for assessing the durability of concrete. As indicated by Sallio [63], the rate of chloride migration under external potential (e.g. obtained by RCMT) depends on concrete's pore system, while the interactions between chloride ions and binder matrix are negligible.
+
+Fig. 11 depicts experimental results of this test on concrete mixtures after 28, 90, and 180 days of curing. The results indicated that 30% replacement of Portland cement led to a drastic reduction in  $D_{nssm}$  values of mixtures containing SCMs. Further, the binary concrete mixtures outperformed the ternary mixtures at all ages. At the age of 180 days, chloride ions migration coefficients of binary and ternary mixtures were 29–58% and 21–54% lower than the coefficient for OPC mixture, respectively. The lower  $D_{nssm}$  of LC<sup>3</sup> mixtures was also concluded in Dhandapani et al. research [22].
+
+Due to the pozzolanic reactions and additional hydration products (hemi- and mono-carboaluminates in ternary blended concretes), the pore structure was refined through pore disconnection and tortuous path lengths enhancement [60]. Furthermore, investigations demonstrated that the reaction between the calcined clay and limestone powder leads to reduction in pore radius, densification of concrete microstructure, and decline of the capillary spaces [44,58,60]. However, in this study, the lower  $D_{nssm}$  of the binary mixtures than their counterpart ternary ones indicate that the formation of carboaluminate compounds could not compensate the effect of using lower contents of calcined clay in LC<sup>3</sup> concretes (see Table 5). As expected, the  $D_{nssm}$  has diminished with an increase of the calcined clay's pozzolanic reactivity.
+
+### 3.6. Chloride ions penetration profile and diffusion coefficient
+
+As mentioned, the RCMT assesses the durability of concrete based on the permeability properties of mixtures, where the chloride ions binding capacity of binders does not affect the rapid evaluation by this method. On the other hand, in salt ponding test methods in which the durability of mixtures is evaluated through the immersion of samples in saline solution with high concentrations of NaCl, the chloride ions penetration is attributed to both permeability and chloride ions binding capacity of binders.
+
+Fig. 12 reveals the chloride ion penetration profile in the concrete mixtures of this study. Based on the results, the utilization of calcined clays resulted in higher concentrations of chloride ions in surface layers of concrete specimens, while further penetrations of
+
+![Bar chart showing the Non-steady-state migration diffusion coefficient (Dnssm) of concrete mixtures (OPC, CC-1, LC3-1, CC-2, LC3-2, CC-3, LC3-3) at 28, 90, and 180 days of curing. The y-axis is Dnssm (x10^-12 m^2/s) ranging from 0 to 20. OPC has the highest values, while ternary mixtures (LC3-1, LC3-2, LC3-3) show significantly lower values, indicating better chloride resistance.](ae05c5a58b4f9ae5751c216b280b0f72_img.jpg)
+
+| Mixture            | 28-Days ( $D_{nssm} \times 10^{-12} \text{ m}^2/\text{s}$ ) | 90-Days ( $D_{nssm} \times 10^{-12} \text{ m}^2/\text{s}$ ) | 180-Days ( $D_{nssm} \times 10^{-12} \text{ m}^2/\text{s}$ ) |
+|--------------------|-------------------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------------|
+| OPC                | ~18.2                                                       | ~11.5                                                       | ~9.5                                                         |
+| CC-1               | ~10.8                                                       | ~7.2                                                        | ~5.5                                                         |
+| LC <sup>3</sup> -1 | ~15.5                                                       | ~8.2                                                        | ~6.8                                                         |
+| CC-2               | ~12.2                                                       | ~7.5                                                        | ~6.8                                                         |
+| LC <sup>3</sup> -2 | ~13.2                                                       | ~10.5                                                       | ~7.5                                                         |
+| CC-3               | ~6.8                                                        | ~4.8                                                        | ~4.0                                                         |
+| LC <sup>3</sup> -3 | ~7.2                                                        | ~6.5                                                        | ~4.5                                                         |
+
+Bar chart showing the Non-steady-state migration diffusion coefficient (Dnssm) of concrete mixtures (OPC, CC-1, LC3-1, CC-2, LC3-2, CC-3, LC3-3) at 28, 90, and 180 days of curing. The y-axis is Dnssm (x10^-12 m^2/s) ranging from 0 to 20. OPC has the highest values, while ternary mixtures (LC3-1, LC3-2, LC3-3) show significantly lower values, indicating better chloride resistance.
+
+Fig. 11. Non-steady-state migration diffusion coefficient ( $D_{nssm}$ ) of concrete mixtures.
+
+![Figure 12: Chloride ion penetration profile. Two line graphs showing total chloride content (wt. % Concrete) vs. depth (mm) for different concrete mixtures. The top graph shows OPC, CC-1, CC-2, and CC-3. The bottom graph shows OPC, LC³-1, LC³-2, and LC³-3. Both graphs show a decreasing trend in chloride content with depth, with binary mixtures (CC and LC³) showing higher chloride content at the surface compared to ternary mixtures (OPC).](c2b98986bdf45e15707f6b2bd7ade2bd_img.jpg)
+
+Figure 12 consists of two line graphs showing the chloride ion penetration profile. The y-axis represents the 'Total chloride content (wt. % Concrete)' ranging from 0 to 1.8. The x-axis represents 'Depth (mm)' ranging from 0 to 21.
+
+The top graph compares four mixtures: OPC (Ordinary Portland Cement), CC-1, CC-2, and CC-3. All mixtures show a decreasing chloride content with depth. CC-1 has the highest initial chloride content at the surface (approx. 1.7 wt. %), followed by CC-2 (approx. 1.5 wt. %), CC-3 (approx. 1.4 wt. %), and OPC (approx. 0.9 wt. %).
+
+The bottom graph compares four mixtures: OPC, LC³-1, LC³-2, and LC³-3. Similar to the top graph, all mixtures show a decreasing chloride content with depth. LC³-1 has the highest initial chloride content at the surface (approx. 1.5 wt. %), followed by LC³-3 (approx. 1.4 wt. %), LC³-2 (approx. 1.2 wt. %), and OPC (approx. 0.9 wt. %).
+
+Figure 12: Chloride ion penetration profile. Two line graphs showing total chloride content (wt. % Concrete) vs. depth (mm) for different concrete mixtures. The top graph shows OPC, CC-1, CC-2, and CC-3. The bottom graph shows OPC, LC³-1, LC³-2, and LC³-3. Both graphs show a decreasing trend in chloride content with depth, with binary mixtures (CC and LC³) showing higher chloride content at the surface compared to ternary mixtures (OPC).
+
+Fig. 12. Chloride ion penetration profile.
+
+chloride ions were inhibited. The accumulation of chloride ions in surface layers is mainly related to lower chloride ions diffusivity in SCM-containing concretes. At depths greater than 4.5–7 mm for binary mixtures and 7–10 mm for ternary blends, the chloride ion concentration was lower or nearly equal to that of OPC mixtures. As presented in Table 8, the chloride ion diffusion coefficients ( $D_{app}$ ) of binary and ternary mixtures were 26.2–61.9% and 13.8–41.3% lower than the coefficient of the OPC mixture. These improvements are attributed to the lower permeability of concretes (see sections 3.3 and 3.4) and higher chloride binding capacity of binders due to the higher alumina content of calcined clays. The higher chloride binding capacity of calcined clay containing mixture was also reported by Bahman-Zadeh et al. [64].
+
+According to Table 8, the  $D_{app}$  of ternary mixtures was 16.8–55.8% higher than that of their corresponding binary concretes. The higher permeability (see sections 3.3 and 3.4) and lower chloride ion binding capacity of the binder are the main reasons for the higher  $D_{app}$  of ternary blends. The decrement of chloride ions binding capacity of ternary blends is attributed to 1) the lower alumina content of binders because of lower incorporation of calcined clays (see Table 5), 2) the formation of  $CO_3$ -AFm phases in response to the reaction between metakaolin and calcium carbonate, and 3) the higher stability of ettringite in ternary blend containing limestone powder. As stated by Guo et al. [65], the chloride binding capacity of ettringite and carboaluminate hydrates is lower than that of monosulfoaluminate, and the formation of  $CO_3$ -AFm plus higher stability of ettringite in LC<sup>3</sup> blends [21] lead to lower chloride binding
+
+**Table 8**Apparent diffusion coefficient ( $D_{app}$ ) and surface concentration ( $C_s$ ) of chloride ions.
+
+| Mixture            | $D_{app}$ ( $m^2/s \times 10^{-12}$ ) | $C_s$ (wt.% of concrete) |
+|--------------------|---------------------------------------|--------------------------|
+| OPC                | 12.785                                | 0.885                    |
+| CC-1               | 6.560                                 | 1.225                    |
+| LC <sup>3</sup> -1 | 10.220                                | 1.176                    |
+| CC-2               | 9.437                                 | 1.052                    |
+| LC <sup>3</sup> -2 | 11.019                                | 0.997                    |
+| CC-3               | 4.865                                 | 1.266                    |
+| LC <sup>3</sup> -3 | 7.502                                 | 1.172                    |
+
+capacity of ternary binders.
+
+The non-steady-state migration coefficient ( $D_{nssm}$ ) from RCMT after 28 days of curing and chloride ion diffusion coefficient ( $D_{app}$ ) from salt ponding test has been compared in Fig. 13. As the salt ponding test method evaluates the durability of mixtures based on both permeability of concrete and chloride ions binding capacity of binders, and since  $D_{nssm}$  is mainly influenced by permeability of mixtures, the  $D_{app}$  values are smaller than  $D_{nssm}$ .
+
+## 4. Discussion
+
+### 4.1. The effect of using low-grade calcined clays on the concrete properties
+
+Low-grade clays are abundant available resources which may have no direct usage without any processing in production industries e.g. ceramics, cosmetics, and paper. Besides, kaolinite processing wastes could also be classified as a sustainable resource of low-grade clays. Therefore, the utilization of low-grade clays in cement production industry could be economic and environmentally sustainable approach to fulfill the growing demands for SCMs [20].
+
+In this investigation the use of low-grade calcined clays (kaolinite contents <30 wt%) results in lower compressive strength than control concrete mixture (Maximum reduction of ~30% in 28-days' compressive strength). The reduction in concrete compressive strength could be compensated by increasing the dimensions of structural elements, but the utilizing higher amounts of materials may have negative economic impacts and led to increment in structure's weight. In this regard, an economic and technical evaluation should be carried out according to the mechanical properties of materials, structure's strength considerations, and above-mentioned benefits of using low-grade calcined clays.
+
+However, in calcined clay containing concretes, the permeability properties and durability against chloride ions penetration through both accelerated (NT Build 492 [13]) and long-term exposure evaluations were enhanced. As a result of these beneficial improvements and the above mentioned economic and environmental impacts, these SCMs seem to have a great potential for using in concretes exposed to severe chloride environments. Consequently, the enhanced durability of structures would lead to service life increase and maintenance costs reduction associated with corrosion, especially in marine environments.
+
+### 4.2. Comparison between different permeability assessment methods
+
+In the present study, permeability of concrete was assessed by water absorption, capillary water sorptivity, and water penetration
+
+![Figure 13: A scatter plot comparing the non-steady-state migration coefficient (D_nssm) and the apparent diffusion coefficient (D_app) for various concrete mixtures. The x-axis represents D_nssm (x 10^-12 m^2/s) and the y-axis represents D_app (x 10^-12 m^2/s). A dashed line represents the linear fit with the equation y = 0.6082x + 1.6148 and R^2 = 0.826. Data points are labeled for OPC, LC^3-2, LC^3-1, CC-2, CC-1, LC^3-3, and CC-3.](195c42746e7e02eb8b192a865304dbc0_img.jpg)
+
+| Mixture            | $D_{nssm}$ ( $\times 10^{-12} m^2/s$ ) | $D_{app}$ ( $\times 10^{-12} m^2/s$ ) |
+|--------------------|----------------------------------------|---------------------------------------|
+| OPC                | 18.5                                   | 12.5                                  |
+| LC <sup>3</sup> -2 | 14.5                                   | 11.5                                  |
+| LC <sup>3</sup> -1 | 16.5                                   | 10.0                                  |
+| CC-2               | 13.5                                   | 9.5                                   |
+| CC-1               | 11.5                                   | 7.0                                   |
+| LC <sup>3</sup> -3 | 7.5                                    | 8.0                                   |
+| CC-3               | 8.5                                    | 5.0                                   |
+
+Figure 13: A scatter plot comparing the non-steady-state migration coefficient (D\_nssm) and the apparent diffusion coefficient (D\_app) for various concrete mixtures. The x-axis represents D\_nssm (x 10^-12 m^2/s) and the y-axis represents D\_app (x 10^-12 m^2/s). A dashed line represents the linear fit with the equation y = 0.6082x + 1.6148 and R^2 = 0.826. Data points are labeled for OPC, LC^3-2, LC^3-1, CC-2, CC-1, LC^3-3, and CC-3.
+
+Fig. 13. Comparison between  $D_{nssm}$  and  $D_{app}$ .
+
+tests according to the BS 1881-122 [9], ASTM C1585 [8], and BS EN 12390-8 [7] methods, respectively. In addition, determination of surface electrical resistivity could be utilized as a non-destructive and rapid method for evaluating the concrete permeability [16]. Comparing the water-based and electrical-based methods, it should be considered that the permeability of concrete could be altered during tests in which the permeating fluid is water [6] (See section 2) and the utilization of SCMs influences the electrical conductivity of pore solution [16] (See section 3.4).
+
+Fig. 14 exhibits the relationship between different parameters from the applied methods to study the suitability of permeability assessment tests. In this regard, the initial rates of water absorption ( $S_i$  – mm/ $\sqrt{\text{s}}$ ) were plotted against water absorptions (WA – wt. %), water penetration depths (WP – mm), and inverse of surface electrical resistivities ( $C$  –  $\text{k}\Omega^{-1} \cdot \text{cm}^{-1}$ ). Besides, the WP data was plotted against  $C$  in Fig. 14. The robust regression was used to present the equation of the relation, with outlier data points shown by red symbols in the graphs.
+
+As seen, the  $S_i$  is appropriately correlated with WP and  $C$  since all of the mentioned parameters are well-known indices of concrete permeability. The correlation between electrical resistivity and water penetration test results was also reported by Medeiros Junior et al. [66]. In addition, WP showed good correlation with  $C$  which is consistent with findings of Ramezaniapour et al. [16]. On the other hand, although there is a relationship between WA and  $S_i$  with a y-intercept value other than zero (Eq I in Fig. 14), this relation is not physically possible and a relationship with a y-intercept value of zero (Eq II in Fig. 14) must be expressed between the two parameters related to permeability. Therefore, considering the  $S_i$  and WA have no significant relation ( $R^2 < 0$ ) and a significant error in
+
+![Figure 14: Comparison between the initial rates of water absorption (Si), water absorptions (WA), water penetration depths (WP) and inverse of surface electrical resistivities (C). The figure consists of four scatter plots with regression lines. Top-left: C vs Si (C = 272.5 Si, R^2 = 0.88). Top-right: WP vs Si (WP = 38190 Si, R^2 = 0.86). Bottom-left: WA vs Si (Eq I: WA = 0.8757 Si + 2.05, R^2 = 0.76; Eq II: WA = 25796 Si, R^2 = 2.19). Bottom-right: C vs WP (C = 0.007 WP, R^2 = 0.83). Outliers are marked with red symbols.](fc857414626a8d94d132e12d9afe52a4_img.jpg)
+
+Figure 14 displays four scatter plots showing the relationship between different permeability assessment parameters. The plots are arranged in a 2x2 grid. The x-axis for all plots is the initial rate of water absorption,  $S_i \times 10^{-4}$  (mm/ $\sqrt{\text{s}}$ ), ranging from 0 to 2.0. The y-axes represent different parameters: inverse of surface electrical resistivities ( $C$  in  $\text{k}\Omega^{-1} \cdot \text{cm}^{-1}$ ), water penetration depths (WP in mm), water absorptions (WA in wt. %), and  $C$  in  $\text{k}\Omega^{-1} \cdot \text{cm}^{-1}$ . Each plot includes a dashed regression line and data points, with one red outlier in each plot.
+
+- Top-left plot:**  $C$  (y-axis, 0 to 0.1) vs  $S_i \times 10^{-4}$  (x-axis). The regression equation is  $C = 272.5 S_i$  with  $R^2 = 0.88$ .
+- Top-right plot:** WP (y-axis, 0 to 9) vs  $S_i \times 10^{-4}$  (x-axis). The regression equation is  $WP = 38190 S_i$  with  $R^2 = 0.86$ .
+- Bottom-left plot:** WA (wt.%) (y-axis, 0 to 4) vs  $S_i \times 10^{-4}$  (x-axis). Two regression equations are shown: Eq I ( $WA = 0.8757 S_i + 2.05$ ,  $R^2 = 0.76$ ) and Eq II ( $WA = 25796 S_i$ ,  $R^2 = 2.19$ ).
+- Bottom-right plot:**  $C$  (y-axis, 0 to 0.1) vs WP (x-axis, 0 to 10). The regression equation is  $C = 0.007 WP$  with  $R^2 = 0.83$ .
+
+Figure 14: Comparison between the initial rates of water absorption (Si), water absorptions (WA), water penetration depths (WP) and inverse of surface electrical resistivities (C). The figure consists of four scatter plots with regression lines. Top-left: C vs Si (C = 272.5 Si, R^2 = 0.88). Top-right: WP vs Si (WP = 38190 Si, R^2 = 0.86). Bottom-left: WA vs Si (Eq I: WA = 0.8757 Si + 2.05, R^2 = 0.76; Eq II: WA = 25796 Si, R^2 = 2.19). Bottom-right: C vs WP (C = 0.007 WP, R^2 = 0.83). Outliers are marked with red symbols.
+
+Fig. 14. Comparison between the initial rates of water absorption ( $S_i$ ), water absorptions (WA), water penetration depths (WP) and inverse of surface electrical resistivities ( $C$ ).
+
+evaluation of permeability by water absorption method could be observed. As mentioned in previous studies [21], ettringite has high stability in LC<sup>3</sup> blends due to utilization of limestone powder and formation of CO<sub>3</sub>-AFm compounds, with the presence of this phase observed in aged samples. Besides, ettringite is unstable at temperatures above 50 °C and therefore sample preparation methods using high temperatures have not been recommended [33]. Thus, the sample preparation method in accordance with BS 1881-122 [9] for measuring the water absorption (drying of concrete specimens at 105 °C for three days) could significantly change the microstructure of LC<sup>3</sup> binders and alter the permeability of mixtures. Subsequently, the assessment of LC<sup>3</sup> concrete's permeability by BS 1881-122 [9] has substantial drawbacks, and sample preparation of this method should be modified for this type of mixture. Prolonged drying at 50 °C and vacuum drying of specimens could be alternative techniques for sample preparation of modified water absorption test.
+
+## 5. Conclusions
+
+This paper examined the dependency of durability test results on the variations of sample preparations and test procedures for evaluating the properties of concretes containing calcined clay with and without using limestone powder. Furthermore, an approximation method was proposed to estimate the kaolinite content of clays based on the chemical composition data. The following conclusions can be drawn:
+
+- Considering chemical analysis data, the kaolinite content of clays can be estimated with ~9% higher values than actual kaolinite contents by the method presented in this research.
+- After 360 days of curing, the compressive strengths of calcined clay containing mixtures were 9–28.7% lower than the that of control mixture. However, the results demonstrated that the binary and ternary blends containing calcined clays (with and without using limestone powder) had lower permeability than the control mixture. In addition, the 30 wt% replacement of Portland cement with calcined clay and limestone powder led to lower D<sub>app</sub> and D<sub>inssm</sub> of binary and LC<sup>3</sup> concretes.
+- In general, LC<sup>3</sup> concretes, prepared with low-grade koalinitic calcined clays had lower compressive strengths, higher permeabilities and inferior durability properties against chloride ions penetration than those of their counterpart binary concrete mixtures.
+- Based on the comparison of obtained results from different permeability assessment test methods, the water absorption method based on BS 1881-122 could not accurately evaluate the permeability of the studied mixtures.
+- The capillary water absorption (ASTM C1585), water penetration (BS EN 12390-8), surface electrical resistivity (AASHTO T 358-15), and RCMT (NT Build 492) tests were appropriate methods for assessing the permeability and durability of calcined clay containing binary and LC<sup>3</sup> concretes.
+- The initial rate of capillary water absorption had an appropriate correlation with the results of water penetration and electrical resistivity test methods. In addition, the water penetration test results were well correlated with surface electrical resistivities of concretes.
+
+## CRediT author statement
+
+**Amir Hossein Yadak Yaraghi:** Conceptualization, Validation, Formal analysis, Investigation, Resources, Data Curation, Writing - Original Draft, Visualization. **Amir Mohammad Ramezaniapour:** Writing - Review & Editing, Supervision. **Ali Akbar Ramezaniapour:** Conceptualization, Resources, Writing - Review & Editing, Supervision, Project administration. **Farnaz Bahman-Zadeh:** Conceptualization, Methodology, Validation, Formal analysis, Investigation, Resources, Data Curation, Writing - Original Draft, Visualization. **Arash Zolfagharnasab:** Conceptualization, Methodology, Validation, Formal analysis, Investigation, Resources, Data Curation, Writing - Original Draft, Visualization.
+
+## Declaration of competing interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## References
+
+- [1] P. Claisse, Transport properties of concrete, *Concr. Int.* 27 (1) (2005) 43–48.
+- [2] L. Bertolini, B. Elsener, P. Pedeferri, E. Redaelli, R.B. Polder, *Corrosion of Steel in Concrete: Prevention, Diagnosis, Repair*, John Wiley & Sons, 2013.
+- [3] A.A. Ramezaniapour, *Cement replacement materials*, in: *Geochemistry/Mineralogy*, 10, Springer, 2014, 978-3.
+- [4] K.K. Alizizaki, *Pore Structure of Cement-Based Materials: Testing, Interpretation and Requirements*, Crc Press, 2005.
+- [5] P.B. Bamforth, The relationship between permeability coefficients for concrete obtained using liquid and gas, *Mag. Concr. Res.* 39 (138) (1987) 3–11.
+- [6] R.D. Hooton, What is needed in A permeability test for evaluation of concrete quality, *MRS Online Proc. Libr.* 137 (1988).
+- [7] BS EN 12390-8, *Testing Hardened Concrete: Depth of Penetration of Water under Pressure*, British Standard Institute and European Standards, 2019, p. 12.
+- [8] ASTM C1585-20, *Standard Test Method For Measurement Of Rate Of Absorption Of Water By Hydraulic-Cement Concretes*, ASTM International, West Conshohocken, PA, 2020.
+- [9] BS 1881-122, *Testing Concrete Method for Determination of Water Absorption*, British Standard Institute, 2020, p. 14.
+- [10] N. Fischer, *Validation of Conventional Concrete Water Transport Test Methods by Spatially Resolved 1H Magnetic Resonance*, University of Surrey, United Kingdom, 2015.
+- [11] S.F. Wong, T.H. Wee, S. Swaddiwudhipong, S.L. Lee, Study of water movement in concrete, *Mag. Concr. Res.* 53 (3) (2001) 205–220.
+- [12] ASTM C1202-19, *Standard Test Method for Electrical Indication of Concrete Ability to Resist Chloride*, ASTM International, West Conshohocken, PA, 2019.
+- [13] NT BUILD 492, *Nordtest Method: Concrete, Mortar and Cement-Based Repair Materials: Chloride Migration Coefficient from Non-steady-state Migration Experiments*, NORDTEST, 1999, p. 8.
+- [14] AASHTO T 358, *Standard Method of Test for Surface Resistivity Indication of Concrete's Ability to Resist Chloride Ion Penetration*, American Association of State Highway and Transportation Officials, 2019, p. 10.
+
+- [15] NT BUILD 443, Nordtest Method: Concrete, Hardened: Accelerated Chloride Penetration, NORDTEST, 1995, p. 5.
+- [16] A.A. Ramezaniapour, A. Pilvar, M. Mahdikhani, F. Moodi, Practical evaluation of relationship between concrete resistivity, water penetration, rapid chloride penetration and compressive strength, *Construct. Build. Mater.* 25 (5) (2011) 2472–2479.
+- [17] M.A. Bermúdez Odrízola, P. Alaejos Gutiérrez, Comparative study of different test methods for reinforced concrete durability assessment in marine environment, *Mater. Struct.* 41 (3) (2008) 527–541.
+- [18] A.A. Hedayat, M. Baniasadzade, Evaluation of the different test methods of the concrete durability for the Persian Gulf environment, *Adv. Struct. Eng.* 18 (10) (2015) 1575–1586.
+- [19] C.M. Tibbetts, J.M. Paris, C.C. Ferraro, K.A. Riding, T.G. Townsend, Relating water permeability to electrical resistivity and chloride penetrability of concrete containing different supplementary cementitious materials, *Cement Concr. Compos.* 107 (2020), 103491.
+- [20] K.L. Scrivener, Options for the future of cement, *Indian Concr. J.* 88 (7) (2014) 11–21.
+- [21] M. Antoni, J. Røssen, F. Martirena, K. Scrivener, Cement substitution by a combination of metakaolin and limestone, *Cement Concr. Res.* 42 (12) (2012) 1579–1589.
+- [22] Y. Dhandapani, T. Sakthivel, M. Santhanam, R. Gettu, R.G. Pillai, Mechanical properties and durability performance of concretes with limestone calcined clay cement (LC3), *Cement Concr. Res.* 107 (2018) 136–151.
+- [23] S. Sui, F. Georget, H. Maraghechi, W. Sun, K. Scrivener, Towards a generic approach to durability: factors affecting chloride transport in binary and ternary cementitious materials, *Cement Concr. Res.* 124 (2019), 105783.
+- [24] Z. Shui, K. Yuan, T. Sun, Q. Li, W. Zeng, Design and preparation of metakaolin-based mineral admixture and its effects on the durability of concrete, in: *Calcined Clays for Sustainable Concrete*, Springer, Dordrecht, 2015, pp. 229–236.
+- [25] H. Maraghechi, F. Avet, K. Scrivener, Chloride transport behavior of LC 3 binders, in: *Calcined Clays for Sustainable Concrete*, Springer, Dordrecht, 2018, pp. 306–309.
+- [26] J.M. Maraghechi, Physico-chemical properties of Kenyan made calcined Clay-Limestone cement (LC3), *Case Stud. Constr. Mater.* 12 (2020), e00333.
+- [27] R.G. Pillai, R. Gettu, M. Santhanam, S. Rengaraju, Y. Dhandapani, S. Rathnarajan, A.S. Basavaraj, Service life and life cycle assessment of reinforced concrete systems with limestone calcined clay cement (LC3), *Cement Concr. Res.* 118 (2019) 111–119.
+- [28] H. Du, S. Dai Pang, High-performance concrete incorporating calcined kaolin clay and limestone as cement substitute, *Construct. Build. Mater.* 264 (2020), 120152.
+- [29] E. Badogiannis, S. Tsivilis, Exploitation of poor Greek kaolins: durability of metakaolin concrete, *Cement Concr. Compos.* 31 (2) (2009) 128–133.
+- [30] E. Güneyisi, M. Gösüglu, S. Karaoglu, K. Mermerdas, Strength, permeability and shrinkage cracking of silica fume and metakaolin concretes, *Construct. Build. Mater.* 34 (2012) 120–130.
+- [31] R.S. Ahari, T.K. Erdem, K. Ramyar, Permeability properties of self-consolidating concrete containing various supplementary cementitious materials, *Construct. Build. Mater.* 79 (2015) 326–336.
+- [32] ASTM C150/C150M-21, Standard Specification for Portland Cement, ASTM International, West Conshohocken, PA, 2021.
+- [33] K. Scrivener, R. Snellings, B. Lothenbach (Eds.), *A Practical Guide to Microstructural Analysis of Cementitious Materials*, vol. 540, Crc Press, Boca Raton, FL, USA, 2016.
+- [34] ASTM C618-19, Standard Specification for Coal Fly Ash and Raw or Calcined Natural Pozzolan for Use in Concrete, ASTM International, West Conshohocken, PA, 2019.
+- [35] J. Russell, A. Fraser, Infrared methods, in: *Clay Mineralogy: Spectroscopic and Chemical Determinative Methods*, Springer, 1994, pp. 11–67.
+- [36] C. Bich, J. Ambroise, J. Péra, Influence of degree of dehydroxylation on the pozzolanic activity of metakaolin, *Appl. Clay Sci.* 44 (3–4) (2009) 194–200.
+- [37] ASTM C494/C494M-19, Standard Specification For Chemical Admixtures For Concrete, ASTM International, West Conshohocken, PA, 2019.
+- [38] ABA-Code 120-2, *Iranian Concrete Code*, Management and Planning Organization of I.R. Iran, Technical Activities and Code Development Section, Second Revision, MPorg Press, 2021.
+- [39] ACI 318-19, Building Code Requirements For Structural Concrete and Commentary, American Concrete Institute, Farmington Hills, MI, USA, 2019.
+- [40] (Reaffirmed 2021) IS 456, Plain and Reinforced Concrete - Code Of Practice, 2000 Bureau of Indian Standards, 2000.
+- [41] ASTM C39/C39M-21, Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens, ASTM International, West Conshohocken, PA, 2021.
+- [42] ASTM C1152/C1152M-20, Standard Test Method for Acid-Soluble Chloride in Mortar and Concrete, ASTM International, West Conshohocken, PA, 2020. [www.astm.org](http://www.astm.org).
+- [43] D. Wackerly, W. Mendenhall, R.L. Scheaffer, *Mathematical Statistics with Applications*, Cengage Learning, 2014.
+- [44] F. Avet, K. Scrivener, Simple and reliable quantification of kaolinite in clay using an oven and a balance, in: *Calcined Clays for Sustainable Concrete*, Springer, Singapore, 2020, pp. 147–156.
+- [45] R.A. Lewis, *Hawley's Condensed Chemical Dictionary*, John Wiley & Sons, 2016.
+- [46] Y. Liu, Q. Huang, L. Zhao, S. Lei, Influence of kaolinite crystallinity and calcination conditions on the pozzolanic activity of metakaolin, *Gospod. Surowcami Miner. Miner. Resour. Manag.* (2021) 39–56.
+- [47] H. Yanguatín, J.H. Ramírez, A. Tironi, J.I. Tobón, Effect of thermal treatment on pozzolanic activity of excavated waste clays, *Construct. Build. Mater.* 211 (2019) 814–823.
+- [48] E. Badogiannis, G. Kakali, S. Tsivilis, Metakaolin as supplementary cementitious material: optimization of kaolin to metakaolin conversion, *J. Therm. Anal. Calorim.* 81 (2) (2005) 457–462.
+- [49] R.S. Almenares, L.M. Vizcaíno, S. Damas, A. Mathieu, A. Alujas, F. Martirena, Industrial calcination of kaolinitic clays to make reactive pozzolans, *Case Stud. Constr. Mater.* 6 (2017) 225–232.
+- [50] A. Tironi, M.A. Trezza, A.N. Scian, E.F. Irassar, Kaolinitic calcined clays: factors affecting its performance as pozzolans, *Construct. Build. Mater.* 28 (1) (2012) 276–281.
+- [51] F. Slaty, H. Khoury, J. Wastlens, H. Rahier, Characterization of alkali activated kaolinitic clay, *Appl. Clay Sci.* 75 (2013) 120–125.
+- [52] M. Felhi, A. Tilli, M.E. Gaied, M. Montacer, Mineralogical study of kaolinitic clays from Sidi El Bader in the far north of Tunisia, *Appl. Clay Sci.* 39 (3–4) (2008) 208–217.
+- [53] G. Habert, N. Choupay, G. Escadeillas, D. Guillaume, J.M. Montel, Clay content of argillites: influence on cement based mortars, *Appl. Clay Sci.* 43 (3–4) (2009) 322–330.
+- [54] P.K. Haldar, S. Maity, Suitability of raw materials in Gujarat for production of low carbon cement, in: *Calcined Clays for Sustainable Concrete*, Springer, Dordrecht, 2015, pp. 451–457.
+- [55] R.S. Almenares Reyes, A.A. Díaz, S.B. Rodríguez, C.A.L. Rodríguez, J.F.M. Hernández, Assessment of Cuban kaolinitic clays as source of supplementary cementitious materials to production of cement based on clinker–calcined clay–limestone, in: *Calcined Clays for Sustainable Concrete*, Springer, Dordrecht, 2018, pp. 21–28.
+- [56] S. Tongbo, B. Wang, Y. Cai, S. Tang, Progress of limestone calcined clay cement in China, in: *Calcined Clays for Sustainable Concrete*, Springer, Dordrecht, 2018, pp. 461–468.
+- [57] R.S. Almenares Reyes, A. Alujas Díaz, C.A. Leyva Rodríguez, L. Poll Legrá, L.A. Pérez García, S. Betancourt Rodríguez, F. Arcial Carratalá, J.F. Martirena Hernández, Clay deposits from the Northeastern of Cuba: characterization, evaluation, and use as a source of supplementary cementitious materials, in: *Calcined Clays for Sustainable Concrete*, Springer, Singapore, 2020, pp. 49–56.
+- [58] F. Avet, K. Scrivener, Investigation of the calcined kaolinite content on the hydration of limestone calcined clay cement (LC3), *Cement Concr. Res.* 107 (2018) 124–135.
+- [59] Y. Briki, F. Avet, M. Zajac, P. Bowen, M.B. Haha, K. Scrivener, Understanding of the factors slowing down metakaolin reaction in limestone calcined clay cement (LC3) at late ages, *Cement Concr. Res.* 146 (2021), 106477.
+- [60] A. Dixit, H. Du, S. Dai Pang, Performance of mortar incorporating calcined marine clays with varying kaolinite content, *J. Clean. Prod.* 282 (2021), 124513.
+
+- [61] T.R. Naik, S.S. Singh, M.M. Hossain, Permeability of concrete containing large amounts of fly ash, *Cement Concr. Res.* 24 (5) (1994) 913–922.
+- [62] H. Du, K.H. Tan, Properties of high volume glass powder concrete, *Cement Concr. Compos.* 75 (2017) 22–29.
+- [63] M. Saillio, V. Baroghel-Bouny, S. Pradelle, Various durability aspects of calcined Kaolin-Blended Portland cement pastes and concretes, in: *Calcined Clays for Sustainable Concrete*, Springer, Dordrecht, 2015, pp. 491–499.
+- [64] F. Bahman-Zadeh, A.A. Ramezaniapour, A. Zolfagharnasab, Effect of carbonation on chloride binding capacity of limestone calcined clay cement (LC3) and binary pastes, *J. Build. Eng.* 52 (2022), 104447.
+- [65] M. Guo, J. Xiao, J. Wang, Impact of the coupled substitution of  $\text{CaCO}_3$  and  $\text{CaSO}_4 \cdot 2\text{H}_2\text{O}$  on chloride binding behavior in hydrated C3A pastes, *Construct. Build. Mater.* 217 (2019) 638–650.
+- [66] R.A.D. Medeiros Junior, G.D.S. Munhoz, M.H.F.D. Medeiros, Correlations between water absorption, electrical resistivity and compressive strength of concrete with different contents of pozzolan, *Rev. Alconpat* 9 (2) (2019) 152–166.

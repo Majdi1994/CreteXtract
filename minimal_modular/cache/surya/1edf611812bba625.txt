@@ -1,0 +1,470 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Materials and Design journal cover](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Materials and Design journal cover
+
+# Durability-related performance of concrete containing fine recycled aggregates from crushed bricks and sanitary ware
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+T. Vieira, A. Alves, J. de Brito <sup>\*</sup>, J.R. Correia, R.V. Silva
+
+Instituto Superior Técnico, Universidade de Lisboa, Av. Rovisco Pais, 1049-001 Lisbon, Portugal
+
+## ARTICLE INFO
+
+### Article history:
+
+Received 5 August 2015
+
+Received in revised form 27 October 2015
+
+Accepted 6 November 2015
+
+Available online 7 November 2015
+
+### Keywords:
+
+Construction and demolition waste
+
+Recycled aggregates
+
+Concrete
+
+Crushed bricks
+
+Sanitary ware
+
+Durability
+
+## ABSTRACT
+
+Information on the effects of incorporating fine recycled ceramic aggregates on concrete's durability is very scarce. This paper presents an experimental study using aggregates sourced from crushed red clay ceramic bricks (CBAs) and sanitary ware (SWA). Different concrete mixes were produced where the fine natural aggregate fraction was partially or fully replaced (20%, 50% and 100%, by volume) by each of these materials. Shrinkage, water absorption by immersion, water absorption by capillary action, carbonation and chloride ion penetration tests were carried out. Results show that using fine CBA provides better performance in terms of water absorption by capillarity and chloride ion penetration, contrarily to shrinkage, water absorption by immersion and carbonation penetration. Using fine SWA leads to a similar performance in terms of shrinkage, but all other properties are significantly and detrimentally affected. Notwithstanding the increased water requirement due to the high absorption capacity of CBA and the formation of agglomerated particles with SWA, this paper shows that a judicious use of these materials may allow the production of adequate structural concrete; in mixes with SWA the use of superplasticizers is a very effective approach in preventing the formation of clusters, even providing a better performance than the control concrete.
+
+© 2015 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+Vast amounts of waste materials are produced by the construction and demolition industry every year [1]. The volume of these materials has reached an unacceptable level from an environmental, economic and social point of view. These issues may be addressed by means of more proactive approaches, which include recovery, reuse and recycling techniques and facilities.
+
+It takes many years for a waste management system to grow into a sustainable, reliable, skilful and marketable industry, encouraging the reuse and recycling of components and materials. It is necessary that all parties involved (i.e. clients, contractors, planners and manufactures) play their role in achieving a more sustainable approach. This can be done by extending the life cycle of materials, components and resources. The use of recycled materials in high- rather than low-grade applications must also be a priority in the near future. In order to be successful in this approach, a correct choice of materials, recycling procedures and manufacturing processes is fundamental.
+
+Since concrete is the most widely used construction material in the world, one way to promote sustainability in construction is by
+
+improving the environmental performance of this material. One of the most effective ways of doing so is by processing construction and demolition waste (CDW) and reintroducing them as recycled aggregates (RA) in new concrete.
+
+The use of RA in concrete has been a target subject of study in recent decades, having created a sound scientific basis that demonstrates the feasibility of using them in structural concrete. Research on the performance of recycled aggregate concrete (RAC) mainly focused on the effect of introducing the coarse fraction of recycled concrete aggregates (RCA) on the mechanical performance of concrete [2], leaving out other types of RA also capable of producing concrete with adequate quality [3].
+
+Recent investigations on the performance of concrete made with coarse [4–10] and fine [11–13] recycled ceramic aggregates or a combination thereof [14–16] have given positive results, which support and encourage further investigation on the incorporation of these materials in the production of concrete and their subsequent use in civil engineering structures. Khalaf [8] evaluated the effect of using 100% coarse recycled masonry aggregates (RMAs), from crushed brick units with varying strength, on the compressive strength of concrete. It was observed that RMA from high-strength brick units allowed the production of RAC with equivalent compressive strength to that of NAC. Regarding coarse RMA obtained from crushed red clay hollow bricks, de Brito et al. [5] reported an approximately linear reduction on the compressive strength of concrete with the incorporation level (24% strength reduction for 50% incorporation).
+
+<sup>\*</sup> Corresponding author.
+
+E-mail addresses: [tiago.f.vieira@ist.utl.pt](mailto:tiago.f.vieira@ist.utl.pt) (T. Vieira), [andreavzalves@hotmail.com](mailto:andreavzalves@hotmail.com) (A. Alves), [jb@civil.ist.utl.pt](mailto:jb@civil.ist.utl.pt) (J. de Brito), [jcorreia@civil.ist.utl.pt](mailto:jcorreia@civil.ist.utl.pt) (J.R. Correia), [rui.v.silva@tecnico.ulisboa.pt](mailto:rui.v.silva@tecnico.ulisboa.pt) (R.V. Silva).
+
+![Figure 1: (a) Recycled fine brick aggregates in a metal tray, showing a reddish-brown, powdery material. (b) Recycled fine sanitary ware aggregates in a metal bowl, showing a light grey, powdery material.](61972112770d9c8fb00883057954f885_img.jpg)
+
+Figure 1: (a) Recycled fine brick aggregates in a metal tray, showing a reddish-brown, powdery material. (b) Recycled fine sanitary ware aggregates in a metal bowl, showing a light grey, powdery material.
+
+Fig. 1. (a) Recycled fine brick aggregates and (b) recycled fine sanitary ware aggregates (before being sieved).
+
+Dhir and Paine [6] studied the effect of incorporating several blends of mixed recycled aggregates (MRA) with varying RCA and RMA content in the production of concrete. It was found that, for a given replacement level, as the coarse RMA content increased, so did the drying shrinkage. However, when Khatib [11] incorporated increasing amounts of either fine RCA or RMA, an opposite trend occurred. The results showed that the shrinkage of RAC made with 100% fine RCA was almost 60% greater than that of the control NAC, whilst it only showed a 10% increase for the same amount of fine RMA.
+
+In terms of water absorption, the incorporation of increasing amounts of RMA usually produces specimens with increasing water absorption [4,7,12]. Because of this greater porosity, RAC mixes containing these materials tend to exhibit higher coefficients of accelerated carbonation and chloride ion migration coefficients. Gomes and de Brito [7] studied the influence of adding different RA types on the durability-related properties of RAC. They concluded that, when using 25% of coarse RMA, the carbonation depth and chloride ion migration coefficient increased by 30% and 19%, respectively. Similar findings were reported by Paine and Dhir [17].
+
+Medina et al. [10] evaluated the influence on concrete behaviour of replacing (15% to 25%) natural coarse aggregate by RA produced by crushing ceramic sanitary ware. The concrete mixes were designed according to the La Peña method [18] (resulting in water/cement ratios ranging between 0.51 and 0.53 for the reference mix and that with 25% replacement, respectively). The performance of the different mixes was evaluated in terms of compressive and splitting tensile strengths. Both properties consistently increased with the replacement level. This study focused only on mechanical properties.
+
+Halicka et al. [16] investigated the mechanical properties of concrete with alumina cement and full incorporation of fine and coarse RA obtained from crushed sanitary ware. In these experiments, the water content and the water/cement ratio were kept constant for the various mixes. As in the study of Medina et al. [10], RAC presented better
+
+mechanical performance compared to conventional concrete, in terms of compressive and (flexural) tensile strengths and abrasion resistance, but at the expense of (much) lower workability. This study also addressed the post-heating performance of RAC, which proved to be more stable than conventional concrete regarding residual mechanical properties. This study did not address the durability properties of RAC.
+
+The literature review presented above shows that there is an obvious lack of information regarding the influence of the incorporation of fine recycled ceramic aggregates in terms of the durability behaviour of concrete, specifically in what concerns fine RA from crushed sanitary ware. Therefore, this study intends to assess the influence of incorporating these materials on the durability-related performance of concrete. An experimental programme was designed in order to investigate the effects of using these aggregates on drying shrinkage, water absorption by immersion and capillarity, carbonation and resistance to chloride ion penetration were investigated.
+
+## 2. Experimental programme
+
+### 2.1. Materials
+
+Three coarse limestone natural aggregates (NA) of different grading size ranges were used in this research work: coarse gravel; fine gravel, and “rice grain”. Two fine quartzite NA of two size ranges were used (coarse and fine river sand). The fine NA fraction was replaced by RA sourced from crushed ceramic bricks (CB) and sanitary ware (SW), illustrated in Fig. 1. Each aggregate was sieved according to the sizes listed in EN 933-1 [19] and stored separately. These materials' size distribution was then defined according to the Faury size grading curve [20] in order to be the same in all concrete mixes. Cement type CEM II A-L 42.5 R, according to EN 197 [21], and tap water were used in all the concrete mixes.
+
+Table 1
+
+Mix proportion of the various concrete mixes.
+
+| Concrete mix | Cement (kg/m <sup>3</sup> ) | Water (kg/m <sup>3</sup> ) | W/C <sub>total</sub> | W/C <sub>eff</sub> | NA (kg/m <sup>3</sup> ) |      | RA (kg/m <sup>3</sup> ) |     |
+|--------------|-----------------------------|----------------------------|----------------------|--------------------|-------------------------|------|-------------------------|-----|
+|              |                             |                            |                      |                    | Coarse                  | Fine | CB                      | SW  |
+| CC           | 350                         | 186                        | 0.53                 | 0.53               | 938                     | 770  | –                       | –   |
+| C20CB        | 350                         | 196                        | 0.56                 | 0.53               | 938                     | 616  | 118                     | –   |
+| C50CB        | 350                         | 214                        | 0.61                 | 0.53               | 938                     | 385  | 295                     | –   |
+| C100CB       | 350                         | 224                        | 0.64                 | 0.53               | 938                     | –    | 591                     | –   |
+| C20SW        | 350                         | 266                        | 0.76                 | 0.76               | 938                     | 616  | –                       | 180 |
+| C50SW        | 350                         | 273                        | 0.78                 | 0.78               | 938                     | 385  | –                       | 450 |
+| C100SW       | 350                         | 301                        | 0.86                 | 0.86               | 938                     | –    | –                       | 900 |
+
+Table 2
+
+Summary of experimental tests performed on fresh and hardened concrete.
+
+| State          | Property                            | Test standard     |
+|----------------|-------------------------------------|-------------------|
+| Fresh state    | Slump                               | EN 12350-2 [27]   |
+|                | Fresh density                       | EN 12350-6 [28]   |
+| Hardened state | Compressive strength                | EN 12390-3 [29]   |
+|                | Drying shrinkage                    | LNEC E-398 [30]   |
+|                | Water absorption by immersion       | LNEC E-394 [31]   |
+|                | Water absorption by capillarity     | LNEC E-393 [32]   |
+|                | Carbonation depth                   | LNEC E-391 [33]   |
+|                | Chloride ion migration coefficients | NT Build 492 [34] |
+
+**Table 3**  
+Characteristics of natural and recycled aggregates.
+
+| Property                                  | Coarse gravel | Fine gravel | "Rice grain" | Coarse sand | Fine sand | CBA   | SWA  |
+|-------------------------------------------|---------------|-------------|--------------|-------------|-----------|-------|------|
+| Particle dry density (kg/m <sup>3</sup> ) | 2512          | 2546        | 2569         | 2554        | 2529      | 1948  | 2969 |
+| Water absorption (%)                      | 1.03          | 1.36        | 1.60         | 0.58        | 0.32      | 12.63 | 0.19 |
+| Bulk density (kg/m <sup>3</sup> )         | 1450          | 1438        | 1416         | 1579        | 1556      | 1032  | 1319 |
+| Los Angeles abrasion mass loss (%)        | 28.4          | 25.8        | 22.7         | –           | –         | –     | –    |
+| Shape index (%)                           | 14.8          | 17          | 17.8         | –           | –         | –     | –    |
+
+### 2.2. Characterization of aggregates
+
+All aggregates were characterized in terms of size grading (EN 933-1 [19]), particle density and water absorption (EN 1097-6 [22]), and loose bulk density (EN 1097-3 [23]). The shape index (EN 933-4 [24]) and the Los Angeles abrasion mass loss (EN 1907-2 [25]) were determined for the coarse NA.
+
+### 2.3. Concrete composition
+
+The following seven concrete mixes were produced: a conventional control concrete (CC) and six RAC mixes incorporating increasing replacement levels (20%, 50% and 100%, by volume of the total fine aggregate fraction) of fine NA with fine CBA (C20CB, C50CB and C100CB) and SWA (C20SW, C50SW and C100SW) (used separately).
+
+All mixes were produced according to the Faury's method [20], which is based on an empirical reference grading curve that optimizes compacity for a given mix, whose main design characteristics are known. All mixes in this experiment have the same aggregate size distribution and cement content. As mentioned above, the recycled fine aggregates were incorporated in the concrete mixes by replacing natural aggregates with the very same size distributions. All aggregates were used in oven-dried conditions (i.e. no moisture content).
+
+The NAC's composition was calculated so that it would belong to C25/30 strength class. It was established that all mixes would be exposed to class XC3 environment [26], with an effective w/c ratio of 0.55, fixed cement content of 350 kg/m<sup>3</sup> and maximum aggregate size of 22.4 mm. The mix design was adjusted, on a case-by-case basis, so that all mixes belonged to the same slump class (S3), more specifically with a slump of  $125 \pm 10$  mm. Table 1 presents a summary of the mixes' composition.
+
+### 2.4. Tests, specimens and curing procedures
+
+Table 2 summarizes the experimental tests performed in order to characterize both fresh and hardened concrete, indicating the corresponding test standards.
+
+The test methods specified in EN 12350-2 [27] and EN 12350-6 [28] were used to determine the slump and fresh density, respectively, of all concrete mixes.
+
+**Table 4**  
+Slump and fresh density.
+
+| Concrete mix | W/C <sub>total</sub> | W/C <sub>eff</sub> | Slump (mm) | Fresh density (kg/m <sup>3</sup> ) |
+|--------------|----------------------|--------------------|------------|------------------------------------|
+| CC           | 0.53                 | 0.53               | 123        | 2353                               |
+| C20CB        | 0.56                 | 0.53               | 123        | 2303                               |
+| C50CB        | 0.61                 | 0.53               | 134        | 2251                               |
+| C100CB       | 0.64                 | 0.53               | 116        | 2167                               |
+| C20SW        | 0.76                 | 0.76               | 120        | 2248                               |
+| C50SW        | 0.78                 | 0.78               | 116        | 2222                               |
+| C100SW       | 0.86                 | 0.86               | 116        | 2155                               |
+
+After casting, all specimens were kept in the laboratory, for 24 h, until they had enough strength to be demoulded. The specimens were then placed in a wet chamber, at constant temperature of  $20 \pm 2$  °C and relative humidity of 100%.
+
+The test method specified in EN 12390-3 [29] was used to determine the compressive strength. These tests were carried out on 150 mm cubic specimens.
+
+The concrete's drying shrinkage was measured according to the test method described in Portuguese specification LNEC E-398 [30], using  $150 \times 150 \times 600$  mm prismatic specimens. The test began immediately after demoulding the specimens, which were placed in a drying chamber at  $20 \pm 2$  °C and relative humidity of  $50 \pm 5$ %. The test consisted of periodically measuring the relative position of two points initially 200 mm apart with a displacement transducer.
+
+The determination of the water absorption by immersion followed the test method specified in Portuguese standard LNEC E-394 [31]. The test was carried out on 100 mm cubic specimens and consisted of measuring the mass of the specimens in both saturated (dry surface) and oven-dry states.
+
+The water absorption by capillarity was determined according to the test method specified in LNEC E-393 [32], using  $100 \times 100 \times 500$  mm prismatic specimens. In this test, after drying at 40 °C for 14 days, the bottom surface of the specimens was immersed in 5 mm of water and their mass variation was measured periodically at 3, 6, 24 and 72 h.
+
+The carbonation penetration was measured on  $\emptyset 100 \times 50$  mm cylindrical specimens, as per LNEC E-391 [33]. After covering the lateral surfaces of the specimens with an epoxy coating, they were positioned in an accelerated carbonation chamber set at  $23 \pm 3$  °C,  $60 \pm 5$ % of relative humidity (RH) and  $5 \pm 1$ % of CO<sub>2</sub>. The carbonation depths were measured at 7, 28, 56 and 91 days using a phenolphthalein solution.
+
+The 28 and 91-day chloride ion migration coefficients were measured on  $\emptyset 100 \times 50$  mm cylindrical specimens, according to NT Build 492 [34] procedure, a non-steady-state migration test. The concrete samples were placed in a chamber with vacuum (reduction of absolute pressure to between 1 to 5 kPa for  $3 \pm 0.1$  h). Under vacuum, the samples were immersed in a Ca(OH)<sub>2</sub> solution and kept there for 1 h. Subsequently, the vacuum was switched off and the samples were maintained in a Ca(OH)<sub>2</sub> solution for  $(18 \pm 2)$  h. The samples were then placed inside a rubber cell and tested for a 24 h period. The top surface of the specimens was filled with a 10.0% NaCl cathodic solution and the opposite surface with a 3.0% NaOH anodic solution. An electrical potential of 30 V was applied across the samples and the electrical intensity installed was adjusted according to the above mentioned specification. After switching off the electrical circuit, the concrete samples were split open perpendicularly to the chloride flow and the fracture surface was sprayed with a 0.1 N AgNO<sub>3</sub> solution. The chloride penetration depth was finally measured from the colour change of the surface allowing computing the chloride migration coefficient.
+
+In a previous study [12], the authors investigated the influence of using the very same type of ceramic aggregates in the mechanical performance of concrete. In addition to the compressive strength, the following properties were investigated: (i) splitting tensile strength; (ii) elasticity modulus; and (iii) abrasion resistance.
+
+![Figure 2: Formation of agglomerated particles in mixes containing 100% fine SWA with a w/c ratio of 0.53. (a) shows a close-up of the aggregate surface with visible agglomerated particles. (b) shows a hand holding a single, large, irregularly shaped agglomerated particle of fine SWA.](ddfe517a5ad9c77c89a57a5e780b24ca_img.jpg)
+
+Figure 2: Formation of agglomerated particles in mixes containing 100% fine SWA with a w/c ratio of 0.53. (a) shows a close-up of the aggregate surface with visible agglomerated particles. (b) shows a hand holding a single, large, irregularly shaped agglomerated particle of fine SWA.
+
+Fig. 2. Formation of agglomerated particles in mixes containing 100% fine SWA with a w/c ratio of 0.53.
+
+## 3. Results and discussion
+
+### 3.1. Aggregates
+
+The aggregates' physical and mechanical properties are shown in Table 3. Comparing the characteristics of the two RA, sourced from different materials, it is clear that SWA have a much higher oven-dried density and lower water absorption than CBA. This naturally stems from the different intended application (and requirements) of each of the source materials, namely sanitary ware (SWA) and building walls (CBA), with the former type of aggregate exhibiting much lower porosity.
+
+An appraisal to the volume of voids is an effective way of evaluating the shape of aggregates when it is not possible to determine their shape index. Whilst the volume of voids for coarse and fine sand was around 38%, those obtained for CBA and SWA were 47% and 56%, respectively. These values show that, for the same volume, it is possible to incorporate a greater amount of natural sand due to their rounder shape, whereas CBA and SWA are more irregular and thus unable to show such an effective particle fitting as fine NA.
+
+### 3.2. Workability and fresh density
+
+The slump and fresh density values for each mix are presented in Table 4. It shows that, in order to maintain the same workability level,
+
+mixes containing CBA required an increasing amount of water to compensate their higher water absorption. Indeed, altering the total w/c ratio (whilst maintaining the effective w/c ratio constant) is an effective approach to overcome this issue. This method, which is known as the water compensation method [35], consists of adding extra mixing water that corresponds to the amount absorbed by RA, with the aim of keeping the free water content constant. Naturally, the additional water and time to absorb it depend on the aggregate's size and potential absorption capacity. In this case, it was found that 84% of the fine CBA's water absorption capacity was reached after 10 min. In another study [36], for comparison purposes, the authors found that, for coarse RCA, a similar amount of the water's absorption capacity was attained after just 5 min.
+
+Despite the lower water absorption of fine SWA, mixes containing an increasing amount of these materials also required higher total w/c ratios to maintain the same slump class, due to the formation of agglomerated particles (Fig. 2). It is very likely that a great cohesive force has developed between the water molecules existing in those aggregates' vitreous surfaces, thus preventing an effective sliding of particles. This cohesive force is due to the electrostatic attraction between the positive hydrogen atom and the highly electronegative oxygen atom in a neighbouring water molecule (i.e. hydrogen bond). To confirm this hypothesis, at the end of this experimental programme, an additional concrete mix was produced with 100% fine SWA, at a w/c ratio of 0.53 and with a superplasticizer content of 1% by weight of cement. This superplasticizer, which was not used in the production of other concrete mixes, was expected to change the particles' zeta potential from positive to negative or zero when adsorbed [37]. This could prevent attachments, as dispersants adhere to particles' surfaces, exerting electrostatic repulsion forces between them, thus allowing a better workability. It was found that the use of this admixture allowed producing a cluster-free concrete mix with slump within the target range established for other mixes. However, this solution was not followed through in the work presented here and is described solely with the purpose of proposing future developments.
+
+![Figure 3: Cube compressive strength of concrete over time. The graph plots compressive strength (f_cm,cube in MPa) on the y-axis (0 to 50) against concrete age in days on the x-axis (0 to 60). Six curves represent different concrete mixes: CC (blue diamonds), C20CB (red squares), C50CB (green triangles), C100CB (purple asterisks), C20SW (cyan asterisks), and C50SW (orange circles). All mixes show an increase in strength over time, with CC reaching the highest strength (~48 MPa at 60 days) and C100SW reaching the lowest (~32 MPa at 60 days).](9d82062b2c703dc7a51722f8978bb856_img.jpg)
+
+Figure 3: Cube compressive strength of concrete over time. The graph plots compressive strength (f\_cm,cube in MPa) on the y-axis (0 to 50) against concrete age in days on the x-axis (0 to 60). Six curves represent different concrete mixes: CC (blue diamonds), C20CB (red squares), C50CB (green triangles), C100CB (purple asterisks), C20SW (cyan asterisks), and C50SW (orange circles). All mixes show an increase in strength over time, with CC reaching the highest strength (~48 MPa at 60 days) and C100SW reaching the lowest (~32 MPa at 60 days).
+
+Fig. 3. Cube compressive strength of concrete over time.
+
+Table 5
+
+Cube compressive strength at 7, 28 and 56 days: average  $\pm$  standard deviation and relative difference to CC ( $\Delta$ ).
+
+| Concrete mix | $f_{cm,cube}$ 7 (MPa) | $\Delta$ (%) | $f_{cm,cube}$ 28 (MPa) | $\Delta$ (%) | $f_{cm,cube}$ 56 (MPa) | $\Delta$ (%) |
+|--------------|-----------------------|--------------|------------------------|--------------|------------------------|--------------|
+| CC           | $39.0 \pm 2.1$        | –            | $46.2 \pm 0.9$         | –            | $47.6 \pm 1.5$         | –            |
+| C20CB        | $33.4 \pm 0.3$        | –14.5        | $42.9 \pm 0.4$         | –7           | $46.8 \pm 0.4$         | –1.7         |
+| C50CB        | $29.3 \pm 0.9$        | –24.9        | $41.8 \pm 0.6$         | –9.5         | $45.5 \pm 1.0$         | –4.4         |
+| C100CB       | $30.2 \pm 2.1$        | –22.5        | $41.7 \pm 2.0$         | –9.6         | $44.2 \pm 2.4$         | –7.1         |
+| C20SW        | $25.1 \pm 1.2$        | –35.7        | $31.2 \pm 1.1$         | –32.5        | $34.0 \pm 0.4$         | –28.5        |
+| C50SW        | $23.6 \pm 0.7$        | –39.6        | $30.7 \pm 0.3$         | –33.5        | $33.5 \pm 1.5$         | –29.7        |
+| C100SW       | $19.6 \pm 0.9$        | –49.8        | $26.6 \pm 1.5$         | –42.5        | $31.0 \pm 1.5$         | –34.9        |
+
+![Figure 4: Shrinkage strain over time of concrete mixes. (a) CBA content: CC (blue diamonds), C20CB (red squares), C50CB (green triangles), C100CB (purple crosses). (b) SWA content: CC (blue diamonds), C20SW (red squares), C50SW (green triangles), C100SW (purple crosses). Both graphs show shrinkage strain (x10^-6 m/m) on the y-axis (0 to 900) and time (days) on the x-axis (0 to 100). A box highlights the first 33 days in both graphs.](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 4: Shrinkage strain over time of concrete mixes. (a) CBA content: CC (blue diamonds), C20CB (red squares), C50CB (green triangles), C100CB (purple crosses). (b) SWA content: CC (blue diamonds), C20SW (red squares), C50SW (green triangles), C100SW (purple crosses). Both graphs show shrinkage strain (x10^-6 m/m) on the y-axis (0 to 900) and time (days) on the x-axis (0 to 100). A box highlights the first 33 days in both graphs.
+
+Fig. 4. Shrinkage strain over time of concrete mixes made with increasing (a) CBA and (b) SWA content (results during the first 33 days highlighted).
+
+Concerning the density of fresh concrete, as the replacement level increased, the fresh density decreased for mixes containing CBA and SWA. This was expected for mixes containing CBA because of their lower particle dry density when compared to that of NA. Despite the higher particle dry density of SWA, the fresh density of mixes containing these aggregates decreased as a result of the greater water content required to maintain the same workability level.
+
+### 3.3. Compressive strength
+
+The development of compressive strength over time is presented in Fig. 3. The data used to complete this figure is listed in Table 5. The results show a clear decreasing trend with increasing replacement levels of NA by CBA and SWA. Specimens containing 100% fine CBA and SWA exhibited 28-day cube compressive strength losses of 9.6% and 42.5%, respectively, when compared to that of the CC. Specimens containing increasing amounts of SWA showed considerably lower  $f_{cm,cube}$  values due to the significant w/c ratio increase. Fig. 3 also shows that, over time, mixes containing fine CBA demonstrated greater compressive
+
+strength gain when compared to other mixes. Since the finer fraction of crushed clay bricks was used in the production of these mixes, it is possible that the resulting powder may have had high enough specific surface area to allow pozzolanic reactions between the CBAs' high silica ( $SiO_2$ ) and alumina ( $Al_2O_3$ ) contents (these can range between 54% to 61% and 22% to 32%, respectively [38]) with the cement's hydrated products (i.e. calcium hydroxide –  $Ca(OH)_2$ ). The ratio of the 7, 28 and 91-day compressive strength values between C100CB and CC mixes were of 77%, 90% and 92%, respectively. This clearly indicates that, although having exhibited much lower compressive strength values than those of CC mixes at an initial stage, C100CB mixes gained enough strength over time to a point in which it became comparable to that of control specimens.
+
+As mentioned in Section 3.2, an additional mix containing 100% fine SWA with 1% superplasticizer was produced to evaluate the effect of adding these materials on the properties of concrete with the same workability and effective w/c ratio as that of the CC. This concrete mix's  $f_{cm,cube}$  was 28% higher than that of the CC ( $58.9 \pm 2.0$  MPa versus  $46.2 \pm 0.9$  MPa). Indeed, according to the performance-based
+
+![Figure 5: Prediction of shrinkage strain using the EC2 model. (a) CBA content: CC (blue diamonds), C20CB (green triangles), C50CB (purple crosses), C100CB (red squares). (b) SWA content: CC (blue diamonds), C20SW (green triangles), C50SW (orange circles), C100SW (red squares). Both graphs show calculated ε_sh (x10^-6 m/m) on the y-axis (0 to 800) and measured ε_sh (x10^-6 m/m) on the x-axis (0 to 800). A diagonal line represents the ideal prediction (y=x).](bec3b1d6f15b643228b0da0a7d47bdbd_img.jpg)
+
+Figure 5: Prediction of shrinkage strain using the EC2 model. (a) CBA content: CC (blue diamonds), C20CB (green triangles), C50CB (purple crosses), C100CB (red squares). (b) SWA content: CC (blue diamonds), C20SW (green triangles), C50SW (orange circles), C100SW (red squares). Both graphs show calculated ε\_sh (x10^-6 m/m) on the y-axis (0 to 800) and measured ε\_sh (x10^-6 m/m) on the x-axis (0 to 800). A diagonal line represents the ideal prediction (y=x).
+
+Fig. 5. Prediction of shrinkage strain using the EC2 model [41].
+
+![Figure 6: Prediction of shrinkage strain using the ACI 209R model. Two scatter plots, (a) and (b), show Calculated ε_sh (×10^-6 m/m) on the y-axis versus Measured ε_sh (×10^-6 m/m) on the x-axis. Both axes range from 0 to 800. A diagonal line represents the ideal prediction (y=x). Plot (a) shows data for CC (diamonds), C20CB (triangles), C50CB (crosses), and C100CB (plus signs). Plot (b) shows data for CC (diamonds), C20SW (crosses), C50SW (circles), and C100SW (squares). In both plots, the data points generally follow the diagonal line, indicating a good correlation between calculated and measured shrinkage strain.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 6: Prediction of shrinkage strain using the ACI 209R model. Two scatter plots, (a) and (b), show Calculated ε\_sh (×10^-6 m/m) on the y-axis versus Measured ε\_sh (×10^-6 m/m) on the x-axis. Both axes range from 0 to 800. A diagonal line represents the ideal prediction (y=x). Plot (a) shows data for CC (diamonds), C20CB (triangles), C50CB (crosses), and C100CB (plus signs). Plot (b) shows data for CC (diamonds), C20SW (crosses), C50SW (circles), and C100SW (squares). In both plots, the data points generally follow the diagonal line, indicating a good correlation between calculated and measured shrinkage strain.
+
+Fig. 6. Prediction of shrinkage strain using the ACI 209R model [42].
+
+classification proposed by Silva et al. [3], the physical properties of SWA are such that these materials belong to the highest possible quality category in RA classification (i.e. class A). Aggregates belonging to this class are capable of producing concrete mixes with comparable or even better performance than that of conventional NAC mixes. These results demonstrate the high value of this type of RMA to produce structural concrete, provided that superplasticizer is used to prevent the formation of agglomerated particles.
+
+### 3.4. Shrinkage
+
+The shrinkage strain over time of all concrete specimens can be seen in Fig. 4. There is a clear trend that the incorporation of increasing amounts of fine CBA leads to greater shrinkage over a long period of time (Fig. 4a); after 91 days, mixes containing 20%, 50% and 100% fine CBA exhibited 35%, 52% and 101% higher shrinkage strain, respectively, than that of the CC. This increase can be partly attributed to the lower modulus of elasticity of fine CBA in comparison to that of fine NA. Indeed, in a study [13] conducted alongside this one but on the mechanical performance of these concrete mixes, it was shown that there is a significant stiffness loss with increasing fine CBA content; the use of 100% of this material, as fine NA replacement, led to a modulus of elasticity loss of 29%, when compared to that of the CC. These results agree with previous findings [39], in which a clear correlation was observed between the increase in shrinkage strain and the lower modulus of elasticity of RAC mixes. Moreover, the greater shrinkage of these mixes may also be explained by the pozzolanic reactions. Since fine CBA contain a great amount of  $\text{SiO}_2$  and  $\text{Al}_2\text{O}_3$ , it is possible that, by reacting with the  $\text{Ca}(\text{OH})_2$  to form additional hydration products, a greater amount of water was consumed. Because of this, there was a greater tension in
+
+the capillary pores thereby increasing the concrete's autogenous shrinkage [40].
+
+Concerning specimens containing fine SWA (Fig. 4b), the results show that there is also shrinkage strain increase with increasing SWA content, but to a much lesser extent than that of the CBA mixes; after 91 days, mixes containing 20%, 50% and 100% fine SWA exhibited 10%, 12% and 17% higher shrinkage strain, respectively, than that of the CC. This increase in shrinkage strain is due to the greater water requirement of mixes with increasing fine SWA content to exhibit a similar workability to that of the CC. This greater content of free mixing water led to a more porous microstructure and thus there was a greater combined shrinkage strain of the capillary pores.
+
+Still, this does not fully explain the great difference between the shrinkage strain of mixes containing fine CBA and SWA. A comparative analysis between the shrinkage strain values of mixes containing 100% fine CBA and SWA (increases of 101% and 17%, respectively, when compared to that of the CC) suggests that, although the greater amount of water in the cement paste results in higher shrinkage strains, the higher modulus of elasticity of SWA, when compared to that of CBA, has had a more important role in restraining shrinkage. In fact, this can be clearly seen during the first 33 days of testing. Indeed, during that period (as well as in the remainder of the test), the shrinkage strain of mixes containing CBA consistently increases with the replacement level; in opposition, mixes containing higher amounts of fine SWA exhibited lower shrinkage strains compared to the CC. Although the specimens were not sealed, it is possible to observe signs of autogenous shrinkage, since the internal relative humidity at this age was still very high and little water movements to the exterior occurred. It is possible that, owing to the consumption of water in hydration reactions of cement, fine SWA were capable of restraining shrinkage more effectively than fine NA.
+
+**Table 6**  
+Statistical indicators for the EC2 model [41].
+
+| Concrete mix                                    | CC    | C20CB | C50CB | C100CB | C20SW | C50SW | C100SW |
+|-------------------------------------------------|-------|-------|-------|--------|-------|-------|--------|
+| Overestimated prediction (%)                    | 97.9  | 81.3  | 54.2  | 8.3    | 91.7  | 100.0 | 100.0  |
+| Pearson's r                                     | 0.971 | 0.998 | 0.993 | 0.980  | 0.966 | 0.944 | 0.957  |
+| Calculated/measured                             | 1.426 | 1.035 | 0.980 | 0.706  | 1.441 | 1.623 | 1.593  |
+| Standard error of the estimate ( $10^{-6}$ m/m) | 28.2  | 11.1  | 22.1  | 49.2   | 33.4  | 47.9  | 46.1   |
+
+**Table 7**  
+Statistical indicators for the ACI 209R model [42].
+
+| Concrete mix                                    | CC    | C20CB | C50CB | C100CB | C20SW | C50SW | C100SW |
+|-------------------------------------------------|-------|-------|-------|--------|-------|-------|--------|
+| Overestimated prediction (%)                    | 85.4  | 41.7  | 22.9  | 4.2    | 85.4  | 96.0  | 100.0  |
+| Pearson's r                                     | 0.973 | 0.996 | 0.997 | 0.979  | 0.971 | 0.928 | 0.965  |
+| Calculated/Measured                             | 1.422 | 1.019 | 0.960 | 0.691  | 1.348 | 1.448 | 1.458  |
+| Standard error of the estimate ( $10^{-6}$ m/m) | 27.4  | 14.3  | 15.8  | 51.0   | 30.9  | 61.1  | 41.5   |
+
+Thereon, when hydration reactions slowed down, the water that was not consumed in the cement's hydration either became physically bound in the calcium silicate hydrate (C-S-H) interlayer or was in the capillary pore system. Since specimens containing fine SWA presented a greater capillary pore system (see Section 3.6), these were more prone to a greater shrinkage strain at later ages, which was also simultaneously restrained by the stiffer fine SWA.
+
+To observe whether the shrinkage strain of these concrete mixes can be calculated with the use of existing shrinkage prediction models, the results measured experimentally were compared with those calculated using the EC2 [41] and ACI 209R [42] models. Figs. 5 and 6 show the relationship between the calculated and measured values, using the EC2 and ACI 209R methods, respectively. Tables 6 and 7 present the corresponding statistical indicators for the EC2 and ACI 209R models, respectively. A visual analysis to both figures shows very little difference between the two models. In fact, when comparing the results obtained for each mix (Tables 6 and 7), there is great similarity between them. Although the results obtained in a previous study [39] showed that the ACI 209R is capable of predicting shrinkage strain more accurately, for the sample considered in this study, the models exhibited similar accuracy.
+
+In Figs. 5a and 6a, both models presented very high coefficients of correlation (or Pearson's r) for all specimens, indicating that there is a very strong correlation in the linear dependence between the two variables (i.e. calculated and measured shrinkage strain) [43]. However, for CC specimens, the amount of overestimated values and the ratio between the calculated and measured values show that these models notably overestimated the shrinkage strain. Analysing the same indicators for C20CB and C50CB specimens, as well as their close development in regard to the line of equality, both models are capable of estimating the shrinkage strain of these mixes with a high degree of accuracy. Still, when 100% fine CBA were introduced, there was a noticeable underestimation of the shrinkage strain. These results, alongside a visual assessment of Figs. 5a and 6a, suggest an increasing underestimation (from left to right) with increasing fine CBA content. As previously explained, the increasing incorporation of these materials led to greater pozzolanic activity, which, together with their lower modulus of elasticity, may have resulted in greater shrinkage strain. This suggests that there are other variables affecting this property, which, by not being taken into account in these models (in this case, the greater
+
+deformability of CBA in comparison to that of natural sand), indicate the limitation of their prediction capabilities. Therefore, before considering the use of these prediction models to estimate the potential shrinkage strain over time, one needs to be fully aware of this gap and calibrate them accordingly.
+
+In Figs. 5b and 6b, there is little difference between the shrinkage strain values of the CC and those of specimens containing increasing SWA content. Since calculations were either based on the compressive strength [41] or the amount of cement [42] and also because there were no unexpected consequences of their increasing incorporation (i.e. pozzolanic reactions), both EC2 and ACI 209R models were able to predict the shrinkage strain of these mixes in a similar manner.
+
+### 3.5. Water absorption by immersion
+
+The results of the water absorption by immersion test can be seen in Table 8 and Fig. 7. Specimens containing increasing fine CBA and SWA content showed similar water absorption by immersion between them, but higher than that of the CC. Still, the increased water absorption capacity happened for two different reasons in each of the recycled mixes; in the former, because fine CBA exhibited significantly higher water absorption than those of fine NA and SWA, as the replacement level increased, the water absorption capacity of concrete also increased; in the latter, since SWA have insignificant water absorption, the increased water absorption by immersion may only be explained by the higher w/c ratio, which led to a more porous microstructure.
+
+**Table 8**  
+Water absorption by immersion and by capillary action at 72 h: average  $\pm$  standard deviation and relative difference to CC ( $\Delta$ ).
+
+| Concrete mix | Water absorption by immersion (%) | $\Delta$ (%) | Water absorption by capillarity at 72 h ( $\times 10^{-3}$ g/mm <sup>2</sup> ) | $\Delta$ (%) |
+|--------------|-----------------------------------|--------------|--------------------------------------------------------------------------------|--------------|
+| CC           | 13.7 $\pm$ 0.4                    | –            | 6.60 $\pm$ 0.21                                                                | –            |
+| C20CB        | 16.5 $\pm$ 0.2                    | 20           | 6.28 $\pm$ 0.95                                                                | –5           |
+| C50CB        | 17.4 $\pm$ 0.9                    | 27           | 5.03 $\pm$ 0.36                                                                | –24          |
+| C100CB       | 20.0 $\pm$ 1.8                    | 45           | 4.57 $\pm$ 0.48                                                                | –31          |
+| C20SW        | 16.2 $\pm$ 0.2                    | 18           | 8.06 $\pm$ 1.26                                                                | 22           |
+| C50SW        | 18.0 $\pm$ 0.5                    | 31           | 8.85 $\pm$ 0.68                                                                | 34           |
+| C100SW       | 20.2 $\pm$ 1.7                    | 47           | 9.09 $\pm$ 0.57                                                                | 38           |
+
+![Bar chart showing Water absorption by immersion (%) for various concrete mixes. The y-axis ranges from 0 to 25%. The x-axis lists the mixes: CC, C20CB, C50CB, C100CB, C20SW, C50SW, and C100SW. The absorption values are approximately: CC (13.7%), C20CB (16.5%), C50CB (17.4%), C100CB (20.0%), C20SW (16.2%), C50SW (18.0%), and C100SW (20.2%). Error bars are included for each bar.](4ae1b32e57b3072ef112b19e647dfead_img.jpg)
+
+| Mix    | Absorption (%) |
+|--------|----------------|
+| CC     | 13.7           |
+| C20CB  | 16.5           |
+| C50CB  | 17.4           |
+| C100CB | 20.0           |
+| C20SW  | 16.2           |
+| C50SW  | 18.0           |
+| C100SW | 20.2           |
+
+Bar chart showing Water absorption by immersion (%) for various concrete mixes. The y-axis ranges from 0 to 25%. The x-axis lists the mixes: CC, C20CB, C50CB, C100CB, C20SW, C50SW, and C100SW. The absorption values are approximately: CC (13.7%), C20CB (16.5%), C50CB (17.4%), C100CB (20.0%), C20SW (16.2%), C50SW (18.0%), and C100SW (20.2%). Error bars are included for each bar.
+
+**Fig. 7.** Water absorption by immersion.
+
+![Figure 8: Water absorption by capillarity over time of concrete mixes made with increasing fine (a) CBA and (b) SWA content. Graph (a) shows four series: CC (blue diamonds), C20CB (red squares), C50CB (green triangles), and C100CB (purple crosses). Graph (b) shows four series: CC (blue diamonds), C20SW (cyan asterisks), C50SW (orange circles), and C100SW (light blue pluses). Both graphs plot Water absorption by capillarity (x10^-3 g/mm^2) on the y-axis (0.0 to 10.0) against Time (hours) on the x-axis (0 to 80).](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 8: Water absorption by capillarity over time of concrete mixes made with increasing fine (a) CBA and (b) SWA content. Graph (a) shows four series: CC (blue diamonds), C20CB (red squares), C50CB (green triangles), and C100CB (purple crosses). Graph (b) shows four series: CC (blue diamonds), C20SW (cyan asterisks), C50SW (orange circles), and C100SW (light blue pluses). Both graphs plot Water absorption by capillarity (x10^-3 g/mm^2) on the y-axis (0.0 to 10.0) against Time (hours) on the x-axis (0 to 80).
+
+Fig. 8. Water absorption by capillarity over time of concrete mixes made with increasing fine (a) CBA and (b) SWA content.
+
+### 3.6. Water absorption by capillarity
+
+The results of the water absorption by capillarity test can be seen in Table 8 and Fig. 8. Concerning specimens containing fine CBA, as the replacement level increased, the water absorption by capillarity decreased (Fig. 8a). Although this may seem contradictory in view of the higher water absorption capacity of fine CBA, this can be easily explained by the pozzolanic activity caused by these materials, as already observed in Section 3.3. Because CBA normally contain high contents of  $\text{SiO}_2$  and  $\text{Al}_2\text{O}_3$  [38], it is possible that these reacted with  $\text{Ca}(\text{OH})_2$  to produce additional C-S-H, ettringite (Aft phase) and monosulphate and other AFm phases [44,45]. The increase in volume of these solid phases, into the area occupied by water, causes the capillary pore system to decrease in volume and thus decreases the water absorption by capillarity.
+
+In Fig. 8b, specimens containing increasing amounts of fine SWA progressively exhibited higher water absorption by capillarity values. This was expected given the high w/c ratio required to maintain the same workability level as that of the CC. Therefore, the water, which was not used in the hydration of cement but only to produce a workable mix, led to a greater capillary pore system.
+
+### 3.7. Carbonation
+
+The results of the carbonation test are presented in Table 9 and Fig. 9. As the fine CBA and SWA contents increased, the carbonation also increased, presenting much higher magnitude for the latter type of RA. In specimens containing fine CBA, multiple factors affecting the carbonation development were identified. Because of the higher water absorption of CBA, concrete made with an increasing amount of these aggregates exhibited greater water absorption by immersion and thus greater open porosity. Furthermore, because of the pozzolanic reactions between the fine CBA and  $\text{Ca}(\text{OH})_2$ , a lesser amount of the latter was available to be carbonated into calcium carbonate ( $\text{CaCO}_3$ ). These two
+
+factors led to increased carbonation depths for higher replacement levels. However, because of the reduced capillary pore diameter with increasing replacement levels, owing to greater pozzolanic activity, it is possible that carbonation did not progress as much as it could have and thus the coefficients of accelerated carbonation for mixes containing 20%, 50% and 100% fine CBA presented such close values to one another.
+
+In the case of mixes containing fine SWA, the results of the water absorption by immersion test indicated that these have a similar open porosity to specimens containing fine CBA. Moreover, as the fine SWA content increased, the capillary pore system became greater, which, combined with the aforementioned factor, led to high coefficients of accelerated carbonation. Still, because no clear indication of pozzolanic activity was observed in these mixes, it is assumed that the amount of  $\text{Ca}(\text{OH})_2$  was unaffected; therefore, this particular aspect did not contribute to a faster carbonation progression in mixes containing SWA (unlike those with CBA).
+
+Assuming that mixes with the same amount of recycled materials exhibit similar open porosity, these results suggest that the carbonation development of concrete depends more on the pore size distribution than on the amount of  $\text{Ca}(\text{OH})_2$  available to be carbonated. Similar findings were observed by Morandeau et al. [46]. When comparing the carbonation development of two mixes with similar porosity levels but with different water/binder (w/b) ratios and pore size distribution, these authors found that, although the amount of  $\text{Ca}(\text{OH})_2$  was greater in the mix with higher w/b ratio, it exhibited higher carbonation depths. This was explained by the potential formation of capillary pores with greater diameter, which allow extensive drying to occur. This results in a faster diffusion of  $\text{CO}_2$  into deeper areas of concrete with high enough water content for its dissolution.
+
+### 3.8. Chloride penetration
+
+The results of the chloride migration coefficients at 28 and 91 days are listed in Table 10 and plotted in Fig. 10. As the fine CBA content increased, the chloride ion migration decreased. Although one could initially expect the opposite, considering the higher open porosity of these mixes, this phenomenon can be explained by the pozzolanic reactions between these aggregates and cement. The chemical reaction between the  $\text{Al}_2\text{O}_3$  and  $\text{SiO}_2$ , present in fine CBA, and the  $\text{Ca}(\text{OH})_2$ , as a result of the cement's hydration, lead to the formation of additional C-S-H, Aft and AFm phases [44], all of which are known to bind chloride ions, especially in the latter where this happens by anion-exchange mechanisms, into Friedel's salt [47,48].
+
+Concerning specimens containing fine SWA, as this material's content increased, the chloride ion migration also increased. This increase
+
+Table 9
+
+Carbonation depth and coefficient of accelerated carbonation ( $k_{ac}$ ) at 91 days: average  $\pm$  standard deviation and relative difference to CC ( $\Delta$ ).
+
+| Concrete mix | Carbonation depth (mm) | $k_{ac}$ ( $\text{mm} \cdot \text{year}^{-0.5}$ ) | $\Delta$ (%) |
+|--------------|------------------------|---------------------------------------------------|--------------|
+| CC           | $7.1 \pm 1.2$          | $14.2 \pm 2.5$                                    | –            |
+| C20CB        | $15.3 \pm 0.6$         | $30.6 \pm 1.2$                                    | 116          |
+| C50CB        | $16.7 \pm 0.6$         | $33.5 \pm 1.2$                                    | 136          |
+| C100CB       | $17.8 \pm 1.1$         | $35.5 \pm 2.1$                                    | 151          |
+| C20SW        | $22.3 \pm 1.7$         | $44.7 \pm 3.5$                                    | 215          |
+| C50SW        | $23.4 \pm 2.7$         | $46.8 \pm 5.4$                                    | 230          |
+| C100SW       | $24.7 \pm 2.4$         | $49.5 \pm 4.7$                                    | 249          |
+
+![Figure 9: Carbonation depth over time of concrete mixes made with increasing (a) CBA and (b) SWA content. Graph (a) shows Carbonation depth (mm) vs Time (days) for CC, C20CB, C50CB, and C100CB. Graph (b) shows Carbonation depth (mm) vs Time (days) for CC, C20SW, C50SW, and C100SW. In both cases, carbonation depth increases over time, with higher CBA/SWA content leading to higher carbonation depth.](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+Figure 9: Carbonation depth over time of concrete mixes made with increasing (a) CBA and (b) SWA content. Graph (a) shows Carbonation depth (mm) vs Time (days) for CC, C20CB, C50CB, and C100CB. Graph (b) shows Carbonation depth (mm) vs Time (days) for CC, C20SW, C50SW, and C100SW. In both cases, carbonation depth increases over time, with higher CBA/SWA content leading to higher carbonation depth.
+
+Fig. 9. Carbonation depth over time of concrete mixes made with increasing (a) CBA and (b) SWA content.
+
+was attributed to the higher water requirement of these mixes, which led to a more porous microstructure.
+
+## 4. Conclusions
+
+This paper presented an experimental study about the durability-related performance of concrete containing fine ceramic recycled aggregates from crushed red clay bricks (CBA) and sanitary ware (SWA). The results obtained allow drawing the following main conclusions:
+
+1. The incorporation of fine CBA and SWA increases the water requirement of concrete, but for different reasons. The former aggregate has a higher absorption capacity and thus additional amount of water is required to increase the total w/c ratio, whilst maintaining the same effective w/c ratio as that of the control concrete. The latter aggregate may lead to the formation of agglomerated particles, due to the great cohesive force between the water molecules present in the fine SWA's vitreous surfaces. As a result, additional amount of water was required to maintain the same workability level, thus influencing the other properties.
+2. The use of fine CBA may result in pozzolanic activity. Consequently, specimens containing this material exhibited greater strength development over time when compared to that of the control concrete (CC).
+3. Owing to the greater water requirement of mixes containing fine SWA, the resulting specimens showed relatively low compressive strength. Furthermore, because these mixes were made with different w/c ratios when compared with that of the CC, it was not possible to ascertain whether the inclusion of SWA triggered any pozzolanic activity. However, the use of superplasticizers, as a means to prevent the formation of clusters for a constant effective w/c ratio, proved to be an effective approach to the use of these materials in concrete, the mechanical performance of which was found to be superior to that of
+
+the CC. Also, since other authors have witnessed pozzolanic activity when using similar materials, it would be interesting to explore in future developments any physical or chemical alterations of concrete containing an increasing SWA content, whilst maintaining the same effective w/c ratio by using superplasticizers.
+
+4. The increasing amount of fine CBA led to greater shrinkage strain. This happened probably because of their lower modulus of elasticity, and thus the fine CBA were less capable of restraining shrinkage when compared to the replaced fine NA. The magnitude of this phenomenon may have been greater than expected because of the pozzolanic activity, leading to greater self-desiccation resulting in higher autogenous shrinkage strain.
+5. Although the use of fine SWA led to greater shrinkage because of the higher w/c ratio, thus resulting in specimens with greater porosity, the greater modulus of elasticity of these aggregates allowed restraining shrinkage to an extent that it became comparable to that of the CC. Should these mixes have been made with the same effective w/c ratio with the aid of superplasticizers, it is possible that their shrinkage strain would have been lower than that of the CC specimens. Upon verification of this aspect in future research, this would further demonstrate the technical feasibility of using these
+
+**Table 10**
+
+Chloride migration coefficients: average  $\pm$  standard deviation and relative difference to CC ( $\Delta$ ).
+
+| Concrete mix | $D_{nssm}$ at 28 days (mm) | $\Delta$ (%) | $D_{nssm}$ at 91 days (mm) | $\Delta$ (%) |
+|--------------|----------------------------|--------------|----------------------------|--------------|
+| CC           | 16.7 $\pm$ 0.3             | 0            | 14.8 $\pm$ 0.4             | 0            |
+| C20CB        | 16.5 $\pm$ 0.1             | -1           | 13.6 $\pm$ 0.8             | -8           |
+| C50CB        | 13.5 $\pm$ 0.8             | -19          | 8.8 $\pm$ 1.0              | -40          |
+| C100CB       | 7.0 $\pm$ 0.8              | -58          | 6.4 $\pm$ 1.0              | -57          |
+| C20SW        | 23.6 $\pm$ 0.5             | 42           | 17.8 $\pm$ 1.7             | 21           |
+| C50SW        | 24.3 $\pm$ 0.3             | 46           | 18.0 $\pm$ 0.9             | 22           |
+| C100SW       | 28.3 $\pm$ 1.7             | 70           | 20.4 $\pm$ 1.5             | 38           |
+
+![Figure 10: Chloride ion migration coefficient for different ages. The graph shows D_nssm (x10^-12 m^2/s) vs Concrete mix (CC, C20CB, C50CB, C100CB, C20SW, C50SW, C100SW) for 28 days (blue bars) and 91 days (red bars). The migration coefficient generally increases with age and is higher for mixes with higher CBA/SWA content.](8f93234090c5bc224e4b9d035018a927_img.jpg)
+
+Figure 10: Chloride ion migration coefficient for different ages. The graph shows D\_nssm (x10^-12 m^2/s) vs Concrete mix (CC, C20CB, C50CB, C100CB, C20SW, C50SW, C100SW) for 28 days (blue bars) and 91 days (red bars). The migration coefficient generally increases with age and is higher for mixes with higher CBA/SWA content.
+
+Fig. 10. Chloride ion migration coefficient for different ages.
+
+- materials as an effective alternative to sand in the production of concrete.
+- The water absorption by immersion increased in mixes containing increasing amounts of fine CBA and SWA. In the first type of mixes, this occurrence was explained by the higher water absorption capacity of fine CBA. In mixes containing fine SWA, however, this was due to the need to increase the w/c ratio, which led to a more porous cement matrix.
+  - The increasing amount of fine CBA led to decreasing water absorption by capillarity due to the pozzolanic reactions between the silica and alumina, in those aggregates, and the calcium hydroxide, consequently leading to the formation of capillary pores with lower diameter. However, as a result of their greater water requirement, specimens containing increasing SWA content showed a greater capillary pore system and thus increased water absorption by capillary action.
+  - The incorporation of fine CBA resulted in a more rapid carbonation progression due to increased pozzolanic activity and also to these aggregates' higher porosity. The increased carbonation depths observed in specimens containing fine SWA was a result of the greater open porosity prompted by the larger water requirement.
+  - The use of fine CBA resulted in lower chloride migration coefficients, due to the formation of additional hydration products capable of binding chloride ions. In mixes with fine SWA, chloride ion penetration increased because of the more porous microstructure.
+
+## Acknowledgements
+
+The authors are grateful for the support of the CERIS/ICIST Research Institute, IST, University of Lisbon and FCT (Foundation for Science and Technology).
+
+## References
+
+- Eurostat. Waste Statistics in Europe. Available at [epp.eurostat.ec.europa.eu](http://epp.eurostat.ec.europa.eu). Last accessed in 09/03/2015.
+- R.V. Silva, J. de Brito, R.K. Dhir, The influence of the use of recycled aggregates on the compressive strength of concrete: a review, *Eur. J. Environ. Civ. Eng.* (2014) 1–25, <http://dx.doi.org/10.1080/19648189.2014.974831>.
+- R.V. Silva, J. de Brito, R.K. Dhir, Properties and composition of recycled aggregates from construction and demolition waste suitable for concrete production, *Constr. Build. Mater.* 65 (2014) 201–217.
+- J.R. Correia, J. de Brito, A.S. Pereira, Effects on concrete durability of using recycled ceramic aggregates, *Mater. Struct.* 39 (2006) 169–177.
+- J. de Brito, A.S. Pereira, J.R. Correia, Mechanical behaviour of non-structural concrete made with recycled ceramic aggregates, *Cem. Concr. Compos.* 27 (2005) 429–433.
+- R.K. Dhir, K.A. Paine, Performance Related Approach to the use of Recycled Aggregates, Waste and Resources Action Programme (WRAP) Aggregates Research Programme, Banbury, Oxon, UK, 2007 (77 pp.).
+- M. Gomes, J. de Brito, Structural concrete with incorporation of coarse recycled concrete and ceramic aggregates: durability performance, *Mater. Struct.* 42 (2009) 663–675.
+- F.M. Khalaf, Using crushed clay brick as coarse aggregate in concrete, *J. Mater. Civ. Eng.* 18 (2006) 518–526.
+- C. Medina, M. Frias, M.I. Sanchez de Rojas, C. Thomas, J.A. Polanco, Gas permeability in concrete containing recycled ceramic sanitary ware aggregate, *Constr. Build. Mater.* 37 (2012) 597–605.
+- C. Medina, M.I. Sanchez de Rojas, M. Frias, Reuse of sanitary ceramic wastes as coarse aggregate in eco-efficient concretes, *Cem. Concr. Compos.* 34 (2012) 48–54.
+- J.M. Khatib, Properties of concrete incorporating fine recycled aggregate, *Cem. Concr. Res.* 35 (2005) 763–769.
+- S. Levy, P. Helene, Durability of concrete mixed with fine recycled aggregates, in: Y.M. Chun, P. Clissee, T.R. Naik, E. Ganjian (Eds.), *Sustainable Construction Materials and Technologies*, Taylor & Francis, Leiden, The Netherlands 2007, pp. 45–51.
+- A.V. Alves, T.F. Vieira, J. de Brito, J.R. Correia, Mechanical properties of structural concrete with fine recycled ceramic aggregates, *Constr. Build. Mater.* 64 (2014) 103–113.
+- F. Debieb, S. Kenai, The use of coarse and fine crushed bricks as aggregate in concrete, *Constr. Build. Mater.* 22 (2008) 886–893.
+- C.S. Poon, D.X. Chan, Paving blocks made with recycled concrete aggregate and crushed clay brick, *Constr. Build. Mater.* 20 (2006) 569–577.
+- A. Halicka, P. Ogrodnik, B. Zegardlo, Using ceramic sanitary ware waste as concrete aggregate, *Constr. Build. Mater.* 48 (2013) 295–305.
+- K.A. Paine, R.K. Dhir, Recycled aggregates in concrete: a performance-related approach, *Mag. Concr. Res.* 62 (2010) 519–530.
+- F. Arredondo, Dosificación de Hormigones. Series Manuales y Normas del Instituto de las Ciencias de la Construcción Eduardo Torroja, 3a edición, 1968 Madrid (Spain).
+- EN-933-1, Tests for Geometrical Properties of Aggregates. Determination of Particle Size Distribution. Sieving Method, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2012 (22 pp.).
+- J.P. Faury, Le Béton (in French), Dunod, Paris, France, 1958.
+- EN-197, Cement. Composition, Specifications and Conformity Criteria for Common Cements, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2011 (50 pp.).
+- EN-1097-6, Tests for mechanical and physical properties of aggregates, Determination of Particle Density and Water Absorption, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2013 (54 pp.).
+- EN-1097-3, Tests for mechanical and physical properties of aggregates, Determination of Loose Bulk Density and Voids, Comité Européen de Normalisation (CEN), Brussels, Belgium, 1998 (10 pp.).
+- EN-933-4, Tests for Geometrical Properties of Aggregates. Determination of Particle Shape. Shape Index, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2008 (14 pp.).
+- EN-1097-2, Tests for mechanical and physical properties of aggregates, Methods for the Determination of Resistance to Fragmentation, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2010 (38 pp.).
+- EN-206, Concrete – Part 1: Specification, Performance, Production and Conformity, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2000 (72 pp.).
+- EN-12350-2, Testing Fresh Concrete. Slump-Test, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2009 (12 pp.).
+- EN-12350-6, Testing Fresh Concrete. Density, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2009 (14 pp.).
+- EN-12390-3, Testing Hardened Concrete. Compressive Strength of Test Specimens, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2009 (22 pp.).
+- LNEC-E398, Concrete: Determination of Drying Shrinkage and Expansion (in Portuguese), National Laboratory in Civil Engineering (LNEC – Laboratório Nacional de Engenharia Civil), Lisbon, Portugal, 1993 (2 pp.).
+- LNEC-E394, Concrete: Determination of Water Absorption by Immersion – Testing at Atmospheric Pressure (in Portuguese), National Laboratory in Civil Engineering (LNEC – Laboratório Nacional de Engenharia Civil), Lisbon, Portugal, 1993 (2 pp.).
+- LNEC-E393, Concrete: Determination of Water Absorption by Capillarity (in Portuguese), National Laboratory in Civil Engineering (LNEC – Laboratório Nacional de Engenharia Civil), Lisbon, Portugal, 1993 (2 pp.).
+- LNEC-E391, Concrete: Determination of Carbonation Resistance (in Portuguese), National Laboratory in Civil Engineering (LNEC – Laboratório Nacional de Engenharia Civil), Lisbon, Portugal, 1993 (2 pp.).
+- NT-Build-492, Concrete, Mortar and Cement-based Repair Materials: Chloride Migration Coefficient from Non-steady-state Migration Experiments, Nordtest, Espoo, Finland, 1999 (8 pp.).
+- M.B. Leite, Evaluation of the Mechanical Properties of Concrete Produced With Recycled Aggregates From Construction and Demolition Wastes(PhD thesis) Federal University of Rio Grande do Sul, Brasil, 2001.
+- L. Ferreira, J. de Brito, M. Barra, Influence of the pre-saturation of recycled coarse concrete aggregates on concrete properties, *Mag. Concr. Res.* 63 (2011) 617–627.
+- L. Ferrari, J. Kaufmann, F. Winnefeld, J. Plank, Interaction of cement model systems with superplasticizers investigated by atomic force microscopy, zeta potential, and adsorption measurements, *J. Colloid Interface Sci.* 347 (2010) 15–24.
+- P.B. Lourenço, F.M. Fernandes, F. Castro, Handmade clay bricks: chemical, physical and mechanical properties, *Int. J. Archit. Herit.* 4 (2010) 38–58.
+- R.V. Silva, J. de Brito, R.K. Dhir, Prediction of the shrinkage behavior of recycled aggregate concrete: a review, *Constr. Build. Mater.* 77 (2015) 327–339.
+- P. Termkhajornkit, T. Nawa, M. Nakai, T. Saito, Effect of fly ash on autogenous shrinkage, *Cem. Concr. Res.* 35 (2005) 473–482.
+- EN-1992-1-1, Eurocode 2 – Design of Concrete Structures. Part 1-1: General Rules and Rules for Buildings, Comité Européen de Normalisation (CEN), Brussels, Belgium, 2008 (259 pp.).
+- ACI-209, Guide for Modeling and Calculating Shrinkage and Creep in Hardened Concrete, American Concrete Institute, Farmington Hills, Michigan, USA, 2008 (48 pp.).
+- C.Y. Piau, Basic Research Statistics (Book 2), McGraw-Hill, Kuala Lumpur, Malaysia, 2006.
+- J. Tishmack, J. Olek, S. Diamond, Characterization of high-calcium fly ashes and their potential influence on ettringite formation in cementitious systems, *Cem. Concr. Aggregates* 21 (1999) 82–92.
+- T. Matschei, B. Lothenbach, F.P. Glasser, The AFm phase in Portland cement, *Cem. Concr. Res.* 37 (2007) 118–130.
+- A. Morandeau, M. Thiéry, P. Dangla, Impact of accelerated carbonation on OPC cement paste blended with fly ash, *Cem. Concr. Res.* 67 (2015) 226–236.
+- M.V.A. Florea, H.J.H. Brouwers, Chloride binding related to hydration products: part I: ordinary Portland cement, *Cem. Concr. Res.* 42 (2012) 282–290.
+- A.K. Suryavanshi, J.D. Scantlebury, S.B. Lyon, Mechanism of Friedel's salt formation in cements rich in tri-calcium aluminate, *Cem. Concr. Res.* 26 (1996) 717–727.

@@ -1,0 +1,420 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+Contents lists available at ScienceDirect
+
+# Construction and Building Materials
+
+journal homepage: [www.elsevier.com/locate/conbuildmat](http://www.elsevier.com/locate/conbuildmat)![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# Influence of limestone size and content on transport properties of self-consolidating concrete
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Nader Ghafouri, Rebecca Spittek, Meysam Najimi \*
+
+*Department of Civil and Environmental Engineering and Construction, University of Nevada Las Vegas, Las Vegas, NV, USA*
+
+## H I G H L I G H T S
+
+- Provide valuable information on the use of limestone powder in self-consolidating concrete (SCC).
+- Effect of limestone powder size on transport properties of SCC.
+- Influence of limestone powder content on transport properties of SCC.
+
+## A R T I C L E I N F O
+
+### Article history:
+
+Received 22 May 2016
+
+Received in revised form 26 September 2016
+
+Accepted 6 October 2016
+
+Available online 13 October 2016
+
+### Keywords:
+
+Self-Consolidating Concrete (SCC)
+
+Limestone powder
+
+Particle size distribution
+
+Compressive strength
+
+Transport properties
+
+## A B S T R A C T
+
+This study assessed influences of limestone powder' size and content on compressive strength and transport properties of self-consolidating concrete (SCC). Several SCC mixtures were prepared with uniform water-to-cementitious materials ratio and powder content (cement + fly ash + limestone) of 0.45 and 475 kg/m<sup>3</sup>, respectively. Class F fly ash substituted 20% by weight of cement and 10, 15 and 20% of total cementitious materials was replaced with limestone powder having average particle size of 3 or 8 µm. Slump flow of 635 ± 25 mm, visual stability index of 0 or 1, and maximum passing ability (difference of slump and J-Ring flow) of 37.5 mm were used for all studied mixtures. The devised experimental program included compressive strength, absorption, rapid chloride penetration (RCPT), rapid chloride migration (RCMT), and water penetration depth. The results of this study revealed that inclusion of limestone powder and reduction in its size were both effective in improving compressive strength and transport properties of SCC. While absorption, volume of permeable voids, water penetration depth, and RCPT improved significantly through use of limestone powder, the improvements were marginal for compressive strength and RCMT. Reduction of limestone powder size had more effect in improving performance of 28-day cured concrete as compared to that of 90 days mixtures.
+
+© 2016 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+In the 1980s, Japan reduced the number of skilled workers in their construction industry which adversely affected concrete construction, producing many under- and over-consolidated structures. While under-consolidation caused increases in entrapped air and surface flaws, excessive vibration resulted in segregation, external and internal bleeding, and the damage of the air void system, which in turn, reduced strength and durability of concretes [2]. To solve these challenges, self-consolidating concrete (SCC) was proposed with the idea of durable concrete structures independent of the quality of the construction work, which compacted into every angle of the formwork under its own weight without
+
+requiring mechanical vibrating compaction. SCC not only solved the above-mentioned challenges, but also offered several advantages when compared with vibratory-placed concrete including higher flow ability, lesser screening and better self-leveling, shorter construction period, lower labor costs, higher construction quality and productivity, and a better work environment through reduction in construction site noise [2,15]. After SCC's development and rapid spread in Japan and Europe, recently it has become considered for precast/prestressed implementation in the United States [2]. State Departments of Transportation have also become more active in SCC for research and applications [36].
+
+Use of SCC, however, has its own challenges. It is susceptible to more drying and autogenous shrinkage, and creep than vibratory-placed concrete due to its high cementitious materials content. SCC induces additional formwork pressure when compared to traditional concrete [20,30]. The need for a higher cementitious
+
+\* Corresponding author.
+
+E-mail address: [najimim@unlv.nevada.edu](mailto:najimim@unlv.nevada.edu) (M. Najimi).
+
+materials content and consideration for extra formwork pressure may result in a higher production cost for SCC [8].
+
+One way to address the afore-mentioned concerns and to reduce production cost of SCC is to utilize mineral admixtures, including inert materials, natural or industrial Pozzolans, and cementitious materials, to account for a portion of the paste volume. Of inert or low-reactive mineral admixtures, limestone powder has the potential to improve economy of SCC through reduction in Portland cement, ultimately leading to environmental benefits and improving concrete durability through better paste quality. It was shown that usage of limestone powder can improve workability of SCC because of its enhanced particle size distribution, resulting in reduction of water and HRWR demands [24]. This enhanced workability allows for a decrease in the water content which may improve the overall strength of the SCC [16]. The static stability and reductions in bleeding, yield stress and plastic viscosity can occur with the addition of limestone powder, as well [16,22]. Incorporation of limestone powder can decrease autogenous shrinkage of SCC [29]. Limestone powder can act as nucleation sites for hydration products, especially the  $C_3S$  phase, which leads to accelerated cement hydration [14]. It can also act as a filler between cement's coarser particles, thus optimizing the packing density and improving mechanical and durability properties [13]. Due to its mostly inactive role in hydration, it can provide a dilution effect which allows most of the water to be used for cement hydration [13]. Lastly, though for the most part chemically inert, limestone powder has the potential to slightly modify hydration phases [13]. It was reported that limestone powder altered Portland cement's hydration due to the transformation of monosulphoaluminate hydrates and formation of mono- or hemi-carboaluminate, along with additional ettringite [9]. Addition of these products may lead to slight increases in hydration products' volume [18,21,23], and a potential increase and decrease in strength and permeability of concrete, respectively [14]. Da Silva and De Brito [11] showed viability of producing SCC using fly ash and limestone filler.
+
+Limestone powder has been used commonly in regions of Europe as a mineral filler, whereas it has not been as greatly incorporated in the United States' concrete production [35,17]. There has not been enough research on the use of limestone powder in the US to provide adequate data for cement and concrete plants. In particular, limited studies have been conducted on effects of limestone powder on transport properties and durability of self-consolidating concrete. This work aimed to address this concern by replacing up to 20% of total cementitious material with two types of limestone powder having similar physico-chemical properties but different average particle sizes of 3 and 8  $\mu\text{m}$ . The studied transport properties included absorption, water permeability, rapid chloride penetration, and rapid chloride migration.
+
+## 2. Research significance
+
+The findings obtained under this investigation can offer valuable information on the transport properties of SCC as affected by the use of limestone powder, its particle size and replacement level. It also highlights the economical advantage of limestone as a mineral admixture in producing a more sustainable concrete. In particular, this study uses a constant water-to-cementitious materials ratio, as opposed to a uniform water-to-powder ratio used by previous researchers, in order to properly reflect the role and contribution of cementitious materials to hydration activities. A qualitative classification to reflect the influence of limestone powder on transport properties of SCCs is also presented.
+
+## 3. Experimental program
+
+### 3.1. Materials
+
+The materials used in this study included Type V Portland cement as a primary binder, class F fly ash as a secondary binder, limestone powder as an inert mineral admixture, fine and coarse aggregates, and high range water reducer (HRWR). The chemical and physical properties of cement and fly ash are presented in Table 1. Two types of limestone powder were used in this study having average particle size of 3 and 8  $\mu\text{m}$ . Fig. 1 shows the particle size distributions of limestone powders, cement and fly ash. It can be seen that particles of both limestone powders were finer than those of Portland cement and fly ash, acting as a filler between cement particles to potentially improve paste quality. The chemical and physical properties of limestone powders are documented in Table 2. With the exception of the size difference, both limestone powders had similar physico-chemical properties.
+
+The used fine aggregate was natural siliceous sand with a specific gravity of 2.76, absorption of 0.81%, and fineness modulus of 2.78. The coarse aggregate was crushed limestone aggregate with a maximum size of 12.5 mm, a bulk specific gravity of 2.75, absorption of 0.79%, and dry-rodded unit weight of 1567.25  $\text{kg}/\text{m}^3$ .
+
+### 3.2. Mixture proportions
+
+The mixture proportions of the SCCs are presented in Table 3. As can be seen, a control SCC was designed by using a water-to-cementitious materials ratio (w/cm) of 0.45 and cementitious materials content of 475  $\text{kg}/\text{m}^3$  having Class F-fly ash substituting 20% by weight of cement. The limestone powder contained SCCs were made by replacing 10, 15, and 20% of cementitious materials with 3- $\mu\text{m}$  or 8- $\mu\text{m}$  limestone powder. The total powder content (cement + fly ash + limestone powder) and w/cm were kept constant at 475  $\text{kg}/\text{m}^3$  and 0.45, respectively. The similarity in powder content and water-to-cementitious materials ratio resulted in the use of lower amount of water. Using various dosages of HRWR, all studied SCCs maintained the target slump flow of  $635 \pm 25$  mm, a dynamic stability of 1 or less (stable to highly stable), and a maximum passing ability (difference of slump and J-Ring flow) of 37.5 mm.
+
+All SCCs were batched in an electric counter-current pan mixer with a rotating rate of 14.5 rpm and a capacity of 0.0283  $\text{m}^3$ . Upon batching, flow property tests of slump flow, visual stability index (VSI), and J-Ring were conducted to ensure that target flow ability, passing ability, and segregation resistance were met. These tests were performed immediately, usually within two minutes after mixing, to guarantee there was no discrepancy with time. After casting, all samples were cured in air tight molds for 24 h. The samples were then de-molded and placed in a moist curing room until testing at the ages of 28 and 90 days.
+
+Table 1
+
+Chemical properties of cementitious materials.
+
+| Chemical composition, % | Type V Portland cement | Class F fly ash   |
+|-------------------------|------------------------|-------------------|
+| $\text{SiO}_2$          | 20.42                  | 59.93             |
+| $\text{Al}_2\text{O}_3$ | 4.25                   | 22.22             |
+| $\text{Fe}_2\text{O}_3$ | 4.05                   | 5.16              |
+| $\text{CaO}$            | 63.31                  | 4.67              |
+| $\text{MgO}$            | 2                      | –                 |
+| $\text{SO}_3$           | 2.98                   | 0.38              |
+| $\text{Na}_2\text{O}$   | 0.04                   | 1.29 <sup>a</sup> |
+| $\text{K}_2\text{O}$    | 0.69                   | –                 |
+| Loss on ignition        | 2.5                    | 0.32              |
+| Insoluble residue       | 0.44                   |                   |
+
+<sup>a</sup> Total alkali, as  $\text{Na}_2\text{O}$ .
+
+![Fig. 1. Particle size distribution of Portland cement, fly ash and limestone powders. The graph shows Percent passing (0 to 100) versus Diameter size (micron) on a log scale (1 to 1000). Four curves are plotted: Cement (solid line), 8-micron Limestone (dashed line), Fly ash (dotted line), and 3-micron Limestone (dash-dot line). The 3-micron limestone curve is the steepest, followed by fly ash, 8-micron limestone, and cement.](3cab54230d8ae3b786ddda81346602cc_img.jpg)
+
+Fig. 1. Particle size distribution of Portland cement, fly ash and limestone powders. The graph shows Percent passing (0 to 100) versus Diameter size (micron) on a log scale (1 to 1000). Four curves are plotted: Cement (solid line), 8-micron Limestone (dashed line), Fly ash (dotted line), and 3-micron Limestone (dash-dot line). The 3-micron limestone curve is the steepest, followed by fly ash, 8-micron limestone, and cement.
+
+Fig. 1. Particle size distribution of Portland cement, fly ash and limestone powders.
+
+**Table 2**  
+Physical and chemical properties of limestone powders.
+
+|                                        | 3- $\mu\text{m}$ | 8- $\mu\text{m}$ |
+|----------------------------------------|------------------|------------------|
+| <i>Chemical properties, %</i>          |                  |                  |
+| $\text{CaCO}_3$                        | 96.94            | 97.63            |
+| $\text{MgCO}_3$                        | 1.50             | 0.96             |
+| $\text{Fe}_2\text{O}_3$                | 0.09             | 0.13             |
+| $\text{Al}_2\text{O}_3$                | 0.17             | 0.32             |
+| $\text{SiO}_2$                         | –                | 0.71             |
+| $\text{SO}_3$                          | –                | 0.13             |
+| <i>Physical properties</i>             |                  |                  |
+| Liquid viscosity, cp                   | 0.7166           | 0.7168           |
+| Analysis temperature, °C               | 35.3             | 35.3             |
+| Full scale mass, %                     | 100.00           | 100.00           |
+| Sample density, $\text{g}/\text{cm}^3$ | 2.710            | 2.710            |
+| Liquid density, $\text{g}/\text{cm}^3$ | 0.9939           | 0.9939           |
+| Reynolds number                        | 1.81             | 1.81             |
+
+Compressive strength specimens were casted in cylindrical molds of 100 mm diameter and 200 mm height. The selected transport property tests were absorption according to ASTM C642 [4], water penetration depth as per BS EN 12390-8 [10], rapid chloride penetration test based on ASTM C1202 [5], and rapid chloride migration as per [1] or NT BUILD 492 [25]. All transport property tests, except for water penetration test, used 100 mm diameter and 50 mm height cylindrical molds. Water penetration samples were casted in 150 mm cubes.
+
+## 4. Results and discussions
+
+### 4.1. Fresh properties
+
+The fresh characteristics of the SCC mixtures are presented in Table 4. In maintaining target flowability, increases in the amount of limestone powder led to an increase in the required dosage of HRWR. The observed behavior can be related to the reduction in
+
+water content in order to keep  $w/\text{cm}$  constant. As the total powder content and  $w/\text{cm}$  were kept constant, reduction of cementitious materials content through partial replacement of their weight with limestone powder resulted in reductions in the amounts of used water and water-to-powder ratio ( $w/p$ ). The reduction in water content, in turn, increased the demand for HRWR. The lower water content and  $w/p$  through use of limestone powder can be seen in Tables 3 and 4, respectively. Use of finer limestone powder increased the demand for HRWR as well, which could be attributed to its higher surface area. VSI of all mixtures were 1, showing stable SCC mixtures. The passing ability of the studied SCCs was well below the target limit of 37.5 mm.
+
+### 4.2. Compressive strength
+
+Fig. 2 presents the compressive strengths of the selected mixtures at the ages of 28 and 90 days. As can be seen, the 8- $\mu\text{m}$  limestone powder contained SCCs produced marginally higher compressive strengths than those of the control SCC, ranging between 3 and 8%. These increases were higher in the case of 3- $\mu\text{m}$  limestone powder, ranging between 7 and 18%. The observed improvements can be partially attributed to the limestone powder's filler effect which improved the packing density of the studied SCCs. The used limestone powders had smaller particles than the used cement and fly ash, as shown in Fig. 1. Therefore, its particles could fill the smaller voids between cement particles and improve the paste quality. An increase in limestone powder content also resulted in a slightly higher coarse aggregate volume, which in turn, could marginally increase compressive strength due to a better crack arresting mechanism. As there were more improvements in case of 3- $\mu\text{m}$  limestone powder than 8- $\mu\text{m}$  limestone powder, the former explanation could be more involved in the observed improvements. Similarly, Zhu and Gibbs [38] compared three different limestone powder sizes and found that the finest limestone powder contained SCCs produced higher strength compared to coarser limestone powder contained SCCs. Thongsanitgarn et al. [34] also observed increases in compressive strength with increases in the fineness of limestone powder.
+
+### 4.3. Transport properties
+
+#### 4.3.1. Absorption
+
+Absorption of the selected mixtures was measured based on ASTM C642 [4] and the results are presented in Table 5. As can be seen, use of limestone powder considerably improved absorption properties of the studied SCCs. Reduction of limestone particle size was more beneficial for 28-day cured samples.
+
+The 28-day absorption (after immersion) of the SCC mixtures having 10, 15 and 20% 8- $\mu\text{m}$  limestone powder was almost 16, 51, and 58% lower than that of control mixture, respectively. These improvements were 57, 73, and 77% for 3- $\mu\text{m}$  limestone powder, respectively. In case of 90-day absorption, replacing 10, 15 and 20% of cementitious materials with limestone powder led to 25, 46, and 53% reduction for 8- $\mu\text{m}$  limestone powder, and 43, 60,
+
+**Table 3**  
+Mixture proportions of the selected SCCs.
+
+| Mixture ID    | Replacement level (%) | Cement ( $\text{kg}/\text{m}^3$ ) | Fly ash ( $\text{kg}/\text{m}^3$ ) | Limestone powder ( $\text{kg}/\text{m}^3$ ) | Water ( $\text{kg}/\text{m}^3$ ) | Coarse aggregate ( $\text{kg}/\text{m}^3$ ) | Fine aggregate ( $\text{kg}/\text{m}^3$ ) | HRWR dosage ( $\text{kg}/\text{m}^3$ ) |
+|---------------|-----------------------|-----------------------------------|------------------------------------|---------------------------------------------|----------------------------------|---------------------------------------------|-------------------------------------------|----------------------------------------|
+| Control       | 0                     | 395.5                             | 79.1                               | 0.0                                         | 213.6                            | 727.8                                       | 965.5                                     | 0.87                                   |
+| L8-10 (L3-10) | 10                    | 356.0                             | 71.2                               | 47.5                                        | 192.2                            | 751.4                                       | 996.7                                     | 1.22 (1.34)                            |
+| L8-15 (L3-15) | 15                    | 336.2                             | 67.3                               | 71.2                                        | 181.5                            | 763.1                                       | 1012.3                                    | 1.44 (1.54)                            |
+| L8-20 (L3-20) | 20                    | 316.4                             | 63.3                               | 94.9                                        | 170.9                            | 774.9                                       | 1028.0                                    | 1.55 (1.76)                            |
+
+LX-Y identifies mixture having limestone powder with average particle size of X and Y percent replacement level.
+
+Numbers in parentheses are for 3- $\mu\text{m}$  limestone powder contained SCCs.
+
+**Table 4**  
+Fresh properties of the selected SCCs.
+
+| Mixture ID    | w/cm <sup>a</sup> | w/p <sup>b</sup> | HRWR dosage (kg/m <sup>3</sup> ) | Slump flow (mm) <sup>c</sup> | VSI <sup>c</sup> | J-Ring (mm) <sup>d</sup> |
+|---------------|-------------------|------------------|----------------------------------|------------------------------|------------------|--------------------------|
+| Control       | 0.45              | 0.45             | 0.87                             | 622                          | 1                | 25.0                     |
+| L8-10 (L3-10) | 0.45              | 0.40             | 1.22 (1.34)                      | 622 (622)                    | 1 (1)            | 26.3 (25.0)              |
+| L8-15 (L3-15) | 0.45              | 0.38             | 1.44 (1.54)                      | 660 (660)                    | 1 (1)            | 37.5 (25.0)              |
+| L8-20 (L3-20) | 0.45              | 0.36             | 1.55 (1.76)                      | 660 (635)                    | 1 (1)            | 25.0 (25.0)              |
+
+Numbers in parentheses are for 3- $\mu$ m limestone powder contained SCCs.
+
+<sup>a</sup> Water-to-cementitious materials ratio (cement + fly ash).
+
+<sup>b</sup> Water-to-powder ratio (cement + fly ash + limestone powder).
+
+<sup>c</sup> These tests were conducted according to ASTM C1611 [6].
+
+<sup>d</sup> This test was conducted based on ASTM C1621 [7].
+
+![Bar chart showing Compressive strength (MPa) versus Age (days) for various SCC mixtures. The mixtures include Control, 10%-8 micron, 15%-8 micron, 10%-3 micron, 15%-3 micron, and 20%-8 micron. Strength increases with age and generally increases with higher limestone powder content.](846242b2850d88b17a6d47cd9dd0ccbf_img.jpg)
+
+| Age (days) | Control | 10%-8 micron | 15%-8 micron | 10%-3 micron | 15%-3 micron | 20%-8 micron |
+|------------|---------|--------------|--------------|--------------|--------------|--------------|
+| 28         | 55      | 60           | 60           | 62           | 60           | 64           |
+| 90         | 72      | 75           | 78           | 75           | 75           | 82           |
+
+Bar chart showing Compressive strength (MPa) versus Age (days) for various SCC mixtures. The mixtures include Control, 10%-8 micron, 15%-8 micron, 10%-3 micron, 15%-3 micron, and 20%-8 micron. Strength increases with age and generally increases with higher limestone powder content.
+
+**Fig. 2.** Compressive strength of the selected SCCs.
+
+and 66% for 3- $\mu$ m limestone powder, respectively. Nearly similar changes were observed for other absorption properties. Volume of permeable voids improved by averagely 10, 41, and 45%, when 10, 15 and 20% of cementitious materials were replaced with 8- $\mu$ m limestone powder, respectively. These average improvements increased to 31, 49 and 54% in case of 3- $\mu$ m limestone powder, respectively. The observed improvement with increasing partial replacement of cementitious materials can be due to limestone powder's physical and/or chemical effects, as well as reduction in w/p due to use of constant w/cm. The limestone powders were able to fill voids between cement grains to improve absorption of the studied SCCs. The finer limestone powder (3- $\mu$ m) filled voids between cement particles much more effectively than the 8- $\mu$ m limestone powder. In addition to the filler effect, the higher improvements at 28 days through use of finer limestone powder can be related to the acceleration of early age hydration reactions. Sato and Beaudoin [31] showed that nano-limestone powder accelerated early age reactions in composites containing cement and Class F fly ash. The observed improvements through inclusion of limestone powder can also be related to use of similar w/cm and
+
+different w/p. The reduction in w/p by use of limestone powder led to reduction in the amount of used water, while the target flow was kept constant by the use of HRWR. Therefore less water was trapped in the limestone contained SCC samples, which in turn, resulted in formation of less permeable voids. Similarly, De Schutter and Audenaert [12] found that at a constant water-to-cement ratio, a decrease in cement-to-powder ratio resulted in a reduction in the total porosity of the concrete. The limestone powder could also chemically modify the hydration products occupying the capillary voids. This effect was specially seen at the age of 90 days. During X-ray analysis, calcium aluminate carbonate hydrates were found in 90-day limestone contained pastes, while there was no sign of these hydrates in the control paste and 28-day pastes. Fig. 3 shows X-ray analysis of the control and limestone contained pastes at the age of 90 days. When observing the area of the graphs highlighted in black, the crystalline phases appeared to differ between the control and both limestone powder contained pastes. The limestone powder contained pastes appeared to have two peaks in place where the control paste had its second straight peak. The program *X'Pert HighScore Plus* demonstrated that the two crystalline phases calcium aluminum carbonate hydrate and calcium aluminum oxide carbonate hydroxide hydrate were present in the highlighted region of limestone contained paste. Similarly, De Weerdt et al. [14] found calcium monocarbonate and calcium hemih carbonate hydrates replaced the calcium monosulphate hydrate in the limestone powder contained pastes.
+
+While absorption properties of the control and 8- $\mu$ m limestone powder contained SCCs improved with increases in curing age, the same was not observed for the SCCs having 3- $\mu$ m limestone powder. This negligible improvement can be related to the acceleration in reactions by the use of finer limestone powder. The 3- $\mu$ m limestone powder provided a sufficient filler effect and formation of hydrates to where fly ash's later contribution to fill the voids was insignificant. 3- $\mu$ m limestone powder was likely sufficiently filled the voids at earlier ages as compared to that of 8- $\mu$ m limestone powder which required later curing age to minimize pore volume.
+
+#### 4.3.2. Water permeability
+
+The water penetration depth of the studied mixtures was measured in accordance with BS EN 12390-8 [10] and the results are
+
+**Table 5**  
+Absorption test results of the selected SCC mixtures.
+
+| Properties                                 | Age (days) | Mixture ID |       |       |       |       |       |       |
+|--------------------------------------------|------------|------------|-------|-------|-------|-------|-------|-------|
+|                                            |            | Control    | L8-10 | L8-15 | L8-20 | L3-10 | L3-15 | L3-20 |
+| Absorption after immersion (%)             | 28         | 5.98       | 5.03  | 2.93  | 2.51  | 2.59  | 1.60  | 1.35  |
+|                                            | 90         | 4.66       | 3.49  | 2.53  | 2.18  | 2.64  | 1.87  | 1.57  |
+| Absorption after immersion and boiling (%) | 28         | 6.59       | 5.96  | 4.09  | 3.74  | 4.13  | 3.00  | 2.45  |
+|                                            | 90         | 5.17       | 4.88  | 3.44  | 2.5   | 4.12  | 3.00  | 2.85  |
+| Volume of permeable voids (%)              | 28         | 15.16      | 13.84 | 9.6   | 8.8   | 9.63  | 7.10  | 5.87  |
+|                                            | 90         | 12.86      | 11.4  | 7.12  | 6.59  | 9.64  | 6.98  | 6.82  |
+
+![Figure 3: X-ray analysis of pastes. Three subplots (a), (b), and (c) show X-ray diffraction patterns. Each plot has an x-axis from 10 to 20 and a y-axis with many peaks. A black box highlights a specific region of peaks in each plot. (a) control paste, (b) 10% 8-μm limestone contained paste, and (c) 10% 3-μm limestone contained paste.](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 3: X-ray analysis of pastes. Three subplots (a), (b), and (c) show X-ray diffraction patterns. Each plot has an x-axis from 10 to 20 and a y-axis with many peaks. A black box highlights a specific region of peaks in each plot. (a) control paste, (b) 10% 8-μm limestone contained paste, and (c) 10% 3-μm limestone contained paste.
+
+Fig. 3. X-ray analysis of pastes, (a) control paste, (b) 10% 8- $\mu\text{m}$  limestone contained paste, and (c) 10% 3- $\mu\text{m}$  limestone contained paste.
+
+presented in Fig. 4. Overall, a considerable reduction was observed in the depth of penetration when utilizing limestone powder. The limestone's content and size, however, didn't significantly affect the penetration depth. Additional replacement of cementitious materials with limestone powder (i.e. beyond 10% by weight) and reduction in size from average particle size of 8 to 3  $\mu\text{m}$  had little positive effect on the depth of penetrated water.
+
+As can be seen, there was a significant reduction of nearly 31 and 36% in 28-day water penetration depth, when 10% of cementitious materials was replaced with 8- and 3- $\mu\text{m}$  limestone powder, respectively. Beyond 10% partial replacement of cementitious materials, the improvement from the control SCC was in the range of 33–35% for 8- $\mu\text{m}$  limestone powder, and 37–39% for 3- $\mu\text{m}$  limestone powder. Similar trend was observed at the age of 90 days. The 90-day water penetration depth of mixtures L8-10 and L3-10 was approximately 32 and 38% lower than that of the control mixture, respectively. Afterwards, the improvement provided by the limestone powder content of 15–20% was between 36 and 40% for 8- $\mu\text{m}$  limestone powder, and almost 41% for the SCCs containing 3- $\mu\text{m}$  limestone powder. A possible explanation on this trend is similar to that found from prior studies where limestone powder had dilution, filler, and heterogeneous nucleation effects [19]. The inclusion of limestone powder may have improved the water penetration depth due to a disorientation of the CH structures. Irassar [19] suggested that limestone powder acted as nucleation sites which accelerated cement hydration and led to a more disorientated crystallization of CH structures. However, additional limestone powder content did not modify the CH structure to where the water penetration would be greatly improved. An
+
+almost similar trend was found by Ramezaniapour et al. [26]. They found that concretes containing 10% limestone powder produced lower water penetration depths as compared to concretes containing either no limestone powder or greater than 10% content.
+
+It can also be seen that reduction of average particle size from 8 to 3  $\mu\text{m}$  led to averagely 8, 6 and 5% reduction in water penetration depth of mixtures having 10, 15 and 20% limestone powder, respectively. These effects were negligible as compared to the improvements due to limestone powder inclusion, which ranged between 30 to 40%. These slight reductions can be attributed to more filler effect provided by 3- $\mu\text{m}$  limestone powder.
+
+#### 4.3.3. Rapid chloride penetration test
+
+The rapid chloride penetration test (RCPT) was conducted according to ASTM C1202 [5] and the results are presented in Fig. 5. While inclusion of limestone powder considerably decreased the charge passed, reduction in limestone size led to only slight reductions. These slight improvements due to the limestone size reduction decreased when higher levels of cementitious materials were replaced with limestone powder.
+
+On average, the RCPT reduced by 18, 24 and 35%, when 10, 15 and 20% of cementitious materials were replaced with 8- $\mu\text{m}$  limestone powder, respectively. For the same levels of replacements, these reductions increased to 35, 34 and 36% in case of 3- $\mu\text{m}$  limestone powder, respectively. There are several factors contributing to reduction of the charge passed. The observed reduction can be related to the dilution effect. Portland cement is known as the main
+
+![Figure 4: Water penetration depth of the selected SCCs. A scatter plot showing Water permeability (mm) on the y-axis (4 to 16) versus Limestone powder content (%) on the x-axis (0, 10, 15, 20). Data series include 3-micron-28 days (open circles), 8-micron-28 days (filled circles), 3-micron-90 days (open triangles), and 8-micron-90 days (filled triangles).](c82c7d8107cba121734a9cfba891216d_img.jpg)
+
+| Limestone powder content (%) | 3-micron-28 days (mm) | 8-micron-28 days (mm) | 3-micron-90 days (mm) | 8-micron-90 days (mm) |
+|------------------------------|-----------------------|-----------------------|-----------------------|-----------------------|
+| 0                            | -                     | -                     | 10.2                  | 12.5                  |
+| 10                           | 8.2                   | 8.8                   | 6.5                   | 10.2                  |
+| 15                           | 8.2                   | 8.5                   | 6.2                   | 6.5                   |
+| 20                           | 8.0                   | 8.2                   | 6.0                   | 6.2                   |
+
+Figure 4: Water penetration depth of the selected SCCs. A scatter plot showing Water permeability (mm) on the y-axis (4 to 16) versus Limestone powder content (%) on the x-axis (0, 10, 15, 20). Data series include 3-micron-28 days (open circles), 8-micron-28 days (filled circles), 3-micron-90 days (open triangles), and 8-micron-90 days (filled triangles).
+
+Fig. 4. Water penetration depth of the selected SCCs.
+
+![Figure 5: RCPT results of the selected SCC mixtures. A bar chart showing RCPT (Coulombs) on the y-axis (0 to 6000) versus Limestone powder content (%) on the x-axis (0, 10, 15, 20). Data series include 3-micron-28 days (solid black bars), 3-micron-90 days (hatched bars), 8-micron-28 days (white bars), and 8-micron-90 days (open bars).](d6226b6d22b1babc1eeeb93e07cc9cc4_img.jpg)
+
+| Limestone powder content (%) | 3-micron-28 days (Coulombs) | 3-micron-90 days (Coulombs) | 8-micron-28 days (Coulombs) | 8-micron-90 days (Coulombs) |
+|------------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
+| 0                            | 5500                        | 1500                        | -                           | -                           |
+| 10                           | 3800                        | 4300                        | 1000                        | 1200                        |
+| 15                           | 3700                        | 3900                        | 1000                        | 1200                        |
+| 20                           | 3400                        | 3500                        | 1000                        | 1000                        |
+
+Figure 5: RCPT results of the selected SCC mixtures. A bar chart showing RCPT (Coulombs) on the y-axis (0 to 6000) versus Limestone powder content (%) on the x-axis (0, 10, 15, 20). Data series include 3-micron-28 days (solid black bars), 3-micron-90 days (hatched bars), 8-micron-28 days (white bars), and 8-micron-90 days (open bars).
+
+Fig. 5. RCPT results of the selected SCC mixtures.
+
+![Figure 6: A scatter plot showing RCMT results (10^-12 m^2/s) versus Limestone powder content (%). The plot includes four data series: 3-micron-28 days (diamonds), 8-micron-28 days (diamonds), 3-micron-90 days (triangles), and 8-micron-90 days (triangles). The RCMT values generally decrease as the limestone powder content increases, with the 3-micron series showing the most significant reduction.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+| Limestone powder content (%) | 3-micron-28 days (RCMT $10^{-12} \text{ m}^2/\text{s}$ ) | 8-micron-28 days (RCMT $10^{-12} \text{ m}^2/\text{s}$ ) | 3-micron-90 days (RCMT $10^{-12} \text{ m}^2/\text{s}$ ) | 8-micron-90 days (RCMT $10^{-12} \text{ m}^2/\text{s}$ ) |
+|------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
+| 0                            |                                                          |                                                          | 6.2                                                      |                                                          |
+| 10                           | 14.0                                                     | 12.0                                                     | 5.8                                                      | 3.8                                                      |
+| 15                           | 13.5                                                     | 12.5                                                     | 4.2                                                      | 4.2                                                      |
+| 20                           | 13.8                                                     | 13.5                                                     | 4.8                                                      | 4.8                                                      |
+
+Figure 6: A scatter plot showing RCMT results (10^-12 m^2/s) versus Limestone powder content (%). The plot includes four data series: 3-micron-28 days (diamonds), 8-micron-28 days (diamonds), 3-micron-90 days (triangles), and 8-micron-90 days (triangles). The RCMT values generally decrease as the limestone powder content increases, with the 3-micron series showing the most significant reduction.
+
+Fig. 6. RCMT results of the selected SCC mixtures.
+
+contributor of alkalis to concrete pore solution. When the alkalinity of the pore solution was partially reduced with replacement of cement, the passed charge reduced as well. Another potential contribution to the reduction in passed charge was additional volume of fine and coarse aggregate with each increasing replacement level. The control SCC had roughly 34.8% (965.5  $\text{kg}/\text{m}^3$ ) and 26.3% (727.8  $\text{kg}/\text{m}^3$ ) fine and coarse aggregates, respectively. In case of mixture L8-20 (L3-20), the fine and coarse aggregates were 37.1% (1028.0  $\text{kg}/\text{m}^3$ ) and 28.0% (774.9  $\text{kg}/\text{m}^3$ ), respectively. While this was not a significant increase, it could play a role in reduction of the charge passed. Roy et al. [28] found that RCPT results decreased with inclusion of fine aggregates due to a dilution effect and adsorption of alkali ions onto the sand. Some of the reductions can be attributed to the filler effect and reduction in volume of permeable voids, as seen in absorption test results. The improvement in pore structure with increasing limestone powder contents could not be ignored and was potentially present in the RCPT results. However, the results of rapid chloride migration test, which is discussed in the next section, appear to contradict the theory that the pore structure can be modified in a significant way; particularly within the first 28 days.
+
+#### 4.3.4. Rapid chloride migration test
+
+Like RCPT, the rapid chloride migration test (RCMT) measures the ingress of chloride ions into concrete through means of an electrical field. Unlike RCPT, RCMT measures the depth of chloride penetrated instead of charge passed. Therefore, RCMT has been found not to be affected by the pore solution conductivity [32]. Due to above-mentioned reason, this test can be a more suitable tool for rapid identification of chloride ingress. In this study, RCMT was conducted according to NT BUILD 492 [25] or AASHTO TP 64-03 [1], and the results are presented in Fig. 6. Overall, the RCMT of the limestone contained SCCs were similar to or marginally lower than that of control SCC at the age of 28 days. Use of 8- $\mu\text{m}$  limestone powder led to only 2–3% improvement at this age. It was a larger reduction of 7–16% using 3- $\mu\text{m}$  limestone powder. The higher improvements due to the use of finer limestone powder can be related to the acceleration of reactions as well as more filler effect. At the age of 90 days, inclusion of limestone powder led to more improvements in RCMT of the studied SCCs. The RCMT of mixtures containing 10, 15 and 20% 8- $\mu\text{m}$  limestone powder was 6.1, 29.8 and 22.5% lower than that of control mixture, respectively. These improvements changed to 38, 32 and 19.5% for 3- $\mu\text{m}$  limestone powder, respectively.
+
+In the case of the studied limestone powder SCCs, the 28-day RCMT coefficient decreased marginally as compared to the 28-day RCPT results. As RCPT is a function of both pore solution and pore structure, while RCMT is mostly affected by pore structure, it can be inferred that the pore structure did not alter meaningfully as the pore solution did in 28 days. At this age, there was an insufficient amount of aluminates for the limestone powder to react with, thereby limiting the extent of its influence on modifying the pore structure. As fly ash became reactive with increasing curing age, it released additional aluminates into the system, with which the limestone powder can react with to form carbo-aluminates, altering the pore structure in the 90-day cured samples.
+
+## 5. Classifications for transport properties
+
+There have been some suggested classifications of transport properties to qualify the extent of chloride ion penetrability and
+
+Table 6
+
+Performance criteria of different transport property tests.
+
+| Rapid chloride migration                      |                                         | Rapid chloride penetration test |                                        |
+|-----------------------------------------------|-----------------------------------------|---------------------------------|----------------------------------------|
+| Coefficient ( $\text{m}^2/\text{s}$ )         | Resistance against chloride ingress     | Charge passed (Coulombs)        | Chloride ion penetrability             |
+| $<2 \times 10^{-12}$                          | Very good                               | >4000                           | High                                   |
+| $<8 \times 10^{-12}$                          | Good                                    | 2000–4000                       | Moderate                               |
+| $<16 \times 10^{-12}$                         | Moderate                                | 1000–2000                       | Low                                    |
+| $>16 \times 10^{-12}$                         | Not suitable for aggressive environment | 100–1000                        | Very low                               |
+|                                               |                                         | <100                            | Negligible                             |
+| Volume of permeable voids (%)                 | Vibrated cylinders <sup>a</sup>         | Rodded cylinders                | Cores                                  |
+| Excellent                                     | <11                                     | <12                             | <14                                    |
+| Good                                          | 11–13                                   | 12–14                           | 14–16                                  |
+| Normal                                        | 13–14                                   | 14–15                           | 16–17                                  |
+| Marginal                                      | 14–16                                   | 15–17                           | 17–19                                  |
+| Bad                                           | >16                                     | >17                             | >19                                    |
+| Maximum allowable water penetration depth, mm | Mild exposure <sup>b</sup>              | Severe exposure <sup>c</sup>    | Extremely severe exposure <sup>d</sup> |
+|                                               | 50                                      | 30                              | 10                                     |
+
+<sup>a</sup> As SCC has no problem in compaction, it was considered to be similar to vibrated cylinders.
+
+<sup>b</sup> Mild exposure: Superstructures inland with no risk of windborne salts.
+
+<sup>c</sup> Severe exposure: Superstructures in areas of salt flats, inland or near the coast, exposed to windborne salts. Parts of structures in contact with the soil, well above capillary rise zone, with no risk of water introduced at the surface by irrigation, faulty drainage systems, washing down, etc.
+
+<sup>d</sup> Extremely severe: Parts of structures in contact with the soil, within the capillary rise zone, below groundwater level, or where may be introduced at the surface by irrigation, discharge of wastes, washing down, etc. These situations all lead to a potential for the concentration of aggressive salts by evaporation. Also, marine structures (splash zone) and water-retaining structures (including sewage treatment plants).
+
+**Table 7**  
+Performance of SCC mixtures according to performance criteria.
+
+| Test                                                                | Age (days) | Mixture ID |          |           |           |           |           |           |
+|---------------------------------------------------------------------|------------|------------|----------|-----------|-----------|-----------|-----------|-----------|
+|                                                                     |            | L0         | L8-10    | L8-15     | L8-20     | L3-10     | L3-15     | L3-20     |
+| Chloride ion penetrability (Coulombs)                               | 28         | 5651       | 4407     | 3939      | 3538      | 3805      | 3715      | 3432      |
+|                                                                     |            | High       | High     | Moderate  | Moderate  | Moderate  | Moderate  | Moderate  |
+|                                                                     |            | 1507       | 1310     | 1240      | 1004      | 937       | 1001      | 1001      |
+|                                                                     | 90         | Low        | Low      | Low       | Low       | Very Low  | Low       | Low       |
+|                                                                     |            | 1507       | 1310     | 1240      | 1004      | 937       | 1001      | 1001      |
+|                                                                     |            | Low        | Low      | Low       | Low       | Very Low  | Low       | Low       |
+| Rapid chloride migration ( $\times 10^{-12} \text{ m}^2/\text{s}$ ) | 28         | 14.4       | 14       | 13.9      | 13.9      | 12        | 12.8      | 13.4      |
+|                                                                     |            | Moderate   | Moderate | Moderate  | Moderate  | Moderate  | Moderate  | Moderate  |
+|                                                                     |            | 6.2        | 5.8      | 4.3       | 4.8       | 3.8       | 4.2       | 5.0       |
+|                                                                     | 90         | Good       | Good     | Good      | Good      | Good      | Good      | Good      |
+|                                                                     |            | 6.2        | 5.8      | 4.3       | 4.8       | 3.8       | 4.2       | 5.0       |
+|                                                                     |            | Good       | Good     | Good      | Good      | Good      | Good      | Good      |
+| Volume of permeable voids (%)                                       | 28         | 15.16      | 13.84    | 9.6       | 8.8       | 9.63      | 7.1       | 5.87      |
+|                                                                     |            | Marginal   | Normal   | Excellent | Excellent | Excellent | Excellent | Excellent |
+|                                                                     |            | 12.86      | 11.4     | 7.12      | 6.59      | 9.64      | 6.98      | 6.83      |
+|                                                                     | 90         | Good       | Good     | Excellent | Excellent | Excellent | Excellent | Excellent |
+|                                                                     |            | 12.86      | 11.4     | 7.12      | 6.59      | 9.64      | 6.98      | 6.83      |
+|                                                                     |            | Good       | Good     | Excellent | Excellent | Excellent | Excellent | Excellent |
+| Water penetration depth (mm)                                        | 28         | 12.63      | 8.77     | 8.42      | 8.23      | 8.08      | 7.95      | 7.65      |
+|                                                                     |            | Severe     | Extreme  | Extreme   | Extreme   | Extreme   | Extreme   | Extreme   |
+|                                                                     |            | 9.94       | 6.73     | 6.34      | 6.00      | 6.19      | 5.92      | 5.83      |
+|                                                                     | 90         | Extreme    | Extreme  | Extreme   | Extreme   | Extreme   | Extreme   | Extreme   |
+|                                                                     |            | 9.94       | 6.73     | 6.34      | 6.00      | 6.19      | 5.92      | 5.83      |
+|                                                                     |            | Extreme    | Extreme  | Extreme   | Extreme   | Extreme   | Extreme   | Extreme   |
+
+water permeability as indices for concrete durability. The transport properties which had established classifications are RCPT [5], RCMT [33], volume of permeable voids [37], and water penetration depth [27,3]. Table 6 documents performance criteria for these tests. Performance of the control and limestone contained SCCs were assessed based on these criteria and the results are presented in Table 7. At the age of 28 days, performance of the control SCC was weak due to its high chloride ion penetrability, moderate RCMT, and marginal (poor) permeable void contents. The 28-day water permeability of control SCC was only good for severe exposure, whereas its other transport properties were poor and not suitable for severe exposure condition. At the same age, it can be seen that a minimum of 15% 8- $\mu\text{m}$  limestone powder or 10% 3- $\mu\text{m}$  limestone powder was sufficient to alter all the transport properties to moderate or good. At this age, mixture L8-15 and L3-10 provided moderate RCPT and RCMT and excellent volume of permeable voids. Water permeability of these two mixtures was suitable for extremely severe exposure condition.
+
+At 90 days, performance of the control SCC was good. Replacing 15 or 10% by weight of cementitious materials with 8- or 3- $\mu\text{m}$  limestone powders, respectively, improved the performance to a higher level; in particular in case of permeable void content.
+
+## 6. Conclusions
+
+In this study, the 28- and 90-day compressive strengths and transport properties of self-consolidating concretes having limestone powder with average particle size of 3 or 8  $\mu\text{m}$  were studied. Based on the results obtained, the following conclusions can be drawn:
+
+- Compressive strength improved marginally when a portion of cementitious materials was replaced with limestone powder. The improvements were higher when the finer limestone powder with average particle size of 3  $\mu\text{m}$  was used.
+- Use of limestone powder led to significant improvements in absorption and water permeability of the studied SCCs. The improvements were more significant for the finer limestone powder, particularly at the age of 28 days.
+- Rapid chloride penetration and rapid chloride migration of SCCs improved by replacing a portion of cementitious materials with limestone powder. However, the observed improvements in
+
+RCPT and RCMT were not as significant as those observed in absorption and water penetration tests. The size reduction of limestone powder was not as effective in reducing rapid chloride penetration test results as well.
+
+- Overall, inclusion of limestone powder can reduce the cement consumption, thus improving economy and sustainability of self-consolidating concrete. It improves strength, to a lesser extent, and transport properties, to a larger extent, of SCC. Additional filler effect through reduction of limestone powder size can be useful, in particular at the age of 28 days as compared to 90 days.
+- It was found that a minimum of 15% and 10% of 8- and 3- $\mu\text{m}$  limestone powders, respectively, was sufficient to alter transport properties of SCC to a higher performance level.
+
+## References
+
+- [1] AASHTO TP 64-03, Standard Method of Test for Predicting Chloride Penetration of Hydraulic Cement Concrete by the Rapid Migration Procedure, American Association of State Highway and Transportation Officials, 2007.
+- [2] ACI 237, Self-Consolidating Concrete, American Concrete Institute, Farmington Hills, MI, 2007.
+- [3] B. Ahmadi, J. Sobhani, M. Shekarchi, M. Najimi, Transport properties of ternary concrete mixtures containing natural zeolite with silica fume or fly ash, *Mag. Concr. Res.* 66 (2014) 150–158.
+- [4] ASTM C642, Standard Test Method for Density, Absorption, and Voids in Hardened Concrete, ASTM, West Conshohocken, PA, 2013.
+- [5] ASTM C1202, Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Ion Penetration, ASTM, West Conshohocken, PA, 2010.
+- [6] ASTM C1611, Standard Test Method for Slump Flow of Self-Consolidating Concrete, ASTM, West Conshohocken, PA, 2014.
+- [7] ASTM C1621, Standard Test Method for Passing Ability of Self-Consolidating Concrete by J-Ring, ASTM, West Conshohocken, PA, 2014.
+- [8] J. Assaad, K. Khayat, Formwork pressure of self-consolidating concrete made with various binder types and contents, *ACI Mater. J.* 102 (4) (2005) 215–223.
+- [9] V.L. Bonavetti, V.F. Rahhal, E.F. Irassar, Studies on the carboaluminate formation in limestone filler-blended cements, *Cem. Concr. Res.* 31 (6) (2001) 853–859.
+- [10] BS EN 12390-8, Testing hardened concrete, Depth of penetration of water under pressure, 2009.
+- [11] P.R. Da Silva, J. De Brito, Durability performance of self-compacting concrete (SCC) with binary and ternary mixes of fly ash and limestone filler, *Mater. Struct.* 49 (2016) 2749–2766.
+- [12] G. De Schutter, K. Audenaert, Durability of Self-Compacting Concrete – State-of-the-Art Report of RILEM, RILEM Publications S.A.R.L, Bagneaux, France, 2007.
+- [13] G. De Schutter, Effect of limestone filler as mineral addition in self-compacting concrete, in: 36th Our World in Concrete and Structures (OWICs), Singapore, 2011.
+
+- [14] K. De Weerdt, H. Justnes, K.O. Kjellsen, Fly ash–limestone ternary composite cements: synergistic effect at 28 days, *Nordic Concr. Res.* 42 (2) (2010) 51–70.
+- [15] N. Ghaffori, M. Najimi, M.A. Aqel, Abrasion resistance of self-consolidating concrete, *ASCE J. Mater. Civ. Eng.* 26 (2) (2014) 296–303.
+- [16] A.F. Ghezal, K.H. Khayat, Optimizing self-consolidating concrete with limestone filler by using statistical factorial design methods, *ACI Mater. J.* 99 (3) (2002) 264–272.
+- [17] P. Hawkins, P. Tennis, R. Detwiler, *The Use of Limestone in Portland Cement: A State-of-the-Art Review*, Portland Cement Association, 2003.
+- [18] H. Hirao, K. Yamada, S. Hoshino, H. Yamashita, The effect of limestone addition on the optimum sulphate levels of cements having various  $Al_2O_3$  contents, in: 12th ICCC, Montreal, 2007.
+- [19] E.F. Irassar, Sulfate attack on cementitious materials containing limestone filler – a review, *Cem. Concr. Res.* 39 (3) (2009) 241–254.
+- [20] A. Leemann, P. Lura, R. Loser, Shrinkage and creep of SCC – the influence of paste volume and binder composition, *Constr. Build. Mater.* 25 (5) (2011) 2283–2289.
+- [21] B. Lothenbach, G. Le Saout, E. Gallucci, K. Scrivener, Influence of limestone on the hydration of Portland cements, *Cem. Concr. Res.* 38 (6) (2008) 848–860.
+- [22] M. Mahoutian, M. Shekarchi, Effect of inert and pozzolanic materials on flow and mechanical properties of self-compacting concrete, *J. Mater.* (2015) 11.
+- [23] T. Matschei, B. Lothenbach, F.P. Glasser, The AFm phase in Portland cement, *Cem. Concr. Res.* 37 (2) (2007) 118–130.
+- [24] M. Nehdi, S. Mindess, P.C. Aitcin, Rheology of high-performance concrete: effect of ultrafine particles, *Cem. Concr. Res.* 28 (5) (1998) 687–697.
+- [25] NT BUILD 492, *Concrete, Mortar and Cement-Based Repair Materials: Chloride Migration Coefficient from Non-Steady-State Migration Experiments*, NORDTEST, 1999.
+- [26] A. Ramezaniapour, E. Ghiasvand, I. Nickeresht, M. Mahdikhani, F. Moodi, Influence of various amounts of limestone powder on performance of Portland limestone cement concretes, *Cement Concr. Compos.* 31 (10) (2009) 715–720.
+- [27] A. Ramezaniapour, A.R. Pourkhorshidi, *National Code of Practice for Concrete Durability in the Persian Gulf and Oman Sea*, BHRC, Tehran, Iran, 2005.
+- [28] D.M. Roy, R. Malek, P. Licastro, Chloride Permeability of Fly Ash-Cement Pastes and Mortars, *Concrete Durability* (Katharine and Bryant Mather International Conference), SP-100, American Concrete Institute, MI, USA, 1987, pp. 1459–1475.
+- [29] E. Roziere, P. Tucry, A. Loukil, F. Cussigh, Influence of paste volume, addition content and addition type on shrinkage cracking of self-compacting concrete, in: *Proceedings of SCC 2005*, ACBM, Chicago, IL, 2005.
+- [30] E. Rozière, S. Granger, P. Tucry, A. Loukil, Influence of paste volume on shrinkage cracking and fracture properties of self-compacting concrete, *Cement Concr. Compos.* 29 (8) (2007) 626–636.
+- [31] T. Sato, J. Beaudoin, Effect of nano- $CaCO_3$  on hydration of cement containing supplementary cementitious materials, *Adv. Cement Res.* 23 (1) (2011) 1–11.
+- [32] K.D. Stanish, R.D. Hooton, M.D.A. Thomas, A rapid migration test for evaluation of the chloride penetration resistance of high performance concrete, in: *Symposium Proceedings of PCI/FHWA/FIB International Symposium on High Performance Concrete*, Orlando, FL, Precast/Prestressed Concrete Institute, Chicago, IL, 2000, pp. 358–367.
+- [33] L. Tang, *Chloride Transport in Concrete–Measurement and Prediction*, Ph.D thesis, Report P96:6, Chalmers University of Technology, Gothenburg, Sweden, 1996.
+- [34] P. Thongsanitgarn, W. Wongkeo, S. Sinthupinyo, A. Chaipanich, Effect of limestone powders on compressive strength and setting time of Portland-limestone cement pastes, in: *TIChe International Conference*, Hatyai, Songkhla, 2011.
+- [35] S. Tsvilis, E. Chaniotaksi, E. Badogiannis, G. Pahoulas, A. Ilias, A study on the parameters affecting the properties of Portland limestone cements, *Cement Concr. Compos.* 21 (2) (1999) 107–116.
+- [36] M. Vachon, *ASTM Puts Self-Consolidating Concrete to the Test*, ASTM Standardization News, ASTM, West Conshohocken, PA, 2002.
+- [37] VicRoads, *Section 610-Structural Concrete*, VicRoads, Melbourne, 2013.
+- [38] W. Zhu, J.C. Gibbs, Use of different limestone and chalk powders in self-compacting concrete, *Cem. Concr. Res.* 35 (8) (2005) 1457–1462.

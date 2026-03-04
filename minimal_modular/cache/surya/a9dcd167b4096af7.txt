@@ -1,0 +1,425 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+# On the time dependency of the chloride migration coefficient in concrete
+
+K. Audenaert<sup>a,\*</sup>, Q. Yuan<sup>a,b</sup>, G. De Schutter<sup>a</sup>
+
+<sup>a</sup>Magnel Laboratory for Concrete Research, Department of Structural Engineering, Technologiepark-Zwijnaarde 904, B-9052, Ghent (Zwijnaarde), Ghent University, Belgium
+
+<sup>b</sup>School of Civil Engineering and Architecture, Central South University, Hunan, China
+
+## ARTICLE INFO
+
+### *Article history:*
+
+Received 25 September 2008
+
+Received in revised form 22 June 2009
+
+Accepted 26 July 2009
+
+Available online 30 October 2009
+
+### *Keywords:*
+
+Chloride
+
+Diffusion
+
+Time dependency
+
+Self-compacting concrete
+
+## ABSTRACT
+
+From studies of the chloride penetration behaviour in laboratory tests and real structures, a clear time dependency of the chloride diffusion coefficient is observed. In order to get insight in this complicated problem, laboratory tests were performed with the non-steady state migration test, described in NT BUILD 492, up to 5 years concrete age. The influence of the type and amount of cement and filler and the amount of water on the migration coefficient and the so-called age factor of 16 self-compacting concrete mixes (SCC) and four traditional vibrated concrete mixes (TC) were investigated.
+
+The capillary porosity was introduced as parameter to describe the influence of the concrete composition. An increasing capillary porosity leads to an increased non-steady state migration coefficient and a decreasing age factor.
+
+© 2009 Published by Elsevier Ltd.
+
+## 1. Introduction
+
+In a marine environment, chloride penetration into concrete is the determining factor for the service life of concrete structures. This implies that a good insight in the chloride penetrating process is of utmost importance. Unfortunately, chloride ion transport is a rather complicated process, which involves diffusion, capillary suction, migration in an electrical field, a pressure induced flow and wick action when water absorption and water vapour diffusion are combined.
+
+In saturated conditions, diffusion is the primary penetration process of chlorides into concrete. In this process, the chloride ions diffuse in presence of a chloride concentration gradient, which is created when at least one face is continuously exposed to water and salt. This process is described by Fick's second law, which is written as follows for one dimensional problems:
+
+$$\frac{\partial C}{\partial t} = \frac{\partial}{\partial x} D \frac{\partial C}{\partial x} \quad (1)$$
+
+where  $C$  is the total chloride content,  $t$  time and  $D$  the diffusion coefficient. If the following boundary conditions are considered:
+
+- a single spatial dimension  $x$ , ranging from 0 to  $\infty$  for the semi-infinite case,
+- $C = C_0$  at  $x = 0$  and  $t > 0$  (boundary condition),
+- $C = 0$  at  $x > 0$  and  $t = 0$  (initial condition).
+
+and under the assumptions of: (1) homogenous concrete, (2) constant chloride concentration at the exposure surface (3) constant diffusion coefficient (4) linear chloride binding (the line has to pass through the origin) and (5) constant effect of co-existing ions, the analytical solution of the Eq. (1) has the form:
+
+$$C = C_0 \left[ 1 - \operatorname{erf} \left( \frac{x}{2\sqrt{Dt}} \right) \right] \quad (2)$$
+
+in which  $C_0$  is the surface concentration, and  $\operatorname{erf}(\cdot)$  represents the error function. From Eq. (2) follows that the diffusion process of chloride depends on two factors: (1) The intrinsic permeability of the concrete, which is changing during the process of cement hydration with time and (2) the surface chloride concentration, influencing the chloride concentration level in the pore solution, which is also changing due to the continuous chemical reaction of chlorides with the cement hydration products. On the other hand, the variation of the pore structure depends on the  $W/C$  ratio, degree of hydration, cement type, etc. and is also changing with time at various locations. As a result, both the chloride ion concentration and diffusivity are time and space variables.
+
+This paper deals with one of these dependencies, more specifically the time dependency of the diffusion coefficient created by the ongoing hydration of the concrete. It will discuss the mathematical questions (how to adjust Eq. (2)) and the experimental determination of an age factor.
+
+For the experimental determination of this time dependency, non-steady state migration tests, following NT BUILD 492 [1] were carried out on 16 self-compacting concrete compositions and four traditional vibrated concrete compositions. Due to the short duration of these tests, approximately 24 h, they determine the
+
+\* Corresponding author. Tel.: +32 9 264 55 32; fax: +32 9 264 58 45.  
+E-mail address: Katrien.Audenaert@UGent.be (K. Audenaert).
+
+instantaneous migration coefficient. The tested concrete ages vary between 28 days and 5 years.
+
+## 2. Theoretical background
+
+In literature, different aspects of the time dependency of the diffusion coefficient are discussed. Roughly, they could be divided in three topics: firstly, the mathematical expressions that describe the time dependency, secondly, the experimental determination of the age factor  $m$  based on laboratory testing and in situ experiments, lastly, empirical relationships for an age factor, based on different test procedures and environments.
+
+### 2.1. Mathematical expressions
+
+As concrete matures, additional hydration occurs which serves to reduce the diffusion coefficient. The time dependency of diffusion through concrete has been observed to be an exponential function [2–4]:
+
+$$D(t) = D_{\text{ref}} \left( \frac{t_{\text{ref}}}{t} \right)^m \quad (3)$$
+
+where  $D(t)$  is the diffusion coefficient at time  $t$ ,  $D_{\text{ref}}$  the diffusion coefficient at some reference time  $t_{\text{ref}}$  and  $m$  a constant, normally referred to as the age factor which is depending on the concrete composition. Some other relations are also given in the literature [5–7], but will not be considered in this paper.
+
+However, this equation could not be inserted in Eq. (2) because that one is derived based on the assumption of a constant diffusion coefficient. However, in many researches this method is applied, leading to large errors as discussed in [8]. In [8,9], the mathematics of these equations are investigated and the correct solution of Eq. (1) with a time dependent diffusion coefficient is obtained by substituting  $D$  in Eq. (2) by the apparent diffusion coefficient  $D_a$  [8,9]:
+
+$$D_a = \frac{D_0}{1-m} \left[ \left( 1 + \frac{t_{\text{ex}}}{\Delta t} \right)^{1-m} - \left( \frac{t_{\text{ex}}}{\Delta t} \right)^{1-m} \right] \left( \frac{t_0}{t} \right)^m \quad (4)$$
+
+with  $D_0$  and  $t_0$  a pair of known diffusion coefficient and age of the concrete,  $t_{\text{ex}}$  the age of the concrete at the start of exposure to chlorides,  $\Delta t$  the exposure duration and  $m$  the age factor.
+
+### 2.2. Experimental determination
+
+As stated in [10], values for  $m$  for different concretes have yet to be well established, although some values have been published [2,9,11–14]. In the Model Code for Service Life Design [4], a table is given with age factors depending on the cement type used in the concrete. The problem with the experimentally determined age factors is that several data which are obtained in very different ways on different concrete compositions are compared with each other. Some data are obtained from chloride profiles in real structures, including a large influence of the environment, which is often accounted for by an environmental factor. Other data are determined based on diffusion tests, wherein it is not clear how the age factor is mathematically derived. Some are using a non-steady state migration test, determining an instantaneous migration coefficient. By performing migration tests on different concrete ages, the age factor could be determined. This experimental method will be followed in this paper. Unfortunately, by following this method, two new problems are created and will be discussed: firstly, the relationship between the non-steady state migration coefficient and the diffusion coefficient should be established. Secondly, the time (in)dependency of this relation is unclear.
+
+Relationships are established to calculate the diffusion coefficient  $D$  from the non-steady state migration coefficient  $D_{\text{nssm}}$  determined with NT BUILD 492 [15] and verified for self-compacting concrete [13]:
+
+$$D = D_{\text{nssm}} \left( 1 + K_b \frac{W_{\text{gel}}}{\phi_{\text{cap}}} \right) \quad (5)$$
+
+In this formula,  $K_b$  is a binding parameter in  $\text{m}^3/\text{kg}_{\text{gel}}$ . For a 10% NaCl solution, as used in NT BUILD 492, this parameter is  $0.28 \times 10^{-3} \text{ m}^3/\text{kg}_{\text{gel}}$  for 100% Portland cement concrete.  $W_{\text{gel}}$  is the amount of gel in the concrete in  $\text{kg}_{\text{gel}}/\text{m}^3_{\text{concrete}}$  and is calculated as:
+
+$$W_{\text{gel}} = 1.25\alpha C \quad (6)$$
+
+with  $\alpha$  the degree of hydration and  $C$  the amount of cement. In Eq. (5),  $\phi_{\text{cap}}$  is the capillary porosity of the concrete. These relationships are not explicitly function of time, but are function of the degree of hydration and the porosity and thus implicitly function of time. In this way, a supplementary time dependent factor should be implemented in Eq. (3), if this equation is written for non-steady state migration coefficients instead of diffusion coefficients:
+
+$$D_{\text{nssm}1} = D_{\text{nssm}2} \frac{\left( 1 + K_b \frac{W_{\text{gel}2}}{\phi_{\text{cap}2}} \right) \left( \frac{t_2}{t_1} \right)^m}{\left( 1 + K_b \frac{W_{\text{gel}1}}{\phi_{\text{cap}1}} \right)} = D_{\text{nssm}2} B \left( \frac{t_2}{t_1} \right)^m \quad (7)$$
+
+In order to get an idea of the value of  $B$ , the following calculation was made: for concrete with  $350 \text{ kg}/\text{m}^3$  of ordinary Portland cement,  $165 \text{ kg}/\text{m}^3$  water and  $1865 \text{ kg}/\text{m}^3$  of sand and coarse aggregates the value for  $B$  is estimated at two different time intervals  $t_1-t_2$ : 28 days – 56 days and 28 days – 5 years. At 28 days, a degree of hydration of 0.7 is supposed, from this a capillary porosity of 7.4% is derived with Eq. (8), which is based on the theory of Powers [13,16,17]:
+
+$$\phi_{\text{cap}} = \frac{W}{\rho_w} - \frac{0.362 \frac{\alpha C}{\rho_w}}{\frac{C}{\rho_c} + \frac{W}{\rho_w} + \frac{A}{\rho_G}} \quad (8)$$
+
+For  $\rho_c$  and  $\rho_G$  values of respectively  $3115 \text{ kg}/\text{m}^3$  and  $2625 \text{ kg}/\text{m}^3$  are supposed.  $W_{\text{gel}}$  equals  $315 \text{ kg}/\text{m}^3$ . At 56 days the following values are used:  $\alpha = 0.72$ ;  $\phi_{\text{cap}} = 7.1\%$  and  $W_{\text{gel}} = 324 \text{ kg}/\text{m}^3$ . For a concrete age of 5 years:  $\alpha = 0.725$ ;  $\phi_{\text{cap}} = 7.1\%$  and  $W_{\text{gel}} = 327 \text{ kg}/\text{m}^3$ . With these values,  $B$  equals for the time period 28 days – 56 days 1.036 and for 28 days – 5 years 1.045. Also for other concrete compositions and realistic values for the degree of hydration, the value of  $B$  is never larger than 1.05. If the method of [4] is followed, this factor could be set equal to 1. Consequently, Eq. (3) could be written with diffusion coefficients or non-steady state migration coefficients, keeping in mind that a small error is introduced.
+
+### 2.3. Empirical relations for predicting $m$
+
+In literature, some empirical relationships are described for the age factor  $m$ . Mostly they are depending on the  $W/C$  ratio [2,18,19], undoubtedly a very important parameter. Surprisingly, the influence of the  $W/C$  ratio is different: in the relationships of [2,19] an increasing  $W/C$  ratio leads to a higher age factor. In [18], a higher  $W/C$  ratio leads to a lower  $m$ . This is illustrated in Fig. 1.
+
+## 3. Experimental programme
+
+During 5 years, chloride migration tests were carried out at different ages on concrete specimens of 16 self-compacting concrete mixes and 4 traditional concrete mixes. With a chloride migration test (NT BUILD 492), an instantaneous value for the chloride migration coefficient is obtained. With the migration coefficients on different concrete ages, a value of the age factor for each concrete mix
+
+![Figure 1: A line graph showing the age factor m(-) as a function of the W/C ratio (-). The x-axis ranges from 0.30 to 0.70, and the y-axis ranges from 0.0 to 1.4. Three data series are plotted: Mangat et al. (solid line), Tang et al. (dashed line), and Frederiksen et al. (dotted line). All three series show a positive linear relationship between m(-) and W/C ratio. The Mangat et al. series has the highest values, starting at approximately 0.15 at W/C = 0.30 and reaching about 1.15 at W/C = 0.70. The Frederiksen et al. series starts at approximately 0.45 and reaches about 0.60. The Tang et al. series starts at approximately 0.30 and reaches about 0.20.](3cab54230d8ae3b786ddda81346602cc_img.jpg)
+
+Figure 1: A line graph showing the age factor m(-) as a function of the W/C ratio (-). The x-axis ranges from 0.30 to 0.70, and the y-axis ranges from 0.0 to 1.4. Three data series are plotted: Mangat et al. (solid line), Tang et al. (dashed line), and Frederiksen et al. (dotted line). All three series show a positive linear relationship between m(-) and W/C ratio. The Mangat et al. series has the highest values, starting at approximately 0.15 at W/C = 0.30 and reaching about 1.15 at W/C = 0.70. The Frederiksen et al. series starts at approximately 0.45 and reaches about 0.60. The Tang et al. series starts at approximately 0.30 and reaches about 0.20.
+
+Fig. 1. Age factor in function of W/C ratio.
+
+was determined. In the next section, the dependency of the age factor on different influencing parameters, such as W/C ratio, ..., is studied.
+
+### 3.1. Concrete mix design
+
+At the Magnel Laboratory for Concrete Research, 16 self-compacting concrete mixes (SCC) and four traditional concrete mixes (TC) were investigated. In the first nine mixtures a constant amount of powder materials (cement and filler) is considered: 600 kg/m<sup>3</sup>, as well as a constant amount of water, sand and gravel, respectively 165 kg/m<sup>3</sup>, 853 kg/m<sup>3</sup> and 698 kg/m<sup>3</sup>. Four types of cement are used (Portland cement CEM I 42.5 R, CEM I 52.5, CEM I 52.5 HSR and blast furnace slag cement CEM III/A 42.5 LA), three types of filler (fly ash and two types of limestone filler BETOCARB P2 and Superfine S, the last one having a finer grading). In the next three mixes, the amount of powder is varied (500 kg/m<sup>3</sup>, 700 kg/m<sup>3</sup> and 800 kg/m<sup>3</sup>). In the following three mixes, the amount of water is varied (144 kg/m<sup>3</sup>, 198 kg/m<sup>3</sup> and 216 kg/m<sup>3</sup>). In SCC16 crushed limestone gravel was used instead of river gravel. The chemical composition as well as the physical and mechanical properties of the four cements used are given in Table 2. The grading curves of the cements, fillers and aggregates are given in respectively Figs. 2–4. The grading curves
+
+of the cements and fillers were determined by laser diffraction with a He–Ne laser.
+
+In the traditional concrete mixes, three types of cement are used and the amount of cement is varied. The four traditional mixes are corresponding with respectively the self-compacting mixes 1, 3, 6 and 4.
+
+The amount of superplasticizer was determined in order to obtain a suitable flowability without segregation. Also the flowing time in the V-funnel was measured (values between 5 s and 10 s), air content (values between 1% and 3%) and the U-box requiring self levelling. In Table 1 the mix composition is given together with the compressive strength at 28 days measured on concrete cubes with side 150 mm.
+
+From the mixes described above, cubes 150 × 150 × 150 mm<sup>3</sup> were made and were stored in a climate room at 20 °C ± 2 °C and more than 90% R.H. At an age of 21 days, three cores with a diameter of 100 mm and a height of 50 mm were drilled from each cube.
+
+### 3.2. Test method
+
+As described in section 'concrete mix design', cores with a diameter of 100 mm and a height of 50 mm were drilled from each cube. Afterwards the concrete cores were placed back in the fog room until the testing date. On these cores a non-steady state migration test was performed following the method of Tang and Nilsson [20] as described in NT BUILD 492 and shown in Fig. 5. The correspondence of this method with the natural ingress of chlorides by diffusion was validated in previous research carried out at the Magnel Laboratory for Concrete Research, Ghent University [13,21,22].
+
+Firstly the specimens are vacuum saturated with a saturated Ca(OH)<sub>2</sub> solution. Afterwards, an external electrical potential (for the tests described in this paper between 25 V and 40 V) that forces the chloride ions from the 10% NaCl solution (catholyte) to migrate into the specimens, is applied across the specimen for a limited duration. The test duration was 24 h, as prescribed by NT BUILD 492. Three specimens were tested simultaneously. After the test, the specimens are axially split. On the freshly split sections, a 0.1 M AgNO<sub>3</sub> solution is sprayed and the chloride penetration depth is measured on each part at 7 points from the visible white silver chloride precipitation. This colorimetric method is described
+
+Table 1  
+Mix composition.
+
+|       | CEM I<br>42.5 R<br>(kg/m <sup>3</sup> ) | CEM I<br>52.5<br>(kg/m <sup>3</sup> ) | CEM III/A<br>42.5 LA<br>(kg/m <sup>3</sup> ) | CEM I<br>52.5 HSR<br>(kg/m <sup>3</sup> ) | Limestone<br>filler S<br>(kg/m <sup>3</sup> ) | Limestone<br>filler P2<br>(kg/m <sup>3</sup> ) | Fly<br>ash<br>(kg/<br>m <sup>3</sup> ) | Water<br>(kg/<br>m <sup>3</sup> ) | Sand<br>0/5<br>(kg/<br>m <sup>3</sup> ) | Gravel<br>4/14<br>(kg/m <sup>3</sup> ) | Limestone<br>gravel 2/14<br>(kg/m <sup>3</sup> ) | W/C<br>(-) | C/P<br>(-) | Compressive<br>strength<br>(MPa) |
+|-------|-----------------------------------------|---------------------------------------|----------------------------------------------|-------------------------------------------|-----------------------------------------------|------------------------------------------------|----------------------------------------|-----------------------------------|-----------------------------------------|----------------------------------------|--------------------------------------------------|------------|------------|----------------------------------|
+| SCC1  | 360                                     |                                       |                                              |                                           |                                               | 240                                            |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.46       | 0.60       | 57.3                             |
+| SCC2  |                                         | 360                                   |                                              |                                           |                                               | 240                                            |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.46       | 0.60       | 68.0                             |
+| SCC3  |                                         |                                       | 360                                          |                                           |                                               | 240                                            |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.46       | 0.60       | 66.1                             |
+| SCC4  |                                         |                                       |                                              | 360                                       |                                               | 240                                            |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.46       | 0.60       | 70.1                             |
+| SCC5  | 300                                     |                                       |                                              |                                           |                                               | 300                                            |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.55       | 0.50       | 46.5                             |
+| SCC6  | 400                                     |                                       |                                              |                                           |                                               | 200                                            |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.41       | 0.67       | 64.2                             |
+| SCC7  | 450                                     |                                       |                                              |                                           |                                               | 150                                            |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.37       | 0.75       | 68.7                             |
+| SCC8  | 360                                     |                                       |                                              |                                           | 240                                           |                                                |                                        | 165                               | 853                                     | 698                                    |                                                  | 0.46       | 0.60       | 56.9                             |
+| SCC9  | 360                                     |                                       |                                              |                                           |                                               |                                                | 240                                    | 165                               | 853                                     | 698                                    |                                                  | 0.46       | 0.60       | 66.2                             |
+| SCC10 | 300                                     |                                       |                                              |                                           |                                               |                                                |                                        | 137                               | 923                                     | 755                                    |                                                  | 0.46       | 0.60       | 60.1                             |
+| SCC11 | 400                                     |                                       |                                              |                                           |                                               |                                                |                                        | 192                               | 782                                     | 640                                    |                                                  | 0.48       | 0.57       | 55.9                             |
+| SCC12 | 450                                     |                                       |                                              |                                           |                                               |                                                |                                        | 220                               | 712                                     | 583                                    |                                                  | 0.49       | 0.56       | 50.9                             |
+| SCC13 | 360                                     |                                       |                                              |                                           |                                               |                                                |                                        | 144                               | 865                                     | 707                                    |                                                  | 0.40       | 0.60       | 68.7                             |
+| SCC14 | 360                                     |                                       |                                              |                                           |                                               |                                                |                                        | 198                               | 835                                     | 683                                    |                                                  | 0.55       | 0.60       | 46.6                             |
+| SCC15 | 360                                     |                                       |                                              |                                           |                                               |                                                |                                        | 216                               | 825                                     | 675                                    |                                                  | 0.60       | 0.60       | 40.3                             |
+| SCC16 | 360                                     |                                       |                                              |                                           |                                               |                                                |                                        | 165                               | 816                                     |                                        | 734                                              | 0.46       | 0.60       | 74.7                             |
+| TC1   | 360                                     |                                       |                                              |                                           |                                               |                                                |                                        | 165                               | 640                                     | 1225                                   |                                                  | 0.46       | 1.00       | 48.6                             |
+| TC2   |                                         |                                       | 360                                          |                                           |                                               |                                                |                                        | 165                               | 640                                     | 1225                                   |                                                  | 0.46       | 1.00       | 49.7                             |
+| TC3   | 400                                     |                                       |                                              |                                           |                                               |                                                |                                        | 165                               | 626                                     | 1200                                   |                                                  | 0.41       | 1.00       | 53.7                             |
+| TC4   |                                         |                                       |                                              | 360                                       |                                               |                                                |                                        | 165                               | 640                                     | 1225                                   |                                                  | 0.46       | 1.00       | 50.2                             |
+
+**Table 2**
+
+Chemical composition, physical and mechanical properties of cement.
+
+|                                              | CEM I 42.5 R | CEM I 52.5 | CEM III/A 42.5 LA | CEM I 52.5 HSR |
+|----------------------------------------------|--------------|------------|-------------------|----------------|
+| SiO <sub>2</sub> (%)                         | 19.6         | 20.3       | 26.1              | 20.8           |
+| Al <sub>2</sub> O <sub>3</sub> (%)           | 5.0          | 4.5        | 7.8               | 3.6            |
+| Fe <sub>2</sub> O <sub>3</sub> (%)           | 3.0          | 2.3        | 2.0               | 3.9            |
+| CaO (total) (%)                              | 61.5         | 64.0       | 49.3              | 64.2           |
+| MgO (%)                                      | 0.8          | 2.2        | 5.8               | 2.4            |
+| SO <sub>3</sub> (%)                          | 3.3          | 3.3        | 3.0               | 2.7            |
+| Na <sub>2</sub> O (%)                        | 0.4          | 0.2        | 0.3               | 0.2            |
+| K <sub>2</sub> O (%)                         | 0.9          | 0.9        | 0.7               | 0.5            |
+| C <sub>3</sub> S (%)                         | 58.2         | 59.0       | –                 | 60.6           |
+| C <sub>2</sub> S (%)                         | 12.7         | 12.6       | –                 | 16.6           |
+| C <sub>3</sub> A (%)                         | 8.2          | 8.0        | –                 | 2.7            |
+| C <sub>4</sub> AF (%)                        | 9.1          | 9.4        | –                 | 13.1           |
+| Specific surface Blaine (m <sup>2</sup> /kg) | 345          | 465        | 415               | 405            |
+| Absolute density (kg/m <sup>3</sup> )        | 3115         | 3120       | 2965              | 3185           |
+| <i>Compressive strength</i>                  |              |            |                   |                |
+| 2d (N/mm <sup>2</sup> )                      | 27.2         | 34.1       | 17.8              | 32.0           |
+| 7d (N/mm <sup>2</sup> )                      | 43.5         | 52.6       | 37.6              | 50.2           |
+| 28d (N/mm <sup>2</sup> )                     | 53.0         | 61.2       | 55.2              | 64.4           |
+| <i>Tensile strength</i>                      |              |            |                   |                |
+| 2d (N/mm <sup>2</sup> )                      | 5.3          | 6.1        | 4.0               | 6.0            |
+| 7d (N/mm <sup>2</sup> )                      | 7.5          | 8.2        | 7.1               | 8.0            |
+| 28d (N/mm <sup>2</sup> )                     | 8.5          | 8.8        | 9.3               | 8.6            |
+
+![Grading curves of cements. A semi-logarithmic plot showing passing sieve percentage versus sieve diameter for four cement types: CEM I 42.5 R, CEM I 52.5, CEM III/A 42.5 LA, and CEM I 52.5 HSR. The x-axis is Sieve diameter [mm] on a log scale from 0.0001 to 1.0000. The y-axis is Passing sieve [%] from 0 to 100. All curves show a sharp increase in passing percentage between 0.001 and 0.01 mm, reaching 100% passing by 0.01 mm.](09af5b86cf9391543d22db5f2129b3ca_img.jpg)
+
+Grading curves of cements. A semi-logarithmic plot showing passing sieve percentage versus sieve diameter for four cement types: CEM I 42.5 R, CEM I 52.5, CEM III/A 42.5 LA, and CEM I 52.5 HSR. The x-axis is Sieve diameter [mm] on a log scale from 0.0001 to 1.0000. The y-axis is Passing sieve [%] from 0 to 100. All curves show a sharp increase in passing percentage between 0.001 and 0.01 mm, reaching 100% passing by 0.01 mm.
+
+Fig. 2. Grading curves of cements.
+
+![Grading curves of aggregates. A semi-logarithmic plot showing passing sieve percentage versus sieve diameter for four aggregate types: sand 0/5, river gravel 4/14, crushed gravel 2/7, and crushed gravel 7/14. The x-axis is Sieve diameter [mm] on a log scale from 0.1 to 100. The y-axis is Passing sieve [%] from 0 to 100. The curves show different retention characteristics, with crushed gravel 7/14 having the highest fineness and sand 0/5 the lowest.](a30a7877bf2f45b837a9382e22067ad0_img.jpg)
+
+Grading curves of aggregates. A semi-logarithmic plot showing passing sieve percentage versus sieve diameter for four aggregate types: sand 0/5, river gravel 4/14, crushed gravel 2/7, and crushed gravel 7/14. The x-axis is Sieve diameter [mm] on a log scale from 0.1 to 100. The y-axis is Passing sieve [%] from 0 to 100. The curves show different retention characteristics, with crushed gravel 7/14 having the highest fineness and sand 0/5 the lowest.
+
+Fig. 4. Grading curves of aggregates.
+
+![Grading curves of fillers. A semi-logarithmic plot showing passing sieve percentage versus sieve diameter for two filler types: Betocarb P2 and Superfine S. The x-axis is Sieve diameter [mm] on a log scale from 0.0001 to 1.0000. The y-axis is Passing sieve [%] from 0 to 100. Both curves show a sharp increase in passing percentage between 0.001 and 0.01 mm, reaching 100% passing by 0.01 mm.](846242b2850d88b17a6d47cd9dd0ccbf_img.jpg)
+
+Grading curves of fillers. A semi-logarithmic plot showing passing sieve percentage versus sieve diameter for two filler types: Betocarb P2 and Superfine S. The x-axis is Sieve diameter [mm] on a log scale from 0.0001 to 1.0000. The y-axis is Passing sieve [%] from 0 to 100. Both curves show a sharp increase in passing percentage between 0.001 and 0.01 mm, reaching 100% passing by 0.01 mm.
+
+Fig. 3. Grading curves of fillers.
+
+![Test method developed by Tang [15]. A schematic diagram of a cell for measuring chloride migration. It shows a catholyte (f) and an anolyte (b) separated by a specimen (d). The cell is enclosed in a plastic box (h) with a rubber sleeve (a). An anode (c) and a cathode (e) are embedded in the specimen. A potential (DC) is applied between the anode and cathode.](4676c063222d5d8f1cd1204331748b72_img.jpg)
+
+a. Rubber sleeve  
+b. Anolyte  
+c. Anode  
+d. Specimen  
+e. Catholyte  
+f. Cathode  
+g. Plastic support  
+h. Plastic box
+
+Test method developed by Tang [15]. A schematic diagram of a cell for measuring chloride migration. It shows a catholyte (f) and an anolyte (b) separated by a specimen (d). The cell is enclosed in a plastic box (h) with a rubber sleeve (a). An anode (c) and a cathode (e) are embedded in the specimen. A potential (DC) is applied between the anode and cathode.
+
+Fig. 5. Test method developed by Tang [15].
+
+in [23]. For each concrete core, two penetration profiles are obtained. In this way, 6 penetration profiles are obtained for each composition and concrete age. From the mean penetration depth,
+
+the non-steady state chloride migration coefficient  $D_{nssm}$  can be calculated, as described in NT BUILD 492, with:
+
+$$D_{nssm} = \frac{RT}{zFE} \frac{x - \alpha\sqrt{x}}{t} \quad (9)$$
+
+$$\text{with : } E = \frac{U - 2}{L} \quad \text{and} \quad \alpha = 2\sqrt{\frac{RT}{zFE}} \operatorname{erf}^{-1}\left(1 - \frac{2C_d}{C_0}\right)$$
+
+$D_{nssm}$ : non-steady state migration coefficient,  $\text{m}^2/\text{s}$ .
+
+$z$ : absolute value of ion valence, for chloride:  $z = 1$ .
+
+$F$ : Faraday constant,  $F = 9.648 \times 10^4 \text{ J}/(\text{V mol})$ .
+
+$U$ : absolute value of the applied voltage, V.
+
+$R$ : gas constant,  $R = 8.314 \text{ J}/(\text{K mol})$ .
+
+$T$ : average value of the initial and final temperatures in the anolyte solution, K.
+
+$L$ : thickness of the specimen, m.
+
+$x$ : average value of the penetration depths, m.
+
+$t$ : test duration, s.
+
+$C_d$ : chloride concentration at which the colour changes,  $C_d = 0.07 \text{ N}$  for Portland cement concrete.
+
+$C_0$ : chloride concentration in the catholyte solution,  $C_0 = 2 \text{ N}$ .
+
+### 3.3. Test results
+
+For the self-compacting concrete mixes, tests were performed at the ages of 28, 56, 90 days, 1, 2 and 5 years. For the traditional concrete mixes, no experiments at the age of 5 year were performed. Based on these experimental results, age factors were derived with a regression analysis. In Fig. 6, the experimental results of SCC 16 are given. In Table 3 the values for  $D_1$  (non-steady state migration coefficient at 1 year concrete age) and age factor  $m$  are given, together with the correlation coefficient  $R^2$  for all concrete mixes.
+
+### 3.4. Discussion of test results
+
+#### 3.4.1. Values of $D$ and $m$
+
+Regarding the experimental results of traditional concrete it is noted that the concrete composition with CEM III/A (TC2) has a migration coefficient approximately half the value of the traditional concrete mixes with the same amount of cement and  $W/C$  ratio (TC1 and TC4). The age factor seems independent of the cement type. For the traditional concrete with a higher amount of cement and same amount of water, leading to a lower  $W/C$  ratio (TC3), the migration coefficient is lower and the age factor is higher.
+
+Comparing with the corresponding self-compacting concrete mixes (TC1 versus SCC1, TC2 vs. SCC3, TC3 vs. SCC6 and TC4 vs. SCC4), the self-compacting concrete mixes have a lower migration
+
+![Graph showing the non-steady state migration coefficient D (in units of 10^-12 m^2/s) as a function of time (in years) for SCC16. The data points show a rapid decrease in D over time, which is modeled by a curve. The regression equation is y = 3.9881x^-0.387 and the coefficient of determination is R^2 = 0.9853.](fcde8f5ad777bb05abae44cf2fe495e4_img.jpg)
+
+| Time (year) | D ( $10^{-12} \text{ m}^2/\text{s}$ ) |
+|-------------|---------------------------------------|
+| 0.05        | 10.5                                  |
+| 0.1         | 8.5                                   |
+| 0.2         | 7.0                                   |
+| 0.5         | 5.5                                   |
+| 1.0         | 4.0                                   |
+| 1.5         | 3.5                                   |
+| 3.5         | 2.5                                   |
+| 5.0         | 2.0                                   |
+
+Graph showing the non-steady state migration coefficient D (in units of 10^-12 m^2/s) as a function of time (in years) for SCC16. The data points show a rapid decrease in D over time, which is modeled by a curve. The regression equation is y = 3.9881x^-0.387 and the coefficient of determination is R^2 = 0.9853.
+
+Fig. 6. Non-steady state migration coefficient in function of time (SCC16).
+
+**Table 3**
+
+Experimental  $D_1$ ,  $m$  and  $R^2$ .
+
+|       | $D_1$ ( $10^{-12} \text{ m}^2/\text{s}$ ) | $m$ (-) | $R^2$ (-) |
+|-------|-------------------------------------------|---------|-----------|
+| SCC1  | 5.55                                      | 0.28    | 0.89      |
+| SCC2  | 3.31                                      | 0.35    | 0.97      |
+| SCC3  | 1.66                                      | 0.43    | 0.93      |
+| SCC4  | 6.59                                      | 0.17    | 0.75      |
+| SCC5  | 8.39                                      | 0.22    | 0.94      |
+| SCC6  | 5.38                                      | 0.19    | 0.95      |
+| SCC7  | 3.09                                      | 0.34    | 0.93      |
+| SCC8  | 4.95                                      | 0.37    | 0.95      |
+| SCC9  | 0.15                                      | 1.38    | 0.97      |
+| SCC10 | 5.09                                      | 0.38    | 0.90      |
+| SCC11 | 6.11                                      | 0.30    | 0.94      |
+| SCC12 | 7.42                                      | 0.22    | 0.98      |
+| SCC13 | 3.65                                      | 0.40    | 0.90      |
+| SCC14 | 9.16                                      | 0.22    | 0.94      |
+| SCC15 | 13.52                                     | 0.22    | 0.96      |
+| SCC16 | 3.99                                      | 0.39    | 0.99      |
+| TC1   | 6.32                                      | 0.23    | 0.83      |
+| TC2   | 3.80                                      | 0.22    | 0.86      |
+| TC3   | 4.84                                      | 0.30    | 0.89      |
+| TC4   | 7.60                                      | 0.22    | 0.93      |
+
+coefficient. For the mixes with ordinary Portland cement, the migration coefficient of SCC is around 90% of the migration coefficient of TC.
+
+By studying the variation of the cement type of SCC, CEM III/A leads also to the lowest migration coefficient, but in contrast with traditional concrete, the cement type has also a large influence on the age factor, which is more in correspondence with literature [4].
+
+By changing the amount of cement for a constant amount of water, the migration coefficient is decreasing for an increasing amount of cement (SCC5 – SCC1 – SCC6 – SCC7), which is explained by a decreasing porosity. However, for the age factor this relationship is not clear.
+
+By changing the total amount of powder  $P$  (cement + filler), keeping the  $W/C$  ratio and the  $C/P$  ratio constant (SCC10 – SCC1 – SCC11 – SCC12), the migration coefficient is increasing and the age factor decreasing with an increasing amount of powder, an increasing amount of cement and an increasing amount of water. But for a constant  $W/C$  ratio. This leads to the conclusion that for self-compacting concrete, the  $W/C$  ratio is certainly not the only parameter to describe the migration of chlorides.
+
+By keeping the amount of cement constant, together with a constant amount of powder but with a changing amount of water (SCC13 – SCC1 – SCC14 – SCC15), the migration coefficient is increasing and the age factor is decreasing for an increasing amount of water and an increasing  $W/C$  ratio. From this conclusion – a decreasing  $m$  for an increasing  $W/C$  ratio – the same result is obtained as predicted by the relationship of Tang illustrated in Fig. 1. However if the mixes SCC5 – SCC1 – SCC6 – SCC7 are studied, this is not clear. This could be explained by the fact that an increasing amount of cement leads also to other changes in the concrete: more paste, other pore structure of the paste, etc. These two conclusions could be combined to one clear conclusion if the capillary porosity is used as parameter instead of the  $W/C$  ratio, as will be illustrated in the next section.
+
+Three other aspects are also studied. Firstly, by changing the limestone filler by an other limestone filler with a finer grading curve (SCC8 vs. SCC1), the migration coefficient is decreasing and the age factor increasing.
+
+Secondly, the use of fly ash was studied in one mix (SCC 9). The migration coefficient is very low and the age factor very high. This illustrates the very different behaviour of concrete with fly ash.
+
+In SCC16, broken limestone aggregate was used instead of river gravel. The rest of the composition is identical as SCC1. This leads
+
+to a stronger contact between the gravel and the cement matrix, which leads to a lower migration coefficient and a higher age factor.
+
+#### 3.4.2. Influence of capillary porosity on migration coefficient and age factor
+
+In this paper the capillary porosity will be calculated based on the model of Powers [13,16,17]:
+
+$$\begin{aligned} V_{cap} &= \text{capillary pores} + \text{free water} \\ &= \text{capillary pores} + \text{water} - \text{gel water} - \text{bounded water} \\ &= 0.185 \frac{C\alpha}{\rho_c} + \frac{W}{\rho_w} - \frac{0.28}{0.72} \left( \frac{C\alpha}{\rho_c} (1 - 0.185) + \frac{0.23C\alpha}{\rho_w} \right) - \frac{0.23C\alpha}{\rho_w} \\ &= -0.1319 \frac{C\alpha}{\rho_c} + \frac{1}{\rho_w} (W - 0.3194C\alpha) = \frac{W}{\rho_w} - 0.362 \frac{\alpha C}{\rho_w} \quad (10) \end{aligned}$$
+
+with  $V_{cap}$  the volume of capillary pores ( $\text{m}^3$ ),  $C$  the amount of cement ( $\text{kg}$ ),  $W$  the amount of water ( $\text{kg}$ ),  $\alpha$  the degree of hydration (-),  $\rho_c$  and  $\rho_w$  the mass density of respectively cement and water ( $\text{kg}/\text{m}^3$ ).
+
+$$\begin{aligned} V_{concrete} &= V_{water} + V_{cement} + V_{coarse\ aggregate} + V_{sand} + V_{filler} \\ &= \frac{W}{\rho_w} + \frac{C}{\rho_c} + \frac{A + S + F}{\rho_{agg}} \quad (11) \end{aligned}$$
+
+$$\text{capillary porosity} = \phi_{cap} = \frac{V_{cap}}{V_{concrete}} \quad (12)$$
+
+with  $V_{concrete}$  the volume ( $\text{m}^3$ ),  $A$  the amount of coarse aggregate ( $\text{kg}$ ),  $S$  the amount of sand ( $\text{kg}$ ),  $F$  the amount of filler ( $\text{kg}$ ) and  $\rho_{agg}$  the mass density of aggregate ( $\text{kg}/\text{m}^3$ ).
+
+The parameters  $W$ ,  $C$ ,  $A$ ,  $S$  and  $F$  are known from the mix proportions. For the mass densities, a value of  $1000\ \text{kg}/\text{m}^3$  is used for water,  $2625\ \text{kg}/\text{m}^3$  for the aggregates, sand and filler and  $3115\ \text{kg}/\text{m}^3$  for portland cement. In order to plot  $D_1$  (non-steady state migration coefficient at the age of 1 year) and the age factor  $m$  as a function of the capillary porosity, the ultimate degree of hydration is used to calculate  $\phi_{cap}$ . This ultimate degree of hydration is calculated by Mill's formula (13) [24]:
+
+$$h_{ultim} = \frac{1.031W/C}{0.194 + W/C} \quad (13)$$
+
+In Figs. 7 and 8, respectively  $D_1$  and  $m$  are plotted in function of the capillary porosity. The regression lines were calculated based on the results of the pure Portland cement concretes (thus excluding SCC3, SCC4, SCC9, TC2 and TC4), but all mixes are given in the figures. From these figures, it is clear that the non-steady state migration coefficient is increasing with an increasing capillary porosity. The age factor shows a decreasing tendency if the capillary porosity increases. Both conclusions are valid for self-compacting concrete and traditional vibrated concrete. However, the age factor is less influenced by the concrete composition than the migration coefficient itself. For Fig. 7, the equation of the regression line is given by:
+
+$$D_1 = 1.4502\phi_{cap} - 5.1934 \quad (14)$$
+
+with a correlation coefficient of 0.84. In Fig. 8, the equation describing the relation between the age factor  $m$  and the capillary porosity  $\phi_{cap}$  has a correlation coefficient of 0.76 and is written as:
+
+$$m = -0.0318\phi_{cap} + 0.5544 \quad (15)$$
+
+The obtained results show that the capillary porosity seems to be an adequate parameter to describe the chloride transport in concrete. Nevertheless, it has to be added that, although the capillary porosity gives better results than  $W/C$ , further improvements still can be made. Introducing the connectivity of the pore system would enable a further step forward in chloride transport modelling in
+
+![Figure 7: A scatter plot showing the migration coefficient at 1 year (D1) in units of 10^-12 m^2/s on the y-axis (ranging from 0 to 16) versus capillary porosity (phi_cap) in percent on the x-axis (ranging from 5 to 12). Two data series are plotted: SCC (Self-Compacting Concrete, represented by diamonds) and TC (Traditional Concrete, represented by circles). A solid regression line is drawn through the data points, showing a positive linear correlation. The SCC data points are generally higher than the TC data points for the same capillary porosity values.](b35d2f65b013d4a1b01c2fff96f38019_img.jpg)
+
+Figure 7: A scatter plot showing the migration coefficient at 1 year (D1) in units of 10^-12 m^2/s on the y-axis (ranging from 0 to 16) versus capillary porosity (phi\_cap) in percent on the x-axis (ranging from 5 to 12). Two data series are plotted: SCC (Self-Compacting Concrete, represented by diamonds) and TC (Traditional Concrete, represented by circles). A solid regression line is drawn through the data points, showing a positive linear correlation. The SCC data points are generally higher than the TC data points for the same capillary porosity values.
+
+Fig. 7. Migration coefficient at 1 year ( $D_1$ ) in function of capillary porosity ( $\phi_{cap}$ ).
+
+![Figure 8: A scatter plot showing the age factor (m) on the y-axis (ranging from 0.0 to 1.0) versus capillary porosity (phi_cap) in percent on the x-axis (ranging from 5 to 11). Two data series are plotted: SCC (diamonds) and TC (circles). A solid regression line is drawn through the data points, showing a negative linear correlation. The SCC data points are generally higher than the TC data points for the same capillary porosity values.](cca618c1ee620e865e566356b9fc9fb8_img.jpg)
+
+Figure 8: A scatter plot showing the age factor (m) on the y-axis (ranging from 0.0 to 1.0) versus capillary porosity (phi\_cap) in percent on the x-axis (ranging from 5 to 11). Two data series are plotted: SCC (diamonds) and TC (circles). A solid regression line is drawn through the data points, showing a negative linear correlation. The SCC data points are generally higher than the TC data points for the same capillary porosity values.
+
+Fig. 8. Age factor ( $m$ ) in function of capillary porosity ( $\phi_{cap}$ ).
+
+cementitious materials. However, in order to do so, detailed 3D hydration modelling combined with multi scale analysis would be needed, bringing the chloride transport analysis to a higher order of complexity. Without the multi scale analysis, the approach based on the capillary porosity seems to be defensible as a further improvement in chloride transport modelling, in comparison with models merely based on  $W/C$ .
+
+## 4. Conclusions
+
+By studying the time dependency of the chloride migration coefficient of 16 self-compacting concrete mixes and four traditional concrete mixes, the following conclusions are made:
+
+- Eq. (3), generally used to describe the time dependency of the chloride diffusion coefficient, can also be used to describe the time dependency of non-steady state migration coefficients, determined with NT BUILD 492. This introduces a small error of approximately 5%, which is small in comparison with the variability of the diffusion and migration coefficients itself.
+- The migration coefficient of the traditional concrete mixes is higher than the migration coefficient of the self-compacting concrete mixes with the same cement type and  $W/C$  ratio.
+- In literature, it is not clear whether the age factor is decreasing or increasing if the  $W/C$  ratio is increasing. In this research project, an increasing  $W/C$  ratio leads to a decreasing age factor.
+
+- With the experimental part of the paper, it is illustrated that the non-steady state migration coefficient and the age factor are depending on many factors in the concrete composition such as the amount and type of cement, amount and type of filler, amount of water. In this paper, these factors were combined in one parameter: the capillary porosity. This parameter seemed a good tool to describe the migration coefficient and the age factor. If the capillary porosity is increasing, the migration coefficient is increasing and the age factor decreasing.
+
+## Acknowledgement
+
+The financial support for the post-doctoral project of the FWO-Flanders is greatly acknowledged.
+
+## References
+
+- [1] NT BUILD 492, Chloride migration coefficient from non-steady-state migration experiments; 1999.
+- [2] Mangat P, Molloy B. Prediction of long term chloride concentration in concrete. Mater Struct 1994;27:338–46.
+- [3] Boddy A, Bentz E, Thomas M, Hooton R. The University of Toronto chloride transport model: an overview and sensitivity study. Cem Concr Res 1999;29:827–37.
+- [4] CEB-FIP, Bulletin 34, model code for service life design; 2006.
+- [5] Takewaka K, Matsumoto S. Quality and cover thickness of concrete base don the estimation of chloride penetration in marine environments. In: Proceedings of 2nd international ACI conference on concrete in marine environment, Canada, ACI-109-17; 1988. p. 381–400.
+- [6] Lin S. Chloride diffusion in a porous concrete slab. Corrosion 1990;46(12):964–7.
+- [7] Sun Y, Chang T, Liang M. Kirchoff transformation analysis for determining time/depth dependent chloride diffusion coefficient in concrete. J Mater Sci 2008;43:1429–37.
+- [8] Luping T, Gulikers J. On the mathematics of time-dependent apparent chloride diffusion coefficient in concrete. Cem Concr Res 2007;37:589–95.
+- [9] Stanish K, Thomas MDA. The use of bulk diffusion tests to establish time-dependent concrete chloride diffusion coefficients. Cem Concr Res 2003;33(1):55–62.
+- [10] Nokken M, Boddy A, Hooton R, Thomas M. Time dependent diffusion in concrete—three laboratory studies. Cem Concr Res 2006;36:200–7.
+- [11] Bamforth P. The derivation of input data for modelling chloride ingress from eighth year UK coastal exposure trials. Mag Concr Res 1999;51(2):87–97.
+- [12] Song H, Lee C, Ann K. Factors influencing chloride transport in concrete structures exposed to marine environments. Cem Concr Compos 2008;30:113–21.
+- [13] Audenaert K. Transport mechanisms in self-compacting concrete in relation to carbonation and chloride penetration, PhD Thesis, Ghent University; 2006 [in Dutch].
+- [14] Audenaert K, Boel V, De Schutter G. Chloride migration in self compacting concrete. In: 5th International conference ConSec'07, 4–6 June 2007, Tours, France.
+- [15] Tang L. Chloride transport in concrete—measurement and prediction, P96–6. Göteborg: Chalmers University of Technology; 1996.
+- [16] Powers T, Brownyard T. Studies of the physical properties of hardened cement paste (nine parts). J Am Concr Inst 43;1946–1947.
+- [17] Brouwers H. The work of powers and brownyard revisited: part 1. Cem Concr Res 34;2004:1697–1716.
+- [18] Tang L, Sorensen H. Precision of the Nordic test methods for measuring chloride diffusion/migration coefficients of concrete. Mater Struct 2001;34:479–85.
+- [19] Frederiksen J, Geiker M. On an empirical model for estimation of chloride ingress into concrete. In: Nordic mini seminar on prediction models for chloride ingress and corrosion initiation in concrete structures, Göteborg; 2001. 15p.
+- [20] Tang L, Nilsson LO. Rapid determination of chloride diffusivity of concrete by applying an electric field. ACI Mater J 1992;89:49–53.
+- [21] Audenaert K, Boel V, De Schutter G. Chloride penetration in self compacting concrete by cyclic immersion. In: First international symposium on design, performance and use of self consolidating concrete, 26–28 May 2005 – Changsha, China.
+- [22] Yuan Q, De Schutter G, Shi C, Audenaert K. The relationship between chloride diffusion and migration coefficients in concrete. In: Sun W et al., editors. Proceedings of the 1st international conference on microstructure related durability of cementitious composites, Nanjing, China, RILEM Proceedings PRO 61, vol. 1, Bagnieux, France: RILEM Publications; 2008. p. 553–63.
+- [23] Otsuki N, Nagataki S, Nakashita K. Evaluation of AgNO<sub>3</sub> solution spray method for measurement of chloride penetration into hardened cements matrix materials. ACI Mater J 1992;89(6):587–92.
+- [24] van Breugel K. Simulation of hydration and formation of structure in hardening cement-based materials, PhD thesis, TU Delft; 1991. 295p.

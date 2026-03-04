@@ -1,0 +1,9 @@
+VALIDATION WARNING FOR: 80.pdf
+============================================================
+
+Status: PARTIAL (data extracted but has quality issues)
+
+Quality Flags: EXTRACTION_EMPTY
+
+Validation Issues:
+Extraction produced no data after all attempts

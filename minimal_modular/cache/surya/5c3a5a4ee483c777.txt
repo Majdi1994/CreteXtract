@@ -1,0 +1,572 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](64662465bba247703fdec49c8f3309f9_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+## Construction and Building Materials
+
+journal homepage: [www.elsevier.com/locate/conbuildmat](http://www.elsevier.com/locate/conbuildmat)
+
+![Check for updates button](0538daaa5583c23e17db3a12f2281a55_img.jpg)
+
+Check for updates button
+
+# Long-term durability of self-compacting high-performance concrete produced with waste materials
+
+Mohammed Abed\*, Rita Nemes
+
+Department of Construction Materials and Technologies, Budapest University of Technology and Economics, 1111 Budapest, Műegyetem rkp. 3, Hungary
+
+## H I G H L I G H T S
+
+- Durability performance of green SCHPC has been evaluated.
+- SCHPC is one of the favourable choices for utilising waste materials.
+- Significant saving of natural aggregate and cement due to the use of waste materials.
+- Waste perlite powder is an excellent cement replacing material.
+
+## A R T I C L E I N F O
+
+*Article history:*  
+Received 23 December 2018  
+Received in revised form 31 March 2019  
+Accepted 2 April 2019  
+Available online 5 April 2019
+
+*Keywords:*  
+Recycled concrete aggregate  
+Waste perlite powder  
+Chloride migration  
+Water absorption  
+Durability measurements  
+Long-term properties
+
+## A B S T R A C T
+
+Durability tests for twenty-one self-compacting high-performance concrete (SCHPC) mixtures have been conducted to investigate the impact of using coarse recycled concrete aggregate (RCA) and three other unprocessed waste powder materials: unprocessed waste fly ash (UWFA), waste perlite powder (WPP) and waste cellular concrete powder (WCCP). Chloride migration, water penetration and absorption, freeze/thaw resistance have been investigated at different ages up to 270 days and the results showed that using RCA has no significant effect on the durability properties of SCHPC when used up to 50%. Concretes produced using UWFA or WPP as a replacement of cement mass up to 15% showed excellent durability performance regardless if the coarse aggregate used was natural aggregate (NA) or RCA. SCHPC proved it can be produced as a green concrete, where the pozzolanic activity and the amorphous waste powder materials help the concrete resist aggressive environments. Using WCCP is not recommended for the purpose of enhancing the durability of SCHPC, as well as excessive replacement amounts of either WPP or UWFA. In general, the effects of both WPP and UWFA on durability properties became more significant due to the hydration proceeding with age.
+
+© 2019 Published by Elsevier Ltd.
+
+## 1. Introduction
+
+American Concrete Institute (ACI) defines durability as 'the ability of a material to resist weathering action, chemical attack, abrasion and other conditions of service' [1], which are serious phenomena that have to be considered at the conceptual design stage; appropriate materials must be selected taking into account the target environment for achieving good structural service life [2]. Lack of durability has economic implications for society, thus a model code for service life design has been introduced by the International Federation for Structural Concrete (fib) for considering durability degradation in the design stage by either their prevention or limitation [3]. Durability properties mainly depend on
+
+the properties of concrete ingredients, their mixing methods and proportions; in the case of self-compacting concrete (SCC), admixtures have a noticeable effect [4]. The term permeability is generally used to characterise the durability of concrete (e.g. water permeability, chloride migration and water absorption). Many researchers have concluded that the use of coarse recycled concrete aggregate (RCA) instead of coarse natural aggregate (NA) negatively affects the durability properties of concrete [5–9]. This effect is due to the fact that adhered mortar in RCA is more porous than is NA, as well as RCA itself could contain impurities that the original concrete absorbed during its service life, thereby affecting material service life. However, the durability of recycled aggregate concrete (RAC) could be enhanced by improvement in the mixing approach and incorporation of specific amounts of mineral admixtures.
+
+\* Corresponding author.
+
+E-mail addresses: [abed.mohammed@epito.bme.hu](mailto:abed.mohammed@epito.bme.hu) (M. Abed), [nemes.rita@epito.bme.hu](mailto:nemes.rita@epito.bme.hu) (R. Nemes).
+
+### 1.1. Durability of concrete
+
+The presence of water in concrete causes many durability problems, thus reducing the performance of concrete materials. The total reachable pore volume of the concrete could be estimated by the total volume of penetrable pores, which is tested via the water absorption by immersion test. Water absorption of RAC is higher than that of normal concrete, which is affected by the geometrical and physical properties, size and replacement amount of RCA in addition to the properties of the mortar [10]. However, water penetration is the flow of water through pores in concrete and thus provides information about the permeability of concrete [4]. Permeability is harmful if it exceeds its limitation, especially in reinforced concrete; many codes and researchers have defined the maximum allowable water penetration depth for durable concretes by 50 mm [11,12]. The source and quality of aggregates noticeably affect the permeability of concrete as well as the permeability of concrete decreases with an increase in concrete age [7]. Given that RAC has higher absorption than does NA concrete, RAC resists water penetration less than does the latter. High RCA substitution and water to binder (w/b) ratio cause an increase in the porosity of the interfacial transition zone (ITZ), thereby allowing for deep water penetration in RAC.
+
+Chloride migration is one of the most serious deterioration mechanisms and leads to reinforcement corrosion of reinforced concrete structures. Chloride migration depth refers to the depth of chloride ions which penetrate the concrete from the environment or are introduced into the concrete at the mixing stage [13]. For providing a realistic design and thus increasing chloride migration resistance; probabilistic-based approaches have been introduced [3]. Despite the fact that RAC generally resists chloride migration less than NA concrete due to the porous nature of RCA [14,15]; some researchers have observed that RCA affects chloride migration only slightly or even positively [16]. Incorporating mineral admixtures at the time of mixing, decreasing the w/b ratio and using polycarboxylic polymer-based superplasticisers are effective ways of enhancing the chloride migration and permeability resistance of RAC [17,18]. Thus, self-compacting high-performance concrete (SCHPC) produced by RCA and cement replacing materials (CRMs), which has large amounts of superplasticisers and a low w/b ratio, could be an excellent solution for the negative effect of RCA.
+
+One of the most common physical deteriorations of concrete in cold environments is the freezing/thawing, which causes serious damages and induces cracks in concrete structures. The freezing of water inside the capillary pore structure causes an increase in volume of approximately 9%, thus causing severe cracking and disruption of the concrete, especially if the pores in the concrete are close to saturation. Freezing/thawing damage comes in two types: a) internal frost damage which is caused by water freezing inside the body of the concrete and manifests through loss of compressive strength and change in weight; b) surface scaling which is caused by freezing of the concrete surface when it is in contact with weak saline solutions. The damage is characterised by the removal of small chips or flakes of material [2,12]. The addition of a specific amount of appropriately sized air voids allows for the accommodation of any increase in water volume in case of freezing. Thus, standards have recommended some limitation regarding air void parameters, such as the spacing factor between voids and minimum air content of the fresh mixture [19,20]. Susceptibility to freeze/thaw damage is affected by the concrete's composition, permeability, porosity, type, moisture content, age, air-entraining admixtures, workability, exposure environment and aggregate type. In the case of RAC, the freeze/thaw resistance depends on RCA quality and replacement ratio [9,21].
+
+## 2. Research significant
+
+The literature of the durability performance of SCC or the high-performance concrete (HPC) in the case of incorporation RCA is common. However, the studies that outline the combination of them together is infrequent. This study considers the utilization of the maximum possibility of three unconventional unprocessed waste powder materials as CRMs with/without incorporation of RCA for producing sustainable SCHPC versions. It also investigates their properties at short and long terms with respect to durability performance. In the case of using a high amount of powder content to produce HPC; SCHPC could be the right choice for utilizing the high powder content in filling and flowing abilities at the fresh stage, as well as decreasing the noise which resulted from using the mechanical vibrator, thus raising up the sustainability performance of concrete production.
+
+## 3. Materials and methods
+
+### 3.1. Cement and unprocessed waste powder materials
+
+Ordinary Portland Cement CEM I 42.5 N (OPC) was used to investigate purely the effect of the incorporated CRMs on concrete properties. Three different unprocessed waste powder materials have been used to partially replace the cement mass as CRMs, as presented in Table 1, whereas the chemical and physical properties of powder materials are presented in Table 2, tested in accordance with CEN EN 196-2 (2013) and MSZ 525-12 (2014) [22,23].
+
+UWFA is imported directly from the coal power station to the lab for using in the SCHPC production without any kind of processing, this type of fly ash rarely investigated at the literature [24–26], as well as the same in case of WCCP which produced as a result of cutting cellular concrete masonry. WPP is investigated at the literature as an aggregate replacing material or filler material [12,27,28], however in the present study is used as CRM. Fig. 1 shows the particle size distribution for all CRMs that were used in the present study. As can be seen, UWFA, WCCP and WPP-c have larger particles compared with cement, while WPP-s has a finer particle size distribution. The WPP used in the present study was a mixture containing 50% of WPP-c and 50% of WPP-s.
+
+While the results of X-ray diffraction for cement, UWFA, WPP and WCCP are shown in Fig. 2, where the high absorption factor is recorded for iron, which means a longer time is necessary to complete the hydration process of UWFA. The high  $\text{SiO}_2$  exists in amorphous form and burned albite. The hydrated phase in the cement is gypsum (dehydrate), but in UWFA it is anhydrite. However, the crystalline phases could be identified as:
+
+- **CEM I:**  $\text{Ca}_3\text{SiO}_5$  ( $\text{C}_3\text{S}$ , alite, hatrurite) as main crystalline component;  $\text{Ca}_2\text{SiO}_4$  ( $\text{C}_3\text{S}$ , belite, larnite) presence cannot be excluded; -  $\text{CaSO}_4 \cdot 2\text{H}_2\text{O}$  ( $\text{CSH}_2$ , gypsum); -  $\text{Ca}_4\text{Al}_2\text{Fe}_2\text{O}_{10}$  ( $\text{C}_4\text{AF}$ , brownmillerite),
+- **UWFA:** -  $\alpha\text{-SiO}_2$  ( $\text{S}$ ,  $\alpha\text{-quartz}$ ) as main crystalline component; -  $\text{Fe}_2\text{O}_3$  ( $\text{F}$ , hematite) also dominating crystalline component; -  $\text{CaSO}_4$  ( $\text{CS}$ , anhydrite); - plagioclase (feldspar, most probable heat-treated albite),
+- **WPP:** -  $\text{SiO}_2$  ( $\text{Ca}$ ,  $\text{Al}$  bearing cristobalite) as main crystalline component; - plagioclase (feldspar, most probable anorthite); - occurrence of various zeolitically hydrated minerals cannot be excluded,
+- **WCCP:** -  $\alpha\text{-SiO}_2$  ( $\text{S}$ ,  $\alpha\text{-quartz}$ ) as the main crystalline component; -  $\text{CaSO}_4$  ( $\text{CS}$ , anhydrite); - Hydrated mineral, called tobermorite 11A seems to explain several diffraction peaks.
+
+where; A: Alite ( $\text{C}_3\text{S}$ ). B: Belite ( $\text{C}_2\text{S}$ ). C: Brownmillerite ( $\text{C}_4\text{AF}$ ). D: Gypsum ( $\text{CSH}_2$ ). E: Gypsum Un-Hydrated ( $\text{CS}$ ). H: Hematite. K: Kaolinite. P: Plagioclase (Lattice). Q: Quartz. R: Phyllosilicates. S: Plagioclase (Anorthite). T: Tobermorite.
+
+**Table 1**
+
+The CRMs and their sources.
+
+| Waste powder material                 | Source                                                                                                                    |
+|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| Unprocessed waste fly ash (UWFA)      | Collected from a coal power station in Hungary (Visonta coal-fired thermal power station).                                |
+| Waste cellular concrete powder (WCCP) | Collected from a factory for cutting cellular concrete masonry in Hungary (Xella Magyarország Kft.).                      |
+| Waste perlite powder (WPP)            | Collected from the cutting of the raw perlite rock in Hungary with high and low specific surface areas (WPP-c and WPP-s). |
+
+**Table 2**  
+Chemical compositions and physical properties of cement and the CRMs.
+
+| Measured property                                               | CEM I | UWFA  | WPP-c | WPP-s | WCCP  |
+|-----------------------------------------------------------------|-------|-------|-------|-------|-------|
+| Density (g/cm <sup>3</sup> )                                    | 3.02  | 2.15  | 2.33  | 2.33  | 1.96  |
+| Specific surface area (cm <sup>2</sup> /g)                      | 3326  | 4323  | 843.3 | 4159  | 2513  |
+| Loss on ignition                                                | 3.0   | 1.95  | 2.8   | 1.21  | 9.25  |
+| SiO <sub>2</sub>                                                | 19.33 | 43.02 | 73.8  | 73.2  | 54.28 |
+| CaO                                                             | 63.43 | 15.07 | 1.7   | 1.06  | 22.81 |
+| MgO                                                             | 1.45  | 3.14  | 0.11  | 0.2   | 1.15  |
+| Fe <sub>2</sub> O <sub>3</sub>                                  | 3.42  | 14.17 | 2.57  | 2.6   | 2.16  |
+| Al <sub>2</sub> O <sub>3</sub>                                  | 4.67  | 15.6  | 13.8  | 16.6  | 5.09  |
+| SO <sub>3</sub>                                                 | 2.6   | 3.56  | –     | –     | 4.90  |
+| Chloride content                                                | 0.04  | 0.02  | –     | –     | 0.02  |
+| Free CaO                                                        | 0.71  | 0.37  | –     | –     | –     |
+| K <sub>2</sub> O                                                | 0.78  | –     | 4.01  | 3.5   | –     |
+| Na <sub>2</sub> O                                               | 0.33  | –     | 2.66  | 1.5   | –     |
+| TiO <sub>2</sub>                                                | –     | –     | 0.083 | 0.09  | –     |
+| Insoluble part in dilute hydrochloric acid and sodium carbonate | 0.26  | 49.72 | 92.07 | 86.19 | 33.02 |
+
+![Figure 1: Particle size distribution of cement and CRMs. The graph plots the percentage of material passing through a sieve (0 to 100%) against particle diameter in micrometers (0 to 90). Five curves are shown: CEM I (solid green line), UWFA (dashed green line), WCCP (dotted green line), WPP-s (dash-dot green line), and WPP-c (dashed green line). CEM I has the finest particles, followed by UWFA, WCCP, WPP-s, and WPP-c which has the coarsest particles.](a854aa286b14d26d27047ee5893ffaa7_img.jpg)
+
+Figure 1: Particle size distribution of cement and CRMs. The graph plots the percentage of material passing through a sieve (0 to 100%) against particle diameter in micrometers (0 to 90). Five curves are shown: CEM I (solid green line), UWFA (dashed green line), WCCP (dotted green line), WPP-s (dash-dot green line), and WPP-c (dashed green line). CEM I has the finest particles, followed by UWFA, WCCP, WPP-s, and WPP-c which has the coarsest particles.
+
+**Fig. 1.** Particle size distribution of cement and CRMs.
+
+The proposed CRMs were tested for the activation index of the compressive and flexural strength tests of cement paste samples with different incorporated amounts of the proposed CRMs (from 10% to 60% replacement) at the same w/b ratio of the SCHPC mixtures (w/b ratio = 0.35). Activity index is expressed by the ratio of the strength of the cement paste mixture containing CRMs replacement and strength of the reference mixture (only OPC), which expresses the hydration rate of the CRMs [29]. The specimens were tested at three curing age of 7, 28, and 90 days.
+
+Table 3 shows the activation indices for the six paste mixtures for each CRM where the following points could be concluded:
+
+- Replacing of cement by UWFA decreases the compressive strength linearly and the activation index increases by time in case of all replacing amount; however, a significant reduction in the strength has been occurred by replacing the cement with more than 30% of cement.
+- WPP or WCCP have a filler effect, their activation indices were showed that an increase in the age of specimens incorporating WPP or WCCP up to 30% increased the activity index. Otherwise, the behaviour of the activity index returned to decrease after 28 days.
+- UWFA needs a long time for observing its hydration activity, and WCCP showed better flexural strength activation index than compressive strength activation index.
+
+### 3.2. Aggregate
+
+The fine fraction of aggregate (0/4 mm) was natural river quartz sand in all mixes through the present study and its proportion was 45% while the coarse aggregate proportion was 55%. However, two types of coarse aggregate (4/16 mm) have been used in the present study; NA and RCA, which is produced from crushed concrete having average compressive strength 28–33 MPa. Production of RCA was conducted at the university's laboratory, where the waste concrete has been crushed and then sieved through mechanical sieves to produce a 4/16 mm size fraction of the aggregate. The waste concrete was the rubble of the tested cubes (after the compressive strength test) for research purpose, thus it is high-quality aggregate because that its original concrete was not exposed to the aggressive environment before.
+
+As presented in Table 4 the densities for both NA and RCA are close; however, the Los Angeles wear and water absorption of RCA are relatively higher compared with NA. Where the particle size distributions for the sand, NA and RCA are shown in Fig. 3.
+
+### 3.3. Mix design and methodology
+
+Twenty-one SCHPC mixtures incorporating RCA and CRMs were produced to conduct the present study, divided into seven series; the main differences between the series were the type and replacement amount of CRMs. For each series, there were three mixtures with three different replacement amounts of NA by RCA (0%, 25% and 50% by mass). The cement substitution ratios by CRMs were 0%, 15% and 30% by mass. All mixtures were based on the authors' initial optimization exercise for the project; they have a high powder content and low w/b ratio and they were constant for all mixtures: 500 kg/m<sup>3</sup> and 0.35, respectively. Moreover, extra water was added to the RAC's mixtures to compensate the water absorption capacity of RCA, where the RCA had 5.6% water absorption capacity by mass and it was used in the air-dry condition. All aggregates' blends were tested to meet the requirements of EN 12620:2002+A1 (2008) [30]. In addition, they were optimized to focus on the effect of CRMs and RCA dosages and avoid more variables (Fig. 4).
+
+A modified polycarboxylates aqueous solution superplasticiser (Sika ViscoCrete-5 Neu) has been used to achieve workable mixtures, which satisfy the European guidelines for SCC [31,32], this superplasticiser is recommended for SCC and high strength concrete. Where it was added for each series in the same amount to observe the effect of CRM on both NA concrete and RAC. The mixtures matrices are explained in Table 5, while the mixtures proportions are presented in Table 6 throughout the seven series.
+
+The total mixing time was four and a half minutes partitioned in three stages by using an electric concrete mixer. In the first stage, the aggregate and binder powders are mixed, in the second stage the water is added, and finally in the third stage, the superplasticiser is added. After 24 ± 2 h, the specimens were unmolded and stored under lime-saturated water for seven days after which they were moved to laboratory ambient conditions (20 °C ± 2 °C) until the time of testing.
+
+The following tests were carried out:
+
+- consistency tests on fresh mixtures which were checked by the slump flow and the V-funnel tests,
+- compressive strength which was tested at the age of 28, 90 and 270 days for a total of 252 cubes to express the mechanical performance of SCHPC,
+- durability tests which were tested at the age of 90 or/and 270 days for a total of 441 cubes and 84 cylinders. Table 7 shows the numbers and forms of the test specimens for each mixture.
+
+### 3.4. Water absorption
+
+Water absorption was measured by the immersion of two 150 × 150 × 150 mm cubes in water until the specimens were fully saturated, i.e. until they reached a constant mass. The specimens were then dried in an oven at 50–60 °C until completely dry, i.e. until constant mass. Relative masses were recorded for obtaining the water absorption after 90 days. Water absorption was determined according to ASTM C1585-13 [33].
+
+### 3.5. Water penetration
+
+Three 150 × 150 × 150 mm cubes were formed for each mixture at the ages of 90 and 270 days, and the surfaces of the cubes were adjusted to a water pressure of 5 bar for 72 h. The maximum penetration depth of the water could be measured for the market penetration front after the splitting of the cubic specimens into two halves. Water penetration depth under pressure was determined according to EN 12390-8:2009 [34].
+
+![X-ray diffraction (XRD) patterns for cement and various recycled coarse aggregates (RCMs). The y-axis is Intensity (cps) from 0 to 600, and the x-axis is 2Theta (°) from 5 to 80. Five curves are shown: WPP-s (black), WPP-c (red), WCCP (blue), UWFA (magenta), and CEM I (green). Peaks are labeled with letters: R, K, P, S, Q, T, D, H, E, A, B, C. The CEM I curve shows a prominent peak at approximately 31° 2Theta labeled 'A'.](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+X-ray diffraction (XRD) patterns for cement and various recycled coarse aggregates (RCMs). The y-axis is Intensity (cps) from 0 to 600, and the x-axis is 2Theta (°) from 5 to 80. Five curves are shown: WPP-s (black), WPP-c (red), WCCP (blue), UWFA (magenta), and CEM I (green). Peaks are labeled with letters: R, K, P, S, Q, T, D, H, E, A, B, C. The CEM I curve shows a prominent peak at approximately 31° 2Theta labeled 'A'.
+
+Fig. 2. X-ray diffraction of cement and the CRMs.
+
+**Table 3**  
+Activity indices of the CRMs.
+
+| Replacement of cement (%) | Activity index of compressive strength (%) |         |         | Activity index of compressive strength (%) |         |         | Activity index of flexural strength (%) |         |         |
+|---------------------------|--------------------------------------------|---------|---------|--------------------------------------------|---------|---------|-----------------------------------------|---------|---------|
+|                           | UWFA                                       | 28 days | 90 days | WPP                                        | 28 days | 90 days | WCCP                                    | 28 days | 90 days |
+| Test age                  | 7 days                                     | 28 days | 90 days | 7 days                                     | 28 days | 90 days | 7 days                                  | 28 days | 90 days |
+| 0                         | 100                                        | 100     | 100     | 100                                        | 100     | 100     | 100                                     | 100     | 100     |
+| 10                        | 81.83                                      | 84.92   | 88.22   | 118.24                                     | 121.45  | 123.65  | 153.73                                  | 147.73  | 136.13  |
+| 20                        | 64.93                                      | 70.17   | 73.00   | 95.48                                      | 99.17   | 108.47  | 137.24                                  | 139.52  | 140.07  |
+| 30                        | 55.86                                      | 57.66   | 59.73   | 81.83                                      | 85.00   | 90.10   | 110.67                                  | 127.45  | 127.49  |
+| 40                        | 37.20                                      | 44.88   | 47.40   | 64.93                                      | 70.17   | 67.00   | 89.09                                   | 100.27  | 88.54   |
+| 50                        | 32.09                                      | 32.52   | 37.43   | 39.14                                      | 35.78   | 32.99   | 87.39                                   | 83.52   | 87.07   |
+| 60                        | 18.18                                      | 19.53   | 21.27   | 18.19                                      | 19.53   | 15.11   | 61.24                                   | 68.78   | 64.34   |
+
+**Table 4**  
+Properties of recycled coarse aggregate.
+
+| Physical tests               | NA (4/16) | RCA (4/16) |
+|------------------------------|-----------|------------|
+| Water absorption (%)         | 1.0       | 5.6        |
+| Los Angeles wear (%)         | 26.3      | 36.1       |
+| Density (kg/m <sup>3</sup> ) | 2640      | 2612       |
+
+tion could be created. The chloride migration coefficient could then be calculated by the spraying of a silver nitrate solution on the freshly split specimens and measurement of the chloride migration depth. The formula used for calculating the chloride migration coefficient is shown in Equation (1) [35]:
+
+$$D_{nssm} = \frac{0.0239 \times (273 + T) \times L}{(U - 2) \times t} \left( x_d - \sqrt{\frac{(273 + T) \times L \times x_d}{U - 2}} \right) \quad (1)$$
+
+where  $D_{nssm}$  is the non-steady-state migration coefficient,  $\times 10^{-12} \text{ m}^2/\text{s}$ ;  $U$  is the absolute value of the applied voltage, V;  $T$  is the average value of the initial and final temperatures in the anolyte solution, °C;  $L$  is the thickness of the specimen, mm;  $x_d$  is the average value of the penetration depths, mm; and  $t$  is the test duration, h.
+
+The catholyte solution is 10% NaCl by mass in tap water and the anolyte solution is 0.3% NaOH in distilled water. The catholyte and anolyte solutions were applied on two cut-surface cylindrical specimens with 50 mm height and 100 mm diameter prepared according to Nordtest Build 492 for each mixture. The test was conducted at 90 and 270 days. On the basis of the value of the chloride
+
+### 3.6. Chloride migration
+
+For testing the chloride migration resistance of concrete, the rapid chloride migration test (RCM) was applied in accordance with Nordtest Build 492 [35]. Using RCM, the value of the chloride migration coefficient could be measured. This value quantitatively measures the resistance of the tested material to chloride migration for service life calculations. A cathodic-anodic reaction was produced for the transported chloride ions as a result of the external electrical currents, where the migra-
+
+![Fig. 3. Grading curves of sand, NA and RCA. This is a line graph showing the percentage of material passing through different sieve sizes for three types of aggregate: Natural Aggregate (NA) with 0/4 mm and 4/16 mm sizes, and Recycled Concrete Aggregate (RCA) with 4/16 mm size. The x-axis represents the sieve size in mm on a logarithmic scale from 0.063 to 125. The y-axis represents the passing percentage from 0 to 100. The 0/4 mm NA curve is the steepest, reaching 100% passing at approximately 4 mm. The 4/16 mm NA curve is flatter, reaching 100% passing at approximately 16 mm. The RCA curve is the flattest, reaching 100% passing at approximately 31.5 mm.](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Fig. 3. Grading curves of sand, NA and RCA. This is a line graph showing the percentage of material passing through different sieve sizes for three types of aggregate: Natural Aggregate (NA) with 0/4 mm and 4/16 mm sizes, and Recycled Concrete Aggregate (RCA) with 4/16 mm size. The x-axis represents the sieve size in mm on a logarithmic scale from 0.063 to 125. The y-axis represents the passing percentage from 0 to 100. The 0/4 mm NA curve is the steepest, reaching 100% passing at approximately 4 mm. The 4/16 mm NA curve is flatter, reaching 100% passing at approximately 16 mm. The RCA curve is the flattest, reaching 100% passing at approximately 31.5 mm.
+
+Fig. 3. Grading curves of sand, NA and RCA.
+
+![Fig. 4. Grading curves of aggregate blends. This is a log-log plot showing the percentage of material passing through different particle diameters for three aggregate blends: 0% RCA Blend, 25% RCA Blend, and 50% RCA Blend. The x-axis represents the particle diameter in mm on a logarithmic scale from 0.01 to 1000. The y-axis represents the passing percentage from 0 to 100. The 0% RCA Blend curve is the steepest, reaching 100% passing at approximately 10 mm. The 25% RCA Blend curve is flatter, reaching 100% passing at approximately 20 mm. The 50% RCA Blend curve is the flattest, reaching 100% passing at approximately 50 mm. Two standard limit curves, (A) and (B), are also shown for comparison.](b15e3860e0c96ed16ce77f032da6f107_img.jpg)
+
+Fig. 4. Grading curves of aggregate blends. This is a log-log plot showing the percentage of material passing through different particle diameters for three aggregate blends: 0% RCA Blend, 25% RCA Blend, and 50% RCA Blend. The x-axis represents the particle diameter in mm on a logarithmic scale from 0.01 to 1000. The y-axis represents the passing percentage from 0 to 100. The 0% RCA Blend curve is the steepest, reaching 100% passing at approximately 10 mm. The 25% RCA Blend curve is flatter, reaching 100% passing at approximately 20 mm. The 50% RCA Blend curve is the flattest, reaching 100% passing at approximately 50 mm. Two standard limit curves, (A) and (B), are also shown for comparison.
+
+Fig. 4. Grading curves of aggregate blends.
+
+**Table 5**  
+Concrete mixtures' matrices.
+
+| Series #   | Replacement of cement | 0% RA replacement of coarse aggregate | 25% RA replacement of coarse aggregate | 50% RA replacement of coarse aggregate |
+|------------|-----------------------|---------------------------------------|----------------------------------------|----------------------------------------|
+| Series I   | 0%                    | RA0                                   | RA25                                   | RA50                                   |
+| Series II  | 15% UWFA              | F15RA0                                | F15RA25                                | F15RA50                                |
+| Series III | 30% UWFA              | F30RA0                                | F30RA25                                | F30RA50                                |
+| Series IV  | 15% WCCP              | C15RA0                                | C15RA25                                | C15RA50                                |
+| Series V   | 30% WCCP              | C30RA0                                | C30RA25                                | C30RA50                                |
+| Series VI  | 15% WPP               | P15RA0                                | P15RA25                                | P15RA50                                |
+| Series VII | 30% WPP               | P30RA0                                | P30RA25                                | P30RA50                                |
+
+migration coefficient, Heirman et al. [36], classified the behaviour of concrete based on the value of the non-steady-state migration coefficient where if it is higher 16.1012 m<sup>2</sup>/s it is classified as not suitable.
+
+The major differences between the Nordtest Build 492 standard [35] and ASTM C1202 [37] are concentration of NaCl solution, the voltage used across the electrodes, and the test duration, where in case of RCM it is from 6 to 96 h, while it is 6 h in case of rapid chloride migration test which presented in ASTM C 1202.
+
+### 3.7. Freeze/thaw tests method
+
+Internal frost damage and surface scaling tests were conducted for all concrete mixtures after 270 days, when all mixtures were considered non-air-entrained SCHPC. On the 270th day, the effect of CRMs could be more significant than on earlier days, especially because the used CRMs were pure waste materials, whose effects consume long observation times.
+
+#### 3.7.1. Internal frost damage
+
+The residual compressive strength after 50 and 150 freeze/thaw cycles was investigated on the basis of MSZ 4715-3 (1972) with use of the 150 × 150 × 150 mm cube specimens [38]. Nine cubes for each concrete mixture type were used in the test. This type of test is applied for determining the frost resistance of a vertical structure. This test was applied through the following steps.
+
+1. The cubes were submerged in water until full saturation.
+2. For each concrete type, three cubes were left in water, and six cubes were placed in a laboratory freezer until 50 cycles (for three cubes) and 150 cycles (for the three remaining cubes).
+3. One cycle involved 2 h of cooling, 2 h of freezing at -20 °C, 2 h of thawing and 2 h at +20 °C in accordance to CEN/TR 15177 (2006) [39]. In the freezing phase, the specimens were surrounded by air, whereas during the melting phase, the freezer compartment was filled with water.
+
+**Table 6**  
+Concrete mixing proportions.
+
+| Name of mixture                    | CEM I 42.5N | CRM | Proportions in kg/m <sup>3</sup> |                  |     |                  |       |
+|------------------------------------|-------------|-----|----------------------------------|------------------|-----|------------------|-------|
+|                                    |             |     | Fine aggregate                   | Coarse aggregate |     | Superplasticizer | Water |
+|                                    |             |     |                                  | N. Sand          | NA  |                  |       |
+|                                    |             |     | 0/4                              | 4/16             |     |                  |       |
+| <i>Series I (without any CRMs)</i> |             |     |                                  |                  |     |                  |       |
+| RA0                                | 500         | 0   | 783                              | 939              | 0   | 1.5              | 175   |
+| RA25                               | 500         | 0   | 783                              | 704              | 230 | 1.5              | 175   |
+| RA50                               | 500         | 0   | 783                              | 470              | 460 | 1.5              | 175   |
+| <i>Series II (15% UWFA)</i>        |             |     |                                  |                  |     |                  |       |
+| F15RA0                             | 425         | 75  | 767                              | 920              | 0   | 2                | 175   |
+| F15RA25                            | 425         | 75  | 767                              | 690              | 226 | 2                | 175   |
+| F15RA50                            | 425         | 75  | 767                              | 460              | 251 | 2                | 175   |
+| <i>Series III (30% UWFA)</i>       |             |     |                                  |                  |     |                  |       |
+| F30RA0                             | 350         | 150 | 751                              | 901              | 0   | 3                | 175   |
+| F30RA25                            | 350         | 150 | 751                              | 475              | 221 | 3                | 175   |
+| F30RA50                            | 350         | 150 | 751                              | 451              | 442 | 3                | 175   |
+| <i>Series IV (15% WCCP)</i>        |             |     |                                  |                  |     |                  |       |
+| C15RA0                             | 425         | 75  | 766                              | 919              | 0   | 1.7              | 175   |
+| C15RA25                            | 425         | 75  | 766                              | 690              | 225 | 1.7              | 175   |
+| C15RA50                            | 425         | 75  | 766                              | 459              | 451 | 1.7              | 175   |
+| <i>Series V (30% WCCP)</i>         |             |     |                                  |                  |     |                  |       |
+| C30RA0                             | 350         | 150 | 750                              | 899              | 0   | 3.25             | 175   |
+| C30RA25                            | 350         | 150 | 750                              | 674              | 220 | 3.25             | 175   |
+| C30RA50                            | 350         | 150 | 750                              | 451              | 442 | 3.25             | 175   |
+| <i>Series VI (15% WPP)</i>         |             |     |                                  |                  |     |                  |       |
+| P15RA0                             | 425         | 75  | 774                              | 928              | 0   | 3                | 175   |
+| P15RA25                            | 425         | 75  | 774                              | 697              | 228 | 3                | 175   |
+| P15RA50                            | 425         | 75  | 774                              | 464              | 455 | 3                | 175   |
+| <i>Series VII (30% WPP)</i>        |             |     |                                  |                  |     |                  |       |
+| P30RA0                             | 350         | 150 | 766                              | 918              | 0   | 3.75             | 175   |
+| P30RA25                            | 350         | 150 | 766                              | 688              | 225 | 3.75             | 175   |
+| P30RA50                            | 350         | 150 | 766                              | 459              | 450 | 3.75             | 175   |
+
+**Table 7**
+
+The numbers and forms of the test specimens for each mixture.
+
+| Test                  | Specimen                  | Age [month] |       |      |
+|-----------------------|---------------------------|-------------|-------|------|
+|                       |                           | one         | three | nine |
+| Compressive strength  | Cube (150 × 150 × 150 mm) | 4           | 4     | 4    |
+| Water absorption      |                           | –           | 2     | –    |
+| Water permeability    |                           | –           | 3     | 3    |
+| Internal frost damage |                           | –           | –     | 4    |
+| Surface scaling       |                           | –           | –     | 9    |
+| Chloride migration    | Cylinder (Ø100-50 mm)     | –           | 2     | 2    |
+
+4. After the freezing cycles were applied on the specimens in the given number, the specimens were left in water for three days to prevent any residual freezing from occurring inside them.
+
+5. Finally, uniaxial compressive strength testing was performed on the samples.
+
+#### 3.7.2. Surface scaling
+
+Surface scaling was evaluated according to CEN/TS 12390-9 (2016) (slab test) [40]. The original concept applied for conducting this test was based on determining the amount of scaled material resulting from 56 repeated cycles of freezing and thawing. The tested surface had to be in contact with a 3% NaCl solution. The more weight was measured, the higher the scaling. Four 150 × 150 × 150 mm cube specimens were cut in half and used in the test. The followed standard recommends the evaluation to be based on the results of the sawn surface while the other sides, which were not subjected to the test liquid, have to be isolated. A 3% NaCl solution was placed on the tested surface for each specimen in 5 mm thickness and then placed in the freezer for the freeze/thaw cycles. Each cycle comprised 6 h of cooling, 6 h at -20 °C, 6 h of thawing and 6 h at +20 °C. After 7, 14, 28 and 56 cycles, the specimens were removed from the freezer, and the scaled material from the tested surface was removed and weighed.
+
+## 4. Results and discussion
+
+The consistency of the fresh concrete mixtures has been tested by slump flow (slump diameter in cm) and V-Funnel (flow time in
+
+sec) to verify the achievement of SCC properties, all mixtures have satisfied the European guidelines of SCC [31,32]. The results of the fresh properties are shown in Fig. 5, which shows that using any of the proposed CRMs affect the fresh properties negatively based on the changing of the powder grading curves and the surface area of the particles of CRMs themselves, however, the effect of RCA is not significant and those results agreed with many previous studies [26,27,41].
+
+Four 150 × 150 × 150 mm cubes have been tested in accordance to EN 12390-3 (2009) [42] by a universal closed-loop hydraulic testing machine at a constant loading rate of 11.25 kN/s for presenting the compressive strength, where the rate of strength gain in RAC was higher after one month compared with NA concrete [43–45]. Fig. 6 shows the compressive strength results after 28, 90 and 270 days for all the twenty-one mixtures; by increasing the RCA dosage up to 50% the compressive strength increased as well. The increased roughness, porosity and specific surface of the RCA contribute to enhancing interconnection between the RCA and the new mortar than for the NA concrete and enables a better mechanical bonding between the cement matrix and the RCA [46,47]. As well as the quality of RCA itself
+
+![Figure 5: Flow time and slump flow. This dual-axis chart shows flow time in seconds (left axis, 0-14) and slump flow in cm (right axis, 0-80) for various concrete mixtures. The mixtures are grouped by type: R (0, 25, 50), F (15, 30), C (15, 30), and P (15, 30). Within each group, they are ordered by RCA replacement percentage (0, 25, 50). Flow time is represented by a line with circular markers, and slump flow is represented by vertical bars. Flow time generally decreases as RCA replacement increases, while slump flow remains relatively stable.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+Figure 5: Flow time and slump flow. This dual-axis chart shows flow time in seconds (left axis, 0-14) and slump flow in cm (right axis, 0-80) for various concrete mixtures. The mixtures are grouped by type: R (0, 25, 50), F (15, 30), C (15, 30), and P (15, 30). Within each group, they are ordered by RCA replacement percentage (0, 25, 50). Flow time is represented by a line with circular markers, and slump flow is represented by vertical bars. Flow time generally decreases as RCA replacement increases, while slump flow remains relatively stable.
+
+Fig. 5. Flow time and slump flow.
+
+![Figure 6: Compressive strength. This bar chart shows compressive strength in MPa (0-100) for various concrete mixtures at 28, 90, and 270 days. The mixtures are grouped by type: R (0, 25, 50), F (15, 30), C (15, 30), and P (15, 30). Within each group, they are ordered by RCA replacement percentage (0, 25, 50). Strength increases over time for all mixtures, with higher RCA replacement generally leading to higher strength.](c64e9e9f3b0b828a5f6ac70441877764_img.jpg)
+
+Figure 6: Compressive strength. This bar chart shows compressive strength in MPa (0-100) for various concrete mixtures at 28, 90, and 270 days. The mixtures are grouped by type: R (0, 25, 50), F (15, 30), C (15, 30), and P (15, 30). Within each group, they are ordered by RCA replacement percentage (0, 25, 50). Strength increases over time for all mixtures, with higher RCA replacement generally leading to higher strength.
+
+Fig. 6. Compressive strength.
+
+plays an important role in enhancing the mechanical performance of RAC [41]. However, using up to 15% replacement of cement by any of the proposed CRMs does not change the mechanical properties of SCHPC significantly or even enhances them as in the case of using WPP. The reason behind the performance improvement of SCHPC by incorporating 15% of CRMs with/without RCA is discussed in details in the following sections.
+
+### 4.1. Water absorption
+
+Results regarding water absorption at atmospheric pressure after 90 days for all concrete mixtures are presented in Fig. 7. The water absorption varied slightly with an increase in the replacement amount of RCA, which increased by 18.53% with a 50% replacement of NA by RCA; this finding agreed with those from
+
+![Figure 7: Water absorption. This line chart shows water absorption in % (0-7) for various concrete mixtures at 90 days. The mixtures are grouped by type: R (0, 25, 50), F (15, 30), C (15, 30), and P (15, 30). Within each group, they are ordered by RCA replacement percentage (0, 25, 50). Water absorption generally increases as RCA replacement increases, with some fluctuations within groups.](797231cfee084ca299de599340240401_img.jpg)
+
+Figure 7: Water absorption. This line chart shows water absorption in % (0-7) for various concrete mixtures at 90 days. The mixtures are grouped by type: R (0, 25, 50), F (15, 30), C (15, 30), and P (15, 30). Within each group, they are ordered by RCA replacement percentage (0, 25, 50). Water absorption generally increases as RCA replacement increases, with some fluctuations within groups.
+
+Fig. 7. Water absorption.
+
+previous researchers who studied the water absorption of SCC on RAC [48–51]. However, the water absorption in the present work was small and merely achieved the suggested limitations of SCHPC mainly due to the low w/b ratio. A low w/b ratio results in a less volume of pores, thus decreasing water absorption. In addition to the aggregate type, the binder type significantly influences the degree of water absorption [52,53].
+
+Fig. 7 shows that the concrete containing WCCP had the highest water absorption values. This finding was due to the large particle size and high water absorption of WCCP and could be related to the fact that WCCP's pozzolanic activity was lower than those of UWFA and WPP. Researchers who investigated the using of WPP as a filler material in SCC observed an increase in the water absorption of SCC [12]. Meanwhile, Dawood [54], reported an increase in water absorption capacity for concretes containing expanded perlite as a partial substitution for natural sand. The present study showed that the inclusion of WPP as cement substitute on day 90 decreased the water absorption as a result of its pozzolanic activity, which converted the  $\text{Ca}(\text{OH})_2$  to extra calcium silicate hydrate in the accessible pore microstructure of the hardened cement paste [12]. Using UWFA decreased the water absorption capacity of RAC mainly due to the material's pozzolanic activity, which was enhanced due to the water added for compensating the water absorption capacity of RCA. This behaviour could also be related to the grading particle distribution of UWFA, which helped in filling the microcracks and pores of RCA.
+
+### 4.2. Water penetration
+
+According to Hedegaard and Hansen [55], concrete is watertight for all practical purposes when the maximum water penetration depth is less than 50 mm. In the case of SCC, the filling effect reduces the interconnectivity of the pore microstructure, thereby resulting in lower penetration depths compared with that of normal vibrated concrete [12]. Given the high water absorption of RCA, RAC had deeper penetration compared with NA concrete, but in the case of using RCA in SCHPC, this negative effect was decreased with the use of a low w/b ratio [6,11].
+
+Fig. 8 shows that all mixtures were watertight regardless of the age of testing. At nine months of age, the water penetration depth decreased due to hydration of the binder with age, which improved permeability. The results also varied depending on the combination of aggregate type and CRMs. WPP performed the best, and this observation could be related to its fine particles, which is agreed with El Mir and Nehme [12]. UWFA significantly better performance at the age of 270 days due to the additional pozzolanic
+
+activity. The pores were apparently decreased by the use of UWFA but remained interconnected on day 90, when the water absorption decreased but the water permeability increased. However, on day 270, its behaviour returned to be matched due to the progress of the pozzolanic activity. The use of WCCP of up to 15% was therefore favourable, but up to 30% showed the worst water penetration resistance due to the material's big particle sizes and high absorption. The results for water penetration and absorption exhibited nearly the same tendency, which showed a strong relationship between the absorption capacity and penetration resistance of the concrete in case of using each CRM separately.
+
+### 4.3. Chloride migration
+
+It has been observed through the literature that RAC has poorer chloride migration resistance compared with NA concrete, and this is justified by the absorption capacity of the used RCA [6,56]. Curing age and w/b ratio highly influence resistance to chloride migration [11], where the microstructure becomes increasingly dense with age [57]. As shown in Fig. 9, the chloride migration coefficient for the reference mixture was relatively high mainly due to the use of OPC (CEM I 42.5 N), whose chloride ion binding capacity is lower than those of other types of cement [58]. OPC was used in the present study for investigating the exact effect of the proposed CRMs on the durability properties of SCHPC.
+
+The results for RAC were surprising; with replacement of NA with up to 50% RCA, the resistance to chloride migration increased. This outcome could be related to the low absorption capacity and permeability of RAC or the possibility of advanced hydration of the adhered mortar on RCA. Matias et al. [17], observed that using a polycarboxylic polymer-based superplasticiser is an effective way of enhancing the chloride migration resistance of RAC. In the current work, the use of UWFA up to 30% showed remarkable chloride migration resistance on day 270 and good resistance on day 90. According to Somna et al. and Kisku et al. [4,59,60], the chloride migration resistance of RAC was enhanced with use of fly ash due to the absorption of chloride ions by the hydrated product (C-S-H), which forms Friedel's salt by blocking the ingress path and the presence of  $\text{C}_3\text{A}$  in the fly ash.
+
+With the use of UWFA up to 30%, the chloride migration coefficient became nearly zero. Meanwhile, the adoption of WPP also enhanced the chloride migration resistance due to its ability to refine the pore size. The use of a hydrated product with low w/b ratio, such as WPP, decreases the absorption and permeability of SCHPC, thus enhancing chloride migration resistance. The pozzolanic activity provided by UWFA and WPP improves the pore
+
+![Bar chart showing Water penetration depth (mm) for various concrete mixtures at 90 days and 270 days. The mixtures are categorized by RCA content (0, 25, 50) and CRM type (F, C, P). The y-axis ranges from 0 to 50 mm. Generally, penetration depth decreases with age and increases with RCA content and CRM type.](68aa26525c9346e4590a15c75d394e9d_img.jpg)
+
+| Mixture | 90 days (mm) | 270 days (mm) |
+|---------|--------------|---------------|
+| R40     | 10           | 11            |
+| R40     | 11           | 12            |
+| R25     | 12           | 13            |
+| R40     | 13           | 14            |
+| R50     | 14           | 15            |
+| F15R40  | 12           | 13            |
+| F15R40  | 13           | 14            |
+| F15R25  | 14           | 15            |
+| F15R50  | 15           | 16            |
+| F30R40  | 17           | 18            |
+| F30R40  | 18           | 19            |
+| F30R25  | 19           | 20            |
+| F30R50  | 20           | 21            |
+| C15R40  | 12           | 13            |
+| C15R40  | 13           | 14            |
+| C15R25  | 14           | 15            |
+| C15R50  | 15           | 16            |
+| C30R40  | 19           | 20            |
+| C30R40  | 20           | 21            |
+| C30R25  | 21           | 22            |
+| C30R50  | 30           | 22            |
+| P15R40  | 12           | 13            |
+| P15R40  | 13           | 14            |
+| P15R25  | 14           | 15            |
+| P15R50  | 15           | 16            |
+| P30R40  | 12           | 13            |
+| P30R40  | 13           | 14            |
+| P30R25  | 14           | 15            |
+| P30R50  | 15           | 16            |
+
+Bar chart showing Water penetration depth (mm) for various concrete mixtures at 90 days and 270 days. The mixtures are categorized by RCA content (0, 25, 50) and CRM type (F, C, P). The y-axis ranges from 0 to 50 mm. Generally, penetration depth decreases with age and increases with RCA content and CRM type.
+
+Fig. 8. Water penetration depth.
+
+![Bar chart showing Chloride migration coefficient (10^-12 m^2/s) for various concrete mixtures at 90 and 270 days. The mixtures are categorized by RCA content (0%, 25%, 50%) and CRM type (none, UWFA, WPP, WCCP). The y-axis ranges from 0 to 30. The x-axis lists mixtures: R40, R42.5, R450, F15RA0, F15RA25, F15RA50, F30RA0, F30RA25, F30RA50, C15RA0, C15RA25, C15RA50, C30RA0, C30RA25, C30RA50, P15RA0, P15RA25, P15RA50, P30RA0, P30RA25, P30RA50. For each mixture, two bars represent 90 days (light green) and 270 days (dark green).](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+| Mixture | 90 days (10 <sup>-12</sup> m <sup>2</sup> /s) | 270 days (10 <sup>-12</sup> m <sup>2</sup> /s) |
+|---------|-----------------------------------------------|------------------------------------------------|
+| R40     | 12                                            | 11                                             |
+| R42.5   | 10                                            | 9                                              |
+| R450    | 7                                             | 6                                              |
+| F15RA0  | 5                                             | 4                                              |
+| F15RA25 | 4                                             | 3                                              |
+| F15RA50 | 3                                             | 2                                              |
+| F30RA0  | 3                                             | 2                                              |
+| F30RA25 | 2                                             | 1                                              |
+| F30RA50 | 1                                             | 0.5                                            |
+| C15RA0  | 17                                            | 15                                             |
+| C15RA25 | 14                                            | 13                                             |
+| C15RA50 | 13                                            | 11                                             |
+| C30RA0  | 27                                            | 26                                             |
+| C30RA25 | 26                                            | 24                                             |
+| C30RA50 | 24                                            | 22                                             |
+| P15RA0  | 9                                             | 8                                              |
+| P15RA25 | 6                                             | 5                                              |
+| P15RA50 | 4                                             | 3                                              |
+| P30RA0  | 13                                            | 12                                             |
+| P30RA25 | 4                                             | 3                                              |
+| P30RA50 | 3                                             | 2                                              |
+
+Bar chart showing Chloride migration coefficient (10^-12 m^2/s) for various concrete mixtures at 90 and 270 days. The mixtures are categorized by RCA content (0%, 25%, 50%) and CRM type (none, UWFA, WPP, WCCP). The y-axis ranges from 0 to 30. The x-axis lists mixtures: R40, R42.5, R450, F15RA0, F15RA25, F15RA50, F30RA0, F30RA25, F30RA50, C15RA0, C15RA25, C15RA50, C30RA0, C30RA25, C30RA50, P15RA0, P15RA25, P15RA50, P30RA0, P30RA25, P30RA50. For each mixture, two bars represent 90 days (light green) and 270 days (dark green).
+
+Fig. 9. Chloride migration coefficient.
+
+microstructure and thus the concrete's ability to resist the migration of chloride ions; it has also been observed that utilising WPP as a filler in SCC allows for a considerably better chloride migration resistance than that of normal vibrated concrete [12]. The worst case was recorded in the case of WCCP, which proved that it is not convenient for use for chloride migration resistance. The mixtures incorporating WCCP were classified moderately resistant with cement replacement of up to 15%, and they were not suitable at 30% cement replacement. Thus, using WCCP is not recommended for enhancing durability properties. This behaviour was mainly due to the big particles of WCCP. Nearly all migration coefficient results obtained for the UWFA and WPP mixtures fell into the 'good or very good resistance against chloride ingress' category regardless of the type of aggregate; they also achieved the specified criteria for SCHPC. Fig. 10 shows the three samples of SCHPC after RCM test. They incorporated of 25% RCA, those samples are F30RA25, P30RA25, and C30RA25. The chloride migration distance was clearly shown in each case by observing the light grey colour at the right part of each specimen.
+
+### 4.4. Freeze/thaw tests
+
+The use of RCA had nearly no influence on the freeze/thaw resistance of SCHPC. In the case of the internal frost damage test, the residual compressive strength decreased only slightly, which could thus be neglected. The main reason for this slight reduction could be related to the change in the pore distribution caused by the use of RCA [61–63]. The surface scaling test showed that the scaled materials decreased slightly with an increase in RCA content due to the strong ITZ between the aggregate and the old mortar and between the new and old mortars in the case of SCHPC [64]. SCHPC
+
+could enhance the freeze/thaw resistance more than could ordinary concrete due to the low w/b ratio and use of superplasticiser [65,66]. No significant differences in weight were found after the freeze/thaw cycles.
+
+All concrete mixtures were non-air-entrained concrete, and the adoption of an air-entrained agent provides better performance compared with the presented results. The mixture with CRMs could give a better response and reach in comparison with the reference mixture. The air-entrained agent could also enhance freeze/thaw resistance as the CRMs decrease the small voids and eliminate the air voids below 300  $\mu\text{m}$  [57,67–69].
+
+The use of up to 15% UWFA or WPP performed well in resisting freeze/thaw; UWFA and WPP contributed to refining the microstructure and reducing the connectivity of the pores due to their pozzolanic activity, thereby creating an increased amount of calcium silicate hydrate gel and thus filling pore spaces. In both cases, in addition to the case of using RCA without CRM, the amounts of scaled material after 28 and 56 cycles were below the commonly assumed acceptable performance (mass of scaled material  $\le 1 \text{ kg/m}^2$ ).
+
+For all mixtures (except the mixtures incorporated 30% of WCCP) the residual strengths after the internal frost damage were less the 30% and 20% after 50 and 150 freeze/thaw cycles respectively, which satisfied the recommendations for the different exposure environments [38,40]. WCCP is not recommended for use in cold environments; this material contributed to decreasing the freeze/thaw resistance of the concrete, which consequently deteriorated significantly, however, its performance could be improved with a reduced usage amount. Figs 11 and 12 show the results regarding the residual compressive strength after the internal frost damage test and the scaled materials after application of the surface scaling test, respectively.
+
+Using the high-quality RCA enhances the adhesion between the new mortar and the adhered mortar of RCA. Likewise, it improves the properties of SCC especially if it has a high strength grade [50], and the same effect has been observed in the case of HPC [70]. Irregular grains cause a stress concentration and enhance the properties of SCHPC [71]. The authors investigated the ITZ between the aggregate and the mortar in SCHPC with/without incorporating RCA by using scanning electron microscope (SEM) images. Whereas the observation of the ITZ was clearly defined by specifying the differences between the natures of the materials (NA and the new mortar). However, in the case of using RCA (porous materials), it was difficult to specify the ITZ, which sequentially emerge between the old and new mortar. Furthermore, the close chemical composition made the investigation of the ITS hard to investigate.
+
+![Figure 10: Three pairs of concrete samples are shown on a wooden surface. Each pair consists of a larger, darker sample on the left and a smaller, lighter-colored sample on the right. Below each pair is a small white label with handwritten text: 'UWFA', 'WPP', and 'WCCP' respectively. The labels indicate the type of CRM used in the concrete mixtures.](6786ba12e3eceb3cf496108a02a37f09_img.jpg)
+
+Figure 10: Three pairs of concrete samples are shown on a wooden surface. Each pair consists of a larger, darker sample on the left and a smaller, lighter-colored sample on the right. Below each pair is a small white label with handwritten text: 'UWFA', 'WPP', and 'WCCP' respectively. The labels indicate the type of CRM used in the concrete mixtures.
+
+Fig. 10. Effect of CRMs on the chloride migration resistance.
+
+![Bar chart showing Residual compressive strength (MPa) for various mixtures (R40, R25, R50, F15R40, F15RA25, F15RA50, F30R40, F30RA25, F30RA50, C15R40, C15RA25, C15RA50, C30R40, C30RA25, C30RA50, P15R40, P15RA25, P15RA50, P30R40, P30RA25, P30RA50) after 0, 50, and 150 freeze/thaw cycles. Strength generally decreases with the number of cycles, with higher RCA content mixtures showing more significant degradation.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Bar chart showing Residual compressive strength (MPa) for various mixtures (R40, R25, R50, F15R40, F15RA25, F15RA50, F30R40, F30RA25, F30RA50, C15R40, C15RA25, C15RA50, C30R40, C30RA25, C30RA50, P15R40, P15RA25, P15RA50, P30R40, P30RA25, P30RA50) after 0, 50, and 150 freeze/thaw cycles. Strength generally decreases with the number of cycles, with higher RCA content mixtures showing more significant degradation.
+
+Fig. 11. Residual compressive strength after freeze/thaw cycles.
+
+![Bar chart showing Scaled materials (g/m²) for the same mixtures as Fig. 11, after 7, 14, 28, and 56 freeze/thaw cycles. The amount of scaled material increases with the number of cycles, particularly for mixtures with higher RCA content.](6b32b7b928d34eeccb15c29cdf9d2cb3_img.jpg)
+
+Bar chart showing Scaled materials (g/m²) for the same mixtures as Fig. 11, after 7, 14, 28, and 56 freeze/thaw cycles. The amount of scaled material increases with the number of cycles, particularly for mixtures with higher RCA content.
+
+Fig. 12. Scaled materials after freeze/thaw cycles.
+
+![Two quantitative evaluation plots of Ca(OH)₂ content at 360 days by weight for mixtures R40, P15R40, and P30R40 (left) and R40, F15RA50, and F30RA50 (right). The plots show a decreasing trend in Ca(OH)₂ content as the dosage of WPP or UWFA increases. The left plot shows values of 100, 94, and 50. The right plot shows values of 100, 61, and 31.](33228b4227fa57e1477b27b9e07483e6_img.jpg)
+
+Two quantitative evaluation plots of Ca(OH)₂ content at 360 days by weight for mixtures R40, P15R40, and P30R40 (left) and R40, F15RA50, and F30RA50 (right). The plots show a decreasing trend in Ca(OH)₂ content as the dosage of WPP or UWFA increases. The left plot shows values of 100, 94, and 50. The right plot shows values of 100, 61, and 31.
+
+Fig. 13. Results of quantitative evaluation of derivatogram in case of using WPP or UWFA.
+
+Thus, the strength increased where the porosity of the interfacial zone be an important factor that influences the strength of concrete [72].
+
+Using the CRMs with RCA improves the properties of SCC [41]. However, this study highlights three of unconventional unprocessed waste powder materials that have been tested with/without the incorporation of RCA. Generally using up to 15% of WPP gives better durability performance of SCHPC than the other used CRMs, it improves the densification of the microstructure by containing the  $\text{TiO}_2$ , thus enhances the durability performance [73]. In addition, the fine grain particles enhance the pozzolanic activity and the filling ability. This was not considerable in the case of using NA. Moreover using up to 15% of UWFA enhances the properties of SCHPC that performs better with RCA. It requires higher water
+
+content to improve its hydration utilizing of the added water for compensating the water absorption capacity of RCA [74]. The inclusion of WPP or UWFA as cement substitute has pozzolanic activity. It converts the  $\text{Ca}(\text{OH})_2$  to extra calcium silicate hydrate in the accessible pore microstructure of the hardened cement paste. Therefore, it contributes to enhancing the durability properties of SCHPC over time. Fig. 13 shows the decreasing amounts of  $\text{Ca}(\text{OH})_2$ , as the dosage of WPP or UWFA in SCHPC increase, which is based on the quantitative evaluation of derivatogram.
+
+Statistically, the above diagrams were determined according to the mean and the standard deviation values at all the tests. The results show that the values of the standard deviation were relatively small. However, the standard deviation increases as the RCA or CRMs dosage increase. This increase is not statistically
+
+significant. The smallest value was recorded to the reference mixture (RA0), which was 2.80 MPa in the case of compressive strength. The values of standard deviation of RAC in this study are considered relatively small compared to the standard deviation of RAC in the case of normal strength. Furthermore, high concrete grading decreases the variation between the samples' results. By incorporating RCA or any of the CRMs, the hydration progress influences the variance of the results between samples. However, this deviation is small and not statistically significant in the case of SCHPC.
+
+## 5. Conclusion
+
+More than 700 samples have been tested for investigating the impact of coarse recycled concrete aggregate (RCA) as a replacement of the coarse natural aggregate (NA) and three unprocessed waste powder materials as cement replacing materials (CRMs) on SCHPC. The CRMs were unprocessed fly ash (UWFA), waste perlite powder (WPP), and waste cellular concrete powder (WCCP). All mixtures have been mixed by using the same water to binder ratio and the specimens prepared for testing the compressive strength, water absorption, water permeability, chloride migration coefficient, and freeze/thaw resistance. The results showed that SCHSC is one of the favourable choices for utilising waste materials, however, the following conclusion could be drawn:
+
+1. RCA had no significant impact on the durability properties of SCHPC. UWFA and WPP had a pozzolanic thus they had a positive effect on enhancing the durability properties of SCHPC.
+2. Incorporating UWFA or WPP in SCHPC decreased the absorption capacity of concrete due to their small particle fraction. Meanwhile, decreased the chloride migration significantly over the long run compared with the reference. Mixtures with up to 30% UWFA had nearly zero chloride migration at day 270 testing.
+3. WPP had a significant impact on increasing the freeze/thaw resistance and chloride migration resistance due to its chemical composition and fine particle fraction. Only a few scaled materials after 56 freeze/thaw cycles of the mixtures incorporated up to 15% WPP. The same behaviour was recorded for the mixtures incorporating RCA.
+4. Internal frost damage after 150 freeze/thaw cycles slightly negatively affected the incorporation of RCA or up to 15% of WPP or UWFA; otherwise, the negative effect was serious.
+5. WCCP is not recommended for use in SCHPC; the durability properties were deteriorated significantly by the replacement of cement by WCCP. Likewise, use of any of the proposed CRMs up to 30% is not recommended.
+
+## Conflict of interest
+
+None.
+
+## Acknowledgments
+
+Authors are grateful to the Hungarian Scientific Research Fund (OTKA) for the financial support of the OTKA K 109233 research project, Support of grant BME FIKP-VÍZby EMMI is kindly acknowledged.
+
+## References
+
+- [1] ACI (American Concrete Institute) ACI CT-13, ACI Concrete Terminology, An ACI Standard, 2013.
+- [2] fib, fib Bulletin No. 53: Structural Concrete Textbook on behaviour, design and performance, Second edition Volume3: Design of durable concrete structures, International Federation for Structural Concrete. (2009).
+- [3] fib, fib Bulletin No. 34: Model Code for Service Life Design, International Federation for Structural Concrete, 2006.
+- [4] N. Kisku, H. Joshi, M. Ansari, S.K. Panda, Nayak Sanket, Dutta Sekhar Chandra, A critical review and assessment for usage of recycled aggregate as sustainable construction material, Constr. Build. Mater. 131 (2017) 721–740, <https://doi.org/10.1016/j.conbuildmat.2016.11.029>.
+- [5] S.C. Kou, C.S. Poon, Properties of self-compacting concrete prepared with coarse and fine recycled concrete aggregates, Cem. Concr. Compos. 31 (9) (2009) 622–627, <https://doi.org/10.1016/j.cemconcomp.2009.06.005>.
+- [6] C. Thomas, J. Setién, J.A. Polanco, P. Alaejos, M. Sánchez de Juan, Durability of recycled aggregate concrete, Constr. Build. Mater. 40 (2013) 1054–1065, <https://doi.org/10.1016/j.conbuildmat.2012.11.106>.
+- [7] Gesoglu Mehmet, Güneyisi Erhan, Öz Hatice Özünur, Taha Ihsan, Yasemin Mehmet Tamer, Failure characteristics of self-compacting concretes made with recycled aggregates, Constr. Build. Mater. 98 (2015) 334–344, <https://doi.org/10.1016/j.conbuildmat.2015.08.036>.
+- [8] C. Sumanth, K. Ratna, P. Rathish, Mechanical and durability properties of self-compacting concrete with recycled concrete aggregates, Int. J. Sci. Eng. Res. 4 (5) (2013) 260–264.
+- [9] M. Tuyan, A. Mardani-Aghabaglou, K. Ramyar, Freeze-thaw resistance, mechanical and transport properties of self-consolidating concrete incorporating coarse recycled concrete aggregate, Mater. Des. 53 (2014) 983–991, <https://doi.org/10.1016/j.matdes.2013.07.100>.
+- [10] Torgal F. Pacheco, J.P. Castro-Gomes, Influence of physical and geometrical properties of granite and limestone aggregates on the durability of a C20/25 strength class concrete, Constr. Build. Mater. 20 (10) (2006) 1079–1088, <https://doi.org/10.1016/j.conbuildmat.2005.01.063>.
+- [11] Zega Claudio Javier, Di Maio Ángel Antonio, Use of recycled fine aggregate in concretes with durable requirements, Waste Manage. 31 (11) (2011) 2336–2340, <https://doi.org/10.1016/j.wasman.2011.06.011>.
+- [12] El Mir Abdulkader, Salem G. Nehme, Utilization of industrial waste perlite powder in self-compacting concrete, J. Clean. Prod. 156 (2017) 507–517, <https://doi.org/10.1016/j.jclepro.2017.04.103>.
+- [13] Zong Lan, Fei Zhengyue, Zhang Shiping, Permeability of recycled aggregate concrete containing fly ash and clay brick waste, J. Clean. Prod. 70 (2014) 175–182, <https://doi.org/10.1016/j.jclepro.2014.02.040>.
+- [14] K.Y. Ann, H.Y. Moon, Y.B. Kim, J. Ryou, Durability of recycled aggregate concrete using pozzolanic materials, Waste Manage. 28 (6) (2008) 993–999, <https://doi.org/10.1016/j.wasman.2007.03.003>.
+- [15] Kou Shi- Cong, Poon Chi-Sun, Long-term mechanical and durability properties of recycled aggregate concrete prepared with the incorporation of fly ash, Cem. Concr. Compos. 37 (2013) 12–19, <https://doi.org/10.1016/j.cemconcomp.2012.12.011>.
+- [16] Sim Jongsung, Park Cheolwoo, Compressive strength and resistance to chloride ion penetration and carbonation of recycled aggregate concrete with varying amount of fly ash and fine recycled aggregate, Waste Manage. 31 (11) (2011) 2352–2360, <https://doi.org/10.1016/j.wasman.2011.06.014>.
+- [17] D. Matias, J. de Brito, A. Rosa, D. Pedro, Durability of concrete with recycled coarse aggregates: influence of super plasticizers, J. Mater. Civ. Eng. 26 (7) (2013).
+- [18] F.T. Olorunsogo, N. Padayachee, Performance of recycled aggregate concrete monitored by durability indexes, Cem. Concr. Res. 32 (2) (2002) 179–185, [https://doi.org/10.1016/S0008-8846\(01\)00653-6](https://doi.org/10.1016/S0008-8846(01)00653-6).
+- [19] ACI (American Concrete Institute) ACI 201.2R: Guide to Durable Concrete. ACI Committee Reports. (2008).
+- [20] Łazniewska-Piekarczyk Beata, The frost resistance versus air voids parameters of high performance self compacting concrete modified by non-air-entrained admixtures, Constr. Build. Mater. 48 (2013) 1209–1220, <https://doi.org/10.1016/j.conbuildmat.2013.07.080>.
+- [21] Zaharieva Roumiana, Buyle-Bodin François, Wirquin Eric, Frost resistance of recycled aggregate concrete, Cem. Concr. Res. 34 (10) (2004) 1927–1932, <https://doi.org/10.1016/j.cemconres.2004.02.025>.
+- [22] CEN EN 525-12:2014. Chemical analysis of cement. Part 12: Determination of free lime content. (2014).
+- [23] MSZ 196-2:2013. Cement testing methods. Part 2: Chemical analysis of cement. (2013).
+- [24] D.G. Snelson, J.M. Kinuthia, Resistance of mortar containing unprocessed pulverised fuel ash (PFA) to sulphate attack, Cem. Concr. Compos. 32 (7) (2010) 523–531, <https://doi.org/10.1016/j.cemconcomp.2010.03.001>.
+- [25] D.G. Snelson, J.M. Kinuthia, Characterisation of an unprocessed landfill ash for application in concrete, J. Environ. Manage. 91 (11) (2010) 2117–2125, <https://doi.org/10.1016/j.jenvman.2010.04.015>.
+- [26] A. Hamood, J.M. Khatib, C. Williams, The effectiveness of using Raw Sewage Sludge (RSS) as a water replacement in cement mortar mixes containing Unprocessed Fly Ash (u-FA), Constr. Build. Mater. 147 (2017) 27–34, <https://doi.org/10.1016/j.conbuildmat.2017.04.159>.
+- [27] I. Türkmen, A. Kantarcı, Effects of expanded perlite aggregate and different curing conditions on the physical and mechanical properties of self-compacting concrete, Build. Environ. 42 (6) (2007) 2378–2383, <https://doi.org/10.1016/j.buildenv.2006.06.002>.
+- [28] H. Oktay, R. Yumrutas, A. Akpolat, Mechanical and thermophysical properties of lightweight aggregate concretes, Constr. Build. Mater. 96 (2015) 217–225, <https://doi.org/10.1016/j.conbuildmat.2015.08.015>.
+- [29] G. Musci, B. Csóke, Power plant fly ash as a valuable raw material, Geosci. Eng. 1 (1) (2012) 223–236.
+- [30] EN 12620:2002+A1:2008. Aggregates for concrete. (2008).
+
+- [31] EFNARC Specifications and guidelines for self-compacting concrete, English ed. European federation for specialist construction chemicals &concrete systems. (2002).
+- [32] EFNARC Specifications and guidelines for self-compacting concrete, English ed. European federation for specialist construction chemicals &concrete systems. (2005).
+- [33] ASTM, C1585–13, Standard Test Method for Measurement of Rate of Absorption of Water by Hydraulic-Cement Concretes, ASTMInternational, West Conshohocken, PA, 2013. [www.astm.org](http://www.astm.org).
+- [34] EN 12390-8:2009, Investigation of solidified concrete. Part 8: Examination of watertightness. (2009).
+- [35] Nordtest NT BUILD 492:1999, Chloride Migration Coefficient from Non-steady-state Migration Experiments, Nordtest, Finland. (1999).
+- [36] G. Heirman, L. Vandewalle, Chloride penetration and carbonation in self-compacting concrete, in: Proc of the Int RILEM/JCI Seminar, 2006, pp. 1–11.
+- [37] ASTM C1202–19, Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Ion Penetration, ASTM International, West Conshohocken, PA, 2019. [www.astm.org](http://www.astm.org).
+- [38] MSZ 4715-3:1972, .Testing of Hardened Concrete. Hydro-Technical Properties (Megszilárdult beton vizsgálata. Hidrotechnikai tulajdonságok), Hungarian Standard, 1972.
+- [39] CEN/TR 15177:2006, Testing the freeze-thaw resistance of concrete – Internal structural damage. (2006).
+- [40] CEN/TS 12390-9:2016, Testing hardened concrete. Freeze-thaw resistance with de-icing salts. Scaling. (2016).
+- [41] Mohammed Omrane, Said Kenai, El-Hadj Kadri, Abdellakrim Aït-Mokhtar, Performance and durability of self compacting concrete using recycled concrete aggregates and natural pozzolan, J. Clean. Prod. 165 (2017) 415–430, <https://doi.org/10.1016/j.jclepro.2017.07.139>.
+- [42] EN 12390-3:2009, Testing hardened concrete. Part 3: Compressive strength of test specimens. (2009).
+- [43] Rahal Khalidoun, Mechanical properties of concrete with recycled coarse aggregate, Build. Environ. 42 (1) (2007) 407–415, <https://doi.org/10.1016/j.buildenv.2005.07.033>.
+- [44] S.C. Kou, C.S. Poon, Mechanical properties of 5-year-old concrete prepared with recycled aggregates obtained from three different sources, Mag. Concr. Res. 60 (1) (2008) 57–64, <https://doi.org/10.1680/macr.2007.00052>.
+- [45] M. Etxeberria, E. Vázquez, A. Marí, M. Barra, Influence of amount of recycled coarse aggregates and production process on properties of recycled aggregate concrete, Cem. Concr. Res. 37 (5) (2007) 735–742, <https://doi.org/10.1016/j.cemconres.2007.02.002>.
+- [46] C.S. Poon, Z.H. Shui, L. Lam, Effect of microstructure of ITZ on compressive strength of concrete prepared with recycled aggregates, Constr. Build. Mater. 18 (6) (2004) 461–468, <https://doi.org/10.1016/j.conbuildmat.2004.03.005>.
+- [47] C.S. Poon, Z.H. Shui, L. Lam, H. Fok, S.C. Kou, Influence of moisture states of natural and recycled aggregates on the slump and compressive strength of concrete, Cem. Concr. Res. 34 (1) (2004) 31–36, [https://doi.org/10.1016/S0008-8846\(03\)00186-8](https://doi.org/10.1016/S0008-8846(03)00186-8).
+- [48] Cheruku Sumanth, Kosuru Ratnasai, Pancharathi Rathish, Kumar, Rajesh, Recycled Aggregate based Self Compacting Concrete (RASCC) for Structural applications. (2013).
+- [49] Aslani Farhad, Ma. GuoWei, Yim Wan Dominic Law, Muselin Gojko, Development of high-performance self-compacting concrete using waste recycled concrete aggregates and rubber granules, J. Clean. Prod. 182 (2018) 553–566, <https://doi.org/10.1016/j.jclepro.2018.02.074>.
+- [50] F. Fiol, C. Thomas, C. Muñoz, V. Ortega-López, J.M. Manso, The influence of recycled aggregates from precast elements on the mechanical properties of structural self-compacting concrete, Constr. Build. Mater. 182 (2018) 309–323, <https://doi.org/10.1016/j.conbuildmat.2018.06.132>.
+- [51] Manzi Stefania, Mazzotti Claudio, Chiara Bignozzi Maria, Self-compacting concrete with recycled concrete aggregate: study of the long-term properties, Constr. Build. Mater. 157 (2017) 582–590, <https://doi.org/10.1016/j.conbuildmat.2017.09.129>.
+- [52] P. Dinakar, Reddy M. Kartik, Sharma Mudit, Behaviour of self compacting concrete using Portland pozzolana cement with different levels of fly ash, Mater. Des. 46 (2013) 609–616, <https://doi.org/10.1016/j.matdes.2012.11.015>.
+- [53] P.R. da Silva, J. de Brito, Experimental study of the porosity and microstructure of self-compacting concrete (SCC) with binary and ternary mixes of fly ash and limestone filler, Constr. Build. Mater. 86 (2015) 101–112, <https://doi.org/10.1016/j.conbuildmat.2015.03.110>.
+- [54] E.T. Dawood, Experimental study of lightweight concrete used for the production of canoe, Al-Rafidain Eng. 23 (2) (2015) 96–106.
+- [55] S.E. Hedegaard, T.C. Hansen, Water permeability of fly ash concretes, Mater. Struct. 25 (7) (1992) 381–387, <https://doi.org/10.1007/bf02472253>.
+- [56] Guo Hui, Shi Caijun, Guan Xuema, Zhu u. Jianping, Ding Yahong, Ling Tung-Chai, Zhang Haibo, Wang Yuli, Durability of recycled aggregate concrete – a review, Cem. Concr. Compos. 89 (2018) 251–259, <https://doi.org/10.1016/j.cemconcomp.2018.03.008>.
+- [57] Moon Dae Joong, Moon Han Young, Effect of pore size distribution on the qualities of recycled aggregate concrete, KSCE J. Civ. Eng. 6 (3) (2002) 289–295, <https://doi.org/10.1007/bf02829151>.
+- [58] Kopeck Katalin, Bal Gyrgy, Concrete with improved chloride binding and chloride resistivity by blended cements, Adv. Mater. Sci. Eng. (2017) 13, <https://doi.org/10.1155/2017/7940247>.
+- [59] Somma Rattapon, Jaturapitakkul Chai, Amde M. Amde, Effect of ground fly ash and ground bagasse ash on the durability of recycled aggregate concrete, Cem. Concr. Compos. 34 (7) (2012) 848–854, <https://doi.org/10.1016/j.cemconcomp.2012.03.003>.
+- [60] Y. Khodair, B. Bommerddy, Self-consolidating concrete using recycled concrete aggregate and high volume of fly ash, and slag, Constr. Build. Mater. 153 (2017) 307–316, <https://doi.org/10.1016/j.conbuildmat.2017.07.063>.
+- [61] Šeps Karel, Fládr Josef, Broukalová Iva, Resistance of recycled aggregate concrete to freeze-thaw and deicing salts, Proc. Eng. 151 (2016) 329–336, <https://doi.org/10.1016/j.proeng.2016.07.367>.
+- [62] Hao Luoen, Liu Yuanzhen, Wang Wenjing, Zhang Jiaguang, Yu. Zhang, Effect of salty freeze-thaw cycles on durability of thermal insulation concrete with recycled aggregates, Constr. Build. Mater. 189 (2018) 478–486, <https://doi.org/10.1016/j.conbuildmat.2018.09.033>.
+- [63] A. Gokce, S. Nagataki, T. Saeki, M. Hisada, Freezing and thawing resistance of air-entrained concrete incorporating recycled coarse aggregate: the role of air content in demolished concrete, Cem. Concr. Res. 34 (5) (2004) 799–806, <https://doi.org/10.1016/j.cemconres.2003.09.014>.
+- [64] M. César, S. de Rojas, M. Isabel, F. Moisés, Freeze-thaw durability of recycled concrete containing ceramic aggregate, J. Clean. Prod. 40 (2013) 151–160, <https://doi.org/10.1016/j.jclepro.2012.08.042>.
+- [65] Md. Safiuddin, J.S. West, K.A. Soudki, Durability performance of self-consolidating concrete, J. Appl. Sci. Res. 4 (2008) 1834–1840.
+- [66] Li Xuping, Recycling and reuse of waste concrete in China: part I. Material behaviour of recycled aggregate concrete, Resour. Conserv. Recycl. 53 (1) (2008) 36–44, <https://doi.org/10.1016/j.resconrec.2008.09.006>.
+- [67] Md.M. Islam, Alam Mohammad Tarequl, Mds. Islam, Effect of fly ash on freeze-thaw durability of concrete in marine environment, Aust. J. Struct. Eng. 19 (2018) 1–16, <https://doi.org/10.1080/13287982.2018.1453332>.
+- [68] Zhang Peng, Li Qing-fu, Effect of silica fume on durability of concrete composites containing fly ash, Book 20 (2013) 57–65.
+- [69] A.A. Hassan Assem, Lachemi Mohamed, M.A. Hossain Khandaker, Effect of metakaolin and silica fume on the durability of self-consolidating concrete, Cem. Concr. Compos. 34 (6) (2012) 801–807, <https://doi.org/10.1016/j.cemconcomp.2012.02.013>.
+- [70] A. Gonzalez-Corominas, M. Etxeberria, Effects of using recycled concrete aggregates on the shrinkage of high performance concrete, Constr. Build. Mater. 115 (2016) 32–41, <https://doi.org/10.1016/j.conbuildmat.2016.04.031>.
+- [71] K. Ostrowski, The impact of coarse aggregate shape on the behavior of self-compacting high-performance concrete, in: E3S Web of Conferences, 2018, <https://doi.org/10.1051/e3sconf/20184900079>.
+- [72] G. Balázs, É. Lublóy, T. Földes, Evaluation of concrete elements with X-ray computed tomography, J. Mater. Civ. Eng. 30 (2018), [https://doi.org/10.1061/\(asce\)mt.1943-5533.0002389](https://doi.org/10.1061/(asce)mt.1943-5533.0002389).
+- [73] Pimenta Teixeira Karine, Perdigão Rocha Isadora, De Sá Carneiro Letícia, Flores Jessica, Edward A. Dauer, Gahremaninezhad Ali, The effect of curing temperature on the properties of cement pastes modified with TiO<sub>2</sub> nanoparticles, Materials (Basel, Switzerland) 9 (11) (2016) 952, <https://doi.org/10.3390/ma9110952>.
+- [74] C.S. Poon, X.C. Qiao, Z.S. Lin, Pozzolanic properties of reject fly ash in blended cement pastes, Cem. Concr. Res. 33 (11) (2003) 1857–1865, [https://doi.org/10.1016/S0008-8846\(03\)00213-8](https://doi.org/10.1016/S0008-8846(03)00213-8).

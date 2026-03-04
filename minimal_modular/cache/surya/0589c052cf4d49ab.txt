@@ -1,0 +1,451 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+# Experimental study on strength and durability of lightweight aggregate concrete containing silica fume
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Kwang-Soo Youm<sup>a</sup>, Jiho Moon<sup>b</sup>, Jae-Young Cho<sup>c</sup>, Jung J. Kim<sup>d,\*</sup>
+
+<sup>a</sup> Infra Structure Team, Technical Division, GS E&C, Grand Seoul, 33 Jong-ro, Jongno-gu, Seoul 110-130, Republic of Korea
+
+<sup>b</sup> New Transportation Research Center, Korea Railroad Research Institute (KRRI), Uiwang-si, Gyeonggi-do, Republic of Korea
+
+<sup>c</sup> Infra & Offshore Team, Technical Division, GS E&C, Grand Seoul, 33 Jong-ro, Jongno-gu, Seoul 110-130, Republic of Korea
+
+<sup>d</sup> Department of Civil Engineering, Kyungnam University, 7Kyungnamdaehak-ro, Masanhappo-gu, Changwon-si 631-701, Republic of Korea
+
+## H I G H L I G H T S
+
+- The water absorption ratio of LWAC is proportional to that of the corresponding LWA.
+- The frost resistance capacity of LWAC depends on the types of LWA.
+- The chloride ion penetration resistance of LWAC depends on silica fume contents.
+
+## A R T I C L E I N F O
+
+**Article history:**  
+Received 9 September 2015  
+Received in revised form 30 January 2016  
+Accepted 25 March 2016  
+Available online 5 April 2016
+
+**Keywords:**  
+Lightweight aggregate  
+High strength concrete  
+Durability  
+Chloride penetration  
+Freeze-thaw
+
+## A B S T R A C T
+
+In this study, the mechanical property and durability performance of high strength lightweight aggregate concrete (LWAC) with silica fume for 91 days were presented. LWACs were designed to have the design compressive strength of 60 MPa at 28 days and the oven-dry density below 1900 kg/m<sup>3</sup>. Nine mixtures with three aggregate types and silica fume replacement ratio of 0%, 3.5% and 7.0% by cement weight were prepared. The splitting tensile strength, the compressive strength and the modulus of elasticity tests were conducted at 7 days, 28 days, 56 days and 91 days. The chloride penetration resistance tests were done at 28 days, 56 days and 91 days. The chloride diffusion coefficient based on the measurement of chloride penetration depth was also measured at 7 days, 14 days, 28 days, 56 days and 91 days. The rapid freeze-thaw cycling tests were conducted and the relative dynamic modulus was evaluated up to 300 cycles. The results indicate that the durability against chemical deterioration for LWAC incorporated to silica fume depends on the compositions of hardened cement pastes in concretes, while the durability against physical attack depends on the types of aggregates.
+
+© 2016 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+Due to the relatively low density and high thermal insulating capacity of lightweight aggregate concrete (LWAC) than those of normalweight aggregate concrete (NWAC), the applications of LWAC have been growing and increasing in many fields recently [1–4]. For instance, energy saving houses constructed with LWAC could decrease the heating energy consumption by more than 30% during winter season because of lower thermal conductivity of LWAC than that of NWAC [1]. Since the dead weight of bridge could be reduced, many LWAC bridges with the design compressive strength of concrete as 55 MPa–60 MPa were built in Norway
+
+[2]. The high strength LWAC bridge was built with the average measured the compressive strength of 73.5 MPa at 35 days, despite its design strength was 45 MPa at 28 days [3]. LWAC has been found to be well suitable for the floating offshore platform since it helps to avoid an excessive hull displacement [4]. The durability performance of several concrete offshore structures mainly below 40 MPa was investigated after 20 year operation [5,6].
+
+The incorporation of pozzolanic materials in concrete has many beneficial effects to enhance the mechanical properties of concrete. The calcium silicate hydrates in cement matrix of concrete increase by pozzolanic reactions. The fine pozzolanic particles fill spaces between clinker grains, thereby resulting in a denser cement matrix and interfacial transition zone (ITZ) between cement matrix and aggregates; this lowers the permeability and increases the compressive strength of concrete. Seleem et al. [7] investigated the chloride penetration resistance of NWAC and showed that
+
+\* Corresponding author.
+
+E-mail addresses: [ksyoum@gsconst.co.kr](mailto:ksyoum@gsconst.co.kr) (K.-S. Youm), [jmoon1979@krri.re.kr](mailto:jmoon1979@krri.re.kr) (J. Moon), [jycho02@gsconst.co.kr](mailto:jycho02@gsconst.co.kr) (J.-Y. Cho), [jungkim@kyungnam.ac.kr](mailto:jungkim@kyungnam.ac.kr) (J.J. Kim).
+
+silica fume as a partial replacement of cement is the most effective in preventing chloride ingress among other pozzolanic materials. Leng et al. [8] showed that the chloride ion diffusion coefficient of concrete decreased by replacing cement of pulverized fuel ash. Nonetheless, there was few published study on the durability performance of high strength LWAC over 60 MPa [9]. The possibility of high strength LWAC below 45 MPa was shown by three mixtures of LWAC with the lightweight aggregate of scoria [10]. Liu et al. [11] experimentally evaluated the chloride penetration resistance for normal strength LWAC. Kockal et al. [12] examined the enhancement of LWAC durability with a compressive strength up to 60 MPa using fly ash aggregate through rapid chloride ion penetration test and rapid freeze-thaw test. Furthermore, Youm et al. [13] conducted the long-term experiments to find out the upper limit on LWAC strength or strength ceiling of LWAC with regard to the various types of lightweight aggregates.
+
+Since the floating offshore plant has been emerging as a promising business for the next generation in Korea, many Korean shipbuilding and plant construction companies have drawn much more attention to the merits and feasibility of LWAC as an offshore structural material. Therefore, it is urgently needed to evaluate the mechanical properties of high strength LWAC and investigate the durability performance of it in harsh marine environment. The aim of this research is twofold. One is to evaluate the mechanical properties of high strength LWAC for the design compressive strength of 60 MPa at 28 days and the oven-dry density below 1900 kg/m<sup>3</sup>. Two types of lightweight coarse aggregates for high strength LWAC were selected from the previous experimental results [13], where LWAC with the selected lightweight aggregates have recorded the first and second highest compressive strength at 28 days among other five different LWACs. The other aim of this study is to investigate the durability of high strength LWAC with regard to the resistance on chloride ion penetration and freeze-thaw cycling. Silica fume is used as a partial cement replacement material in order to reduce the permeability and increase the resistance on harsh environment.
+
+## 2. Experimental programs
+
+### 2.1. Materials
+
+Two types of commercial lightweight coarse aggregates imported from the USA and Belgium were selected for high strength LWAC based on the previous experimental results [13]. Table 1 summarizes scanning electron microscope (SEM) images, 3-Dimensional (D) and 2-D sliced images scanned by 3-D X-ray computed tomography and the physical properties of lightweight aggregates. Crushed expanded clay aggregate, named 'Argex', has the particle density of 1130 kg/m<sup>3</sup> and 24 h water absorption ratio of 14%. Crushed slate aggregate, named 'Stalite', has the particle density of 1470 kg/m<sup>3</sup> as well as the water absorption ratio of 6%. SEM images as shown in Table 1, 'Argex' and 'Stalite' have open pores and closed pores respectively. The particle size distributions for 'Argex' and 'Stalite' provided by manufacturer were presented in Fig. 1. Normalweight coarse aggregate with a specific density of 2.65 was made from crushed granite in Korea. Two kinds of fine aggregate materials were used as follows: one is clearly washed sea-sand with a fineness modulus of 2.3 and the other is crushed fine aggregate to secure a reasonable consistency and minimum segregation. Type I Ordinary Portland Cement (OPC) with a Blaine surface area of 3315 cm<sup>2</sup>/g and a specific density of 3.15 manufactured in Korea and silica fume containing about 94% SiO<sub>2</sub> with a BET specific surface of 20.3 m<sup>2</sup>/g were used in this study. The particle size distribution for silica fume was presented in Fig. 2.
+
+### 2.2. Mixture design
+
+Nine concrete mixtures with three different coarse aggregates and silica fume contents were designed to obtain the design cylindrical compressive strength of 60 MPa and the oven-dry density below 1900 kg/m<sup>3</sup> at 28 days as summarized in Table 2. The specimens were labeled 'NN', 'St' and 'Ag' according to the types of coarse aggregates of normal weight aggregate, Stalite and Argex respectively. Cement was partially replaced with silica fume of 0%, 3.5% and 7.0% by weight. The partial replacement ratio of silica fume with cement was denoted as '0.0', '3.5' and '7.0'; for instance, 'St-3.0' represents the Stalite-based LWAC with 3.0%
+
+replacement ratio of silica fume. The water-to-binder ratio was determined as 0.281 for NWAC, 0.259 for LWAC with Stalite, and 0.242 for LWAC with Argex. The used cement contents were varying from 539 kg/m<sup>3</sup> to 640 kg/m<sup>3</sup> according to the coarse aggregate types. The high range water-reducing superplasticizer of polycarboxylate was added at constant rate of 1.0% of the binder content weight. The reason why changes water-to-binder ratio and cement contents is to make high strength concrete above 60 MPa considering the characteristics of types of aggregates.
+
+### 2.3. Mixing and curing
+
+Lightweight aggregates were immersed in water before 24 h of casting. For each mixture, the specimens were cast and cured in water (20 ± 2 °C) until the time of testing after demolding at 24 h. For each mixture, a total of 91–100 × 200 cylinders (diameter × height) was prepared for the compressive strength, the splitting tensile strength, the modulus of elasticity and the chloride ion penetration tests. Six 100 × 100 × 400 mm prisms were prepared for the freeze-thaw cycling tests for each mixture.
+
+### 2.4. Test methods
+
+#### 2.4.1. Physical and mechanical testing
+
+The slump and air content of fresh concrete were recorded in accordance with American Standard Test Method (ASTM) C143 and ASTM C231 respectively. Wet-density of LWAC was measured in compliance with ASTM C567 at 28 days while oven-dry density was recorded after specimens were dried at 105 ± 5 °C according to BS EN 206-1. The splitting tensile strength and the modulus of elasticity tests were performed at 7 days, 28 days, 56 days and 91 days while the compressive strength was measured at 2 days, 5 days, 7 days, 28 days, 56 days and 91 days to find out the early strength development as per ASTM C469, ASTM C39 and ASTM C469 respectively.
+
+#### 2.4.2. Resistance to chloride penetration testing
+
+Two kinds of chloride penetration tests were implemented to investigate the chloride penetration resistance of LWAC and NWAC. One is rapid chloride ion penetration testing (RCPT) in accordance with ASTM C1202 [14]. This method is widely used and adopted as a standard test in order to measure not just chloride ions but all the ionic movement by determining the total charge passing the specimen, expressed in coulombs. After cutting the specimen with 50 mm thick and 100 mm diameter, the cut slice was installed in the cell containing with 0.3 mol NaOH solution and 3.0% NaCl solution on both sides of the slice. A potential of 60 V is applied for six hours recording of the current at every 30 min. RCPT was done on six specimens for each mixture at the age of 28 days, 56 days and 91 days.
+
+The other is Nordic Standard NT Build 492 [15] to determine the chloride diffusion coefficient based on the measurement of chloride penetration depth. In order to force the chloride ions to migrate into the concrete, an adjusting external electrical potential is applied to the specimens filling in the cathode of 10% NaCl solution and anode of 0.3 mol NaOH respectively. After passing the specified duration, the specimens are cut in half and 0.1 mol AgNO<sub>3</sub> solution is sprayed to measure the chloride penetration depth. Finally, the chloride diffusion coefficient can be estimated by Eq. (1).
+
+$$D_{nssm} = \frac{0.0239(273 + T)L}{(U - 2)t} \left[ x_d - 0.0238 \sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right] \quad (1)$$
+
+where  $D_{nssm}$  is the non-steady-state migration coefficient in × 10<sup>-12</sup> m<sup>2</sup>/s,  $U$  is the absolute value of the applied voltage in V,  $T$  is the average value of the initial and final temperature in the anolyte solution in °C,  $L$  is the thickness of the specimen in mm,  $x_d$  is the average value of the penetration depths in mm, and  $t$  is the test duration in hour. NT Build 492 test were conducted on six specimens for each mixtures at 7, 14, 28, 56 and 91 days. Considering that the amount of charge passed from the experiments of RCPT is not a physical property of concrete, we try to link it to the diffusion coefficient, which is a physical property of concrete, from the experiments of NT Build 492.
+
+#### 2.4.3. Rapid freeze-thaw cycling testing
+
+It is recommended that the rapid freeze-thaw cycling test in accordance with ASTM C330 [16], which modifies test procedures of ASTM C666 [17], should be more suitable and reasonable in case of LWAC since this method reflects the characteristics of lightweight aggregate and LWAC [18]. The LWAC specimens dried in for another 14 days to a relative humidity of 50% and a temperature of 20 °C prior to the freezing and thawing test after 14 days of water curing according to ASTM C330, while the rapid freeze-thaw experiments on NWAC were performed after 14 days in water prior to testing in compliance with the procedure A of ASTM C666 in which the specimens were periodically frozen and thawed in water at the specified cycle per day. Both testing were decided at six cycles per day up to 300 cycles and the freeze-thaw resistance of specimens was evaluated by the changes in the relative dynamic modulus at every 30 cycles until its values dropped below 60% of the initial value.
+
+**Table 1**  
+Types of lightweight coarse aggregates.
+
+| Aggregates | X-ray CT images                                                                                                                |                                                                                                                               | SEM images                                                                                                                                                                                                                                                                                                                                | Raw material | Maximum size (mm) | Particle density ( $\text{kg}/\text{m}^3$ ) | Water absorption (%) |
+|------------|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|-------------------|---------------------------------------------|----------------------|
+|            | 3D configuration                                                                                                               | 2D-sliced image                                                                                                               |                                                                                                                                                                                                                                                                                                                                           |              |                   |                                             |                      |
+| Argex      | <img alt="3D configuration of Argex aggregate" data-bbox="243 468 525 843" src="d83f0b30a9926c343a4c227f75279b7d_img.jpg"/>    | <img alt="2D-sliced image of Argex aggregate" data-bbox="552 468 927 833" src="f35fdcccc8ac8814770538060afb5580_img.jpg"/>    | <img alt="SEM image of Argex aggregate with three circular markers and their radii: r=18.09µm, r=22.96µm, and r=15.34µm" data-bbox="954 468 1342 854" src="1b0b218d01d6d7bfcd2705861f9eed12_img.jpg"/>                                                                                                                                    | Clay         | 8                 | 1130                                        | 14.0                 |
+| Stalite    | <img alt="3D configuration of Stalite aggregate" data-bbox="243 859 525 1219" src="ba2454de7b77a19f55a3541c3cad71e8_img.jpg"/> | <img alt="2D-sliced image of Stalite aggregate" data-bbox="552 859 927 1224" src="a1fee4d8d42722d6c3c00a7f22386000_img.jpg"/> | <img alt="SEM image of Stalite aggregate with three circular markers and their radii: r=10.99µm, r=10.1µm, and r=10.09µm. Technical data at bottom: SEM MAG: 301x, Det: SE Detector, SEM HV: 20.00 kV, Date/Time: 09/06/12, 200 µm scale bar, VEGA TESCAN" data-bbox="954 859 1342 1244" src="a128397374879de20083ba5485360558_img.jpg"/> | Slate        | 13                | 1470                                        | 6.0                  |
+
+**Table 2**  
+Design mixture for high strength lightweight concrete.
+
+| Specimen | Aggregate types       | W/B (%) | Mixtures [unit: kg/m <sup>3</sup> ] |             |       |                  |                |
+|----------|-----------------------|---------|-------------------------------------|-------------|-------|------------------|----------------|
+|          |                       |         | Cement                              | Silica fume | Water | Coarse aggregate | Fine aggregate |
+| NN-0.0   | Normal-weight         | 28.10   | 580.0                               | 0.0         | 163   | 950.1            | 702.6          |
+| NN-3.5   |                       | 28.10   | 559.7                               | 20.3        | 163   | 946.5            | 700.0          |
+| NN-7.0   |                       | 28.10   | 539.4                               | 40.6        | 163   | 943.0            | 697.3          |
+| St-0.0   | Lightweight (Stalite) | 25.90   | 630.0                               | 0.0         | 163   | 520.0            | 685.0          |
+| St-3.5   |                       | 25.90   | 608.0                               | 22.0        | 163   | 518.0            | 682.0          |
+| St-7.0   |                       | 25.90   | 586.0                               | 44.0        | 163   | 515.0            | 679.0          |
+| Ag-0.0   | Lightweight (Argex)   | 24.22   | 640.0                               | 0.0         | 155   | 530.7            | 696.8          |
+| Ag-3.5   |                       | 24.22   | 617.6                               | 22.4        | 155   | 528.5            | 693.9          |
+| Ag-7.0   |                       | 24.22   | 595.2                               | 44.8        | 155   | 526.2            | 690.9          |
+
+![Figure 1: A line graph showing the maximum and minimum grading curves for Stalite and Argex aggregates. The y-axis is 'Passing %' from 0 to 100. The x-axis is 'Sieve size (mm)' from 0 to 20. Stalite is represented by a dashed line with open circles, and Argex is represented by a solid line with open squares. Both curves show a sharp increase in passing percentage between 5 and 10 mm sieve size, with Argex reaching 100% passing at 10 mm and Stalite reaching 100% at 12 mm.](b7251436a2a3c0d1c00c3e935df2a8f5_img.jpg)
+
+Figure 1: A line graph showing the maximum and minimum grading curves for Stalite and Argex aggregates. The y-axis is 'Passing %' from 0 to 100. The x-axis is 'Sieve size (mm)' from 0 to 20. Stalite is represented by a dashed line with open circles, and Argex is represented by a solid line with open squares. Both curves show a sharp increase in passing percentage between 5 and 10 mm sieve size, with Argex reaching 100% passing at 10 mm and Stalite reaching 100% at 12 mm.
+
+**Fig. 1.** The maximum and minimum grading curves for Stalite and Argex.
+
+**Table 3**  
+Test results of physical properties.
+
+| Specimen | Slump (mm) | Air content (%) | Density at 28 days (kg/m <sup>3</sup> ) |          |
+|----------|------------|-----------------|-----------------------------------------|----------|
+|          |            |                 | Wet                                     | Oven-dry |
+| NN-0.0   | 220        | 1.2             | 2448                                    | 2357     |
+| NN-3.5   | 220        | 1.0             | 2429                                    | 2346     |
+| NN-7.0   | 160        | 1.0             | 2397                                    | 2329     |
+| St-0.0   | 210        | 1.6             | 2014                                    | 1885     |
+| St-3.5   | 210        | 1.6             | 2009                                    | 1893     |
+| St-7.0   | 200        | 1.6             | 2001                                    | 1895     |
+| Ag-0.0   | 230        | 1.5             | 2053                                    | 1852     |
+| Ag-3.5   | 220        | 1.9             | 2038                                    | 1856     |
+| Ag-7.0   | 160        | 1.8             | 2006                                    | 1843     |
+
+![Figure 2: A particle size distribution graph for silica fume. The y-axis is 'Fractions %' from 0 to 15. The x-axis is 'Particle diameter (µm)' on a logarithmic scale from 0.01 to 10. The curve shows a peak at approximately 0.3 µm with a fraction of about 12%.](2db53d6ef524be5cde118e647f73ed90_img.jpg)
+
+Figure 2: A particle size distribution graph for silica fume. The y-axis is 'Fractions %' from 0 to 15. The x-axis is 'Particle diameter (µm)' on a logarithmic scale from 0.01 to 10. The curve shows a peak at approximately 0.3 µm with a fraction of about 12%.
+
+**Fig. 2.** Particle size distribution for silica fume.
+
+## 3. Results and discussion
+
+### 3.1. Physical properties
+
+Especially in LWAC, oven-dry or equilibrium density is an important factor which can directly affect the strength in case of LWAC. This has already confirmed that the mechanical and physical properties of lightweight aggregate itself directly affect the strength and permeability of LWAC [19,20]. The physical properties of fresh concrete and density were measured and listed in Table 3. The average slump was in the range of 200–230 mm except 160 mm for the specimen containing 7% of silica fume. This indicated that the higher dosage of superplasticizer should be added to maintain constant slump for the concrete having the relatively high silica fume contents. The concrete mixture was also sticky from the higher usage of silica fume. This is attributed to
+
+the fine particle size of silica fume with a particle mean diameter of 0.61 µm and agreed with many other researches [21,22]. While the wet-cured density of concrete gradually decreased according to the increase of silica fume, the oven-dry density virtually converged to constant values. The mean weight differences between wet-cured and oven-dry densities in NWAC, LWAC with Stalite and Argex were 80.7 kg/m<sup>3</sup>, 117.0 kg/m<sup>3</sup> and 182 kg/m<sup>3</sup>, respectively, as depicted in Fig. 3. The mean weight difference to the wet-cured density ratios for NWAC, LWAC with Stalite and Argex are 3.3%, 6.0% and 11.2% respectively. These values nearly matched the water absorption ratio of each coarse lightweight aggregate as presented in Table 1. The pore images for both lightweight aggregates as shown in SEM images of Table 1, the independently closed pores in Stalite is preventing water emigration during pre-soaking stage, whereas the raw material and open pores in Argex have a great influence on absorbing the water.
+
+![Figure 3: A bar chart comparing wet and oven-dry density values for various specimens. The y-axis is 'Density (kg/m³)' from 1750 to 2550. The x-axis lists specimens: St-0.0, St-3.5, St-7.0, Ag-0.0, Ag-3.5, Ag-7.0, NN-0.0, NN-3.5, and NN-7.0. For each specimen, two bars are shown: a solid dark bar for 'wet' density and a hatched bar for 'oven-dry' density. The wet density is consistently higher than the oven-dry density, with the difference being most pronounced for Argex aggregates (Ag-0.0, Ag-3.5, Ag-7.0) and NN-0.0.](4dd8d88230d428bc0cb93152bb714af2_img.jpg)
+
+Figure 3: A bar chart comparing wet and oven-dry density values for various specimens. The y-axis is 'Density (kg/m³)' from 1750 to 2550. The x-axis lists specimens: St-0.0, St-3.5, St-7.0, Ag-0.0, Ag-3.5, Ag-7.0, NN-0.0, NN-3.5, and NN-7.0. For each specimen, two bars are shown: a solid dark bar for 'wet' density and a hatched bar for 'oven-dry' density. The wet density is consistently higher than the oven-dry density, with the difference being most pronounced for Argex aggregates (Ag-0.0, Ag-3.5, Ag-7.0) and NN-0.0.
+
+**Fig. 3.** Comparison of wet- and oven dry-density values.
+
+### 3.2. Mechanical properties
+
+Fig. 4 showed that the compressive strength rapidly increased at early stage up to 14 days. However, the rate of strength development was steady or reached to an ultimate strength as the age increased. Table 4 summarized the compressive strength, the splitting tensile strength and the modulus of elasticity at 28 days and 91 days for reference. NWAC and LWAC with Stalite exhibited the similar behavior as silica fume is added to the mixtures. The effect of silica fume on the compressive strength was clearly confirmed when silica fume contents increased from 0% to 3.5%. It was observed that the compressive strength of NWAC and LWAC with Stalite incorporated to silica fume were 8%–11% stronger than those without silica fume at the age of 28 days. In contrast, the usage of silica fume made no difference to LWAC with Argex. Considering the previous experimental results for LWAC with Argex having w/c of 0.29 and cement contents of 530 kg/m<sup>3</sup> show the compressive strength of 56 MPa [13], the LWAC with Argex in this study was designed to have the compressive strength over 60 MPa as w/c as 0.25 and cement contents of 600 kg/m<sup>3</sup>. However, the LWAC with Argex in this study could reach the strength ceiling of about 50 MPa.
+
+The splitting tensile strength development of all mixtures was measured and plotted in Fig. 5. While there was no clear relationship between the splitting tensile strength and silica fume contents, there was a slightly distinction of the splitting tensile strength according to the types of aggregate. Many researchers reached to the similar conclusions [22]. It is evident that the dominant cause of splitting tensile strength difference among all mix-
+
+tures is estimated as raw materials of coarse aggregates; clay for Argex, slate for Stalite and granite for normalweight aggregate.
+
+Fig. 6 showed the measured modulus of elasticity. The modulus of elasticity of all mixtures increased before 14 days and was gradually flattened until the testing age of 91 days. Although the discrepancy of the modulus of elasticity among aggregate types obviously confirmed, the increase in the silica fume replacement ratio had entirely no effect on the change of secant modulus. It is evident that modulus of elasticity is strongly linked to the aggregate skeleton rather than the cement paste [23–26]. The increase of normalweight coarse aggregate volume seemed to raise the elastic modulus of NWAC since the test values in this study were close to the results measured at 365 days summarized in Table 4. On the other hand, the increase of lightweight coarse aggregate volume resulted in reducing the elastic modulus of LWAC.
+
+### 3.3. Evaluation of code equations for predicting mechanical properties
+
+Many equations for the modulus of elasticity and the splitting tensile strength derived from the design compressive strength have been proposed and used in many international codes [23–25]. In order to calculate these two values for LWAC, the reduction or modification factors are carefully chosen considering the low density of LWAC and the volume fraction of lightweight fine and coarse aggregates. For instance, CEB-FIP [27] uses the oven-dry density of LWAC, whereas American concrete institute (ACI) [28] and Korean concrete institute (KCI) [29] choose the equilibrium density of LWAC.
+
+![Figure 4: Evolution of measured compressive strength values. The figure consists of three subplots: (a) Stalite, (b) Argex, and (c) Normal. Each subplot shows Compressive strength (MPa) on the y-axis (30 to 80) versus Age (days) on the x-axis (0 to 100). Data series are represented by different line styles and markers. In (a) Stalite, series include St-0.0 (dotted line, open squares), St-3.5 (solid line, filled squares), and St-7.0 (dashed line, open squares). In (b) Argex, series include Ag-0.0 (dotted line, open circles), Ag-3.5 (solid line, filled circles), and Ag-7.0 (dashed line, open circles). In (c) Normal, series include NN-0.0 (dotted line, open diamonds), NN-3.5 (solid line, filled diamonds), and NN-7.0 (dashed line, open diamonds). All series show a rapid increase in strength in the first 14 days, followed by a more gradual increase or plateauing.](bec3b1d6f15b643228b0da0a7d47bdbd_img.jpg)
+
+Figure 4: Evolution of measured compressive strength values. The figure consists of three subplots: (a) Stalite, (b) Argex, and (c) Normal. Each subplot shows Compressive strength (MPa) on the y-axis (30 to 80) versus Age (days) on the x-axis (0 to 100). Data series are represented by different line styles and markers. In (a) Stalite, series include St-0.0 (dotted line, open squares), St-3.5 (solid line, filled squares), and St-7.0 (dashed line, open squares). In (b) Argex, series include Ag-0.0 (dotted line, open circles), Ag-3.5 (solid line, filled circles), and Ag-7.0 (dashed line, open circles). In (c) Normal, series include NN-0.0 (dotted line, open diamonds), NN-3.5 (solid line, filled diamonds), and NN-7.0 (dashed line, open diamonds). All series show a rapid increase in strength in the first 14 days, followed by a more gradual increase or plateauing.
+
+Fig. 4. Evolution of measured compressive strength values.
+
+**Table 4**  
+Average test results of mechanical properties [unit: MPa].
+
+| Specimen  | 28 days        |                            |                       | 91 days        |                            |                       |
+|-----------|----------------|----------------------------|-----------------------|----------------|----------------------------|-----------------------|
+|           | Comp. strength | Splitting tensile strength | Modulus of elasticity | Comp. strength | Splitting tensile strength | Modulus of elasticity |
+| NN-0.0    | 68.6           | 5.09                       | 36,245                | 71.6           | 5.31                       | 36,404                |
+| NN-3.5    | 73.0           | 4.88                       | 35,459                | 78.7           | 5.12                       | 37,904                |
+| NN-7.0    | 74.2           | 5.32                       | 36,286                | 76.2           | 5.60                       | 37,604                |
+| St-0.0    | 65.4           | 4.27                       | 27,398                | 69.8           | 4.31                       | 28,620                |
+| St-3.5    | 71.0           | 4.73                       | 26,474                | 71.1           | 4.51                       | 27,460                |
+| St-7.0    | 72.3           | 4.47                       | 26,350                | 71.6           | 4.52                       | 28,294                |
+| Ag-0.0    | 46.1           | 3.58                       | 19,019                | 46.0           | 3.89                       | 20,896                |
+| Ag-3.5    | 47.0           | 3.60                       | 19,925                | 51.0           | 3.22                       | 21,022                |
+| Ag-7.0    | 47.9           | 3.66                       | 19,689                | 49.5           | 3.45                       | 20,971                |
+| N-50 [13] | 65.1           | –                          | 33,431                | 86.9*          | –                          | 35,963*               |
+| S-50 [13] | 59.6           | –                          | 26,650                | 71.4*          | –                          | 29,292*               |
+| G-50 [13] | 55.4           | –                          | 24,630                | 60.4*          | –                          | 27,108*               |
+
+1) N stands for NWC, S for LWAC with Stalite, G for LWAC with Argex.
+
+2) 50 mean the design compressive strength of concrete mixture.
+
+3) \* means the measured values at 365 days.
+
+![Figure 5: Evolution of measured splitting tensile strength. Three subplots (a, b, c) show splitting tensile strength (MPa) vs. Age (days) for different concrete types. (a) Stalite: St-0.0 (open square), St-3.5 (open circle), St-7.0 (filled square). (b) Argex: Ag-0.0 (open circle), Ag-3.5 (filled circle), Ag-7.0 (open diamond). (c) Normal: N-0.0 (open diamond), N-3.5 (filled diamond), N-7.0 (open circle).](ed2fa033a401564314cdc32fe9732935_img.jpg)
+
+Figure 5 consists of three subplots showing the evolution of measured splitting tensile strength (MPa) over time (Age in days) for different concrete mixtures. The y-axis for all plots ranges from 3.0 to 6.0 MPa, and the x-axis ranges from 0 to 100 days.
+
+- (a) Stalite:** Shows three data series: St-0.0 (open square), St-3.5 (open circle), and St-7.0 (filled square). St-0.0 starts at ~4.4 MPa and ends at ~4.3 MPa. St-3.5 starts at ~3.7 MPa and ends at ~4.3 MPa. St-7.0 starts at ~4.2 MPa, peaks at ~4.9 MPa at 60 days, and ends at ~4.5 MPa.
+- (b) Argex:** Shows three data series: Ag-0.0 (open circle), Ag-3.5 (filled circle), and Ag-7.0 (open diamond). Ag-0.0 starts at ~3.4 MPa and ends at ~3.9 MPa. Ag-3.5 starts at ~3.3 MPa and ends at ~3.2 MPa. Ag-7.0 starts at ~3.4 MPa and ends at ~3.4 MPa.
+- (c) Normal:** Shows three data series: N-0.0 (open diamond), N-3.5 (filled diamond), and N-7.0 (open circle). N-0.0 starts at ~4.2 MPa and ends at ~5.2 MPa. N-3.5 starts at ~4.1 MPa and ends at ~5.1 MPa. N-7.0 starts at ~4.4 MPa and ends at ~5.5 MPa.
+
+Figure 5: Evolution of measured splitting tensile strength. Three subplots (a, b, c) show splitting tensile strength (MPa) vs. Age (days) for different concrete types. (a) Stalite: St-0.0 (open square), St-3.5 (open circle), St-7.0 (filled square). (b) Argex: Ag-0.0 (open circle), Ag-3.5 (filled circle), Ag-7.0 (open diamond). (c) Normal: N-0.0 (open diamond), N-3.5 (filled diamond), N-7.0 (open circle).
+
+**Fig. 5.** Evolution of measured splitting tensile strength.
+
+The modulus of elasticity of LWAC can be calculated by Eqs. (4) multiplying the reduction factor  $\eta_E$  in accordance with CEB-FIP.
+
+$$E_{lc} = \eta_E \cdot 20523 \cdot \left( \frac{f_{cm}}{10} \right)^{1/3} \quad (4-1)$$
+
+$$\eta_E = \left( \frac{\rho}{2200} \right)^2 \quad (4-2)$$
+
+$$f_{cm} = f_{ck} + \Delta f \quad (4-3)$$
+
+where  $\rho$  is the oven-dry density of LWAC in  $\text{kg}/\text{m}^3$ ,  $f_{cm}$  is the mean value of compressive strength,  $f_{ck}$  is the characteristic strength defined for the various concrete grades and  $\Delta f$  is 8 MPa.
+
+However, the modulus of elasticity of LWAC from ACI in Eq. (5) and KCI in Eq. (6) taking account of the density between  $1440 \text{ kg}/\text{m}^3$  and  $2560 \text{ kg}/\text{m}^3$  can be directly taken as
+
+$$E_c = \rho_e^{1.5} \cdot 0.043 \sqrt{f'_c} \quad (5)$$
+
+![Figure 6: Evolution of measured modulus of elasticity. Three subplots (a) Stalite, (b) Argex, and (c) Normal show the modulus of elasticity (GPa) versus age (days) for different aggregate types and water-to-cement ratios.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+Figure 6 consists of three subplots showing the evolution of the measured modulus of elasticity (GPa) over time (days) for different concrete types and aggregate types.
+
+(a) Stalite: Shows three data series for Stalite aggregate with water-to-cement ratios St-0.0, St-3.5, and St-7.0. The modulus of elasticity increases from approximately 20 GPa at 0 days to about 28 GPa at 90 days.
+
+(b) Argex: Shows three data series for Argex aggregate with water-to-cement ratios Ag-0.0, Ag-3.5, and Ag-7.0. The modulus of elasticity increases from approximately 14 GPa at 0 days to about 21 GPa at 90 days.
+
+(c) Normal: Shows three data series for Normal weight aggregate with water-to-cement ratios NN-0.0, NN-3.5, and NN-7.0. The modulus of elasticity increases from approximately 28 GPa at 0 days to about 36 GPa at 90 days.
+
+Figure 6: Evolution of measured modulus of elasticity. Three subplots (a) Stalite, (b) Argex, and (c) Normal show the modulus of elasticity (GPa) versus age (days) for different aggregate types and water-to-cement ratios.
+
+Fig. 6. Evolution of measured modulus of elasticity.
+
+$$E = \rho_e^{1.5} \cdot 0.077^3 \sqrt{f'_c} \quad (6)$$
+
+where  $\rho_e$  is the equilibrium density of LWAC,  $f'_c$  is the specified compressive strength of concrete.
+
+CEB-FIP suggests another reduction factor to determine the splitting tensile strength,  $f_{ctm}$ , of LWAC using following equations.
+
+$$f_{ctm} = 0.3(f_{ck})^{2/3} \quad (7-1)$$
+
+$$f_{ctm} = 2.12 \cdot \ln(1 + 0.1 \cdot (f_{ck} + \Delta f)) \quad (7-2)$$
+
+$$\eta_t = \left(0.4 + 0.6 \frac{\rho}{2200}\right) \quad (7-3)$$
+
+where Eq. (7-1) can be estimated for concrete grades  $\le 50$  MPa, Eq. (7-2) for concrete grades  $> 50$  MPa,  $\eta_t$  is a reduction factor for the tensile strength.
+
+ACI and KCI present the same following equation to calculate the splitting tensile strength by introducing the modification factor reflecting the reduced mechanical properties of LWAC to reduce shear strength, friction properties, splitting resistance and increase the development length of reinforcement compared with NWAC of the same compressive strength.
+
+$$f_{ct} = \lambda \cdot 0.56 \sqrt{f'_c} \quad (8)$$
+
+where  $\lambda$  is 0.85 for sand-lightweight concrete containing only normalweight fine aggregate and 0.75 for all-lightweight concrete containing only lightweight coarse and fine aggregates. Linear interpolation between 0.75 and 0.85 shall be permitted, on the basis
+
+of volumetric fractions, when a portion of the lightweight fine aggregate is replaced with normal weight fine aggregate.
+
+Table 5 lists the modulus of elasticity and splitting tensile strength predicted from code equations using the design compressive strength of 60 MPa compared with the experimental results at 28 days. The calculated elastic modulus from CEB-FIP and ACI for NWAC and LWAC with Stalite slightly overestimated the test results while Eq. (5) proposed by KCI tended to closely approach the values. In case of LWAC with Argex, Table 5 showed that the difference was evident for all equations. This indicated that the modulus of elasticity might be affected by more the volume change of coarse aggregate than the increase of total binder content and reduction of dosage of plasticizer comparing the values listed in Table 4. Except for LWAC with Argex, it appears that the prediction accuracy of proposed equations from these codes provides the applicable approximation in engineering practice, however, slightly un-conservative. Meanwhile, all proposed equations for
+
+Table 5
+
+Average modulus of elasticity and splitting tensile strength predicted from code equations compared with the corresponding observations at 28 days [unit: MPa].
+
+| Types   | Measured values | CEB-FIP model (Eqs. 4 and 7) |           | ACI 318-11 (Eqs. 5 and 8) |          | KCI (Eqs. 6 and 8) |          |      |
+|---------|-----------------|------------------------------|-----------|---------------------------|----------|--------------------|----------|------|
+|         |                 | $E_c$                        | $f_{ctm}$ | $E_c$                     | $f_{ct}$ | $E_c$              | $f_{ct}$ |      |
+| Normal  | 35,997          | 5.09                         | 38,881    | 4.35                      | 38,771   | 4.67               | 35,095   | 4.67 |
+| Stalite | 26,740          | 4.49                         | 28,726    | 3.99                      | 28,670   | 3.97               | 25,947   | 3.97 |
+| Argex   | 19,544          | 3.61                         | 23,314    | 3.58                      | 23,261   | 3.01               | 22,524   | 3.01 |
+
+all mixtures conservatively underestimate the splitting tensile strength below 17%.
+
+### 3.4. Resistance to chloride penetration
+
+Fig. 7 depicts the development of total charge passed for each mixture conducted by RCPT in accordance with ASTM C1202 to evaluate the difference among types of coarse aggregate and the silica fume replacement level. The resistance to chloride penetration for all mixtures was increased with the silica fume content. It was well known that calcium hydroxide in hydrated cements was converted to calcium silicate hydrates by reacting with silicates in silica fume. This reaction was called as pozzolanic reaction [30]. Therefore, it could be considered as the resistance to chloride penetration of concrete was affected by not only the coarse aggregate types but also the microstructures of hydrated cements. As presented in Fig. 7, the total charge passed amount decreased with the increase of silica fume content and the curing age. Regardless of aggregate types, the charge passed amount of LWAC and NWAC were converged at 91 days. This indicated that the main effect on increasing the resistance to chloride ion penetration was the silica fume content [31]. Meanwhile, the types of coarse aggregate and their raw materials affected the chloride permeability only at early ages. This chloride penetration testing results are listed in Table 6. Moreover, the results by RCPT were compared to the chloride permeability level referred in ASTM C1202. The charge passed for all specimens without silica fume had moderate chloride permeability level at 91 days whereas specimens with silica fume content of more than 3.5% corresponded to very low chloride permeability level below 1000 C.
+
+**Table 6**  
+Chloride penetration testing results.
+
+| Specimen | Total charge passed (Coulombs) |         | Chloride diffusion coefficient ( $\times 10^{-12} \text{ m}^2/\text{s}$ ) |         |
+|----------|--------------------------------|---------|---------------------------------------------------------------------------|---------|
+|          | 28 days                        | 91 days | 28 days                                                                   | 91 days |
+| NN-0.0   | 4612                           | 2951    | 8.4                                                                       | 6.8     |
+| NN-3.5   | 1402                           | 899     | 2.9                                                                       | 2.3     |
+| NN-7.0   | 565                            | 326     | 1.4                                                                       | 0.8     |
+| St-0.0   | 6450                           | 2399    | 8.2                                                                       | 6.7     |
+| St-3.5   | 2456                           | 652     | 4.4                                                                       | 2.2     |
+| St-7.0   | 1166                           | 242     | 2.5                                                                       | 1.1     |
+| Ag-0.0   | 9751                           | 3007    | 11.9                                                                      | 6.6     |
+| Ag-3.5   | 4146                           | 910     | 7.1                                                                       | 4.2     |
+| Ag-7.0   | 2075                           | 372     | 4.9                                                                       | 2.2     |
+
+Fig. 8 shows the chloride diffusion coefficient of all mixtures measured by NT Build 492 with coarse aggregate types and silica fume replacement ratio. It was calculated from the penetration depth of chloride ion in all specimens using Eq. (1). As shown in Fig. 8, it is evident that the decreasing trends of all mixture were very similar with that of RCPT due to the time dependence and the increase of silica fume content [11]. These results indicated that there was significant effect of silica fume in case of the replacement ratio up to 3.5% whereas the gap between all mixtures with 3.5%–7.0% silica fume contents was within a relatively small range. The diffusion coefficient of LWAC with Argex showed about 2–3 times higher than that of NWAC and LWAC with Stalite. Meanwhile, when silica fume was added, all mixtures showed almost
+
+![Figure 7: Evolution of chloride permeability measured by ASTM C1202. The figure consists of three subplots: (a) Stalite, (b) Argex, and (c) Normal. Each subplot shows the 'Charge Passed (Coulombs)' on a logarithmic y-axis (100 to 10000) versus 'Ages (Days)' on a logarithmic x-axis (10 to 100). In each plot, three data series are shown: St-0.0 (open square, dotted line), St-3.5 (filled square, dashed line), and St-7.0 (open square, solid line). In all cases, the charge passed decreases as the silica fume content increases and as the curing age increases.](643d86ebba41e16a88461bfcb3741de6_img.jpg)
+
+**(a) Stalite**
+
+| Ages (Days) | St-0.0 (Coulombs) | St-3.5 (Coulombs) | St-7.0 (Coulombs) |
+|-------------|-------------------|-------------------|-------------------|
+| 10          | ~4600             | ~1400             | ~560              |
+| 28          | ~2950             | ~899              | ~326              |
+| 91          | ~8.4              | ~2.9              | ~1.4              |
+
+**(b) Argex**
+
+| Ages (Days) | Ag-0.0 (Coulombs) | Ag-3.5 (Coulombs) | Ag-7.0 (Coulombs) |
+|-------------|-------------------|-------------------|-------------------|
+| 10          | ~9750             | ~4150             | ~2080             |
+| 28          | ~3007             | ~910              | ~372              |
+| 91          | ~11.9             | ~7.1              | ~4.9              |
+
+**(c) Normal**
+
+| Ages (Days) | NN-0.0 (Coulombs) | NN-3.5 (Coulombs) | NN-7.0 (Coulombs) |
+|-------------|-------------------|-------------------|-------------------|
+| 10          | ~4600             | ~1400             | ~560              |
+| 28          | ~2950             | ~899              | ~326              |
+| 91          | ~8.4              | ~2.9              | ~1.4              |
+
+Figure 7: Evolution of chloride permeability measured by ASTM C1202. The figure consists of three subplots: (a) Stalite, (b) Argex, and (c) Normal. Each subplot shows the 'Charge Passed (Coulombs)' on a logarithmic y-axis (100 to 10000) versus 'Ages (Days)' on a logarithmic x-axis (10 to 100). In each plot, three data series are shown: St-0.0 (open square, dotted line), St-3.5 (filled square, dashed line), and St-7.0 (open square, solid line). In all cases, the charge passed decreases as the silica fume content increases and as the curing age increases.
+
+**Fig. 7.** Evolution of chloride permeability measured by ASTM C1202.
+
+![Figure 8: Evolution of chloride diffusion coefficient measured by NT492. The figure consists of three subplots: (a) Stalite, (b) Argex, and (c) Normal. Each subplot shows the diffusion coefficient (x 10^-12 m^2/s) on the y-axis (0 to 20) versus age in days on the x-axis (0 to 100). Three data series are shown in each: St-0.0 (open square), St-3.5 (filled square), and St-7.0 (open square with cross). In (a) Stalite, St-0.0 starts highest (~14) and decreases to ~7; St-3.5 starts ~12 and decreases to ~2; St-7.0 starts ~14 and decreases to ~1. In (b) Argex, St-0.0 starts ~18 and decreases to ~3; St-3.5 starts ~18 and decreases to ~4; St-7.0 starts ~18 and decreases to ~2. In (c) Normal, NN-0.0 (open diamond) starts ~12 and decreases to ~7; NN-3.5 (filled diamond) starts ~11 and decreases to ~2; NN-7.0 (open diamond with cross) starts ~12 and decreases to ~1.](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+Figure 8: Evolution of chloride diffusion coefficient measured by NT492. The figure consists of three subplots: (a) Stalite, (b) Argex, and (c) Normal. Each subplot shows the diffusion coefficient (x 10^-12 m^2/s) on the y-axis (0 to 20) versus age in days on the x-axis (0 to 100). Three data series are shown in each: St-0.0 (open square), St-3.5 (filled square), and St-7.0 (open square with cross). In (a) Stalite, St-0.0 starts highest (~14) and decreases to ~7; St-3.5 starts ~12 and decreases to ~2; St-7.0 starts ~14 and decreases to ~1. In (b) Argex, St-0.0 starts ~18 and decreases to ~3; St-3.5 starts ~18 and decreases to ~4; St-7.0 starts ~18 and decreases to ~2. In (c) Normal, NN-0.0 (open diamond) starts ~12 and decreases to ~7; NN-3.5 (filled diamond) starts ~11 and decreases to ~2; NN-7.0 (open diamond with cross) starts ~12 and decreases to ~1.
+
+Fig. 8. Evolution of chloride diffusion coefficient measured by NT492.
+
+the same values of chloride diffusion coefficient. This behavior is due to the enhancement of pore distribution and microstructure by using silica fume over aging period and the discrepancy of coarse aggregate types. The above results indicated that while the effect of silica fume directly influenced the improvement of durability against chemical deterioration by changing hardened cement microstructure in concrete, coarse aggregate types more clearly affected the mechanical properties than concrete perme-
+
+ability. While LWAC with Argex showed lower mechanical properties compared with NWAC and LWAC with Stalite as shown in Fig. 9(a), it showed similar permeability compared with others as depicted in Fig. 9(b). It is well-known that time-dependent improvement in the reduction of permeability LWAC, called 'internal curing effect', is due to hydration of cementitious materials provided by internal water available from the pores of lightweight aggregate [18,30,32–36]. This effect tends to be increased when
+
+![Figure 9: Comparison of compressive strength and chloride diffusion coefficient at silica fume replacement ratio of 7.0%. (a) Compressive strength: The y-axis is Compressive strength (MPa) (30 to 80) vs. Age (days) (0 to 100). Three series: NN-7.0 (open diamond), Ag-7.0 (open circle), and St-7.0 (open square). NN-7.0 reaches ~75 MPa; Ag-7.0 reaches ~50 MPa; St-7.0 reaches ~75 MPa. (b) Chloride diffusion coefficient: The y-axis is Diffusion coefficient (x 10^-12 m^2/s) (0 to 20) vs. Age (days) (0 to 100). Three series: NN-7.0 (open diamond), Ag-7.0 (open circle), and St-7.0 (open square). NN-7.0 starts highest (~18) and decreases to ~2; Ag-7.0 starts ~14 and decreases to ~1; St-7.0 starts ~14 and decreases to ~1.](0f3e3ea50bcceb86f6c524ab2b6f3e7a_img.jpg)
+
+Figure 9: Comparison of compressive strength and chloride diffusion coefficient at silica fume replacement ratio of 7.0%. (a) Compressive strength: The y-axis is Compressive strength (MPa) (30 to 80) vs. Age (days) (0 to 100). Three series: NN-7.0 (open diamond), Ag-7.0 (open circle), and St-7.0 (open square). NN-7.0 reaches ~75 MPa; Ag-7.0 reaches ~50 MPa; St-7.0 reaches ~75 MPa. (b) Chloride diffusion coefficient: The y-axis is Diffusion coefficient (x 10^-12 m^2/s) (0 to 20) vs. Age (days) (0 to 100). Three series: NN-7.0 (open diamond), Ag-7.0 (open circle), and St-7.0 (open square). NN-7.0 starts highest (~18) and decreases to ~2; Ag-7.0 starts ~14 and decreases to ~1; St-7.0 starts ~14 and decreases to ~1.
+
+Fig. 9. Comparison of compressive strength and chloride diffusion coefficient at silica fume replacement ratio of 7.0%.
+
+![Figure 10: Linear correlation between measured chloride permeability and chloride diffusion coefficient for Stalite, Argex, and Normal concrete mixtures.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 10 consists of three scatter plots (a, b, c) showing the linear correlation between measured chloride permeability (Charge passed in Coulombs) and chloride diffusion coefficient ( $\times 10^{-12} \text{ m}^2/\text{s}$ ) for tested specimens. Each plot includes a dotted regression line and data points for three mixtures: St-0.0 (filled squares), St-3.5 (open circles), and St-7.0 (filled triangles) for Stalite; Ag-0.0 (filled squares), Ag-3.5 (open circles), and Ag-7.0 (filled triangles) for Argex; and NN-0 (filled squares), NN-3.5 (open circles), and NN-7.0 (filled triangles) for Normal concrete. The y-axis for all plots ranges from 0 to 10,000 Coulombs, and the x-axis ranges from 0.0 to 12.0  $\times 10^{-12} \text{ m}^2/\text{s}$ .
+
+Figure 10: Linear correlation between measured chloride permeability and chloride diffusion coefficient for Stalite, Argex, and Normal concrete mixtures.
+
+Fig. 10. Linear correlation between measured chloride permeability by ASTM C1202 and chloride diffusion coefficient by NT 492 for tested specimens.
+
+supplementary cementitious materials (in this study, silica fume) are included in the mixture by accelerating the pozzolanic reaction as this needs calcium hydroxide and available moisture.
+
+The total charge passed values are plotted against the chloride diffusion coefficient for all mixtures from 28 days to 91 days shown in Fig. 10. This showed excellent correlation between these values with the R-squared value exceeding more than 0.9388 for all mixtures summarized in Table 7. It is estimated that both charge passed and diffusion coefficient were a good indicator of the chloride resistance of concrete. In case of NWC and LWAC with Stalite using silica fume content of 3.5% and 7.0%, charge passed below 3000 C showed significant consistency with the chloride diffusion coefficient below  $4.0 \times 10^{-12} \text{ m}^2/\text{s}$  and had the highly chloride resistance of them.
+
+### 3.5. Resistance to freeze-thaw cycling
+
+In this study, rapid freeze-thaw cycling test according to ASTM C330 for LWAC and C666 for NWC was carried out to determine the frost resistance of all mixtures regarding the effect of silica
+
+![Figure 11: Change in relative dynamic modulus of elasticity for tested specimens.](df476ed6ad0bb890c67aa63e7647d071_img.jpg)
+
+Figure 11 is a line graph showing the change in relative dynamic modulus of elasticity (%) versus the number of freeze-thaw cycles (0 to 300) for tested specimens. The y-axis ranges from 30 to 110%. The graph includes data for Stalite (St-0.0, St-3.5, St-7.0), Argex (Ag-0.0, Ag-3.5, Ag-7.0), and Normal concrete (NN-0.0, NN-3.5, NN-7.0). A horizontal dotted line at approximately 60% indicates the ASTM Limit. Stalite mixtures maintain a high relative dynamic modulus, while Argex mixtures show a significant decrease after 100 cycles.
+
+Figure 11: Change in relative dynamic modulus of elasticity for tested specimens.
+
+Fig. 11. Change in relative dynamic modulus of elasticity for tested specimens.
+
+fume and aggregate types at 28 days, 56 days and 91 days. Fig. 11 presented the relative dynamic modulus of elasticity of all tested specimens. As the number of freeze-thaw cycles increased, LWAC with Stalite showed insignificant changes in the relative dynamic modulus of elasticity. On the other hand, the value of LWAC with Argex dropped rapidly below 60% of the initial value before 150 freeze-thaw cycles without regard to the replacement ratio of silica fume. It is noted that the difference of raw material of LWAC was estimated to the main cause of this results since Argex had higher water absorption ratio and open pores compared
+
+**Table 7**  
+Correlation between measured charges passed and chloride diffusion coefficient [ $Y = aX + b$ ].
+
+| Types of aggregate | a      | b       | R <sup>2</sup> |
+|--------------------|--------|---------|----------------|
+| Stalite            | 922.44 | -958.51 | 0.9388         |
+| Argex              | 964.43 | -254.4  | 0.9576         |
+| Normal             | 508.63 | -220.91 | 0.9493         |
+
+to Stalite. It is estimated that the silica fume replacement level had little effect on the resistance to freeze-thaw cycles. The value of NWC slightly decreased and pop-out or spalling was not observed up to 300 cycles.
+
+## 4. Conclusions
+
+This study presents the mechanical properties and durability evaluation of high strength LWAC with two types of lightweight coarse aggregates increasing the silica fume replacement ratio up to 7.0% of cement weight.
+
+- 1) Depending on the lightweight aggregate types, the difference between wet-cured and oven-dry density matched the water absorption ratio of each lightweight aggregate.
+- 2) The effects of silica fume increased the compressive strength of NWC and Stalite LWAC except that of Argex LWAC. Meanwhile, the splitting tensile strength and modulus of elasticity had nothing to do with the silica fume content regardless of aggregate types.
+- 3) The resistance to chloride penetration for all mixtures was affected by the increase of silica fume. This was mainly due to the addition of silica fume to intensify the microstructural composition of hardened cement pastes of LWAC.
+- 4) The rapid freeze-thaw cycling tests proved that the water absorption ratio and pore characteristics of lightweight aggregate mainly affected the frost resistance of LWAC irrespective of silica fume content.
+- 5) Although the discrepancy of coarse aggregate types in concrete resulted in the difference of mechanical properties of concrete, it had little influence on the resistance to chloride ion penetration. The difference of chloride ion penetration resistance resulted from the silica fume content level in concrete. These results indicates that while the effect of silica fume directly influence the improvement of durability against chemical deterioration by changing the microstructure of hardened cement, coarse aggregate types more clearly affected the mechanical properties and concrete durability against physical attack.
+
+## Acknowledgements
+
+This work was supported by the Technology Innovation Program funded by the Ministry of Trade, Industry & Energy (MI, Korea) (No. 10042556).
+
+## References
+
+- [1] T.S. Yun, Y.J. Jeong, T.S. Han, K.S. Youm, Evaluation of thermal conductivity for thermally insulated concretes, *Energy Build.* 61 (2013) 125–132.
+- [2] Technical and Economic Mixture Optimisation of High Strength Lightweight Aggregate Concrete, EuroLightCon, 2000.
+- [3] Lightweight Concrete and the New Benicia-Martinez Bridge, HPC Bridge Views, 2008.
+- [4] A.K. Haug, S. Fjeld, A floating concrete platform hull made of lightweight aggregate concrete, *Eng. Struct.* 18 (11) (1996) 831–836.
+- [5] C. Ben, J. Gerwick, Construction of Marine and Offshore Structures, third ed., CRC Press, 2007.
+- [6] I. Holand, O.T. Gudmestad, E. Jersin, Design of Offshore Concrete Structures, Spon Press, NY, US, 2000.
+- [7] H.E.H. Seleem, A.M. Rashad, B.A. El-Sabbagh, Durability and strength evaluation of high-performance concrete in marine structures, *Constr. Build. Mater.* 24 (2010) 878–884.
+- [8] F. Leng, N. Feng, X. Liu, An international study on the properties resistance to diffusion of chloride ions of fly ash and blast furnace slag concrete, *Cem. Concr. Res.* 30 (2) (2000) 989–992.
+- [9] Thomas A. Holm, T.W. Bremner, High-Durability Structural Low-Density Concrete for Application in Severe Marine Environments, Engineer Research and Development Center, 2000, pp. 1–95.
+- [10] A. Kılıç, C.D. Atis, E. Yaşar, F. Özcan, High-strength lightweight concrete made with scoria aggregate containing mineral admixtures, *Cem. Concr. Res.* 33 (10) (2003) 1595–1599.
+- [11] X. Liu, H. Du, M.-H. Zhang, A model to estimate the durability performance of both normal and light-weight concrete, *Constr. Build. Mater.* 80 (2015) 255–261.
+- [12] N.U. Kockal, T. Ozturan, Durability of lightweight concretes with lightweight fly ash aggregates, *Constr. Build. Mater.* 25 (3) (2011) 1430–1438.
+- [13] K.S. Youm, Y.J. Jeong, E.S.H. Han, T.S. Yun, Experimental investigation on annual changes in mechanical properties of structural concretes with various types of lightweight aggregates, *Constr. Build. Mater.* 73 (2014) 442–451.
+- [14] ASTM C1202, Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Ion Penetration, American Society for Testing and Materials, 2003.
+- [15] NORDTEST, NT Build 492 Chloride Migration Coefficient from Non-Steady-State Migration Experiments, NORDTEST, Espoo, Finland, 1995.
+- [16] ASTM C330, Standard Specification for Lightweight Aggregates for Structural Concrete, American Society for Testing and Materials, 2005.
+- [17] ASTM C666, Standard Test Method for Resistance of Concrete to Rapid Freezing and Thawing, American Society for Testing and Materials, 2003.
+- [18] T.A. Holm, Lightweight Concrete and Aggregates. STP 169D Significance of Tests and Properties of Concrete and Concrete-Making Materials, ASTM International, 2006, pp. 522–532.
+- [19] H.G. Russell, Lightweight Concrete – Material Properties for Structural Design. Lightweight Aggregate Concrete Bridges, 2008, pp. 1–21.
+- [20] J. Mao, K. Ayuta, Freeze-thaw resistance of lightweight concrete and aggregate at different freezing rates, *J. Mater. Civ. Eng.* 20 (1) (2006) 78–84.
+- [21] M. Mazloom, A.A. Ramezanianpour, J.J. Brooks, Effect of silica fume on mechanical properties of high-strength concrete, *Cement Concr. Compos.* 26 (4) (2004) 347–357.
+- [22] R. Siddique, Utilization of silica fume in concrete: review of hardened properties, *Resour. Conserv. Recycl.* 55 (11) (2011) 923–932.
+- [23] P.-C. Aïtcin, High-Performance Concrete, E & FN Spon, London, 1998.
+- [24] M. Suzuki, M.S. Meddah, R. Sato, Use of porous ceramic waste aggregates for internal curing of high-performance concrete, *Cem. Concr. Res.* 39 (5) (2009) 373–381.
+- [25] W. Baalbaki, P.-C. Aïtcin, G. Ballivy, On prediction modulus of elasticity in high strength concrete, *ACI Mater. J.* 89 (5) (1992) 517–520.
+- [26] M.S. Meddah, S. Zitouni, S. Belaâbes, Effect of content and particle size distribution of coarse aggregate on the compressive strength of concrete, *Constr. Build. Mater.* 24 (4) (2010) 505–512.
+- [27] CEB-FIP, CEB-FIP Model Code for Concrete Structures 2010, Comité Euro-International du Béton (2010).
+- [28] American Concrete Institute, ACI Committee 318: Building Code Requirements for Structural Concrete and Commentary, ACI Standard, Farmington Hills, MI, 2009.
+- [29] Korean Standard Specification of Concrete, Ministry of Land, Transport and Maritime Affairs of Korean Government, 2009.
+- [30] A.M. Neville, Properties of Concrete, fifth ed., Pearson Education Limited, Edinburgh, England, 2011.
+- [31] T. Gupta, S. Chaudhary, R.K. Sharma, Assessment of mechanical and durability properties of concrete containing waste rubber tire as fine aggregate, *Constr. Build. Mater.* 73 (2014) 562–574.
+- [32] H.K. Kim, J.G. Jang, Y.C. Choi, H.K. Lee, Improved chloride resistance of high-strength concrete amended with coal bottom ash for internal curing, *Constr. Build. Mater.* 71 (2014) 334–343.
+- [33] K. Kohno, T. Okamoto, Y. Isikawa, T. Sibata, H. Mori, Effects of artificial lightweight aggregate on autogenous shrinkage of concrete, *Cem. Concr. Res.* 29 (2) (1999) 611–614.
+- [34] A. Bentur, S. Igarashi, K. Kovler, Prevention of autogenous shrinkage in high strength concrete by internal curing using wet lightweight aggregates, *Cem. Concr. Res.* 31 (11) (2001) 1587–1591.
+- [35] M. Suzuki, M.S. Meddah, R. Sato, Use of porous ceramic waste aggregates for internal curing of high-performance concrete, *Cem. Concr. Res.* 39 (5) (2009) 373–381.
+- [36] O.M. Jensen, P.F. Hansen, Water-entrained cement-based materials: I. Principle and theoretical background, *Cem. Concr. Res.* 31 (4) (2001) 647–654.

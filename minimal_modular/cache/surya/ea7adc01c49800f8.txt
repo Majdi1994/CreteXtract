@@ -1,0 +1,133 @@
+
+
+# Assessment on Chloride Contaminated Resistance of Concrete with Non-steady-state Migration Method
+
+HOU Hao-bo<sup>1)</sup> ZHANG Guo-zhi<sup>2)</sup>
+
+<sup>1)</sup> Wuhan University; <sup>2)</sup> Wuhan Port Engineering Design and Research Institute
+
+(Received: Jan. 15, 2004; Accepted: Sep. 24, 2004)
+
+**Abstract:** A preparation technology of chloride contaminated resistant concrete was presented. The newly developed non-steady-state migration test method was employed for the evaluation of chloride ions diffusion coefficient of the concrete. The experimental results show that this method has a good correlation with the traditional NT Build 443 method, and it provides an effective and quick approach to assess the resistant capacity of concrete against chloride ions.
+
+**Key words:** high performance concrete; durability; chloride contaminated; diffusion coefficient
+
+## 1 Introduction
+
+The concrete structures exposed to chloride aggressive environments include port and offshore structures, over-sea bridges, roads splashing de-icing agents in cold locations and concrete structures under saline locations<sup>[1]</sup>. Reinforced concrete structures exposed to these conditions are prone to chloride-induced corrosion, which destroys the passivated film on rebar embedded in concrete, subsequently cracking occurs in the same direction as rebar and finally the service lives of reinforcement concrete structures are shortened. Nowadays, concrete corrosion induced by chloride ions is one of the major forms of reinforced concrete deterioration throughout the world. Many harbor and port structures built in 1980s in China have been seriously destroyed by reinforcement corrosion only ten or twenty years after being built<sup>[2]</sup>. The prominent cause is due to the limitation of concrete technology at that time, the resistance ability of concrete to the ingress of chloride ions in exterior is very weak<sup>[3]</sup>.
+
+Chloride contaminated resistant concrete is a high durable concrete whose chloride diffusion coefficient is very low, produced by scientifically choosing raw materials and mix proportion and carefully quality control of producing, casting and curing. On this basis, many important projects around the world demand 100 years service life, such as the Great Belt Link, the Oresund Tunnel and the Hangzhou Bay Bridge in China. In the bidding files of the Hangzhou Bay Bridge, the chloride diffusion coefficient is strictly restricted and the maximum value of bored piles concrete and bearing platform concrete is  $2.5 \times 10^{-12} \text{ m}^2/\text{s}$  and  $2.0 \times 10^{-12} \text{ m}^2/\text{s}$ , respectively. With the development of marine concrete structures in China, the
+
+chloride contaminated resistance concrete becomes more and more important, so the study of the test methods of measuring chloride ions diffusion coefficient in concrete becomes interesting.
+
+## 2 Experimental
+
+### 2.1 Methods
+
+The chloride diffusion coefficient in concrete reflects the microstructure of the concrete, which is an important factor of concrete durability. There are many test methods of measuring the chloride diffusion coefficient in concrete, such as the salt ponding test (AASHTO T 259), bulk diffusion test (Nordtest NT Build 443), non-steady-state chloride migration test (Nordtest NT Build 492), electrical migration techniques (ASTM C 1202). There are advantages and disadvantages of these methods, respectively.
+
+The newly developed non-steady-state chloride migration test (Nordtest NT Build 492) method was proposed by Tang and Nilsson<sup>[4]</sup>, and it was specified in the European Union-Brite EuRam III, DuraCrete, as a standard method, and prescribed in the general guide design for durability concrete structure. As it is time-saving, economical, wieldy and accurate, it has been widely used in Europe, USA, Canada, etc. In the Hangzhou Bay Bridge, the rapid chloride migration test is firstly used to determine the chloride ions diffusion coefficient of concrete in China.
+
+### 2.2 Procedure
+
+The aim of this test is to compare the methods for the measurement of chloride ion diffusion coefficient of concrete and to study the influence of mineral materials on the coefficient of concrete.
+
+#### 2.2.1 Raw materials
+
+Cements used were commercially available, including Grade 42.5 Portland cement (PO), Grade 42.5 Portland slag (PS) and middle heat Grade 42.5 cements.
+
+HOU Hao-bo (候浩波): Born in 1965; Prof.; School of Resources and Environmental Engineering, Wuhan University, Wuhan 430079, China
+
+**Table 1** Influences of cementitious materials on chloride ions diffusion coefficient of concrete
+
+| Constitute                              | 1            | 2      | 3      | 4      | 5      | 6      | 7     | 8     |
+|-----------------------------------------|--------------|--------|--------|--------|--------|--------|-------|-------|
+| Cement type                             | PO42.5       | PO42.5 | PO42.5 | PO42.5 | PS42.5 | PS42.5 | MH525 | MH525 |
+| W/B                                     | 0.36         | 0.36   | 0.36   | 0.36   | 0.36   | 0.36   | 0.36  | 0.36  |
+| Cement/(kg/m <sup>3</sup> )             | 480          | 288    | 192    | 240    | 288    | 288    | 245   | 282   |
+| Fly ash/(kg/m <sup>3</sup> )            | —            | 192    | 144    | 216    | 192    | 168    | 98    | 173.9 |
+| GGBS/(kg/m <sup>3</sup> )               | —            | —      | 144    | —      | —      | —      | 147   | —     |
+| Silicon fume/(kg/m <sup>3</sup> )       | —            | —      | —      | 24     | —      | 24     | —     | 14.1  |
+| Fine aggregate/(kg/m <sup>3</sup> )     | 642          | 624    | 619    | 614    | 638    | 696    | 622   | 625   |
+| Coarse aggregate/(kg/m <sup>3</sup> )   | 1105         | 1070   | 1066   | 1061   | 1066   | 1147   | 1068  | 1076  |
+| Superplasticizer/%                      | 0.9          | 0.9    | 0.9    | 1.0    | 0.9    | 1.0    | 0.9   | 1.0   |
+| Compressive Strength/MPa                | 28d          | 56.8   | 54.6   | 50.5   | 54.2   | 49.8   | 50.9  | 50.8  |
+|                                         | 60d          | 60.3   | 59.1   | 57.9   | 63.1   | 55.9   | 57.6  | 56.6  |
+| Galvanize capacity/Q                    |              | 1203   | 827    | 477    | 326    | 346    | 106   | 482   |
+| Diffusion coefficient                   | NT Build 492 | 7.036  | 4.309  | 2.217  | 1.569  | 2.314  | 0.744 | 2.898 |
+| / (10 <sup>-12</sup> m <sup>2</sup> /s) | NT Build 443 | 6.594  | 4.061  | 1.803  | 1.701  | 1.553  | 1.058 | 2.283 |
+|                                         |              |        |        |        |        |        | 3.466 | 3.321 |
+
+Fine aggregate was from Bahe River, the fineness modulus is about 2.7. Coarse aggregate was crushed rock, the size grade is 5-25mm. The other materials were also commercially available, including GGBS, fly ash, silicon fume and superplasticizer. The mix proportion can be seen in Table 1.
+
+#### 2.2.2 Test methods (NT Build 492)
+
+The specimen is a  $\Phi 100\text{mm} \times 50\text{mm}$  cylinder, cut from a  $\Phi 100\text{mm} \times 102\text{mm}$  cast cylinder. Before testing, the specimen was immersed in saturated Ca(OH)<sub>2</sub> under vacuum condition for  $(18 \pm 2)$  hours. The migration set-up is shown in Fig. 1, the catholyte solution is 10% NaCl, and the anolyte solution is 0.3mol/L NaOH.
+
+![Diagram of the migration set-up showing a specimen (d) placed between an anode (c) and a cathode (f) in a plastic box (h). The anode is connected to the positive terminal of a DC potential source, and the cathode is connected to the negative terminal. The specimen is supported by a plastic support (g). The anode is in an anolyte (b) and the cathode is in a catholyte (e). A rubber sleeve (a) is used to seal the specimen.](b6cb8677b4ffb35c6468fa5c24091bff_img.jpg)
+
+Diagram of the migration set-up showing a specimen (d) placed between an anode (c) and a cathode (f) in a plastic box (h). The anode is connected to the positive terminal of a DC potential source, and the cathode is connected to the negative terminal. The specimen is supported by a plastic support (g). The anode is in an anolyte (b) and the cathode is in a catholyte (e). A rubber sleeve (a) is used to seal the specimen.
+
+**Fig.1** The arrangement of the migration set-up
+
+When testing, the voltage is 30-60V, and the test duration is optional according to the initial current. When time is up, split the specimen axially into two pieces and spray 0.1mol/L silvers nitrate solution onto the freshly fractured surface. When the white silver chloride precipitation on the split surface is clearly visible, the penetration depth and the migration coefficient can be calculated from Eqs. (1), (2) and (3):
+
+$$D_{\text{nssm}} = \frac{RT}{ZFE} \cdot \frac{X_d - \alpha \sqrt{X_d}}{t} \quad (1)$$
+
+$$E = \frac{U - 2}{L} \quad (2)$$
+
+$$\alpha = 2\sqrt{\frac{RT}{zFE}} \cdot \text{erf}^{-1}\left[1 - \frac{2C_d}{C_a}\right] \quad (3)$$
+
+where,  $D_{\text{nssm}}$  is the non-steady-state migration coefficient, m<sup>2</sup>/s;  $Z$  the absolute value of ion valence, for chloride,  $Z = 1$ ;  $F$  the Faraday constant,  $F = 9.648 \times 10^{-12}$  J/(V·mol);  $U$  the absolute value of applied voltage, V;  $R$  the gas constant,  $R = 8.314\text{J}/(\text{K} \cdot \text{mol})$ ;  $T$  the average value of the initial and final temperatures in the anolyte solution, K;  $L$  the thickness of the specimen, m;  $X_d$  the average value of the penetration depths, m;  $t$  the test duration, seconds;  $\text{erf}^{-1}$  the inverse of error function;  $C_d$  the chloride concentration at which the colour changes,  $C_d \approx 0.07\text{N}$  for OPC concrete;  $C_a$  the chloride concentration in the catholyte solution,  $C_a \approx 2\text{N}$ .
+
+![Scatter plot showing the correlation between Chloride diffusion coefficient (NT build 492) on the y-axis and Chloride diffusion coefficient (NT build 443) on the x-axis. The data points show a strong positive linear correlation with a regression line. The equation of the line is y = 1.0836x and the coefficient of determination is R^2 = 0.9651.](6edbe89db248ca866bf28d44ce23400a_img.jpg)
+
+Scatter plot showing the correlation between Chloride diffusion coefficient (NT build 492) on the y-axis and Chloride diffusion coefficient (NT build 443) on the x-axis. The data points show a strong positive linear correlation with a regression line. The equation of the line is y = 1.0836x and the coefficient of determination is R^2 = 0.9651.
+
+**Fig.2** Correlation of the chloride ions diffusion coefficients according to test method of NT Build 492 and NT Build 443 ( $\times 10^{-12}$  m<sup>2</sup>/s)
+
+All the mixes had the same water/binder ratio and the same strength grade. The slumps of the fresh concretes were controlled at about 180mm. After curing for 28 days, the capacity of chloride ions penetration resistance of specimens was determined according to the ASTM C 1202, NT Build 492 and NT Build 443, respectively. The results are presented in Table 1.
+
+## 3 Results and Discussion
+
+From Table 1, it can be seen that when the fly ash, GGBS or silica fume is incorporated into concrete, the
+
+chloride ions diffusion coefficient decreases correspondingly, compared to the controlled concrete with the same water to binder ratio. With the same mixture, the concrete made from the combination of PS42.5 and silicon fume has the lowest value, which is only 14% of that of controlled concrete. Compared with PO42.5 cement, the value of chloride diffusion coefficient of PS42.5 cement incorporated with fly ash is only 50% of that of PO42.5 cement. The diffusion coefficients of concrete made from moderate heat cement are about the same as that of PO 42.5.
+
+From Fig.2, it can be seen that, the NT Build 492 test method has a well relativity to the NT Build 443. Both methods can reflect the capacity of resistance of chloride ions penetration into concrete. But compared to the NT Build 443, the NT Build 492 is time-saving, economical and wieldy. The Coulombs of galvanize can also reflect the resistance indirectly, but it is difficult to estimate the service life of reinforced concrete structures.
+
+Tang Luping presented the criterion of chloride diffusion coefficient as follows:
+
+**Table 2 The criterion of chloride diffusion coefficient**
+
+| Range( $D$ )                                  | Assessment                       |
+|-----------------------------------------------|----------------------------------|
+| $D < 2 \times 10^{-12} \text{ m}^2/\text{s}$  | Very good                        |
+| $D < 8 \times 10^{-12} \text{ m}^2/\text{s}$  | Good                             |
+| $D < 16 \times 10^{-12} \text{ m}^2/\text{s}$ | Moderate                         |
+| $D > 16 \times 10^{-12} \text{ m}^2/\text{s}$ | Not suitable to hash environment |
+
+From Table 1, it can be concluded, all the three methods, including ASTM C 1202, NT Build 492, NT Build 443, can reflect the capacity of chloride ions penetration resistance of concrete directly or indirectly. Moreover, the NT Build 492 and NT Build 443 methods are more comparable because of the same unit. From Fig.2, it can be seen, the results of NT Build 492 and NT Build 443 have a good relativity, which basically distributes on a line.
+
+From Table 1, it can also be seen, with the same water/binder ratio, the chloride diffusion coefficients of controlled concrete are much higher than those of other concrete, indicating that the values of chloride diffusion coefficients decrease when fly ash, GGBS or silica fume is incorporated into concrete. From the mixture 5, the chloride diffusion coefficient of concrete made of PS42.5 incorporating fly ash and silica fume can reduce to  $0.744 \times 10^{-12} \text{ m}^2/\text{s}$ , which shows a very good chloride resistance according to Table 2. Of all the three types of cement, the PS has the best effect in which 40%-45% of pulverized GGBS is mixed.
+
+All the fly ash, GGBS and silica fume can react with
+
+the outcome of hydrated cement paste- $\text{Ca}(\text{OH})_2$ , decreasing the porosity on the transition zone around the aggregate particles as well as the permeability of the bulk paste. A consequence of the reduced permeability is a great resistance to the ingress of chloride ions. The capacity of reaction with hydrated cement past is silica fume > GGBS > fly ash. As far as silica fume is concerned, if only 5% is incorporated into concrete, the chloride ions diffusion coefficient can decrease sharply. It can react with  $\text{Ca}(\text{OH})_2$ , produce C-S-H gel and reduce the porosity, so does the FA and GGBS.
+
+## 4 Conclusions
+
+a) The fly ash, GGBS and SF can reduce the value of chloride diffusion coefficient and galvanize capacity. Of all the three, the SF has the best effect.
+
+b) After rationally materials choosing and elaborately mix proposition designing, the high performance concrete with well resistance to chloride ions ingress can be produced by using combination of FA, SF, GGBS or all and superplasticizer. The chloride diffusion coefficient of the concrete, which has total  $480 \text{ kg}/\text{m}^3$  cementitious materials, incorporating with 35% or 45% FA and 5% SF by mass, is  $0.744-1.70 \times 10^{-12} \text{ m}^2/\text{s}$  and has a very good resistance to the chloride ingress from environment.
+
+c) The non-steady-state migration test method is accurate, time-saving, wieldy and economical, and it will be widely used in China in the future.
+
+## References
+
+- 1 C Andrade. Calculation of Chloride Diffusion Coefficients in Concrete from Ionic Migration Measurements. *Cement and Concrete Research*, 1993, (3): 724-742
+- 2 Wang Shengnian. Investigation and Durability Analysis of Concrete Deterioration of Port Engineering in South China. *Port and Waterway Engineering*, 2002, (6): 8-12
+- 3 Hong Dinghai. Partial Repair of Deterioration Destroy by Chloride Contamination. *Journal of Building Materials*, 1998, (6): 164-169
+- 4 Tang L. Chloride Transport in Concrete – Measurement and Prediction. *Cement and Concrete Research*, 1993, (3): 247-253
+- 5 Ma Baoguo. Initial Binding Capacities of Chloride Ion of Components in High-performance Concrete. *Journal of Wuhan University of Technology – Materials Science Edition*, 1998, (4): 16-24
+- 6 Zhong Luo. The Application of Neural Network in Lifetime Prediction of Concrete. *Journal of Wuhan University of Technology – Materials Science Edition*, 2002, (1): 79-81

@@ -1,0 +1,436 @@
+
+
+![Check for updates icon](30a26f2d17ca95672702bf50fb4f0242_img.jpg)
+
+Check for updates icon
+
+# Use of copper mine tailing in concrete: strength characteristics and durability performance
+
+Jamshid Esmaeili<sup>1</sup> ![ORCID icon](c3d993ca47bfe2a953c700506ce31fa0_img.jpg) · Hossein Aslani<sup>2</sup> ![ORCID icon](c468cde8f04e2e2a6ba3c2a373e05c45_img.jpg)
+
+Received: 16 July 2018 / Accepted: 11 January 2019 / Published online: 28 January 2019  
+© Japan Society of Material Cycles and Waste Management 2019
+
+## Abstract
+
+The increasing use of copper and its allied materials across many industries is ramping up copper mining activities in many countries, and proper management and disposal of huge volumes of copper mine tailings arising thereof is a huge challenge. Sungun mine is the biggest open-cast copper mine in the northwest of Iran. Approximately 13.7 million tons of copper mine tailing as a solid waste is generated annually as a result of mining and ore processing activities in the region. This study investigates the possibility of utilizing these waste tailings of Sungun as a partial substitute for cement in concrete. Several concrete mixtures were prepared by replacing cement with 0–30% of copper mine tailing. The specimens were tested to determine the mechanical and durability performance of concrete mixtures. Furthermore, the microstructure of concrete mixtures was also evaluated using scanning electron microscopy. Results not only revealed that these solid waste tailings could be used successfully as a partial replacement material for the cement in concretes, but also statistical analysis showed that the mechanical and durability properties of concrete were significantly influenced by copper mine tailing.
+
+**Keywords** Copper mine tailing · Concrete · Waste material · Mechanical properties · Durability
+
+## Introduction
+
+Million tons of cement is consumed annually by the construction industry, around the world. However, the manufacturing process of cement is not only energy intensive, but also leads to substantial greenhouse gas (GHG) emissions. It has been previously reported by Meyer [1] and Malhotra [2] that approximately 5–7 percent of the world's CO<sub>2</sub> emission is traceable in cement production activities. Therefore, efforts to partially replace cement with industrial by-products are important steps in reducing GHG emission.
+
+SiO<sub>2</sub>-rich industrial by-products such as fly ash, silica fume, metakaolin, ground granulated blast furnace slag and natural pozzolans have been investigated as supplementary cementitious materials (SCMs) in cement-based materials,
+
+and good results have been reported. Research literature on cement and concrete is replete with findings on how the filler effect and sustained pozzolanic reaction of SCMs reduce the permeability and improve the long-term durability of cement composites [3–5]. Compared to reference concrete, Sata et al. [3] reported that concrete blended with coal, rice husk, and palm oil fly ash had higher compressive strength. Findings by Valipour et al. [4] indicated that while the durability of natural zeolite blended concrete was lower than those of silica fume (SF) and metakaolin, the durability was superior to that of plain reference concrete. Further studies by Ramezaniapour et al. [5] indicated that despite slight decreases in compressive strength of calcined perlite powder blended concrete, improvements in transport properties were still observed. In addition to being more economical in comparison to cement, there is also huge material and environmental sustainability benefits for using SCMs in lieu of cement [6, 7]. However, considering the growing clamor for increased waste recycling, potentials of industrial by-products such as copper mine tailing (CMT) with reduced SiO<sub>2</sub> content needs further investigation.
+
+Copper is one of the most widely used metals used in various industries around the world. This trend is expected to continue given that with increasing population, demands for
+
+✉ Jamshid Esmaeili  
+J-Esmaeili@tabrizu.ac.ir
+
+Hossein Aslani  
+haslani49@tabrizu.ac.ir
+
+<sup>1</sup> Department of Civil Engineering, University of Tabriz, Blvd. 29 Bahman, Tabriz, East Azerbaijan, Iran
+
+<sup>2</sup> Department of Civil Engineering, University of Tabriz, Blvd. 29 Bahman, Tabriz, East Azerbaijan, Iran
+
+copper and other copper-related products would also grow. In 2016, approximately 20 million tons of copper was produced around the world [8]. The CMT is a solid-state waste material generated during the separation and purification process of copper. According to Gordon [9], about 2.56 billion tons of CMT material in the world was produced in 2016. Although efforts are made to appropriately dispose toxic CMT in containment facilities, extensive environmental contamination has been associated with copper mining and processing activities across some countries around the world. Lee and Correa [10] observed that the CMT had a negative effect on meiofaunal assemblages in Chañaral area of northern Chile. Pandey et al. [11] reported the presence of toxic metals in water and sediments near Malanjkhad Copper Mine in India. Related studies in Iran have also shown environmental contamination traced to the CMT [12, 13].
+
+The Sungun mine is the largest open-cast copper mine comprising more than 388 million tons of copper ore with an average copper content of 0.63% in Iran. The location of the Sungun surface mine is illustrated in Fig. 1. In the mining processes, approximately 13.7 million tons of CMT material as solid waste is generated annually. To prevent uncontrolled release of CMT materials into the zone, copper mines commonly have a discharge facility like a dam. However, these types of evacuations infiltrate into groundwater in the region and also failing to provide more land would lead to bigger environmental issues and higher demand for land in future [14].
+
+![Location map of Sungun copper mine in Iran. The map shows the geographical location of the Sungun Copper Mine in the northwestern part of Iran, near the city of Tabriz. Tehran is also marked in the center of the country. A scale bar indicates 0 to 200 Km. A north arrow is present in the upper right corner.](d5fc881e4328d6a2e76c9576408ced49_img.jpg)
+
+Location map of Sungun copper mine in Iran. The map shows the geographical location of the Sungun Copper Mine in the northwestern part of Iran, near the city of Tabriz. Tehran is also marked in the center of the country. A scale bar indicates 0 to 200 Km. A north arrow is present in the upper right corner.
+
+**Fig. 1** Location map of Sungun copper mine in Iran
+
+Just a few studies have explored an alternative environmentally friendly CMT management approach, whereby toxic metal-bearing CMT is not only encapsulated but the properties of cement composites are also enhanced. Ahmari and Zhang [15] investigated the use of the CMT as a brick-making material, and their findings indicated the existence of untapped potentials. Previous studies indicated that the CMT has a potential either as an additive or cement replacement material in mortar and concrete [16–18]. Although compared to the control concrete, the CMT slightly reduced the workability of concrete, while the strength and abrasion resistance properties were improved, and chloride permeability decreased [16]. Related study by Thomas et al. [14] on the suitability of the CMT as a partial substitute for natural fine aggregates indicated that up to 60% utilization of the CMT could enhance concrete properties. Some studies investigated the utilization of CMT material to prepare autoclaved aerated bricks and concrete [19, 20]. These observed improvements in the performance of CMT-blended cement composites suggest the existence of pozzolanic reaction. Indeed, the study by Thomas et al. [14] showed that the sum of  $\text{SiO}_2$ ,  $\text{Al}_2\text{O}_3$ , and  $\text{Fe}_2\text{O}_3$  in the CMT exceeds the 70% requirement of ASTM C 618 [21] natural pozzolan. A recent study by Vargas and Lopez [22] indicated that milling treatment could also enhance the reactivity of CMT particles.
+
+However, to the best of the authors' knowledge, not much study has been carried out on the value-added reuse of copper mine tailings as a cement replacement material in developing countries such as Iran, where the catastrophic failure of containment facilities would end in severe environmental pollution implications. Therefore, to engender the interest of the construction industry practitioners in Iran and other countries where CMT disposal constitutes an environmental menace, this study aims to provide detailed insights into the potentials of the CMT in delivering stronger and more durable concrete as well as reducing environmental pollution risks.
+
+## Experimental method
+
+### Materials
+
+Ordinary Portland Cement (OPC) conforming to ASTM C150/C150M [23] Type I from Sufian Cement Company was used in this study. Copper Mine Tailings (CMT) specimens from the Sungun Copper Mine, Iran, were used. The as-received CMT had the mean particle size of approximately 100  $\mu\text{m}$  with 39.25% of particles passing no. 200 sieve. Since the long-term pozzolanic effect (chemical contribution) of  $\text{SiO}_2$ -rich powders is more important than its filler effect (Physical contribution), the as-received CMT was ground within a planetary ball mill at 300 RPM for 2 h to produce finer and reactive pozzolanic powder.
+
+**Fig. 2** Particle size distribution of OPC and CMT![Figure 2: Particle size distribution of OPC and CMT. The graph shows cumulative distribution (%) on the y-axis (0 to 100) versus particle size (μm) on a logarithmic x-axis (1 to 10,000). Four curves are plotted: CMT (dashed line with circles), OPC (solid line with triangles), Fine aggregate (solid line with crosses), and Coarse aggregate (solid line with squares). CMT and OPC are very similar, with CMT being slightly finer. Fine aggregate starts at 100% passing at 100 μm and ends at 100% passing at 10,000 μm. Coarse aggregate starts at 100% passing at 100 μm and ends at 0% passing at 10,000 μm.](e863446d7d263c68be9402afd63668ac_img.jpg)
+
+Figure 2: Particle size distribution of OPC and CMT. The graph shows cumulative distribution (%) on the y-axis (0 to 100) versus particle size (μm) on a logarithmic x-axis (1 to 10,000). Four curves are plotted: CMT (dashed line with circles), OPC (solid line with triangles), Fine aggregate (solid line with crosses), and Coarse aggregate (solid line with squares). CMT and OPC are very similar, with CMT being slightly finer. Fine aggregate starts at 100% passing at 100 μm and ends at 100% passing at 10,000 μm. Coarse aggregate starts at 100% passing at 100 μm and ends at 0% passing at 10,000 μm.
+
+**Table 1** Physical properties and chemical analysis of OPC and CMT
+
+|                                                                                    | OPC   | CMT   |
+|------------------------------------------------------------------------------------|-------|-------|
+| <i>Chemical analysis (%)</i>                                                       |       |       |
+| SiO <sub>2</sub>                                                                   | 21.57 | 63.3  |
+| Al <sub>2</sub> O <sub>3</sub>                                                     | 4.65  | 15.29 |
+| Fe <sub>2</sub> O <sub>3</sub>                                                     | 3.63  | 3.29  |
+| CaO                                                                                | 63.32 | 5.21  |
+| MgO                                                                                | 2.4   | 3.68  |
+| SO <sub>3</sub>                                                                    | 2.15  | 1.93  |
+| Na <sub>2</sub> O                                                                  | 0.32  | 0.85  |
+| K <sub>2</sub> O                                                                   | 0.31  | 2.72  |
+| CuO                                                                                | —     | 0.035 |
+| LOI                                                                                | 1.23  | 1.83  |
+| SiO <sub>2</sub> + Al <sub>2</sub> O <sub>3</sub> + Fe <sub>2</sub> O <sub>3</sub> | —     | 81.88 |
+| C <sub>3</sub> S                                                                   | 46.76 | —     |
+| C <sub>2</sub> S                                                                   | 26.56 | —     |
+| C <sub>3</sub> A                                                                   | 6.18  | —     |
+| C <sub>4</sub> AF                                                                  | 11.04 | —     |
+| <i>Physical properties</i>                                                         |       |       |
+| Specific gravity                                                                   | 3.15  | 2.75  |
+| Blaine fineness (cm <sup>2</sup> /g)                                               | 3234  | 5776  |
+| Le Chatelier expansion (mm)                                                        | 1.54  | 1.00  |
+| Autoclave expansion (%)                                                            | 0.11  | 0.06  |
+| Initial setting time (min)                                                         | 127   | 142   |
+| Final setting time (min)                                                           | 182   | 193   |
+
+**Table 2** Sieve analysis of aggregate (cumulative percentage passing)
+
+| Sieve size (mm) | Fine aggregate | Coarse aggregate | Aggregate mixture |
+|-----------------|----------------|------------------|-------------------|
+| 12.5            | 100            | 100              | 100               |
+| 9.50            | 100            | 75               | 89.2              |
+| 4.75            | 83.7           | 25               | 57.8              |
+| 2.38            | 55.2           | 0                | 32.4              |
+| 1.19            | 36.8           | 0                | 21.9              |
+| 0.60            | 25.5           | 0                | 15.3              |
+| 0.30            | 11.1           | 0                | 8.10              |
+| 0.15            | 1.70           | 0                | 1.01              |
+
+The particle size analysis demonstrated that 98.21% (by weight) of ground CMT is finer than 325 mesh (45 μm). Figure 2 illustrates the particle-size distributions for CMT, OPC and aggregates. The physical properties and chemical composition of the CMT and the OPC are presented
+
+in Table 1. While the specific gravity of the OPC is 3.15, that of the CMT determined according to ASTM C188 [24] specifications is 2.75. The ASTM C204 [25] specific surface area, mean, and median particle size of the CMT are 5776 cm<sup>2</sup>/g, 15.29 μm, and 13.18 μm, respectively. The pH of CMT powder is 8.3. Coarse aggregate with a nominal maximum size of 12.5 mm, specific gravity and water absorption of 2.63 and 1.03%, respectively, was used. The fine aggregates had a specific gravity of 2.56 and water absorption of 1.63%. Details of the sieve analysis of aggregates are listed in Table 2. A High-Range Water Reducer Admixture (HRWRA) which is based on sulfonated naphthalene–formaldehyde condensate was used as super-plasticizer. The solid content, specific gravity, color, pH, and physical state of the super-plasticizer were 28%,  $1.18 \pm 0.02$ , dark brown solution,  $7.5 \pm 0.5$ , and liquid, respectively.
+
+## Methodology
+
+### Mixture proportions
+
+Based on the information obtained from previous research studies and preliminary laboratory trials, seven concrete mixtures incorporating 0%, 5%, 10%, 15%, 20%, 25%, and 30% CMT by weight of cement were designed to investigate the effects of the CMT on mechanical properties and durability of concrete. The cement content and water–cement ratio (w/c) of mixtures were held constant at 350 kg/m<sup>3</sup> and 0.4, respectively. It should be noted that the slump of all mixtures was maintained in a range of 50–70 mm by adding varying dosages of the HRWRA. Table 3 shows the mixture proportions. The concrete mix was produced in a 50-L horizontal laboratory pan mixer. The mixing sequence consists of dry mixing of aggregates for 1 min, before the cement, the CMT and two-thirds of the mixing water were added and mixed for about 2 min. Thereafter, the residual water containing the HRWRA was added to the mixture, and mixing continued for an additional 6 min. All the concrete specimens were covered immediately after casting with plastic sheets and water-saturated tarpaulin. They were left for 24 h in the curing room. Thereafter, concrete specimens were demoulded and kept in a water tank maintained at about 23 ± 2 °C until test day.
+
+### Laboratory testing program
+
+The compressive strengths of 100 × 100 × 100-mm cubic specimens were determined on the 7th, 28th, 90th, and 365th days according to BS EN 12390-3 [26] using a loading rate of 1.4 kN/s in a 2000-kN machine. The reported values are an average of three specimens at each age.
+
+The ASTM C496 [27] splitting tensile strength test of three 100 × 200-mm cylindrical specimens from each concrete batch was determined using the same compression testing machine at the age of 28, 90 and 365 days. The ASTM C 469/C469M [28] compression static modulus of elasticity was also measured at the age of 90 days (see Fig. 3). Three
+
+![A photograph showing a laboratory setup for testing the static modulus of elasticity (E modulus) of concrete. A cylindrical concrete specimen is placed horizontally between two vertical loading platens of a 2000-kN compression testing machine. The machine is housed within a metal frame, and various cables and control panels are visible on the right side.](ab5392ddbf4af970d4ef7bff2e4df925_img.jpg)
+
+A photograph showing a laboratory setup for testing the static modulus of elasticity (E modulus) of concrete. A cylindrical concrete specimen is placed horizontally between two vertical loading platens of a 2000-kN compression testing machine. The machine is housed within a metal frame, and various cables and control panels are visible on the right side.
+
+Fig. 3 Setup test E modulus
+
+150 × 300 mm cylindrical specimens from each mixture were tested. Moreover, all of the CMT concrete specimens were tested in Saturated Surface Dry (SSD) conditions.
+
+At the 28th, 90th, and 365th day, CMT concrete specimens were subjected to the depth of water penetration test based on EN 12390-8 [29] specification. Three 150 × 300-mm cylindrical specimens from each mixture were tested, and during the test, specimens were under a pressure of 5 bar for a period of 72 h. The experimental setup for this study is shown in Fig. 4a. The average of maximum water penetration depth on split concrete specimens is the criterion for permeability test results as shown in Fig. 4b.
+
+After 28 days of water curing, the water absorption of 100 × 100 × 100-mm cubic specimens was tested according to ASTM C642-13 [30] specification. Prior to the test, specimens were dried at 105 °C for 48–72 h until constant mass was attained. To measure the water absorption properties of different concrete mixtures including different content of CMT, 100 × 100 × 100-mm dried cube specimens were placed in water and their weight increase were measured at regular intervals. The initial surface absorption (that is,
+
+**Table 3** Sieve analysis of aggregate (cumulative percentage passing)
+
+| Mix ID | OPC (kg/m <sup>3</sup> ) | CMT (kg/m <sup>3</sup> ) | CMT (%) | W/C | Fine aggregate (kg/m <sup>3</sup> ) | Coarse aggregate (kg/m <sup>3</sup> ) | SP (%) |
+|--------|--------------------------|--------------------------|---------|-----|-------------------------------------|---------------------------------------|--------|
+| A1     | 350.0                    | 0.00                     | 0.0     | 0.4 | 880                                 | 1005                                  | 0.70   |
+| A2     | 332.5                    | 17.5                     | 5.0     | 0.4 | 880                                 | 1005                                  | 0.72   |
+| A3     | 315.0                    | 35.0                     | 10      | 0.4 | 880                                 | 1005                                  | 0.75   |
+| A4     | 297.5                    | 52.5                     | 15      | 0.4 | 880                                 | 1005                                  | 0.78   |
+| A5     | 280.0                    | 70.0                     | 20      | 0.4 | 880                                 | 1005                                  | 0.81   |
+| A6     | 262.5                    | 87.5                     | 25      | 0.4 | 880                                 | 1005                                  | 0.85   |
+| A7     | 245.5                    | 105                      | 30      | 0.4 | 880                                 | 1005                                  | 0.88   |
+
+![Figure 4: (a) Permeability test setup showing three vertical cylinders labeled R1401, R1402, and R1403 on a blue metal stand with a pressure gauge and hoses. (b) A close-up of a concrete specimen with a vertical line marked on its surface, indicating the water penetration depth front.](edd10d3006553f0a7a5a7f844ed8cd01_img.jpg)
+
+Figure 4: (a) Permeability test setup showing three vertical cylinders labeled R1401, R1402, and R1403 on a blue metal stand with a pressure gauge and hoses. (b) A close-up of a concrete specimen with a vertical line marked on its surface, indicating the water penetration depth front.
+
+**Fig. 4** **a** Permeability test setup for determining the water penetration depth and **b** water penetration depth front marked after the test
+
+absorption at 30 min) and the final absorption were determined by recording mass changes of specimen immersed in water at regular intervals. The final measurement was at a time point that the weight of concrete specimens was approximately negligible in the difference between two consecutive weights at 12-h intervals.
+
+The coefficient of chloride migration from the Rapid Chloride Migration Test (RCMT) was obtained using NT Build 492 [31]. The test specimens were prepared from three cylinders with a diameter of 100 mm and length of 51 mm. Based on NT Build 492 standard, an electrical potential of 60 V was applied to the concrete specimen for 24 h. The sketch test setup of RCMT is illustrated in Fig. 5a. Concrete specimens were exposed to a 0.3 M sodium hydroxide (NaOH) solution on the anode (one side
+
+of the specimen) and 10% sodium chloride (NaCl) solution on the cathode (another side). To study the penetration of the chloride ions from the NaCl solution to specimen, specimens were axially split across the circular cross section at the end of each test cycle. The surfaces of the split specimens were sprayed with the  $\text{AgNO}_3$  solution (with 0.1 M) to measure and show the chloride penetration (see Fig. 5b).
+
+To investigate the effect of the CMT on the microstructure of concrete, scanning electron microscopy (SEM) analyses were performed on specimens cured for 28 days. Furthermore, statistical analyses of mechanical and durability property results were also reported. At 0.05 significance level, analysis of variance (ANOVA) and Tukey's multiple range tests were used to ascertain whether the differences observed in mixtures were significant or not.
+
+![Figure 5: (a) Schematic diagram of the RCMT test setup showing a concrete specimen in a plastic container with an anodic stainless steel plate (0.3 NaOH) and a cathodic stainless steel plate (10% NaCl). (b) Six photographs of concrete specimens showing chloride penetration depths, with arrows indicating the depth of penetration.](bc2361eef342a10050f6f31a54ff3b92_img.jpg)
+
+Figure 5: (a) Schematic diagram of the RCMT test setup showing a concrete specimen in a plastic container with an anodic stainless steel plate (0.3 NaOH) and a cathodic stainless steel plate (10% NaCl). (b) Six photographs of concrete specimens showing chloride penetration depths, with arrows indicating the depth of penetration.
+
+**Fig. 5** **a** Test setup for RCMT and **b** instances of chloride penetration depths demonstrated by  $\text{AgNO}_3$  solution
+
+## Results and discussion
+
+### Compressive strength of concrete
+
+The compressive strengths of concrete mixtures are shown in Fig. 6 and Table 4. As expected, the compressive strength of all mixtures increased with curing age. However, with respect to early-age strength, 25–30% substitution of cement with the CMT led to a slight reduction in compressive strength. This occurrence is attributed to two factors: cement dilution and the associated slow hydration process arising thereof. Results also indicate that by the 365th day, up to 25% of cement could be replaced with the CMT without compromising compressive strength. Relative to the reference mixture, the percentage increase in compressive strength after 365 days was 7.5% for 5% CMT, 14.6% for 10% CMT, 20.3% for 15% CMT, 9.7% for 20% CMT and
+
+1.0% for 25% CMT. Although these increases in strength indicate the existence of a pozzolanic reaction in the CMT-blended concrete mixtures, it is apparent that 15% replacement of cement is the optimum substitution level. It seems that the main reason for the observed optimum performance at 15% is the fact that this might be the point where a balance between the volume of  $\text{Ca}(\text{OH})_2$  in a blended concrete mixture and the available reactive silica supplied by the CMT occurs; hence, the inherent pozzolanic reaction capacity existing therein was fully realized. Therefore, it is hypothesized that beyond the 15% cement substitution level, the decreasing volume of  $\text{Ca}(\text{OH})_2$  as a result of cement dilution hampered the pozzolanic reaction process despite the increasing silica content. The previous research study by Ramezaniapour et al. [32] indicated that maximum compressive strength is attained when the  $\text{SiO}_2$ -rich material level is around 20%.
+
+**Fig. 6** Variation of compressive strengths with respect to CMT replacement
+
+![Bar chart showing the variation of compressive strength (MPa) with respect to CMT replacement (0%, 5%, 10%, 15%, 20%, 25%, 30%) at different curing ages (7 days, 28 days, 90 days, 365 days). The strength generally increases with both CMT replacement and curing age, peaking at 15% replacement and 365 days.](ed2fa033a401564314cdc32fe9732935_img.jpg)
+
+| CMT Replacement (%) | 7 days (MPa) | 28 days (MPa) | 90 days (MPa) | 365 days (MPa) |
+|---------------------|--------------|---------------|---------------|----------------|
+| 0                   | 33.95        | 46.50         | 48.45         | 50.24          |
+| 5                   | 34.36        | 48.40         | 51.22         | 53.99          |
+| 10                  | 34.97        | 51.20         | 54.27         | 57.56          |
+| 15                  | 34.41        | 52.94         | 55.80         | 60.42          |
+| 20                  | 32.75        | 48.20         | 51.24         | 55.13          |
+| 25                  | 30.85        | 45.10         | 47.49         | 50.62          |
+| 30                  | 30.60        | 42.50         | 44.63         | 47.65          |
+
+Bar chart showing the variation of compressive strength (MPa) with respect to CMT replacement (0%, 5%, 10%, 15%, 20%, 25%, 30%) at different curing ages (7 days, 28 days, 90 days, 365 days). The strength generally increases with both CMT replacement and curing age, peaking at 15% replacement and 365 days.
+
+**Table 4** Mechanical properties of CMT concrete specimens
+
+| Mix ID | CMT material (%) | Compressive strength (MPa) |         |         |          | Splitting tensile strength (MPa) |         |          | Modulus of elasticity (GPa) |
+|--------|------------------|----------------------------|---------|---------|----------|----------------------------------|---------|----------|-----------------------------|
+|        |                  | 7 days                     | 28 days | 90 days | 365 days | 28 days                          | 90 days | 365 days |                             |
+| A1     | 0.0              | 33.95                      | 46.50   | 48.45   | 50.24    | 3.81                             | 3.92    | 4.08     | 32.83                       |
+| A2     | 5.0              | 34.36                      | 48.40   | 51.22   | 53.99    | 4.12                             | 4.21    | 4.37     | 34.12                       |
+| A3     | 10               | 34.97                      | 51.20   | 54.27   | 57.56    | 4.52                             | 4.56    | 4.64     | 35.31                       |
+| A4     | 15               | 34.41                      | 52.94   | 55.80   | 60.42    | 4.97                             | 5.05    | 5.26     | 36.03                       |
+| A5     | 20               | 32.75                      | 48.20   | 51.24   | 55.13    | 4.31                             | 4.45    | 4.67     | 34.92                       |
+| A6     | 25               | 30.85                      | 45.10   | 47.49   | 50.62    | 3.75                             | 3.85    | 4.02     | 32.78                       |
+| A7     | 30               | 30.60                      | 42.50   | 44.63   | 47.65    | 3.45                             | 3.55    | 3.71     | 32.53                       |
+
+### Tensile strength
+
+Table 4 shows the splitting tensile strength results of the mixtures. These results indicate increases in splitting tensile strength at the 28th, 90th, and 365th days for CMT content not exceeding 15%. The splitting tensile strength trend is analogous to that observed for compressive strength where optimum performance was observed at 15% cement substitution level. This is understandable given that a relationship exists between compressive strength and tensile strength of cement-based materials. The relationship between tensile strength and compressive strength of concrete mixtures at the age of 28 days is shown in Fig. 7, and Eq. 1 characterizes this relationship.
+
+$$f_{sp} = 0.0075 \times f'_{ck}^{1.6314}, \quad R^2 = 0.96. \quad (1)$$
+
+where  $f_{sp}$  is the splitting tensile strength (MPa) and  $f'_{ck}$  is the compressive strength (MPa) of mixtures.
+
+With an  $R^2$  value of 0.96, it is obvious that a strong relationship exists between the compressive and splitting tensile strength results obtained in this study. The observed improvement in splitting tensile strength at 5–15% cement substitution levels is attributed to enhanced microstructure, which engendered increased matrix interaction with aggregates; hence, the initiation and propagation of micro-cracks around aggregate periphery were slightly deterred in comparison to the plain reference concrete.
+
+### Test E modulus
+
+The modulus of elasticity of mixtures is shown in Table 4, and it highlights an increase in elasticity as the CMT content increased to 15%. At the 90th day, the E modulus of concrete mixtures incorporating 5, 10, 15 and 20% CMT were 34.12%, 35.31%, 36.03% and 34.92% higher than that of the
+
+reference concrete. This result is not surprising given that modulus of elasticity and axial compressive strength values of concrete specimens are greatly related to each other as reported in many National Design Codes (see Fig. 8). It is believed that pozzolanic reaction, the key factor responsible for the compressive strength increase in CMT-blended mixtures is equally responsible for the improvement in static modulus of elasticity. A previous study by Luther and Hansen [33] showed that the utilization of  $\text{SiO}_2$ -rich material in concrete mixes leads to an increase in compressive strength and E modulus. The relationship between compressive strength and static modulus of elasticity is given in Eq. 2 where  $f'_{ck}$  and  $E_c$  are compressive strength and modulus of elasticity of the concrete mixtures, respectively:
+
+$$E_c = 4.7834 \times \sqrt{f'_{ck}}, \quad R^2 = 0.91. \quad (2)$$
+
+Although the trends are similar, it is unclear why the E modulus obtained in this study was somewhat greater than those predicted by ACI committee 363 equations. One reason could be because while the ACI equation was derived from data on light and normal weight concrete specimens with the compressive strength values of 21–83 MPa, the compressive strength values of the present experimental study ranged from 44.63 to 55.8 MPa. Thus, the difference in strength might be a major factor.
+
+### Water absorption
+
+Figure 9 shows the initial and final surface absorption cured for 28, 90 and 365 days. As expected, water absorption generally reduced with curing age. Results also showed that adding the CMT to mixtures generally reduced water in-flow in concrete. However, the best performances were obtained from mixtures incorporating 15% and 20% CMT. This water absorption trend is similar to what was observed with respect to mechanical strength properties. Hence, it is believed that
+
+![Figure 7: A scatter plot showing the relationship between 28 days compressive strength (MPa) on the x-axis and 28 days splitting tensile strength (MPa) on the y-axis. The data points are represented by triangles, and a linear regression line is fitted through them. The x-axis ranges from 40 to 55 MPa, and the y-axis ranges from 3.0 to 5.0 MPa. The data points are approximately at (42.5, 3.5), (45, 3.8), (47.5, 4.1), (48.5, 4.3), (51, 4.5), and (53, 4.9).](bd4e83fb391d10fb5f7595a1cf5f3f05_img.jpg)
+
+Figure 7: A scatter plot showing the relationship between 28 days compressive strength (MPa) on the x-axis and 28 days splitting tensile strength (MPa) on the y-axis. The data points are represented by triangles, and a linear regression line is fitted through them. The x-axis ranges from 40 to 55 MPa, and the y-axis ranges from 3.0 to 5.0 MPa. The data points are approximately at (42.5, 3.5), (45, 3.8), (47.5, 4.1), (48.5, 4.3), (51, 4.5), and (53, 4.9).
+
+**Fig. 7** The relationship between compressive strength and splitting tensile strength of CMT concrete specimens
+
+![Figure 8: A scatter plot showing the relationship between 90 days compressive strength (MPa) on the x-axis and 90 days Modulus of Elasticity (GPa) on the y-axis. The data points are represented by dots, and a linear regression line is fitted through them. The x-axis ranges from 42 to 56 MPa, and the y-axis ranges from 25 to 39 GPa. The legend indicates 'Data Experimental' (dots), 'ACI model' (solid line), and 'Fitted values' (dotted line). The data points are approximately at (44, 31.5), (48, 33), (50, 34), (52, 35), (54, 36), and (56, 37).](09f2805f8f02dd446045cc4869422a78_img.jpg)
+
+Figure 8: A scatter plot showing the relationship between 90 days compressive strength (MPa) on the x-axis and 90 days Modulus of Elasticity (GPa) on the y-axis. The data points are represented by dots, and a linear regression line is fitted through them. The x-axis ranges from 42 to 56 MPa, and the y-axis ranges from 25 to 39 GPa. The legend indicates 'Data Experimental' (dots), 'ACI model' (solid line), and 'Fitted values' (dotted line). The data points are approximately at (44, 31.5), (48, 33), (50, 34), (52, 35), (54, 36), and (56, 37).
+
+**Fig. 8** The relationship between compressive strength and modulus of elasticity
+
+**Fig. 9** The relationship between water absorption and CMT % replacement
+
+![Line graph showing the relationship between water absorption and CMT % replacement. The x-axis represents the replacement of CMT by weight of cementitious materials (%), ranging from 0 to 30. The left y-axis represents Final absorption (%) from 1.50 to 4.00. The right y-axis represents Initial absorption (%) from 1.00 to 1.50. Six data series are plotted: Final absorption at 28 days (dashed line with circles), Final absorption at 90 days (dashed line with triangles), Final absorption at 365 days (dashed line with squares), Initial absorption (30 min) at 28 days (solid line with circles), Initial absorption (30 min) at 90 days (solid line with triangles), and Initial absorption (30 min) at 365 days (solid line with diamonds).](d864789b0d8384da1d22fd6a5d76bbdf_img.jpg)
+
+Line graph showing the relationship between water absorption and CMT % replacement. The x-axis represents the replacement of CMT by weight of cementitious materials (%), ranging from 0 to 30. The left y-axis represents Final absorption (%) from 1.50 to 4.00. The right y-axis represents Initial absorption (%) from 1.00 to 1.50. Six data series are plotted: Final absorption at 28 days (dashed line with circles), Final absorption at 90 days (dashed line with triangles), Final absorption at 365 days (dashed line with squares), Initial absorption (30 min) at 28 days (solid line with circles), Initial absorption (30 min) at 90 days (solid line with triangles), and Initial absorption (30 min) at 365 days (solid line with diamonds).
+
+at optimum CMT content, the sustained degree of hydration brought about by pozzolanic reaction played a significant role in improving the microstructure of the CMT-blended mixtures. The fine particles of the CMT might have also played a role in densifying the matrix by acting as a filler too. The consequences of these two aforementioned factors are that the total porosity and pore connectivity in specimens containing the CMT were modified. Moreover, the enhanced aggregate–matrix interface might have played a role too. This is because, by densifying the aggregate–matrix interface, water transport through this well-known weak zone in concrete is minimized. Previous studies by Martys and Ferraris [34], and Shekarchi et al. [35] made allusion to similar matrix densification mechanism in the past. Studies by Poon et al. [36] and Shannag [37] showed that  $\text{SiO}_2$ -rich materials such as CMT can fill micro-pores in cement paste and increase the durability.
+
+### Depth of water penetration
+
+The results of the 365-day permeability tests on CMT modified specimens are shown in Fig. 10. However, unlike the water absorption test, a mixed mode result is highlighted. Thus, whereas the least water penetration depth values were observed in mixtures containing 15% and 20% CMT, water penetration depths higher than that of the reference concrete were obtained as CMT content exceeded 20%. Although it is unclear why the depth of water penetration increased beyond the 20% CMT addition level, it is hypothesized that insufficient amount of  $\text{Ca}(\text{OH})_2$  as a result of cement dilution left a preponderance of silica that did not participate in pozzolanic reaction. Hence, this readily available silica phase would easily interact with penetrating water. Further discussions on the durability of the CMT-blended concrete are given in subsequent sections.
+
+**Fig. 10** Water penetration depth
+
+![Bar chart showing Water penetration depth (mm) for different CMT percentages (0%, 5%, 10%, 15%, 20%, 25%, 30%) at three time points: 28 days, 90 days, and 365 days. The y-axis ranges from 0 to 35 mm. The chart shows that penetration depth generally decreases as CMT content increases, with a notable increase at 30% CMT.](643d86ebba41e16a88461bfcb3741de6_img.jpg)
+
+|            | CMT 0% | CMT 5% | CMT 10% | CMT 15% | CMT 20% | CMT 25% | CMT 30% |
+|------------|--------|--------|---------|---------|---------|---------|---------|
+| □ 28 days  | 29.3   | 24     | 18.3    | 18.9    | 20.7    | 21.4    | 24.2    |
+| □ 90 days  | 26.1   | 20.8   | 15      | 14.3    | 15.6    | 18.6    | 20.1    |
+| ■ 365 days | 23.3   | 18.6   | 12.4    | 11.1    | 11.2    | 14.9    | 16.3    |
+
+Bar chart showing Water penetration depth (mm) for different CMT percentages (0%, 5%, 10%, 15%, 20%, 25%, 30%) at three time points: 28 days, 90 days, and 365 days. The y-axis ranges from 0 to 35 mm. The chart shows that penetration depth generally decreases as CMT content increases, with a notable increase at 30% CMT.
+
+### Coefficient of chloride migration
+
+The results of the chloride migration coefficient of concrete mixtures are highlighted in Fig. 11, and it shows that relative to the plain reference concrete, specimens containing the CMT generally achieved lower chloride migration coefficients than those of reference specimens. At the age of 28 days, the coefficient of chloride migration for 10%, 15%, 20%, and 30% CMT were 7.38, 6.88, 6.71, and  $7.22 \times 10^{-12} \text{ m}^2/\text{s}$ , whereas at the age of 180 days, they were 2.57, 2.25, 2.41, and  $2.74 \times 10^{-12} \text{ m}^2/\text{s}$ , respectively. As it can be seen from the classification highlighted in Table 5 [38], chloride penetration resistance of concrete specimens with different contents of CMT at 28 days was “high”, and by 180 days, the chloride resistance of mixtures was “extremely high” for 15% and 20% CMT specimens. These results are in agreement with those of the water absorption test, providing an incontrovertible proof that indeed, the addition of the CMT to mixtures does improve concrete durability. As previously mentioned, the principal mechanism for the observed improved resistance to chloride penetration is matrix densification pore refinement brought about by additional pozzolanic reaction induced by the CMT. Similar impacts of  $\text{SiO}_2$ -rich SCMs on chloride resistance of concrete have previously been reported [5, 39, 40].
+
+### Scanning electron micrographs
+
+Scanning electron microscopy (SEM) was applied to further investigate the influence of the CMT on pozzolanic reaction and concrete microstructure development. Figure 12a shows an SEM image of CMT particles and highlights the fact that CMT consists of solid, irregular, crushed, and angular-shaped particles. This could be attributed to the fine CMT particles that can actually act as a filler in the matrix. EDX point analysis to assess the chemical composition of
+
+**Table 5** The concrete resistance classification to chloride penetration according to 28-day chloride diffusivity [38]
+
+| Chloride diffusivity $D_{28} \times 10^{-12} \text{ m}^2/\text{s}$ | Classification to chloride penetration |
+|--------------------------------------------------------------------|----------------------------------------|
+| > 15                                                               | Low                                    |
+| 10–15                                                              | Moderate                               |
+| 5–10                                                               | High                                   |
+| 2.5–5                                                              | Very high                              |
+| < 2.5                                                              | Extremely high                         |
+
+the CMT is also shown in Fig. 12b, which indicates the presence of silica in the CMT.
+
+The SEM micrographs of cement paste prepared with or without the CMT are shown in Fig. 13. Figure 13a indicates that the reference paste consists of irregular particles with micro-pores, the needle-shaped ettringites, the plates and column aggregate of  $\text{Ca}(\text{OH})_2$  and C–S–H phase. Compared to the reference paste, Fig. 13b shows that the microstructure of CMT-modified cement paste is more dense and homogenous. Apparently, while the locations containing micro-pores and  $\text{Ca}(\text{OH})_2$  crystals are the weak zones in the reference paste responsible for the inferior performance in relation to strength and durability of plain concrete specimens, the reaction between the silica phase in the CMT and the  $\text{Ca}(\text{OH})_2$ —that is produced during cement hydration—leads to the production of more C–S–H hydrates as  $\text{Ca}(\text{OH})_2$  is consumed.
+
+### Statistical analysis of the result
+
+To find out the statistical significance of the obtained results, analyses were undertaken using SPSS software at a 0.05 level of significance. The statistical analysis results are detailed in Table 6. With  $P$  value less than 0.01, the
+
+**Fig. 11** The effect of CMT material on the non-steady-state coefficient of chloride migration
+
+![Bar chart showing the effect of CMT material on the non-steady-state coefficient of chloride migration (D28 x 10^-12 m^2/s) at 28, 90, and 180 days for 0%, 10%, 15%, 20%, and 30% replacement of CMT by weight of cementitious materials. The chart shows that chloride migration coefficients decrease as CMT replacement increases and as the age of the concrete increases. Horizontal dashed lines indicate classification thresholds: 'High' (at ~5.5), 'Very High' (at ~2.5), and 'Extremely High' (at ~1.5).](8f93234090c5bc224e4b9d035018a927_img.jpg)
+
+| Replacement of CMT (%) | 28 days | 90 days | 180 days |
+|------------------------|---------|---------|----------|
+| 0                      | 8.8     | 6.8     | 4.3      |
+| 10                     | 7.4     | 5.0     | 2.6      |
+| 15                     | 6.9     | 4.5     | 2.4      |
+| 20                     | 6.8     | 4.6     | 2.5      |
+| 30                     | 7.2     | 5.1     | 2.8      |
+
+Bar chart showing the effect of CMT material on the non-steady-state coefficient of chloride migration (D28 x 10^-12 m^2/s) at 28, 90, and 180 days for 0%, 10%, 15%, 20%, and 30% replacement of CMT by weight of cementitious materials. The chart shows that chloride migration coefficients decrease as CMT replacement increases and as the age of the concrete increases. Horizontal dashed lines indicate classification thresholds: 'High' (at ~5.5), 'Very High' (at ~2.5), and 'Extremely High' (at ~1.5).
+
+![Figure 12: a SEM micrograph of CMT powder and b EDX point analysis. Part (a) is a scanning electron micrograph (SEM) showing a highly irregular, porous, and layered structure of CMT powder. The image includes technical data: SEM HV: 10.0 kV, WD: 11.65 mm, View field: 125 µm, Det: SE, SEM MAG: 1.02 kx, Date(m/d/y): 07/01/17. A 20 µm scale bar is present. Part (b) is an Energy Dispersive X-ray (EDX) spectrum showing intensity in counts on the y-axis (0 to 1400) versus energy in keV on the x-axis (0 to 10). The spectrum displays several peaks, with the most prominent ones labeled: Si (Silicon) at approximately 1.7 keV, Al (Aluminum) at approximately 1.5 keV, Fe (Iron) at approximately 0.7 keV, Zn (Zinc) at approximately 1.0 keV, Ni (Nickel) at approximately 8.3 keV, Co (Cobalt) at approximately 7.7 keV, Cu (Copper) at approximately 8.0 keV, Pb (Lead) at approximately 2.0 keV, Hg (Mercury) at approximately 1.0 keV, and Ar (Argon) at approximately 1.0 keV.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 12: a SEM micrograph of CMT powder and b EDX point analysis. Part (a) is a scanning electron micrograph (SEM) showing a highly irregular, porous, and layered structure of CMT powder. The image includes technical data: SEM HV: 10.0 kV, WD: 11.65 mm, View field: 125 µm, Det: SE, SEM MAG: 1.02 kx, Date(m/d/y): 07/01/17. A 20 µm scale bar is present. Part (b) is an Energy Dispersive X-ray (EDX) spectrum showing intensity in counts on the y-axis (0 to 1400) versus energy in keV on the x-axis (0 to 10). The spectrum displays several peaks, with the most prominent ones labeled: Si (Silicon) at approximately 1.7 keV, Al (Aluminum) at approximately 1.5 keV, Fe (Iron) at approximately 0.7 keV, Zn (Zinc) at approximately 1.0 keV, Ni (Nickel) at approximately 8.3 keV, Co (Cobalt) at approximately 7.7 keV, Cu (Copper) at approximately 8.0 keV, Pb (Lead) at approximately 2.0 keV, Hg (Mercury) at approximately 1.0 keV, and Ar (Argon) at approximately 1.0 keV.
+
+**Fig. 12** **a** SEM micrographs of CMT powder and **b** EDX point analysis
+
+![Figure 13: SEM micrographs of cement pastes at 28 days. Part (a) shows a 0% CMT cement paste with a relatively uniform but slightly porous microstructure. Technical data: SEM HV: 15.0 kV, WD: 4.23 mm, View field: 28.4 µm, Det: SE, SEM MAG: 4.48 kx, Date(m/d/y): 06/28/17. A 5 µm scale bar is shown. Part (b) shows a 15% CMT cement paste, which appears denser and more compact than the 0% sample, with fewer large voids. Technical data: SEM HV: 15.0 kV, WD: 4.97 mm, View field: 28.2 µm, Det: SE, SEM MAG: 4.51 kx, Date(m/d/y): 06/28/17. A 5 µm scale bar is shown.](e9b30aeb317ed964fa6de36804acf24c_img.jpg)
+
+Figure 13: SEM micrographs of cement pastes at 28 days. Part (a) shows a 0% CMT cement paste with a relatively uniform but slightly porous microstructure. Technical data: SEM HV: 15.0 kV, WD: 4.23 mm, View field: 28.4 µm, Det: SE, SEM MAG: 4.48 kx, Date(m/d/y): 06/28/17. A 5 µm scale bar is shown. Part (b) shows a 15% CMT cement paste, which appears denser and more compact than the 0% sample, with fewer large voids. Technical data: SEM HV: 15.0 kV, WD: 4.97 mm, View field: 28.2 µm, Det: SE, SEM MAG: 4.51 kx, Date(m/d/y): 06/28/17. A 5 µm scale bar is shown.
+
+**Fig. 13** SEM micrographs of cement pastes at 28 days **a** 0% CMT and **b** 15% CMT
+
+statistical analysis results indicated that the compressive strength, modulus of elasticity, tensile strength, water penetration depth and RCMT were significantly influenced by adding CMT to concrete mixtures.
+
+## Conclusions
+
+This study investigated the possibility of using the Sungun CMT as a partial substitute for cement in concrete, and the following conclusions have been drawn:
+
+- The CMT obtained from the Sungun Copper Mine in Iran can be used as a partial substitute for cement in
+
+concrete. The best result is achieved at 15% utilization level (i.e., substituting 15% of cement), where mechanical strength properties show a remarkable enhancement compared to that of the plain reference concrete.
+
+- Similarly, while up to 30% blending of the CMT to concrete mixtures generally improved durability, the best performance in terms of water absorption, water penetration depth, and chloride ion penetration was obtained at 15% cement substitution level.
+- Microstructural investigation via SEM microscopy suggests that the previously aforementioned improvements in mechanical and transport properties of CMT-blended concrete is traceable to matrix densification.
+
+**Table 6** The statistical analysis on engineering and transport properties of CMT-concrete
+
+| Properties                          | Sum of squares | Degree of freedom | Mean square | F value | Sig.  |
+|-------------------------------------|----------------|-------------------|-------------|---------|-------|
+| Compressive strength at 7 days      |                |                   |             |         |       |
+| PC-CMT System                       | 56.838         | 6                 | 9.473       | 11.828  | 0.000 |
+| Error                               | 11.213         | 14                | 0.801       |         |       |
+| Total                               | 68.051         | 20                |             |         |       |
+| Compressive strength at 28 days     |                |                   |             |         |       |
+| PC-CMT System                       | 226.526        | 6                 | 37.754      | 18.335  | 0.000 |
+| Error                               | 28.828         | 14                | 2.059       |         |       |
+| Total                               | 255.354        | 20                |             |         |       |
+| Compressive strength at 90 days     |                |                   |             |         |       |
+| PC-CMT System                       | 273.252        | 6                 | 45.542      | 16.544  | 0.000 |
+| Error                               | 38.540         | 14                | 2.753       |         |       |
+| Total                               | 311.792        | 20                |             |         |       |
+| Compressive strength at 365 days    |                |                   |             |         |       |
+| PC-CMT System                       | 360.635        | 6                 | 60.106      | 22.170  | 0.000 |
+| Error                               | 37.955         | 14                | 2.711       |         |       |
+| Total                               | 398.590        | 20                |             |         |       |
+| Modulus of elasticity at 90 days    |                |                   |             |         |       |
+| PC-CMT System                       | 34.965         | 6                 | 5.827       | 10.103  | 0.000 |
+| Error                               | 8.075          | 14                | 0.577       |         |       |
+| Total                               | 43.040         | 20                |             |         |       |
+| Tensile strength at 28 days         |                |                   |             |         |       |
+| PC-CMT System                       | 4.798          | 6                 | 0.800       | 5.477   | 0.004 |
+| Error                               | 2.044          | 14                | 0.146       |         |       |
+| Total                               | 6.842          | 20                |             |         |       |
+| Tensile strength at 365 days        |                |                   |             |         |       |
+| PC-CMT System                       | 4.775          | 6                 | 0.796       | 5.791   | 0.003 |
+| Error                               | 1.924          | 14                | 0.137       |         |       |
+| Total                               | 6.699          | 20                |             |         |       |
+| Water penetration depth at 28 days  |                |                   |             |         |       |
+| PC-CMT System                       | 260.463        | 6                 | 43.410      | 27.368  | 0.000 |
+| Error                               | 22.207         | 14                | 1.586       |         |       |
+| Total                               | 282.670        | 20                |             |         |       |
+| Water penetration depth at 90 days  |                |                   |             |         |       |
+| PC-CMT System                       | 311.331        | 6                 | 51.889      | 86.020  | 0.000 |
+| Error                               | 8.445          | 14                | 0.603       |         |       |
+| Total                               | 319.776        | 20                |             |         |       |
+| Water penetration depth at 365 days |                |                   |             |         |       |
+| PC-CMT System                       | 0.082          | 6                 | 0.014       | 23.729  | 0.000 |
+| Error                               | 0.008          | 14                | 0.001       |         |       |
+| Total                               | 0.090          | 20                |             |         |       |
+| RCMT at 28 days                     |                |                   |             |         |       |
+| PC-CMT System                       | 18.012         | 4                 | 4.503       | 39.404  | 0.000 |
+| Error                               | 2.857          | 25                | 0.114       |         |       |
+| Total                               | 20.869         | 29                |             |         |       |
+| RCMT at 90 days                     |                |                   |             |         |       |
+| PC-CMT System                       | 1.456          | 4                 | 5.182       | 88.967  | 0.000 |
+| Error                               | 22.184         | 25                | 0.058       |         |       |
+| Total                               | 15.186         | 29                |             |         |       |
+| RCMT at 180 days                    |                |                   |             |         |       |
+| PC-CMT System                       | 0.502          | 4                 | 3.796       | 188.924 | 0.000 |
+
+**Table 6** (continued)
+
+| Properties | Sum of squares | Degree of freedom | Mean square | F value | Sig. |
+|------------|----------------|-------------------|-------------|---------|------|
+| Error      | 15.688         | 25                | 0.020       |         |      |
+| Total      |                | 29                |             |         |      |
+
+- Statistical analysis indicated that the mechanical and durability properties of concrete (sig. < 0.01) were significantly influenced by the addition of the CMT, thereby confirming the inherent potentials of the Sungun CMT as a construction material in Iran. The utilization of the CMT in the construction industry not only helps to reduce the construction costs, but also environmental pollution reduction benefits would be substantial.
+
+## References
+
+- Meyer C (2009) The greening of the concrete industry. *Cem Concr Compos* 31(8):601–605
+- Malhotra VM (2000) Role of supplementary cementing materials in reducing greenhouse gas emissions. In: Infrastructure regeneration and rehabilitation improving the quality of life through better construction. International conference
+- Sata V, Jaturapatikul C, Kiattikomol K (2007) Influence of pozzolan from various by-product materials on mechanical properties of high-strength concrete. *Constr Build Mater* 21(7):1589–1598
+- Valipour M, Pargar F, Shekarchi M, Khani S (2013) Comparing a natural pozzolan, zeolite, to metakaolin and silica fume in terms of their effect on the durability characteristics of concrete: a laboratory study. *Constr Build Mater* 41:879–888
+- Ramezaniapour A, Karen SM, Vosoughi V, Isapour S, Moodi F (2014) Effects of calcined perlite powder as a SCM on the strength and permeability of concrete. *Constr Build Mater* 66:222–228
+- Murari K, Siddique R, Jain K (2015) Use of waste copper slag, a sustainable material. *J Mater Cycles Waste Manage* 17(1):13–26
+- Siddique R (2014) Utilization (recycling) of iron and steel industry by-product (GGBS) in concrete: strength and durability properties. *J Mater Cycles Waste Manag* 16:460–467
+- Geological Survey US (2018) Mineral commodity summaries, 2018. Government Printing Office, p 200 p. <https://doi.org/10.3133/70194932>
+- Gordon RB (2002) Production residues in copper technological cycles. *Resour Conserv Recycl* 36(2):87–106. [https://doi.org/10.1016/S0921-3449\(02\)00019-8](https://doi.org/10.1016/S0921-3449(02)00019-8)
+- Lee MR, Correa JA (2005) Effects of copper mine tailings disposal on littoral meiofaunal assemblages in the Atacama region of northern Chile. *Mar Environ Res* 59(1):1–18
+- Pandey PK, Sharma R, Roy M, Pandey M (2007) Toxic mine drainage from Asia's biggest copper mine at Malanjkhand, India. *Environ Geochem Health* 29(3):237–248
+- Shahabpour J, Doorandish M (2008) Mine drainage water from the Sar Cheshmeh porphyry copper mine, Kerman, IR Iran. *Environ Monit Assess* 141(1–3):105–120
+- Nasrabadi T, Bidhendi GRN, Karbassi AR, Hoveidi I, Nasrabadi I, Pezeshk H, Rashidnegad F (2009) Influence of Sungun copper mine on groundwater quality, NW Iran. *Environ Geol* 58(4):693–700
+- Thomas BS, Damare A, Gupta R (2013) Strength and durability characteristics of copper tailing concrete. *Constr Build Mater* 48:894–900
+- Ahmari S, Zhang L (2012) Production of eco-friendly bricks from copper mine tailings through geopolymerization. *Constr Build Mater* 29:323–331. <https://doi.org/10.1016/j.conbuildmat.2011.10.048>
+- Onuaguluchi O, Eren Ö (2012) Durability-related properties of mortar and concrete containing copper tailings as a cement replacement material. *Mag Concr Res* 64(11):1015–1023
+- Onuaguluchi O, Eren Ö (2012) Rheology, strength and durability properties of mortars containing copper tailings as a cement replacement material. *Eur J Environ Civ Eng* 17(1):19–31
+- Onuaguluchi O, Eren Ö (2016) Reusing copper tailings in concrete: corrosion performance and socioeconomic implications for the Lefke-Xeros area of Cyprus. *J Cleaner Prod* 112:420–429
+- Fang Y, Gu Y, Kang Q, Wen Q, Dai P (2011) Utilization of copper tailing for autoclaved sand-lime brick. *Constr Build Mater* 25(2):867–872
+- Huang X, Ni W, Cur W, Wang Z, Zhu L (2012) Preparation of autoclaved aerated concrete using copper tailings and blast furnace slag. *Constr Build Mater* 27(1):1–5
+- ASTM (2005) C618-05, Standard specification for coal fly ash and raw or calcined natural pozzolan for use in concrete. American Society of Testing and Materials, West Conshohocken. <https://doi.org/10.1520/C618-05>
+- Vargas F, Lopez M (2018) Development of a new supplementary cementitious material from the activation of copper tailings: Mechanical performance and analysis of factors. *J Cleaner Prod* 182:427–436
+- ASTM (2017) C150/C150M-17, Standard Specification for Portland cement. ASTM International, West Conshohocken. <https://doi.org/10.1520/C150-17>
+- ASTM (2016) C188-16, standard test method for density of hydraulic cement. International ASTM, West Conshohocken. <https://doi.org/10.1520/C188-16>
+- ASTM (2016) C204-16, Standard Test Methods for Fineness of Hydraulic Cement by Air Permeability Apparatus. ASTM International, West Conshohocken. <https://doi.org/10.1520/C204-16>
+- BS EN 12390-3 (2009) Testing hardened concrete. Compressive strength of test specimens. BSI, London
+- ASTM (2017) C496/C496M-17, Standard test method for splitting tensile strength of cylindrical concrete specimens *Annu B ASTM Stand*. <https://doi.org/10.1520/C496-17>
+- ASTM (2014) C469/C469M-14, Standard test method for static modulus of elasticity and Poisson's ratio of concrete in compression. *Annu B ASTM Stand*. <https://doi.org/10.1520/C469-14>
+- BS EN 12390-8 (2012) Testing hardened concrete. Depth of penetration of water under pressure. BSI, London
+- ASTM (2013) C642-13, Standard test method for density, absorption, and voids in hardened concrete *Annu B ASTM Stand*. <https://doi.org/10.1520/C642-13>
+- Build NT 492 (1999) Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments. Nordtest Method 492
+- Ramezaniapour AA, Pilvar A, Mahdikhani M, Moodi F (2011) Practical evaluation of relationship between concrete resistivity,
+
+- water penetration, rapid chloride penetration and compressive strength. *Constr Build Mater* 25(5):2472–2479
+33. Luther MD, Hansen W (1989) Comparison of creep and shrinkage of high-strength silica fume concretes with fly ash concretes of similar strengths. *Special Publication* 114:573–592
+  34. Martys NS, Ferraris CF (1997) Capillary transport in mortars and concrete. *Cem Concr Res* 27(5):747–760
+  35. Shekarchi M, Bonakdar A, Bakhshi M, Mirdamadi A, Mobasher B (2010) Transport properties in metakaolin blended concrete. *Constr Build Mater* 24(11):2217–2223
+  36. Poon CS, Kou S, Lam L (2006) Compressive strength, chloride diffusivity and pore structure of high performance metakaolin and silica fume concrete. *Constr Build Mater* 20(10):858–865
+  37. Shannag M (2000) High strength concrete containing natural pozzolan and silica fume. *Cem Concr Compos* 22(6):399–406
+  38. Nilsson L, Hgo MH, GjQrv OE (1998) High-performance repair materials for concrete structures in the port of Gothenburg. In: Second international conference on concrete under severe conditions: environment and loading, vol 2, pp 1193–1198
+  39. Teng S, Lim TYD, Divsholi BS (2013) Durability and mechanical properties of high strength concrete incorporating ultra fine ground granulated blast-furnace slag. *Constr Build Mater* 40:875–881
+  40. Sadrmomtazi A, Tahmouresi B, Kohani KR (2017) Effect of fly ash and silica fume on transition zone, pore structure and permeability of concrete. *Mag Concr Res* 70(10):519–532
+
+**Publisher's Note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.

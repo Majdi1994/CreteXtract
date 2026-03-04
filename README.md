@@ -1,0 +1,89 @@
+# CreteXtract — Data Collection Platform
+
+Structured data extraction from PDFs and the web: schema-driven extraction, row-count control, validation, and a web UI.
+
+**Stack:** Flask backend (Python) + React/Vite frontend (TypeScript).
+
+---
+
+## Quick start (local)
+
+### 1. Backend
+
+```bash
+cd minimal_modular
+cp .env.example .env
+# Edit .env: set API keys (e.g. GEMINI_API_KEY, DATALAB_API_KEY)
+pip install -r requirements.txt
+python server.py
+```
+
+- API: **http://localhost:5007**
+- Health: **http://localhost:5007/health**
+
+### 2. Frontend
+
+```bash
+cd frontend
+cp .env.example .env
+# Optional: set VITE_API_BASE_URL=http://localhost:5007 (default)
+npm install
+npm run build
+npm run dev
+```
+
+- App: **http://localhost:5173** (dev) or serve `dist/` after `npm run build`.
+
+---
+
+## Environment variables
+
+### Backend (`minimal_modular/.env`)
+
+See `minimal_modular/.env.example`. Main ones:
+
+| Variable | Description |
+|----------|-------------|
+| `JWT_SECRET` | Secret for auth tokens (required in production) |
+| `PORT` | Server port (default `5007`) |
+| `CORS_ORIGINS` | Allowed origins, comma-separated (e.g. `https://app.yourdomain.com`) |
+| `DATALAB_API_KEY` | PDF conversion (Surya) |
+| `LLM_PROVIDER` | `openai` / `gemini` / `anthropic` / `deepseek` |
+| `*_API_KEY` | Provider API keys as needed |
+
+### Frontend (`frontend/.env`)
+
+| Variable | Description |
+|----------|-------------|
+| `VITE_API_BASE_URL` | Backend API URL (e.g. `https://api.yourdomain.com`) |
+
+---
+
+## Install / run (reproducible)
+
+- **Backend:** `minimal_modular/requirements.txt`, start with `python server.py` (or `PORT=5007 python server.py`).
+- **Frontend:** `frontend/package.json`, `npm install` then `npm run build` (or `npm run dev`).
+- **Docs:** `minimal_modular/README.md` for extraction pipeline and CLI.
+
+---
+
+## Deployment (high-level)
+
+1. **Backend:** Deploy to Render / Railway / Fly.io / DO App Platform. Set `PORT`, `JWT_SECRET`, `CORS_ORIGINS`, and API keys. Confirm `/health` returns 200.
+2. **Frontend:** Deploy to Vercel or Netlify. Set `VITE_API_BASE_URL` to your backend URL. Build command: `npm run build`; output: `dist`.
+3. **DNS:** Point `app.yourdomain.com` → frontend, `api.yourdomain.com` → backend. Use HTTPS.
+4. **Paper-grade:** Archive a release on GitHub + Zenodo DOI. Use the "Code availability" statement in the manuscript (see below).
+
+---
+
+## Code availability (for manuscript)
+
+After you have a GitHub repo and (optionally) a Zenodo DOI:
+
+> The source code and documentation are available at: (GitHub repository). A live web interface is available at: https://app.yourdomain.com. An archived release (DOI) is available at: (Zenodo DOI).
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).

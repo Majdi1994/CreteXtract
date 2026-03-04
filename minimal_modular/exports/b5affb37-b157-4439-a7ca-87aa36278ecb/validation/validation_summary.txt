@@ -1,0 +1,167 @@
+================================================================================
+VALIDATION REPORT: NT_BUILD_492_Validation_Config
+================================================================================
+
+OVERALL STATISTICS
+--------------------------------------------------------------------------------
+Total Rows: 1067
+Total Rules: 20
+Enabled Rules: 20
+Overall Pass Rate: 11.11%
+
+PER-RULE VALIDATION RESULTS
+================================================================================
+  R_00: Scope Check (NT BUILD 492): 1067/1067 rows passed ✓ PASS
+    pass_rate: 1.0
+    total_rows: 1067
+    passed_rows: 1067
+    failed_rows: 0
+  C1_reference_missing: Reference Present: 26/1067 rows passed ✗ FAIL
+    pass_rate: 0.02436738519212746
+    total_rows: 1067
+    passed_rows: 26
+    failed_rows: 1041
+  C2_mixid_missing: Mix ID Present: 7/1067 rows passed ✗ FAIL
+    pass_rate: 0.006560449859418931
+    total_rows: 1067
+    passed_rows: 7
+    failed_rows: 1060
+  C4_RA_invalid_format: Recycled Aggregates Format: 577/1067 rows passed ✗ FAIL
+    pass_rate: 0.5407685098406748
+    total_rows: 1067
+    passed_rows: 577
+    failed_rows: 490
+  C5_strength_type_invalid: Compressive Strength Type: 1067/1067 rows passed ✓ PASS
+    pass_rate: 1.0
+    total_rows: 1067
+    passed_rows: 1067
+    failed_rows: 0
+  R1_wb_invalid: W/B Ratio Hard Limit: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  R1_wb_soft_high: W/B Ratio Soft Limit: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  KG0_neg_check_water: Non-Negative Water: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  KG0_neg_check_cement: Non-Negative Cement: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  TEMP1_invalid_curing: Curing Temp Hard Limit: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  STR1_invalid: Compressive Strength Hard Limit: 0/1067 rows passe ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  AGE2_migration_invalid: Migration Age Hard Limit: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  SPEC1_unparseable: Specimen Size Parseable: 125/1067 rows passed ✗ FAIL
+    pass_rate: 0.11715089034676664
+    total_rows: 1067
+    passed_rows: 125
+    failed_rows: 942
+  DN1_nonpositive: Dnssm Positive: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  OX2_sum_excess_cement: Cement Oxide Sum Cap: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  X1_binder_total_zero: Total Binder Non-Zero: 30/1067 rows passed ✗ FAIL
+    pass_rate: 0.028116213683223992
+    total_rows: 1067
+    passed_rows: 30
+    failed_rows: 1037
+  X4_density_order_fail: Density Order Check: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  SOL1_NaCl_invalid: Cathode NaCl Hard Limit: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  SOL2_NaOH_invalid: Anode NaOH Hard Limit: 0/1067 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1067
+    passed_rows: 0
+    failed_rows: 1067
+  D1_duplicate_row: Duplicate Row Detection: 168/1067 rows passed ✗ FAIL
+    pass_rate: 0.15745079662605435
+    total_rows: 1067
+    passed_rows: 168
+    failed_rows: 899
+
+RULES BY SEVERITY
+--------------------------------------------------------------------------------
+  ERROR: 18 rules (pass rate: 11.11%)
+  WARNING: 2 rules (pass rate: 0.00%)
+
+RULES BY SCOPE
+--------------------------------------------------------------------------------
+  ROW: 20 rules
+
+PAPER-LEVEL METRICS
+================================================================================
+  Constraint Pass Rate: 10.0% (2/20 rules passed)
+  Completeness: N/A (requires dataframe)
+  Schema Valid Rate: 100%
+  Physics Outlier Rate: 0%
+
+EXTRACTION QUALITY INDEX (EQI)
+================================================================================
+  EQI Score: 35.5 / 100
+  Interpretation: ✗ UNRELIABLE EXTRACTION
+
+ACCEPTANCE DECISION
+================================================================================
+  Paper Accept: ✗ NO
+  Failed Criteria:
+    - cpr_ok: 10.0% < 95% required
+    - eqi_ok: 35.5 < 80 required
+
+FAILED/SKIPPED RULES SUMMARY
+--------------------------------------------------------------------------------
+  [ERROR] C1_reference_missing: Reference Present: 26/1067 rows passed
+    Affected rows: 1041
+  [ERROR] C2_mixid_missing: Mix ID Present: 7/1067 rows passed
+    Affected rows: 1060
+  [ERROR] C4_RA_invalid_format: Recycled Aggregates Format: 577/1067 rows passed
+    Affected rows: 490
+  [ERROR] R1_wb_invalid: W/B Ratio Hard Limit: 0/1067 rows passed
+    Affected rows: 1067
+  [WARNING] R1_wb_soft_high: W/B Ratio Soft Limit: 0/1067 rows passed
+    Affected rows: 1067
+  [ERROR] KG0_neg_check_water: Non-Negative Water: 0/1067 rows passed
+    Affected rows: 1067
+  [ERROR] KG0_neg_check_cement: Non-Negative Cement: 0/1067 rows passed
+    Affected rows: 1067
+  [ERROR] TEMP1_invalid_curing: Curing Temp Hard Limit: 0/1067 rows passed
+    Affected rows: 1067
+  [ERROR] STR1_invalid: Compressive Strength Hard Limit: 0/1067 rows passed
+    Affected rows: 1067
+  [ERROR] AGE2_migration_invalid: Migration Age Hard Limit: 0/1067 rows passed
+    Affected rows: 1067
+  ... and 8 more
+
+================================================================================

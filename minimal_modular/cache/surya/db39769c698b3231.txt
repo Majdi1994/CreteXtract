@@ -1,0 +1,377 @@
+
+
+# Evaluation of Durability Parameters of Concrete with Manufacture Sand and River Sand
+
+Bhaskar Sangoju<sup>1</sup> · G. Ramesh<sup>1</sup> · B. H. Bharatkumar<sup>1</sup> · K. Ramanjaneyulu<sup>1</sup>
+
+Received: 16 February 2017 / Accepted: 7 June 2017 / Published online: 28 June 2017  
+© The Institution of Engineers (India) 2017
+
+**Abstract** Most of the states in our country have banned sand quarrying from the river beds, causing a scarcity of natural river sand for the construction sector. Manufacture sand (M-sand) is one of the alternate solutions to replace the river sand (R-sand) in concrete. The main aim of the present study is to evaluate the durability parameters of concrete with M-sand when compared to that of concrete with R-sand. Corrosion of reinforcement is one of the main deteriorating mechanisms of reinforced concrete due to the ingress of chloride ions or carbon-di-oxide. For comparative evaluation of durability parameters, accelerated tests such as Rapid Chloride Permeability Test, Rapid Chloride Migration Test and accelerated carbonation test were carried out on specimens of R-sand and M-sand. All tests were carried out after 90 days of casting. Test results reveal that the durability parameters of the concrete with M-sand in chloride induced environment is relatively better than that of concrete with R-sand and hence is recommended to use M-sand as a replacement to R-sand.
+
+**Keywords** River sand (R-sand) · Manufacture sand (M-sand) · Durability · Accelerated test · Chlorides · Carbonation
+
+## Introduction
+
+Concrete is the most popular and widely used construction material due to its relatively low cost, versatility and adaptability. The main limitation of concrete, even of good quality, is the presence of micro-cracks, voids and capillary pores through which chlorides, CO<sub>2</sub>, moisture, etc., penetrate and initiate the corrosion of reinforcement bars. Rebar corrosion is a major concern that causes extensive damage to the RC structures and reduces the service life [1–3]. Hence, to build environmentally sustainable concrete structures, modern construction should be driven by considerations of concrete durability as well as strength. Durability is the ability of a material or structure to withstand its design service conditions for the design life for which it is designed without significant deterioration. ACI 201.2R defines concrete durability as its resistance to weathering action, chemical attack and other degradation processes while the BS 8110 defines a durable concrete as one that is designed and constructed to protect embedded reinforcement from corrosion and should perform satisfactorily in the working environment for the life-time of the structure [4, 5]. Nevertheless, concrete durability is mainly related to the transport properties and its chemical composition. Transport properties are a function of concrete permeability/penetrability and cracking. Penetrability is affected by several parameters such as the water to cement ratio (w/c) and the degree of hydration of the cement paste, presence of cracks, etc. A reduction in penetrability and elimination of cracking or minimization of the crack width increases durability of concrete [6].
+
+Due to the rapid growth of infrastructural development in India there is an increase in demand for construction materials including river sand (R-sand). The R-sand is available by mining from river beds. But, continuously
+
+✉ Bhaskar Sangoju  
+bhaskar@serc.res.in
+
+G. Ramesh  
+grm@serc.res.in
+
+B. H. Bharatkumar  
+bharat@serc.res.in
+
+K. Ramanjaneyulu  
+rams@serc.res.in
+
+<sup>1</sup> CSIR-Structural Engineering Research Centre,  
+Taramani, Chennai 600 113, India
+
+mining sand from river bed not only depletes the natural resources, but also lowers the ground water table in the neighbourhood [7]. Hence, restrictions are being imposed by many states in India in quarrying from river beds. This resulted in scarcity and increase in cost of R-sand. The construction sector, nowadays forced to replace fully or partially R-sand by manufacture sand (M-sand). States like Kerala do not have enough river beds leading to acute shortage of R-sand and depends mostly on the neighbouring states for the supply of R-sand causing delays and increase in the cost of construction. Hence, a replacement material to R-sand is needed and the fine aggregate from crushing of stone boulders are more suitable as substitute for R-sand. Since the supply of R-sand is limited and its continuous supply is not guaranteed, use of M-Sand as an alternative to river sand has become inevitable.
+
+M-sand is popularly known by several names such as crushed sand, rock sand, green sand, etc. As per IS 383, M-sand is a fine aggregate manufactured from other than natural sources, by processing materials, using thermal or other processes such as separation, washing, crushing and scrubbing [8]. In general, M-sand is produced by crushing rock deposits to obtain a well graded fine aggregate which is generally more angular and has a rougher surface texture than naturally weathered sand particles. However, by using appropriate crushing technology, it is possible to produce cubical particle shapes with uniform grading, consistently under controlled conditions [9]. Manufacturing of M-sand involves three stages, crushing of stones into aggregates; crushing of aggregates into sand to required size; screening and washing to eliminate dust and fine particles [10]. M-sand proposed to be used shall be produced from a Vertical Shaft Impactor (VSI) crushers and shall conform to the requirements of Zone-II (in most of the cases) as per IS 383 and particles finer than 75  $\mu\text{m}$  shall not exceed 15% [11, 12]. Special efforts on the part of M-sand manufacturers (such as washing of sand by water or dry washing by air) is required to restrict particles finer than 75  $\mu\text{m}$  to 15% [11].
+
+Generally, M-sand contain high fines content composed of rock dust rather than the silts and clays in the case of R-sand [13]. Differing from R-sand, M-sand has special features such as rough surface, irregular particle shape, angular edges and distinguishing characteristics of stone powder contained, which has some special effects on the workability, basic mechanical properties and durability of concrete. In general, if M-sand is processed carefully to have consistent gradation and particle shape can be used effectively and economically in concretes designed for various applications [10, 11, 14, 15]. The present study aimed at relative comparative evaluation of the durability parameters of concretes with M-sand and R-sand, when exposed to chloride/marine or carbonated induced environments.
+
+## Experimental Study
+
+As mentioned earlier, the purpose of the study is to evaluate the durability parameters of concrete with M-sand and river sand (R-sand), when exposed to corrosion induced environments. Corrosion of reinforcement is one of the main deteriorating mechanisms of reinforced concrete and is mainly due to the penetration of either chloride ions or  $\text{CO}_2$ . Hence, the experimental study has been oriented towards evaluating the chloride ion penetration and carbonation depth as well as compressive strength testing [16]. For comparative evaluation of durability parameters, accelerated tests are preferred, since, natural exposure tests take longer periods. Rapid Chloride Permeability Test (RCPT) for electrical conductance of concrete, Rapid Chloride Migration Test (RCMT) for chloride penetration depth and migration coefficient and Accelerated Carbonation Test (ACT) for carbonation penetration depth were carried out. The concrete test samples of both M-sand and R-sand were supplied by M/s DMRC Kochi, Kerala from their project site [16]. It was reported that the materials used were typical to that of available in southern India.
+
+Since, the mix details are not available, to provide information to the reader, typical R-sand and M-sand concrete mix details of a trial study is presented. The physical properties of R-sand and M-sand (locally available) are presented in Tables 1 and 2. IS 10262 method of mix proportioning is adopted [17]. Ordinary Portland Cement (OPC) of 53 grades and water to cement (w/c) ratio of 0.45 is used. R-sand, M-sand, blue granite crushed stone aggregates of size 20 and 10 mm is used (locally available at Chennai). The final mix proportions were arrived at after several trial mixes. For M-sand concrete, the ratio of fine aggregate (M-sand) to coarse aggregate content is increased to avoid the effect of flakiness on the packing density. The mix proportions of R-sand and M-sand concrete are presented in Table 3 and the mix design steps are presented in Appendix. The density of concrete is about 2400–2500  $\text{kg}/\text{m}^3$  for R-sand as well as M-sand concrete.
+
+### Brief Description of Different Tests
+
+Different durability tests related to the transport mechanisms and penetrability of concrete are described in the following section. As per the details supplied by the M/s DMRC Kochi, the concrete grade was M40. The specimens were supplied to CSIR-SERC, Chennai after 28 days of casting. All the durability related tests were proposed to be carried out after 90 days of casting at CSIR-SERC, Chennai. The details of tests and the specimens used are
+
+**Table 1** Sieve analysis of M-sand and R-sand
+
+| Sieve size (mm)  | Cumulative % weight retained |                 |                  |            |
+|------------------|------------------------------|-----------------|------------------|------------|
+|                  | M-sand trial I               | M-sand trial II | M-sand trial III | River sand |
+| 10               | 99.6                         | 99.6            | 99.2             | 100        |
+| 4.75             | 78                           | 82.8            | 76.6             | 96.5       |
+| 2.36             | 45.8                         | 50              | 44.8             | 91.6       |
+| 1.18             | 32.2                         | 31.6            | 24.8             | 42.33      |
+| 0.6              | 17                           | 17.6            | 13.6             | 6          |
+| 0.3              | 5.2                          | 1.8             | 2.4              | 1.25       |
+| 0.15             | 0                            | 0.2             | 0                | 0          |
+| Fineness modulus | 3.22                         | 4.16            | 3.38             | 2.73       |
+
+**Table 2** Specific gravity and fineness modulus
+
+| Properties               | R-sand | M-sand |
+|--------------------------|--------|--------|
+| Specific gravity of sand | 2.68   | 2.63   |
+| Fineness modulus         | 2.73   | 3.58   |
+
+**Table 3** Mix proportions, kg/m<sup>3</sup>
+
+| Properties               | R-sand | M-sand |
+|--------------------------|--------|--------|
+| Cement                   | 413    | 413    |
+| Fine aggregate           | 738    | 811    |
+| Coarse aggregate (20 mm) | 523    | 487    |
+| Coarse aggregate (10 mm) | 523    | 486    |
+| Water                    | 186    | 186    |
+
+presented in Table 4. For each test, minimum of three specimens were tested and their average is reported.
+
+#### Rapid Chloride Permeability Test (RCPT) or Electrical Conductance of Concrete
+
+The Rapid Chloride Permeability Test (RCPT) or electrical conductance of concrete as per ASTM C 1202 has been conducted on concrete discs [18]. Cylinders of 100 mm diameter and 200 mm height are cut into discs of 50 mm
+
+thickness. The discs of 50 mm thick are submerged in water for 24 h. Then, the discs are subjected to the RCPT by impressing a 60 V current. Figure 1 shows the schematic view and details of the RCPT. The two cells consist of Plexiglas reservoirs and the capacity of each reservoir is such that when the solution level is at the brim, the volume is equal to 250 ml. One side of the reservoir is filled with 3% NaCl solution (i.e., cell is connected to the negative terminal of the power supply) and the other side is filled with 0.3 N NaOH solution (i.e., connected to the positive terminal of the power supply). Current is measured every 30 min up to 6 h. From the results using current and time, charge passed is calculated in terms of coulombs at the end of 6 h. Criteria for chloride ion penetrability are followed as per the guidelines provided in ASTM C 1202 [19].
+
+#### Rapid Chloride Migration Test (RCMT)
+
+It is well known that RCPT is a quick and easy method of predicting the chloride penetrability based on the charge passed. There are criticisms towards RCPT because of poor repeatability of test results. RCPT measures the movement of all the ions in the pore solution, not just the chloride ions. Also, the charge passed does not give information about the diffusion rate of chloride ions [19, 20]. One of the quick methods for predicting migration coefficient in
+
+**Table 4** Test and specimen details
+
+| Test details                                         | Specimen details                                                                                         |
+|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| Electrical conductance of concrete as per ASTM C1202 | 50 mm thick slices cut from 100 mm × 200 mm cylinders (top and bottom 25 mm thick portion was discarded) |
+| RCMT as per NT BUILD 492                             | 50 mm thick slices cut from 100 mm × 200 mm cylinders (top and bottom 25 mm thick portion was discarded) |
+| Accelerated carbonation test                         | 150 mm cubes                                                                                             |
+| Compressive strength test as per IS 516              | 150 mm cubes                                                                                             |
+
+![Fig. 1 Schematic view and details of RCPT. The diagram shows a vertical cross-section of the apparatus. At the top is a 'Display unit' and a 'Power supply' labeled '60V' with '+' and '-' terminals. Below these are two 'Provision for filling container' units. The central part is a 'Plexiglass container' holding a 'Concrete test disk' (100 mm dia. x 50 mm thick) and a 'Wire mesh'. The left side of the container is filled with '0.3N NaOH' solution, and the right side is filled with '3% NaCl' solution. The test disk is positioned between the two solutions, with the wire mesh on its right side.](9e6062272bbe3ddbb7c0606721d64cf0_img.jpg)
+
+Fig. 1 Schematic view and details of RCPT. The diagram shows a vertical cross-section of the apparatus. At the top is a 'Display unit' and a 'Power supply' labeled '60V' with '+' and '-' terminals. Below these are two 'Provision for filling container' units. The central part is a 'Plexiglass container' holding a 'Concrete test disk' (100 mm dia. x 50 mm thick) and a 'Wire mesh'. The left side of the container is filled with '0.3N NaOH' solution, and the right side is filled with '3% NaCl' solution. The test disk is positioned between the two solutions, with the wire mesh on its right side.
+
+Fig. 1 Schematic view and details of RCPT
+
+concrete, which has shown good performance in test results and linearly correlated well with natural diffusion test method is Rapid Chloride Migration Test (RCMT) or Rapid Migration Test (RMT) and later standardized as NT BUILD 492 [21, 22].
+
+RCMT or RMT is conducted on concrete slices/discs as per NT BUILD 492 [22]. Cylinders of 100 mm diameter and 200 mm height are cut into discs of 50 mm thickness. The discs of 50 mm thick are submerged in water for 24 h. The schematic view and details of RCMT is shown in Fig. 2. Care is taken to keep the solution level of anolyte chamber (0.3 N NaOH solution) and Catholyte chamber (10% NaCl solution) is same. Catholyte chamber is kept large to prevent build-up of  $\text{OH}^-$  ions and depletion of  $\text{Cl}^-$  ions [23]. The test variables such as voltage to be applied and test duration depend on the initial current. Initial and final current and temperature in anolyte chamber is recorded before terminating the test. At the end of the test, the samples are removed, rinsed with tap water and excess water on the sample is wiped-off. Then, the specimens are split into two pieces and sprayed with 0.1 N  $\text{AgNO}_3$
+
+solution on the freshly split face. The chloride penetration depth is measured by using a steel scale when the white silver chloride precipitation on the split surface is clearly visible (approximately 15 min). Non-steady-state migration coefficient has been evaluated as per the procedures given in NT BUILD 492 [22]. Criteria for concrete quality are followed as per RILEM TC 230 PSC [24].
+
+#### Accelerated Carbonation Test (ACT)
+
+In ACT, concrete specimens are to be exposed to a specified concentration of  $\text{CO}_2$  in the carbonation chamber. It is reported that at  $\text{CO}_2$  concentration above about 3%, the ratio of reaction products is different to those formed at lower  $\text{CO}_2$  concentrations [25]. Hence, in the present study, 3%  $\text{CO}_2$  concentration is adopted. 150 mm cube specimens have been kept in the  $\text{CO}_2$  chamber for specified periods. Other parameters such as relative humidity (65%); and temperature (20 °C), are also considered and maintained in the carbonation system [25, 26]. The carbonation depth is measured by phenolphthalein test. Similar accelerated carbonation conditions were observed, except the  $\text{CO}_2$  concentration is 4% and reported that it was approximately 50 times faster than that of normal conditions.
+
+### Discussion of Test Results
+
+#### Compressive Strength Test
+
+Compressive strength tests are carried out after 90 and 150 days of casting on 150 mm cubes as per IS 516 [27]. The mean compressive strength and the standard deviation (SD) observed are presented in Table 5. It can be seen that the mean compressive strength of M-sand concrete is 16–20% lower than that of corresponding R-sand concrete. Nevertheless, the mean compressive strength of M-sand
+
+Fig. 2 Schematic view and details of RCMT
+
+![Fig. 2 Schematic view and details of RCMT. The diagram shows a cross-section of the test cell. A 'DC power pack' is connected to the top. The cell is a 'Plastic tub' (i) containing 'Anolyte (0.3 N NaOH)' (b) and 'Catholyte (10% NaCl)' (e). A 'Concrete specimen' (d) is placed between them. An 'Anode plate' (c) and a 'Cathode plate' (f) are positioned on either side of the specimen. The cell is supported by 'Plastic support (acrylic)' (h) and 'Plastic stud' (g). A 'Rubber sleeve' (a) is used for sealing. Labels a through i point to these various components.](c97b176986d994192dd844e17cd08e3a_img.jpg)
+
+Fig. 2 Schematic view and details of RCMT. The diagram shows a cross-section of the test cell. A 'DC power pack' is connected to the top. The cell is a 'Plastic tub' (i) containing 'Anolyte (0.3 N NaOH)' (b) and 'Catholyte (10% NaCl)' (e). A 'Concrete specimen' (d) is placed between them. An 'Anode plate' (c) and a 'Cathode plate' (f) are positioned on either side of the specimen. The cell is supported by 'Plastic support (acrylic)' (h) and 'Plastic stud' (g). A 'Rubber sleeve' (a) is used for sealing. Labels a through i point to these various components.
+
+**Table 5** Compressive strength of concretes with M-sand and R-sand
+
+| Compressive strength test at | Mean compressive strength of concrete (N/mm <sup>2</sup> ) |                  |
+|------------------------------|------------------------------------------------------------|------------------|
+|                              | M-sand                                                     | R-sand           |
+| 90 days after casting        | 53.1 (SD, 0.69)                                            | 63.57 (SD, 2.00) |
+| 150 days after casting       | 54.86 (SD, 1.29)                                           | 68.97 (SD, 0.93) |
+
+SD standard deviation
+
+**Table 6** RCPT (Coulombs) and chloride permeability results as per ASTM C 1202
+
+| No. of days after casting | Concrete with   |                 |
+|---------------------------|-----------------|-----------------|
+|                           | M-sand          | R-sand          |
+| 90 days                   | 2200 (Moderate) | 3100 (Moderate) |
+| 120 days                  | 2005 (Moderate) | 2500 (Moderate) |
+| 150 days                  | 1496 (Low)      | 2368 (Moderate) |
+
+concrete is well above the 28 days target strength of M40 grade concrete (as per IS 456, the target strength for M40 grade concrete is 48.25 MPa ( $40 + 1.65 \times 5 = 48.25$  MPa) [28]. It is to be noted here that the observed SD is not considered in the target strength calculation, since the number of cubes/samples considered is only ‘3’. It is reported that M/s. DMRC Kochi has taken care in processing and maintaining consistent gradation of M-sand in designing the concrete mix for the same workability and strength requirement for normal R-sand mix. The 28 days compressive strength values obtained for the trial mix are 57.4 and 54.7 N/mm<sup>2</sup>, respectively for R-sand and M-sand concretes indicating that the trend of trial mix test results are similar to that of the samples studied.
+
+#### RCPT
+
+RCPT has been carried out after (1) 90 days (2) 120 days and (3) 150 days of casting. Though the compressive
+
+strengths of concrete with M-sand are relatively lower compared to that of concrete with R-sand, the charge passed in Coulombs (RCPT values), as presented in Table 6 is a good indication of concrete with M-sand (relatively lower RCPT values compared to that of R-sand) from the durability point of view [18]. The chloride ion permeability based on charge passed is low to moderate for concrete with M-sand and moderate only for concrete with R-sand. From the RCPT tests results, it can be said that concrete with M-sand performed relatively better than that of concrete with R-sand. Similar results were reported by Quiroga et al. [29]. The 28 days RCPT values obtained for the trial mix are 2440 and 2415, respectively for R-sand and M-sand concretes indicating that the trend of the trial mix test results are similar to that of the samples studied.
+
+#### RCMT
+
+Colourimetric method is used to find the depth of penetration of chlorides in 50 mm thick split cylindrical specimens. The procedure described in NT BUILD 492 is followed [22]. The specimens are split using compression testing machine and 0.1 N Silver nitrate solution (AgNO<sub>3</sub>) is sprayed on the freshly split face. The chloride penetration depth is measured when the white silver chloride precipitation on the split surface is clearly visible (approximately 15 min). Utmost care is taken during penetration depth measurement with the help of steel scale, avoiding the end and large aggregate portions. Figure 3 shows the photograph of typical chloride penetration depth (top, middle and bottom portions of 100 × 200 mm cylinder) for R-sand and M-sand sample (after 90 days of casting). Table 7 presents the average chloride penetration depths at different ages. The chloride migration coefficients evaluated based on the procedures of NTBUILD 492 is also presented. The chloride penetration depths and corresponding migration coefficients of the samples of concrete with M-sand are lower to that of the corresponding
+
+**Fig. 3** Chloride penetration depths of concrete with M-sand and R-sand![Figure 3 shows six photographs of concrete cross-sections illustrating chloride penetration depth. The top row shows three samples labeled 'M-SAND' and the bottom row shows three samples labeled 'R-SAND'. Each row contains three samples labeled 'T' (top), 'M' (middle), and 'B' (bottom) from left to right. The M-SAND samples show significantly less white chloride precipitation compared to the R-SAND samples, indicating lower chloride penetration depth.](3554f4fa8762cf4acec926a22cb4507d_img.jpg)
+
+Figure 3 shows six photographs of concrete cross-sections illustrating chloride penetration depth. The top row shows three samples labeled 'M-SAND' and the bottom row shows three samples labeled 'R-SAND'. Each row contains three samples labeled 'T' (top), 'M' (middle), and 'B' (bottom) from left to right. The M-SAND samples show significantly less white chloride precipitation compared to the R-SAND samples, indicating lower chloride penetration depth.
+
+**Table 7** RCMT results and concrete quality as per RILEM TC 230 PSC for concretes with M-sand and R-sand
+
+| Concrete with M-sand            |                                                 |                                    | Concrete with R-sand           |                                                 |                               |
+|---------------------------------|-------------------------------------------------|------------------------------------|--------------------------------|-------------------------------------------------|-------------------------------|
+| Chloride penetration depth (mm) | Migration coefficient ( $\text{m}^2/\text{s}$ ) |                                    | Chloride penetration depth, mm | Migration coefficient ( $\text{m}^2/\text{s}$ ) |                               |
+| <i>90 days after casting</i>    |                                                 |                                    |                                |                                                 |                               |
+| 5.6                             | $1.43 \times 10^{-12}$                          |                                    | 15.8                           | $6.21 \times 10^{-12}$                          |                               |
+| 5.8                             | $1.48 \times 10^{-12}$                          |                                    | 15.0                           | $5.87 \times 10^{-12}$                          |                               |
+| 6.4                             | $1.65 \times 10^{-12}$                          |                                    | 17.2                           | $6.80 \times 10^{-12}$                          |                               |
+| Average                         | 6.0                                             | $1.52 \times 10^{-12}$ (Very good) | Average                        | 16.0                                            | $6.29 \times 10^{-12}$ (Good) |
+| <i>120 days after casting</i>   |                                                 |                                    |                                |                                                 |                               |
+| 4.0                             | $0.98 \times 10^{-12}$                          |                                    | 14.2                           | $5.54 \times 10^{-12}$                          |                               |
+| 6.0                             | $1.54 \times 10^{-12}$                          |                                    | 14.8                           | $5.79 \times 10^{-12}$                          |                               |
+| 6.0                             | $1.54 \times 10^{-12}$                          |                                    | 12.8                           | $4.95 \times 10^{-12}$                          |                               |
+| Average                         | 5.3                                             | $1.35 \times 10^{-12}$ (Very good) | Average                        | 14.0                                            | $5.42 \times 10^{-12}$ (Good) |
+| <i>150 days after casting</i>   |                                                 |                                    |                                |                                                 |                               |
+| 3.8                             | $0.92 \times 10^{-12}$                          |                                    | 17.8                           | $8.22 \times 10^{-12}$                          |                               |
+| 6.2                             | $1.60 \times 10^{-12}$                          |                                    | 16.4                           | $7.52 \times 10^{-12}$                          |                               |
+| 5.0                             | $1.26 \times 10^{-12}$                          |                                    | 16.8                           | $7.72 \times 10^{-12}$                          |                               |
+| Average                         | 5.0                                             | $1.26 \times 10^{-12}$ (Very good) | Average                        | 17.0                                            | $7.82 \times 10^{-12}$ (Good) |
+
+samples of concrete with R-sand. Summary of RCMT results and concrete quality classification as per RILEM TC 230 PSC is also presented in Table 7 [24]. Hence, from RCMT results also, it can be said that the quality of concrete with M-sand is relatively better to that of the concrete with R-sand.
+
+#### ACT
+
+The cube specimens of concretes with M-sand and R-sand are exposed to specified concentrations of  $\text{CO}_2$  in accelerated carbonation chamber. After completion of specified exposure for a period of 30 days and 60 days, the specimens have been taken out and split into two pieces. Phenolphthalein is sprayed on fresh split surfaces of top row cut specimens. Pink colour can be seen fully on the top row cut specimens, both, in M-sand as well as in R-sand (Fig. 4a, b). That means there is no carbonation occurred even after 60 days of exposure to 3%  $\text{CO}_2$ . Based on the results, it can be said that no carbonation is observed in both concretes (with M-sand and R-sand) even after 60 days of exposure to 3%  $\text{CO}_2$ .
+
+## Conclusion
+
+Following conclusions can be drawn from the limited experimental study:
+
+- The mean compressive strength of M-sand concrete is 16–20% lower than that of corresponding R-sand
+
+concrete, however, satisfying the requirements of M40 design mix.
+
+- As per RCPT test results, the chloride ion permeability based on charge passed is ‘low to moderate’ for concrete with M-sand and ‘moderate’ for concrete with R-sand.
+- Based on RCPT and RCMT test results, it can be said that the durability performance of the concrete with M-sand is better than that of concrete with R-sand in the case of chloride induced environment.
+- Carbonation is not observed even after 60 days of exposure at 3.0%  $\text{CO}_2$  concentration indicates that the durability performance of concrete with M-sand is equal to that of concrete with R-sand in carbonation induced environment.
+
+**Acknowledgements** The authors wish to acknowledge DMRC Kochi, India for the award of investigation work to CSIR-Structural Engineering Research Centre, Chennai, India.
+
+## Appendix (Mix design calculation)
+
+### Concrete with R-sand
+
+Water to cement ratio = 0.45
+
+Test Data for Materials
+
+Cement used : OPC 53 grade confirming to IS 8112
+
+Specific gravity of cement : 3.15
+
+![Figure 4: Phenolphthalein spray on split cubes. (a) M-sand: MS-4, MS-5, MS-6. (b) R-sand: RS-4, RS-5, RS-6. Each pair shows a cube split into two halves, one half stained pink by phenolphthalein and the other half remaining grey, indicating the presence of alkaline cement paste in the pink half.](1dba94e9a65ea5fbd805e44a5a2c8cd5_img.jpg)
+
+Figure 4: Phenolphthalein spray on split cubes. (a) M-sand: MS-4, MS-5, MS-6. (b) R-sand: RS-4, RS-5, RS-6. Each pair shows a cube split into two halves, one half stained pink by phenolphthalein and the other half remaining grey, indicating the presence of alkaline cement paste in the pink half.
+
+**Fig. 4** Phenolphthalein spray on split cubes. **a** M-sand, **b** R-sand
+
+Specific gravity of Coarse aggregate : 2.747 for 10 mm  
+2.683 for 20 mm
+
+Fine aggregate : 2.58
+
+Water absorption of coarse aggregate : 0.5%
+
+Target Strength for Mix Proportioning
+
+$$f'_{ck} = f_{ck} + 1.65 s$$
+
+where,
+
+$f'_{ck}$  = Target average compressive strength at 28 days,  
+ $f_{ck}$  = Characteristic compressive strength at 28 days,  
+ $s$  = Standard deviation.
+
+From Table 1 standard deviation,  $s = 5 \text{ N/mm}^2$ .
+
+Therefore target strength =  $30 + 1.65 \times 5 = 38.25 \text{ N/mm}^2$  (for M30 grade concrete).
+
+Selection of Water Content
+
+From Table 2, maximum water content = 186 L (for 25–50 mm slump range and for 20 mm aggregates).
+
+Calculation of Cement Content
+
+$$\text{Water cement ratio} = 0.45$$
+
+$$\text{Cement content} = 186/0.45 = 413.3 \text{ kg/m}^3$$
+
+Mix Calculations
+
+The mix calculations per unit volume of concrete shall be as follows
+
+(a) Volume of concrete =  $1 \text{ m}^3$
+
+- (b) Volume of cement =  $\frac{\text{mass of cement}}{\text{specific gravity}}$  of cement  $\times \frac{1}{1000} = [413.3/3.15] \times [1/1000] = 0.131 \text{ m}^3$
+- (c) Volume of water =  $[186/1] \times [1/1000] = 0.186 \text{ m}^3$
+- (d) Volume of total aggregates (e) =  $a - (b + c)$ ;  
+volume of voids =  $0.02 \text{ m}^3$  (assumed) =  $1 - (0.131 + 0.186 + 0.02) = 0.663 \text{ m}^3$
+- (e) Volume of coarse aggregates =  $e \times \text{volume of CA per unit volume of total aggregates} \times \text{specific gravity of CA} \times 1000 = 0.663 \times 0.58 \times 2.72 \times 1000 = 1045.95 \text{ kg}$
+- (f) volume of fine aggregates =  $e \times \text{volume of FA per unit volume of total aggregates} \times \text{specific gravity of FA} \times 1000 = 0.663 \times 0.42 \times 2.65 \times 1000 = 737.92 \text{ kg}$
+
+### Mix Proportions
+
+Cement = 413.33 kg
+
+Coarse aggregate = 1045.95 kg
+
+Fine aggregate = 737.92 kg
+
+Water = 186 L
+
+*Mix ratio:* Cement: F.A.: C.A = 1: 1.1.79: 2.53.
+
+### Concrete with M-sand
+
+Water to cement ratio = 0.45.
+
+### Test Data for Materials
+
+Cement used : OPC 53 grade confirming to IS 8112
+
+Specific gravity of cement : 3.15
+
+Specific gravity of Coarse aggregate : 2.747 for 10 mm  
+2.683 for 20 mm
+
+Fine aggregate : 2.664
+
+Water absorption : 0.75%
+
+### Target Strength for Mix Proportioning
+
+$$f'_{ck} = f_{ck} + 1.65 \text{ s}$$
+
+where,
+
+$f'_{ck}$  = Target average compressive strength at 28 days,  
+ $f_{ck}$  = Characteristic compressive strength at 28 days,  
+ $s$  = Standard deviation.
+
+From Table 1 standard deviation,  $s = 5 \text{ N/mm}^2$ .
+
+Therefore target strength =  $30 + 1.65 \times 5 = 38.25 \text{ N/mm}^2$ .
+
+### Selection of Water Content
+
+From Table 2, maximum water content = 186 L (for 25–50 mm slump range and for 20 mm aggregates).
+
+### Calculation of Cement Content
+
+Water cement ratio = 0.45
+
+$$\text{Cement content} = 186/0.45 = 413.3 \text{ kg/m}^3$$
+
+### Mix Calculations
+
+The mix calculations per unit volume of concrete shall be as follows
+
+- (a) Volume of concrete =  $1 \text{ m}^3$
+- (b) Volume of cement =  $\frac{\text{mass of cement}}{\text{specific gravity of cement}} \times \frac{1}{1000} = [413.3/3.15] \times [1/1000] = 0.131 \text{ m}^3$
+- (c) Volume of water =  $[186/1] \times [1/1000] = 0.186 \text{ m}^3$
+- (d) Volume of total aggregates (e) =  $a - (b + c)$ ;  
+volume of voids =  $0.02 \text{ m}^3$  (assumed) =  $1 - (0.131 + 0.186 + 0.02) = 0.663 \text{ m}^3$
+- (e) Volume of coarse aggregates =  $e \times \text{volume of CA per unit volume of total aggregates} \times \text{specific gravity of CA} \times 1000 = 0.663 \times 0.54 \times 2.72 \times 1000 = 973.81 \text{ kg}$
+- (f) Volume of fine aggregates =  $e \times \text{volume of FA per unit volume of total aggregates} \times \text{specific gravity of FA} \times 1000 = 0.663 \times 0.46 \times 2.66 \times 1000 = 811.24 \text{ kg}$
+
+### Mix Proportions
+
+Cement = 413.33 kg
+
+Coarse aggregate = 973.814 kg
+
+Fine aggregate = 811.247 kg
+
+Water = 186 L
+
+*Mix ratio:* Cement: F.A.: C.A = 1: 1.963: 2.356.
+
+## References
+
+1. R. Palsson, M.S. Mirza, Mechanical response of corroded steel reinforcement of abandoned concrete bridge. *ACI Struct J* **99**(2), 157–162 (2002)
+2. J.P. Broomfield, *Corrosion of Steel in Concrete: Understanding, Investigation and Repair*, 2nd edn. (Taylor & Francis Ltd, London, 2006)
+
+3. S. Bhaskar, Radhakrishna G. Pillai, R. Gettu, B.H. Bharatkumar, N.R. Iyer, Use of Portland Pozzolana Cement to enhance the service life of reinforced concrete exposed to chloride attack. *ASCE J Mater Civ Eng* **27**(11), 04015031-1–04015031-8 (2015)
+4. ACI 201.2R, *Guide to Durable Concrete* (ACI Publication, Farmington Hills, 2015)
+5. BS 8110, *Structural Use of Concrete—Part 1: Code of Practice for Design and Construction* (British Standards Institution, London, 1997)
+6. S. Bhaskar, Study of chloride induced corrosion of reinforcement steel in cracked concrete, Ph.D. Thesis, (IIT Madras, India, 2013)
+7. P.C. Varghese, *Building Materials* (Prentice Hall of India Pvt. Ltd., New Delhi, 2006)
+8. IS 383:2016, Coarse and Fine Aggregate for Concrete - Specification, (Bureau of Indian Standards (BIS), New Delhi, 2016)
+9. M. Alexander, S. Mindess, *Aggregates in Concrete* (Taylor and Francis, New York, 2005)
+10. G. Sreenivasa, Use of manufactured sand in concrete and construction an alternate to river sand (<http://www.nbmw.com/concrete/28675-use-of-manufactured-sand-in-concrete-and-construction-an-alternate-to-river-sand.html>)
+11. M.U. Aswath, Manufactured Sand, *The Master Builder*, 2015, pp. 120–126
+12. M.U. Aswath, Technical Specifications for Sand as per BIS, *The Master Builder*, 2016, 154–162
+13. Dilek U, Leming ML. *Effects of manufactured sand characteristics on water demand of mortar and concrete*, in Proceedings of Transportation Research Board 85th annual meeting. (Transportation Research Board, Washington, DC, 2006)
+14. F.P. Nichols, Manufactured sand and crushed sand in Portland cement concrete. *Concr Int* **8**, 56–63 (1982)
+15. K.M. Gopalakrishnan, R. Murugesan, Flexural behavior of RC beam, strength and durability studies of concrete made with recycled concrete aggregate, M-sand and different mineral admixtures. *Indian J Geo-Mar Sci* **45**(4), 556–565 (2016)
+16. S. Bhaskar, B. H. Bharatkumar, A. K. Devi, G. Ramesh, K. Ramanjaneyulu, Study on the durability parameters of concrete with M-sand and R-sand, R&D 02-CNP6452 41-CR-01, 2015
+17. IS 10262:2009, Guidelines for concrete mix design proportioning, (BIS, New Delhi, 2014)
+18. ASTM C 1202-97, *Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Penetration*. *Annual Book of ASTM Standards* (American Society of Testing and Materials, West Conshohocken, 2009)
+19. T. Zhang, O.E. Gjørv, An electrochemical method for accelerated testing of chloride diffusivity in concrete. *Cem Concr Res* **24**(8), 1534–1548 (1994)
+20. K. D. Stanish, R. D. Hooton, M. D. A. Thomas, Testing the chloride penetration resistance of concrete: A literature review. (University of Toronto, Canada, 2000), (<https://www.fhwa.dot.gov/publications/research/.../chlconcrete.pdf>)
+21. T. Luping, L.O. Nilsson, Rapid determination of the chloride diffusivity in concrete by applying an electrical field. *ACI Mater. J* **89**(1), 49–53 (1992)
+22. NT BUILD 492, *Chloride Migration Coefficient from Non-Steady-State Migration Experiments*. *Nord Test Method* (NT BUILD 492, Espoo, Finland, 1999)
+23. S. Bhaskar, Evaluation of chloride ion migration rate of different concretes, in *Proceedings of the 4th Asian Conference on Ecstasy in Concrete, ICI-ACECON 2015*, October 7–10, 2015, Vol. I (Science City, Kolkata, 2015), pp. 185–190
+24. H. Beushausen, L.F. Luco (eds.), *Performance-based specifications and control of concrete durability, State-of-the-Art Report, RILEM TC 230-PSC* (Springer, New York, 2016)
+25. T.A. Harrison, M.R. Jones, M.D. Newlands, K. Sivakumar, K. Gaurav, Experience of using the prTS 12390-12 accelerated carbonation test to assess the relative performance of concrete. *Mag Con Res* **64**(8), 737–747 (2012)
+26. Varjonen, S, Accelerated carbonated concrete as corrosion environment, [nordicconcrete.net/wp-content/uploads/2016/06/Publication-no.-31.pdf](http://nordicconcrete.net/wp-content/uploads/2016/06/Publication-no.-31.pdf)
+27. IS 516:1959, *Indian standard, Methods of Tests for Strength of Concrete* (BIS, New Delhi, 2013)
+28. IS 456:2000, *Indian Standard Code of Practice for Plain and Reinforced Concrete* (BIS, New Delhi, 2016)
+29. P.N. Quiroga, N. Ahn, D.W. Fowler, Concrete mixtures with high microfines. *ACI Mater J* **103**(4), 258–264 (2006)

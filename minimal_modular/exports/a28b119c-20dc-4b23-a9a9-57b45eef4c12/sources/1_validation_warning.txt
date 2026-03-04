@@ -1,0 +1,14 @@
+VALIDATION WARNING FOR: 1.pdf
+============================================================
+
+Status: PARTIAL (data extracted but has quality issues)
+
+Quality Flags: VALIDATION_INCOMPLETE, ROW_COUNT_MISMATCH
+
+Validation Issues:
+- R_01: Scope Lock: 0/6 rows passed
+- R_02: Type Rule - Numeric Columns: 0/6 rows passed
+- R_03: Type Rule - Categorical Columns: 0/6 rows passed
+- R_04: Reference Check: 0/6 rows passed
+- R_05: Mix ID Check: 0/6 rows passed
+- R_06: Cement Type Check: 0/6 rows passed

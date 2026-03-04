@@ -1,0 +1,278 @@
+
+
+# Carbonation and chloride penetration in concrete made with fine recycled concrete aggregates
+
+Luís Evangelista (1), Jorge de Brito (2)
+
+(1) Assistente Instituto Superior de Engenharia de Lisboa, [evangelista@dec.isel.ipl.pt](mailto:evangelista@dec.isel.ipl.pt)
+
+(2) Professor Associado com Agregação, Instituto Superior Técnico, [jb@civil.ist.utl.pt](mailto:jb@civil.ist.utl.pt)
+
+## Abstract
+
+Fine recycled aggregates are the steps of recycling for concrete production. Many references quote their detrimental influence on the most important characteristics of concrete: compressive and tensile strength; modulus of elasticity; water absorption; shrinkage; carbonation and chloride penetration. These two last characteristics are fundamental in terms of long-term durability of reinforced or prestressed concrete. In the experimental research performed at IST, different concrete mixes (with increasing rates of substitution of fine natural aggregates - sand - with fine recycled aggregates) were prepared and tested. The results were then compared with the corresponding values of a reference concrete, with exactly the same composition and grading curve, but with no recycled aggregates. This paper presents the main results of this research concerning carbonation and chloride penetration (by means of chloride migration coefficient) and draws some conclusions on the viability of using this type of aggregates in structural concrete, taking into account the obvious positive environmental impact that may arise from it.
+
+*Keywords: concrete, recycling, aggregates, durability, chloride, carbonation*
+
+## 1 Introduction
+
+Nowadays it is perfectly established that the evaluation of the performance of a concrete is not limited only to the determination of its mechanical properties since it is of paramount importance to characterize the concrete in terms of the parameters that rate its durability. As a matter of fact, the service life of a reinforced or prestressed concrete structure and its performance with time are intimately connected with the properties that define durability, such as its permeability (to various agents), its alkali-silica reactivity, its reaction to icing-deicing cycles, its reaction to sulfates (Basheer et al. 2001), etc..
+
+The use of concretes made with recycled aggregates, more than a mere research course, is already a practical reality, with some years of application in several countries leading the way in these matters (Grübl et al. 1998), and with the implementation of various pilot projects in these countries with positive results. Its use is so widespread in those countries that several of them already have or are developing normative documents to regulate the use of this type of concrete, in order to face its specificities.
+
+In most available codes, the use of fine recycled aggregates is restricted or even prohibited, given their unsatisfactory properties (Wainwright et al. 1993). However, some studies are pointing in the direction that their use is not necessarily inauspicious, and that good results (similar to the ones obtained with fine natural aggregates) are feasible in concrete with partial replacement of this type of aggregates (Evangelista et al. 2004a, Khatib 2004).
+
+In order to evaluate the viability of the use of fine recycled concrete aggregates to produce new concretes, an experimental research has been going on at IST (Lisbon, Portugal) in which various properties of concretes with different replacement ratios of fine natural aggregates with recycled ones were studied, comparing the results obtained with the ones from a reference concrete, of identical composition, but produced with natural aggregates only. In this paper the results obtained in terms of resistance to carbonation and to the penetration of chlorides, measured in terms of the migration coefficient in a non-steady-state, are presented.
+
+## 2 Experimental program
+
+### 2.1 Fine recycled concrete aggregates production
+
+The fine recycled aggregates used in the experimental research reported here were obtained by crushing in an impact crusher the so-called original concrete (OC), produced in laboratory for that same purpose. By choosing this concrete as a source of recycled aggregates, two problems were simultaneously solved: first, there was a guarantee that the all the aggregates used came from the same source, thus reducing the scatter that they often present; second, it was possible to determine the main properties of the original concrete, thus making it possible to better interpret the results in the research. In Table 1 the composition of the original concrete is presented, as well as some of its properties.
+
+Table 1 Original concrete's composition
+
+| Materials                                     | OC          |
+|-----------------------------------------------|-------------|
+| CEM II 32.5N ( $\text{kg}/\text{m}^3$ )       | 362         |
+| River sand ( $\text{kg}/\text{m}^3$ )         | 615         |
+| Coarse aggregate 1 ( $\text{kg}/\text{m}^3$ ) | 717         |
+| Coarse aggregate 2 ( $\text{kg}/\text{m}^3$ ) | 478         |
+| Water ( $\text{l}/\text{m}^3$ )               | 188         |
+| W/C                                           | 0,52        |
+| Slump (mm)                                    | $70 \pm 10$ |
+| $f_{\text{cm}}$ : 7 days (MPa)                | 21,0        |
+| $f_{\text{cm}}$ : 28 days (MPa)               | 29,6        |
+
+After 35 days, the concrete was crushed and the resulting material was composed of aggregates whose dimensions ranged from 0 to 38,1 mm. Of these sizes only the fractions up to 1,19 mm (inclusive) were used, since this was the maximum dimension of the fine natural aggregates, made of sand river. After this screening was performed, there were significant differences between the natural and recycled aggregates, namely in terms of their grading curves (Figure 1). There was therefore the need to convert the recycled aggregates grading curve in order for it to reproduce the one of the natural aggregates (with the purpose of obtaining the same fineness modulus for all the mixes with different replacement ratios and eliminate the influence of this parameter in the results). In order to achieve that, all the recycled aggregates were sieved to obtain the various grading sizes and the different fractions were kept in tight recipients to prevent humidity exchanges with the outer environment. Even though the practicability of this procedure leaves much to desire, it was decided to go forward with it since it would eliminate unwelcome variables in the problem that would most surely hinder the analysis of the results obtained.
+
+![Figure 1: Grading curves for Fine Natural Aggregates (FNA) and Fine Recycled Aggregates (FRA). The graph plots the percentage of aggregate retained on a sieve (Y-axis, 0% to 100%) against the sieve size in mm (X-axis, 0,0065 to 9,51). The FNA curve (solid line with circles) shows a higher percentage of material retained on finer sieves compared to the FRA curve (dashed line with triangles).](9455ca65b9fc488df790769b0122628e_img.jpg)
+
+| Sieve size (mm) | FNA (%) | FRA (%) |
+|-----------------|---------|---------|
+| 0,0065          | 0       | 0       |
+| 0,074           | 0       | 0       |
+| 0,149           | 0       | 0       |
+| 0,297           | 15      | 10      |
+| 0,595           | 58      | 38      |
+| 1,19            | 92      | 68      |
+| 2,38            | 100     | 100     |
+
+Figure 1: Grading curves for Fine Natural Aggregates (FNA) and Fine Recycled Aggregates (FRA). The graph plots the percentage of aggregate retained on a sieve (Y-axis, 0% to 100%) against the sieve size in mm (X-axis, 0,0065 to 9,51). The FNA curve (solid line with circles) shows a higher percentage of material retained on finer sieves compared to the FRA curve (dashed line with triangles).
+
+Figure 1 Fine natural aggregates (FNA) and fine recycled aggregates (FRA) grading curves
+
+### 2.2 Concretes mix design
+
+In order to proceed with the calculation of the composition of the various mixes, there was a need to characterize the aggregates within them, with special emphasis on the evaluation of the properties of the fine aggregates. Table 2 presents the main properties of the fine recycled aggregates (FRA) and their comparison with the ones of the fine natural aggregates (FNA). Summarily, the recycled aggregates show lower specific densities than the natural aggregates as a consequence of its higher porosity, leading also to the greater water absorption presented.
+
+Table 2 Fine recycled and fine natural aggregates properties
+
+| Properties                                              | FRA  | FNA  |
+|---------------------------------------------------------|------|------|
+| Dry specific density ( $\text{kg}/\text{m}^3$ )         | 1913 | 2544 |
+| Surface dry specific density ( $\text{kg}/\text{m}^3$ ) | 2165 | 2564 |
+| Dry bulk density ( $\text{kg}/\text{m}^3$ )             | 1234 | 1517 |
+| Water absorption (%)                                    | 13,1 | 0,8  |
+| Fineness modulus                                        | 2,38 | 2,38 |
+
+The different compositions of concrete in terms of replacement ratio of FNA with FRA (30 and 100%), as well as the reference concrete (RC) produced with natural aggregates only, were studied in accordance with the methodology proposed by Faury (1958), with workability (slump as measured with the Abrams cone) as a common characteristic, falling within the interval  $80 \pm 10$  mm.
+
+The first mixes were made with the RC, thus determining the composition of the remaining concretes. For these, there was a need to correct the W/C ratio (and consequently to calibrate the quantities of the remaining materials), since the more angulated shape of the particles of fine recycled aggregates produces higher inner friction (ACI 2001).
+
+Besides this correction, there was also a need to introduce the water that the recycled aggregates were going to absorb during the mixing, to prevent it from being “stolen” from the mixing process, thus jeopardizing the concretes’ performance. Because of this, two different W/C ratios needed to be computed: the global W/C ratio, i.e. the ratio between the overall quantity of water introduced in the mix and the quantity of binder which, even though very simple to determine, is of no particular interest to the study of the concretes; and the effective W/C ratio, i.e. the ratio between the quantity of free water within the mix and the quantity of binder whose determination, even though fundamental to understand the concretes’ performance, is difficult because it is necessary to know perfectly well the evolution of the water absorption by the recycled aggregates with time.
+
+In order to determine the quantity of water absorbed by the recycled aggregates, the method proposed by Leite (2001) was used, in which the evolution of the water absorption by the recycled aggregates with time was determined. The author concluded, based on a test conceived by herself, that the quantity of water absorbed by the fine recycled aggregates grew during the initial 10 minutes of immersion, more or less stabilized until the 30 minutes mark around 50% of the maximum capacity of absorption of the aggregates, and grew again from then on until saturation was achieved. She also refers quoting Neville (1995) that the introduction of cement in the mix leads to the blockage of
+
+the porous of the aggregates, thus dramatically reducing their absorption, even leading to its interruption. Because of all this and since the pre-saturation process of the aggregates was going to last between 10 and 20 minutes, after which the binder was going to be added, it was considered necessary to add a quantity of water corresponding to 50% of the maximum water absorption capacity of the aggregates (Table 2: 13,1%) deducted of the water content already within the aggregates (4,3%) in environmental conditions.
+
+In Table 3, the compositions of the different concretes under analysis are presented. Three types of coarse natural aggregates (CA) were used, all of them crushed from limestone. The cement used was type CEM I 42.5R with a content of 380 kg/m<sup>3</sup> which was kept constant in all the mixes. Since it was expected that the replacement of the fine natural aggregates with their corresponding recycled aggregates would lead to significant increases in the W/C ratios and since it was intended that these ratios should be kept below acceptable limits even for the 100% replacement ratio (for which existing literature foresaw a huge increase in the water content in order to keep the workability constant), a rather low W/C was achieved for the reference concrete through the use of a superplasticizer made of modified carboxylates, with a content of 1,3% by weight of cement, that was also kept constant in the remaining mixes.
+
+Table 3 Mixtures composition (m<sup>3</sup>)
+
+|                       | RC    | C30R  | C100R |
+|-----------------------|-------|-------|-------|
+| % of replacement      | 0     | 30    | 100   |
+| CEM I 42.5R (kg)      | 380   |       |       |
+| Water (l)             | 155,8 | 170,2 | 180,9 |
+| W/C                   | 0,41  | 0,45  | 0,48  |
+| (W/C) <sub>ef</sub>   | 0,41  | 0,44  | 0,45  |
+| FNA (kg)              | 668   | 460   | 0     |
+| FRA (kg)              | 0     | 154   | 509   |
+| CA 1 (kg)             | 409   | 402   | 400   |
+| CA 2 (kg)             | 382   | 376   | 374   |
+| CA 3 (kg)             | 397   | 390   | 388   |
+| Superplasticizer (kg) | 4,9   |       |       |
+
+### 2.3 Specimens preparation and testing procedures
+
+#### 2.3.1 Chloride penetration test
+
+The chloride penetration test was performed according to the Nordtest method NT Build 492 (1999), with a modified setup: the migration cell was assembled according to ASTM C1202 (1997), as shown in Figure 2. This test allows the accelerated establishment of the resistance to the penetration of chlorides in concrete, by determining the non-steady-state migration coefficient of the chlorides,  $D_{nssm}$ , according to equation (1), based on which results, the depth reached by the chlorides penetration front at a pre-determined age can be extrapolated.
+
+$$D_{nssm} = \frac{RT}{zFE} \cdot \frac{x_d - \alpha \sqrt{x_d}}{t} \quad (\text{Eq. 1})$$
+
+where:
+
+$$E = \frac{U - 2}{L} \quad (\text{Eq. 2})$$
+
+$$\alpha = 2 \sqrt{\frac{RT}{zFE}} \cdot \text{erf}^{-1} \left( 1 - \frac{2c_d}{c_0} \right) \quad (\text{Eq. 3})$$
+
+$D_{nssm}$ : non-steady-state migration coefficient ( $\text{m}^2/\text{s}$ );  
+ $R$ : gas constant, ( $R=8,314 \text{ J} / (\text{K} \cdot \text{mol}^{-1})$ );  
+ $T$ : average temperature in the anode between the beginning and the end of the test ( $\text{K}$ );  
+ $L$ : thickness of the specimen ( $\text{m}$ );  
+ $x_d$ : average chloride penetration depth ( $\text{m}$ );  
+ $t$ : test duration ( $\text{s}$ );  
+ $\text{erf}^{-1}$ : inverse of error function  
+ $c_d$ : chloride concentration at which the colour changes ( $c_d \approx 0,7 \text{N}$ )  
+ $c_0$ : chloride concentration in the cathode ( $c_0 = 2 \text{N}$ )
+
+The test specimens were cylinder-shaped, with a diameter of 100 mm and a height of 50 mm, and were obtained by sawing cylinders of the same diameter and a height of 200 mm. The test was performed 38 days after concreting.
+
+![Migration cells assembled for NT Build 492 test](130ce5fbe21d11939cd4419d3e7ff044_img.jpg)
+
+A black and white photograph showing three cylindrical concrete specimens mounted on a testing apparatus. Each specimen is housed in a transparent, circular cell. Wires are connected to the cells, and a power supply unit with two meters is visible on the right. The setup is placed on a dark, reflective surface.
+
+Migration cells assembled for NT Build 492 test
+
+Figure 2 Migration cells assembled for NT Build 492 test
+
+#### 2.3.2 Carbonation test
+
+The carbonation test was performed according to the procedures within Specification E391 (1993), proposed by the Portuguese National Laboratory of Civil Engineering (LNEC). In this test the carbonation depth reached at various ages of the concrete is measured, using specimens subjected to pre-determined constant environmental conditions. These are obtained through a chamber prepared for that effect in which the temperature is kept at  $23\pm 3$  °C, the relative humidity at  $60\pm 5\%$  and the CO<sub>2</sub> content at  $5\pm 0,1\%$ .
+
+The specimens were obtained by sawing cylinders with a diameter of 150 mm and a height of 300 mm, and each of them was sealed in both circular sides in order to make sure that the carbonation front would only penetrate through the side surface. The tests were initialized 35 days after concreting, and measurements were made after 91 days of exposure of the specimens.
+
+## 3 Results and discussion
+
+### 3.1 Chloride penetration test
+
+The average results obtained in each of the concrete mixes are presented in Table 4. From it an increase of around 12% can be computed in terms of the migration coefficient when comparing the concrete with a 30% replacement ratio of fine natural aggregates with recycled ones with the reference concrete, a difference that rises up to 34% when the concrete with 100% replacement ratio is compared. It must be stated that the absolute values obtained in this test, a modification of the Nordtest method NT Build 492 (1999), are not as relevant, from this point of view, as the relative values. Nevertheless, Figure 3 demonstrates an excellent correlation ( $R^2 = 0,997$ ) between the values of the migration coefficient and the fine aggregates replacement ratio, in which the first ones increases linearly with the second one.
+
+Table 4 Non-steady-state migration coefficient
+
+|       | <b>D<sub>nssm</sub> (m<sup>2</sup>/s)</b> | <b>Δ (%)</b> |
+|-------|-------------------------------------------|--------------|
+| RC    | $17,99\times 10^{-12}$                    | -            |
+| C30R  | $20,13\times 10^{-12}$                    | 11,9         |
+| C100R | $24,07\times 10^{-12}$                    | 33,8         |
+
+![Figure 3: Scatter plot showing the relationship between non-steady-state chloride migration coefficient (Dnssm) and replacement ratio. The x-axis is 'Replacement ratio (%)' from 0 to 100. The y-axis is 'Dnssm (m²/s)' from 0.00E+0 to 3.0E-12. Three data points are plotted at approximately (0, 1.8E-12), (30, 2.0E-12), and (100, 2.4E-12). A linear regression line is shown with R² = 0.9968.](d864789b0d8384da1d22fd6a5d76bbdf_img.jpg)
+
+| Replacement ratio (%) | $D_{nssm} (m^2/s)$ |
+|-----------------------|--------------------|
+| 0                     | 1.8E-12            |
+| 30                    | 2.0E-12            |
+| 100                   | 2.4E-12            |
+
+Figure 3: Scatter plot showing the relationship between non-steady-state chloride migration coefficient (Dnssm) and replacement ratio. The x-axis is 'Replacement ratio (%)' from 0 to 100. The y-axis is 'Dnssm (m²/s)' from 0.00E+0 to 3.0E-12. Three data points are plotted at approximately (0, 1.8E-12), (30, 2.0E-12), and (100, 2.4E-12). A linear regression line is shown with R² = 0.9968.
+
+Figure 3 Relationship between non-steady-state chloride migration coefficient variation and replacement ratio
+
+The variation between the various migration coefficients present is a logical one, since the process of penetration of the chloride ions is directly related with the concrete porosity (Coutinho et al. 1994). The latter grows linearly with the increase in the introduction of recycled aggregates (more porous than the natural ones), thus leading to a growing permeability, as was established in other tests within the same experimental research (Evangelista et al. 2004a). Coutinho (1994) refers the existence of good correlations between the chlorides penetration and the water absorption, which are proved right in the present research as can be seen in Figure 4 ( $R^2 = 1,000$ ) that relates the water absorption by immersion (Evangelista 2004b) with the non-steady-state chloride migration coefficient.
+
+![Figure 4: Scatter plot showing the relationship between water absorption and chloride migration coefficient (Dnssm). The x-axis is 'Water absorption' from 10.0% to 18.0%. The y-axis is 'Dnssm (m²/s)' from 1.0E-12 to 2.6E-12. Two data points are plotted at approximately (11.5%, 1.8E-12) and (16.5%, 2.4E-12). A linear regression line is shown with R² = 0.9998.](27b22513fc27a0ff5f230b062ad3112f_img.jpg)
+
+| Water absorption | $D_{nssm} (m^2/s)$ |
+|------------------|--------------------|
+| 11.5%            | 1.8E-12            |
+| 16.5%            | 2.4E-12            |
+
+Figure 4: Scatter plot showing the relationship between water absorption and chloride migration coefficient (Dnssm). The x-axis is 'Water absorption' from 10.0% to 18.0%. The y-axis is 'Dnssm (m²/s)' from 1.0E-12 to 2.6E-12. Two data points are plotted at approximately (11.5%, 1.8E-12) and (16.5%, 2.4E-12). A linear regression line is shown with R² = 0.9998.
+
+Figure 4 Relationship between water absorption (Evangelista 2004b) and chloride migration coefficient
+
+### 3.2 Carbonation test
+
+The evolution of the carbonation depth with time is presented in the diagram in Figure 5. From it one can see that the carbonation depth was negligible (in the sense that the reaction produced by phenolphthalein with calcium hydroxide was not visible by observation of the specimens) in the reference concrete after 14 days of testing and after 7 days for the concrete with 30% of fine recycled aggregates. For the concrete with total replacement of the fine natural aggregates, the values of the carbonation depth were measurable right after 7 days of exposure. A rough proportionality between the increase achieved in the values of the carbonation depth of the concretes with fine recycled concretes as compared with the reference concrete and the fine aggregates replacement ratio is also very detectable.
+
+![Figure 5: A line graph showing Carbonation depth (mm) on the Y-axis (0 to 12) versus Time (days) on the X-axis (0 to 91). Four curves are plotted: RC (dashed line with diamond markers), C30R (solid line with square markers), C100R (solid line with diamond markers), and Poly. (C100R) (solid line with square markers). The RC curve starts at 0 and remains near 0 until 14 days, then rises to approximately 6.5 mm at 91 days. The C30R curve starts at 0 and rises steadily to approximately 10.5 mm at 91 days. The C100R curve starts at 0 and rises to approximately 7.5 mm at 91 days. The Poly. (C100R) curve starts at 0 and rises to approximately 7.5 mm at 91 days, overlapping with the C100R curve.](925f55ce69802b9d3b00546382663ee2_img.jpg)
+
+Figure 5: A line graph showing Carbonation depth (mm) on the Y-axis (0 to 12) versus Time (days) on the X-axis (0 to 91). Four curves are plotted: RC (dashed line with diamond markers), C30R (solid line with square markers), C100R (solid line with diamond markers), and Poly. (C100R) (solid line with square markers). The RC curve starts at 0 and remains near 0 until 14 days, then rises to approximately 6.5 mm at 91 days. The C30R curve starts at 0 and rises steadily to approximately 10.5 mm at 91 days. The C100R curve starts at 0 and rises to approximately 7.5 mm at 91 days. The Poly. (C100R) curve starts at 0 and rises to approximately 7.5 mm at 91 days, overlapping with the C100R curve.
+
+Figure 5 Carbonation depth with time
+
+By comparing the carbonation depths reached after 91 days of exposure (Table 5) between the concretes with fine recycled concretes and the reference concrete, one can obtain the values of 21%, for the increase in the concrete with 30% replacement ratio of fine natural aggregates with fine recycled aggregates, and 66% for the concrete with 100% replacement ratio. Figure 6 shows that there is an excellent linear correlation ( $R^2 = 0,999$ ) between the depth of carbonation and the aggregates replacement ratio.
+
+Table 5 Carbonation depth at 91 days (mm)
+
+|       | Carbonation depth (mm) | $\Delta$ (%) |
+|-------|------------------------|--------------|
+| RC    | 6.25                   | -            |
+| C30R  | 7.58                   | 21.3         |
+| C100R | 10.375                 | 66.0         |
+
+![Figure 6: A line graph showing the relationship between carbonation depth (mm) on the y-axis (0 to 12) and replacement ratio (%) on the x-axis (0 to 100). The data points show a strong positive linear correlation, with a regression line and R^2 = 0,9994.](f519a5be118c846f631c992412353fb9_img.jpg)
+
+| Replacement ratio (%) | Carbonation depth (mm) |
+|-----------------------|------------------------|
+| 0                     | 6.5                    |
+| 30                    | 7.8                    |
+| 100                   | 10.5                   |
+
+Figure 6: A line graph showing the relationship between carbonation depth (mm) on the y-axis (0 to 12) and replacement ratio (%) on the x-axis (0 to 100). The data points show a strong positive linear correlation, with a regression line and R^2 = 0,9994.
+
+Figure 6 Relationship between carbonation depth variation at 91 days and replacement ratio
+
+The carbonation resistance is directly related with the air permeability of the concrete and the latter is inevitably associated with the porous structure of the concrete (Basheer et al. 2001). Therefore, it is natural that the concretes with higher replacement ratios undergo greater carbonation depths as compared with concretes with lower quantities of recycled aggregates.
+
+## 4 Conclusions
+
+From the results obtained in the tests made with concrete mixes with replacement of fine natural aggregates with fine recycled concrete aggregates, the following conclusions can be drawn in what concerns the resistance to the penetration of chlorides and to carbonation:
+
+- the non-steady-state chloride migration coefficient increases linearly with the replacement ratio of fine aggregates, reaching in the present case an increase of 34% for the concrete with total replacement of fine natural aggregates as compared with the reference concrete with no recycled aggregates;
+- the same coefficient shows a good correlation with the values obtained in a previous research for the water absorption;
+- the carbonation depth also increases linearly with the replacement ratio of fine aggregates, reaching in the present case a maximum increase of 66% (after 91 days of exposure) for the concrete with total replacement of fine natural aggregates as compared with the reference concrete with no recycled aggregates;
+- these results prove that, for durability reasons, the total replacement of the fine natural aggregates in concrete with their corresponding recycled concrete aggregates may present some serious difficulties; however, for smaller replacement ratios (e.g. 30%), the use of fine recycled concrete aggregates for structural concrete production is
+
+![INCOS 06 logo](967c30813761a8952ecc5e16bf42ea45_img.jpg)
+
+INCOS 06 logo
+
+perfectly feasible, contrary to the widespread notion (even in codes) that they are inappropriate for this purpose.
+
+## 5 References
+
+ACI COMMITTEE 555, **ACI 555-01: Removal and reuse of hardened concrete**, American Concrete Institute, 2001.
+
+ASTM, **C1202-97: Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Ion Penetration**, 1997.
+
+BASHEER, L. et al., **Assessment of the durability of concrete from its permeation properties - a review**. Construction and building materials, 15, pp. 93-103, 2001.
+
+COUTINHO, A. et al., **Fabrico e Propriedades do betão**, Lisboa, LNEC, 1994.
+
+EVANGELISTA, L. et al., **Desempenho mecânico de betões com agregados finos reciclados de betão**, in Proceedings of “Congresso nacional de betão estrutural 2004” (in Portuguese), FEUP, Porto, pp. 155-162, 2004a.
+
+EVANGELISTA, L. et al., **Criteria for the use of fine recycled concrete aggregates in concrete production**, in Proceedings of “International RILEM conference on the use of recycled materials in buildings and structures”, UPC, Barcelona, pp. 511-525, 2004b.
+
+FAURY, **Le béton**, 3rd ed., Paris, Dunod, 1958.
+
+GRÜBL, P. et al., **Construction of an office building using concrete made from recycled demolition material**. In Proceedings of the Symposium “Sustainable Construction: Use of Recycled Concrete Aggregate”, University of Dundee, London, 1998.
+
+KHATIB, J., **Properties of concrete incorporating fine recycled aggregate**. Cement and concrete research, article in press, 2004.
+
+LEITE, M., **Evaluation of the mechanical properties of concrete made with aggregates recycled from construction and demolition waste**, PhD thesis (in Portuguese), Porto Alegre, 390 p, 2001.
+
+LNEC, **E391: Concrete: determination of carbonation resistance**, 1993.
+
+NEVILLE, A., **Properties of concrete**, 4<sup>th</sup> ed., London, Longman, 1995.
+
+NORDTEST METHOD, **NT Build 492: Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments**, 1999.
+
+![INCOS 06 logo](d5a837fa4f4675e5ee596003cf55985c_img.jpg)
+
+INCOS 06 logo
+
+ANAI SIA BE 06 / INCOS 06 - II SIMPÓSIO  
+ÍBERO-AMERICANO SOBRE “CONCRETO ESTRUTURAL”  
+SEPTEMBER / 2006 - ISBN: XXXXXXXXXXXXXXX  
+VOLUME XXX – SUBJECT NAME  
+PAPER II / INCOS2006XXXXXX - P X TO Y  
+@ 2006 - IBRA CON
+
+![IBRA CON logo and other institutional logos](e3b8510f6a2194e250205ab7bc38076d_img.jpg)
+
+IBRA CON logo and other institutional logos
+
+WAINWRIGHT, ET AL., **Modifying the performance of concrete made with coarse and fine recycled aggregates**, in proceedings of the third international RILEM symposium “Demolition and reuse of concrete and masonry”, Odense, October, (E&FN Spon, 1994), 319-330, 1993.

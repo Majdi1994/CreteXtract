@@ -1,0 +1,507 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+![Check for updates button](0538daaa5583c23e17db3a12f2281a55_img.jpg)
+
+Check for updates button
+
+# Transport properties of nano-silica contained self-consolidating concrete
+
+Nader Ghafouri<sup>a</sup>, Borhan Moradi<sup>a</sup>, Meysam Najimi<sup>b</sup>, Ariful Hasnat<sup>a,\*</sup>
+
+<sup>a</sup> Department of Civil and Environmental Engineering and Construction, University of Nevada, Las Vegas, 4505 Maryland Parkway, Box 454015, Las Vegas 89154-4015, United States
+
+<sup>b</sup> Department of Civil, Construction, and Environmental Engineering, Iowa State University, United States
+
+## ARTICLE INFO
+
+**Keywords:**  
+Self-consolidating concrete  
+Nano-silica  
+Micro-silica  
+Fresh performance  
+Curing  
+Transport properties
+
+## ABSTRACT
+
+The transport properties of various self-consolidating concretes (SCCs) containing nano-silica (NS) were investigated. Powder NS replaced a portion of the cementitious materials at different replacement levels ranging from 1.5 to 7.5% by weight. The flow, bulk, and transport properties of the studied SCCs were obtained. The investigated transport properties included water and capillary absorption, water penetration, rapid chloride permeability, rapid migration, and chloride diffusion. The transport properties of the SCCs containing NS were also compared to those of the equivalent SCCs containing micro-silica (MS), as well as those of the control SCCs. Test results showed that the transport properties of the studied SCCs improved with increases of NS replacing a portion of cementitious materials, as well as with the extension of curing age. The SCCs containing MS produced slightly better transport properties than the companion SCCs containing powder NS.
+
+## 1. Introduction
+
+The first self-consolidating concrete (SCC) prototype was used in 1988 in Japan [1]. Since then, the production of SCC has increased exponentially around the world, due to its numerous benefits over conventional concrete. Some of the benefits of using SCC are: the production of a uniform and compact flat surface; the elimination of the vibration effort; the reduction of noise generated during placement; the ability to fill complex forms with limited accessibility and congested reinforcements; rapid pumping ability; and the reduction of the construction period and overall placement cost [2]. Even though SCC is accepted as a premium concrete for its special characteristics and suitability for complex designs, some obstacles remain in the way of its ever increasing development and application. Those shortcomings are: its susceptibility to segregation; higher autogenous and drying shrinkage; higher material cost; and higher sensitivity to temperature and moisture content [3,4].
+
+Secondary cementitious materials and fillers such as fly ash, slag, micro-silica (MS), and limestone powder have been used to improve the fresh, mechanical, and transport properties of SCCs [4–7]. In recent years, there has been growing interest in the utilization of nano-particles in high performance concretes [7,8]. Li [9] compared the effect of nano-TiO<sub>2</sub> and nano-silica (NS) as partial replacements of cement on the
+
+mechanical properties of concretes, and found significant strength improvements due to the reduction in total specific pore volume, and a most-probable pore diameter decrease, which resulted in a denser pore structure. Another study conducted by Li et al. [10] found that NS particles provided more profound effects in strength than MS particles. The addition of NS produced a thicker cement paste, which helped in producing viscous mixes. It also accelerated the cement hydration process, and the resulting compressive strengths of the hardened cement paste increased with increasing NS content, especially at early ages. In comparison with MS, NS showed more effectiveness in consuming calcium hydroxide (CH) crystals; decreasing the orientation of CH crystals; reducing the size of CH crystals at interface; and improving interface structure [11]. A scanning electron microscopy (SEM) investigation showed that the microstructure of a mixture containing NS revealed a compact formation of hydration products and reduction in number of CH crystals [12].
+
+Different researchers have recommended different NS contents to attain optimized mixtures of concrete. According to Sneath et al. [13], 3.5% NS replacement improved the compressive strength, water absorption, and apparent porosity of mortars. Although using NS increased the compressive strength, high level replacement (i.e. 7% NS) decreased the performance of mortars due to the difficulty of molding [13]. Jalal et al. [14] investigated the water absorption of concretes containing
+
+\* Corresponding author.
+
+E-mail addresses: [nader.ghafouri@unlv.edu](mailto:nader.ghafouri@unlv.edu) (N. Ghafouri), [moradi.borhan@gmail.com](mailto:borhan.moradi@gmail.com) (B. Moradi), [najimi@iastate.edu](mailto:najimi@iastate.edu) (M. Najimi), [hasnat@unlv.nevada.edu](mailto:hasnat@unlv.nevada.edu) (A. Hasnat).
+
+both NS and MS. Water absorption decreased in the samples containing 2% NS, especially for a binder content of 500 kg/m<sup>3</sup>. A combination of MS and NS enhanced the water impermeability of concrete specimens significantly. Ji [15] studied the water permeability and microstructure of concretes containing fly ash and 3% NS. Water permeability tests showed a lower water permeability and denser microstructure for concrete containing NS when compared to the control concretes (concretes containing fly ash without NS).
+
+Zhang and Li [16] studied the chloride permeability of concrete pavements containing nano-materials (nano-TiO<sub>2</sub> and NS). The addition of nano-particles improved the resistance to chloride penetration of concretes. Said et al. [17] investigated the resistivity of concretes containing NS and MS. Results obtained from rapid chloride permeability test revealed that in most cases, the charges passing through concrete specimens decreased as the dosage of NS increased. However, the charges that passed through concretes containing NS and MS did not differ significantly.
+
+There have been various studies on NS and MS, and these topics have been center of attention in the last decade. However, authors should point out that despite these studies, SCC has been rarely studied with NS. In addition, in recent years, SCC is gaining more attention in the Construction Industry. More research studies using different supplementary cementitious materials, such as NS and MS, can add to the state of knowledge. This paper investigates the effects of powder NS as a partial replacement of cementitious materials on the fresh, bulk, and transport properties of SCCs. The fresh properties included flowability, passing ability, and dynamic segregation. The bulk property was assessed via compressive strength. Transport properties were evaluated through water absorption, capillary absorption, water permeability, a rapid chloride penetration test (RCPT), a rapid chloride migration test (RMT), and a chloride ion diffusion test. The results of SCCs containing NS were compared with the companion SCCs containing MS.
+
+## 2. Experimental works
+
+### 2.1. Materials
+
+Both the coarse and fine aggregates for this study were provided by a local quarry. The fine aggregate had a specific gravity of 2.78 and an absorption of 0.81%, whereas the crushed coarse aggregate had a specific gravity of 2.76 and an absorption capacity of 0.82%. The coarse aggregate conformed to the ASTM C33 size designation 7, and the fine aggregates were in accordance with ASTM C33 [22]. Table 1 represents the size distribution of the fine aggregate used in this study. The optimized fine-to-coarse aggregate ratio, based on the coarseness and workability factors, was kept at 0.75 for all studied SCCs. The chemical properties of ASTM Type V Portland cement and Class F fly ash, which complied with ASTM C150 [23] and ASTM C618 [24], are shown in Table 2. A polycarboxylate-based high-range water-reducing admixture (HRWRA) was used to achieve the required flow properties of the studied SCCs. An amorphous type powder NS was used in this investigation. The physical properties of the powder NS and MS are presented in Table 3. The particle size distribution of the cement and fly ash are shown in Fig. 1.
+
+**Table 1**  
+Gradation of fine aggregate.
+
+| Sieve size | Sieve opening (mm) | Mass percent passing |
+|------------|--------------------|----------------------|
+| #4         | 4.75               | 100                  |
+| #8         | 2.36               | 95                   |
+| #16        | 1.19               | 65                   |
+| #30        | 0.59               | 43                   |
+| #50        | 0.30               | 24                   |
+| #100       | 0.15               | 9                    |
+| #200       | 0.075              | 2.7                  |
+
+**Table 2**
+
+Chemical compositions of the Type V cement and class F fly ash.
+
+| Composition                          | Type V cement (%) | Class F fly ash (%) |
+|--------------------------------------|-------------------|---------------------|
+| SiO <sub>2</sub>                     | 20.33             | 59.93               |
+| CaO                                  | 63.34             | 4.67                |
+| Al <sub>2</sub> O <sub>3</sub>       | 4.1               | 22.22               |
+| Fe <sub>2</sub> O <sub>3</sub>       | 3.98              | 5.16                |
+| MgO                                  | 2.25              | –                   |
+| SO <sub>3</sub>                      | 2.85              | 0.38                |
+| Na <sub>2</sub> O + K <sub>2</sub> O | 0.79              | 1.29                |
+| Loss on Ignition (LOI)               | 2.33              | 0.32                |
+
+**Table 3**
+
+Properties of NS and MS.
+
+| Test type                                                      | NS                          | MS     |
+|----------------------------------------------------------------|-----------------------------|--------|
+| Color                                                          | White                       | Grey   |
+| Aerodynamic particle size (nm)                                 | 15–20                       | –      |
+| Specific surface area (m <sup>2</sup> /g)                      | 640                         | 22.65  |
+| Porosity (mL/g)                                                | 0.6                         | –      |
+| Morphology                                                     | Porous and nearly spherical | –      |
+| Bulk Density (kg/m <sup>3</sup> )                              | 80–100                      | 322.96 |
+| Accelerated Pozzolanic activity index with Portland cement (%) | –                           | 133.04 |
+
+### 2.2. Mixture design
+
+A total of ten SCCs were designed with a constant water-to-cementitious materials ratio of 0.45. Since the typical dosage of MS in concrete is up to 7.5%, the same dosage (up to 7.5% with 1.5% incremental) was chosen for study with NS [19,20]. Nano-silica or micro-silica replaced a portion of the combined cement and fly ash for 1.5 to 7.5 percentage by weight. The mixture constituents and the proportions of the studied SCCs are shown in Table 4.
+
+### 2.3. Mixing, sampling, curing, and testing
+
+Customized mixing was used to batch the studied SCCs. The mixing sequence is shown in Fig. 2. Slump flow, T<sub>50</sub>, and dynamic segregation tests were conducted according to ASTM C1611 [25] to evaluate the degree of flowability of the SCCs. J-ring test was used to determine the passing ability of SCC, per ASTM C1621 [26]. A cylindrical specimen (100 mm diameter and 200 mm height) was used to evaluate the compressive strength at 28, 90, and 180-days, per ASTM C39 [27]. Water absorption test was conducted, using ASTM C642 [28], to measure the density, absorption, and void volume of the hardened concrete. The capillary absorption of the studied SCCs was measured according to ASTM C1585 [29]. Rapid chloride permeability test was conducted per ASTM C1202 [30], and a water penetration test was conducted as per BS EN 12390-8 [31]. Finally, chloride diffusion test was conducted according to ASTM 1556 [32], and rapid migration test (RMT) was performed as per NT BUILD 492 [33].
+
+## 3. Fresh and strength properties
+
+### 3.1. Fresh properties
+
+The results of the fresh properties of the studied SCCs containing NS are shown in Table 5. The required visual stability index (VSI) of 0 to 1, was met by all studied SCCs. The J-ring values for the mixtures containing NS showed higher to moderate passing ability. It should be, however, noted that the passingability and flowability reduced when the NS dosage increased to 6%.
+
+![Figure 1: Particle size distribution of cement and fly ash. The graph plots Sample (%) on the y-axis (0 to 6) against Particle size (µm) on a logarithmic x-axis (0.1 to 100). The cement distribution (blue triangles) peaks at approximately 5.5% at 20 µm. The fly ash distribution (yellow asterisks) peaks at approximately 3.5% at 20 µm.](3cab54230d8ae3b786ddda81346602cc_img.jpg)
+
+Figure 1: Particle size distribution of cement and fly ash. The graph plots Sample (%) on the y-axis (0 to 6) against Particle size (µm) on a logarithmic x-axis (0.1 to 100). The cement distribution (blue triangles) peaks at approximately 5.5% at 20 µm. The fly ash distribution (yellow asterisks) peaks at approximately 3.5% at 20 µm.
+
+Fig. 1. Particle size distribution of cement and fly ash.
+
+**Table 4**  
+Mixture constituents and proportions of the studied SCCs (Kg/m<sup>3</sup>).
+
+| Mixture <sup>a</sup> | w/cm <sup>b</sup> | Portland Cement | Fly Ash | NS   | MS   | Water | Coarse Agg. | Fine Agg. | HRWRA |
+|----------------------|-------------------|-----------------|---------|------|------|-------|-------------|-----------|-------|
+| 0-NS                 | 0.45              | 396.9           | 79.4    | 0    | –    | 214.3 | 725.2       | 962.0     | 1.02  |
+| 1.5-NS               | 0.45              | 390.9           | 78.2    | 7.1  | –    | 214.3 | 725.2       | 962.0     | 2.05  |
+| 3-NS                 | 0.45              | 385.0           | 77.0    | 14.3 | –    | 214.3 | 725.2       | 962.0     | 3.24  |
+| 4.5-NS               | 0.45              | 379.0           | 75.8    | 21.4 | –    | 214.3 | 725.2       | 962.0     | 4.33  |
+| 6-NS                 | 0.45              | 373.1           | 74.6    | 28.6 | –    | 214.3 | 725.2       | 962.0     | 5.75  |
+| 7.5-NS               | 0.45              | 367.1           | 73.4    | 35.7 | –    | 214.3 | 725.2       | 962.0     | 7.37  |
+| 3-MS                 | 0.45              | 385.0           | 77.0    | –    | 14.3 | 214.3 | 725.2       | 962.0     | 1.54  |
+| 4.5-MS               | 0.45              | 379.0           | 75.8    | –    | 21.4 | 214.3 | 725.2       | 962.0     | 1.75  |
+| 6-MS                 | 0.45              | 373.1           | 74.6    | –    | 28.6 | 214.3 | 725.2       | 962.0     | 1.97  |
+| 7.5-MS               | 0.45              | 367.1           | 73.4    | –    | 35.7 | 214.3 | 725.2       | 962.0     | 2.26  |
+
+Note: <sup>a</sup> 'X' in X-NS and X-MS presents NS or MS percentage of cementitious materials; <sup>b</sup> cm: Total cementitious materials (Portland cement, Fly ash, and NS/MS).
+
+![Figure 2: Mixing sequence of SCCs. The diagram shows a flowchart: Coarse aggregate (2 min) → Fine aggregate (2 min) → HRWRA (Portion)+Cement+Fly ash+Slurry (3 min). Note: Slurry (NS/MS+portion of water and HRWRA) mixed separately in a blender for 3 min. → Rest (3 min) → Remaining HRWRA (3 min).](7a1dee155822446f7828dcb055c465c3_img.jpg)
+
+Figure 2: Mixing sequence of SCCs. The diagram shows a flowchart: Coarse aggregate (2 min) → Fine aggregate (2 min) → HRWRA (Portion)+Cement+Fly ash+Slurry (3 min). Note: Slurry (NS/MS+portion of water and HRWRA) mixed separately in a blender for 3 min. → Rest (3 min) → Remaining HRWRA (3 min).
+
+Fig. 2. Mixing sequence of SCCs.
+
+### 3.2. Compressive strength
+
+Compressive strength test results at 28, 90, and 180-day curing ages are presented in Fig. 3. The results showed an overall increase in the compressive strength with each 1.5% by weight increase in NS replacing a similar amount of cementitious materials. The 28-day compressive strength increases ranged from 4 (mixture 1.5-NS) to 31% (mixture 7.5-
+
+NS). On average, for every 1.5% replacement level of cementitious materials by NS up to 6% increase in 28-day compressive strength was observed, whereas 10% increase in 28-day compressive strength was obtained once the NS content was increased from 6 to 7.5% by weight of cementitious materials.
+
+The gap between the compressive strength of SCCs containing NS and control concretes decreased with increases in curing age. The 90-
+
+**Table 5**  
+Fresh properties of the SCCs containing NS.
+
+| NS Replacement (%) | Measured slump flow (mm) | VSI | T <sub>50</sub> (sec) | J ring value (mm) | HRWRA (kg/m <sup>3</sup> ) |
+|--------------------|--------------------------|-----|-----------------------|-------------------|----------------------------|
+| 0                  | 635                      | 1   | 1.04                  | 25                | 1.02                       |
+| 3                  | 635                      | 1   | 0.79                  | 25                | 3.24                       |
+| 4.5                | 635                      | 1   | 1.01                  | 25                | 4.33                       |
+| 6                  | 647.7                    | 1   | 1.81                  | 38                | 5.75                       |
+| 7.5                | 635                      | 1   | 1.66                  | 38                | 7.37                       |
+
+and 180-day compressive strength increases ranged from 2 to 18% and –2 to 11%, respectively, when SCCs containing NS were compared to the control SCC. This finding can be attributed to the faster reactivity of the NS at early ages, coupled with the hydration activities of fly ash at
+
+late ages.
+
+## 4. Transport properties
+
+### 4.1. Water absorption after immersion
+
+Fig. 4 demonstrates the absorption after the immersion and boiling of the 28- and 90-day cured SCCs containing NS. The results for 28-day cured SCCs demonstrated an overall reduction in the water absorbed after immersion and boiling with increasing NS percentage replacing a portion of cementitious materials. For 28-day cured SCCs containing NS, when compared to the control SCC, the reduction in water absorption after immersion and boiling ranged from 4.4 to 38%. A nearly 10% reduction in water absorption after immersion and boiling was observed for every 1.5% replacement of cementitious materials by NS when
+
+![Figure 3: A line graph showing the effect of NS content on the compressive strength of SCCs. The x-axis represents NS percentage (from -1.5 to 9) and the y-axis represents Compressive strength (MPa) (from 50 to 90). Three data series are plotted: 28 Day (blue circles), 90 Day (orange squares), and 180 Day (grey triangles). All series show a positive linear trend, with the 180 Day series having the highest strength and the 28 Day series having the lowest.](846242b2850d88b17a6d47cd9dd0ccbf_img.jpg)
+
+| NS percentage | 28 Day (MPa) | 90 Day (MPa) | 180 Day (MPa) |
+|---------------|--------------|--------------|---------------|
+| 0             | 55           | 71           | 81            |
+| 1.5           | 57           | 72           | 80            |
+| 3             | 59           | 72           | 82            |
+| 4.5           | 64           | 75           | 84            |
+| 6             | 67           | 77           | 86            |
+| 7.5           | 72           | 84           | 89            |
+
+Figure 3: A line graph showing the effect of NS content on the compressive strength of SCCs. The x-axis represents NS percentage (from -1.5 to 9) and the y-axis represents Compressive strength (MPa) (from 50 to 90). Three data series are plotted: 28 Day (blue circles), 90 Day (orange squares), and 180 Day (grey triangles). All series show a positive linear trend, with the 180 Day series having the highest strength and the 28 Day series having the lowest.
+
+Fig. 3. Effect of NS content on compressive strength of SCCs.
+
+![Figure 4: A line graph showing the effect of NS content on the absorption of SCCs. The x-axis represents NS percentage (from -1.5 to 9) and the y-axis represents Absorption (%) (from 1 to 8). Two data series are plotted: 28 Day (blue diamonds) and 90 Day (orange squares). Both series show a negative linear trend, with the 28 Day series consistently having higher absorption than the 90 Day series.](61d9180e505c3366d5ad3dd72408f6fe_img.jpg)
+
+| NS percentage | 28 Day (%) | 90 Day (%) |
+|---------------|------------|------------|
+| 0             | 6.0        | 4.5        |
+| 1.5           | 5.7        | 3.9        |
+| 3             | 5.0        | 3.7        |
+| 6             | 4.1        | 3.4        |
+| 7.5           | 3.8        | 3.4        |
+
+Figure 4: A line graph showing the effect of NS content on the absorption of SCCs. The x-axis represents NS percentage (from -1.5 to 9) and the y-axis represents Absorption (%) (from 1 to 8). Two data series are plotted: 28 Day (blue diamonds) and 90 Day (orange squares). Both series show a negative linear trend, with the 28 Day series consistently having higher absorption than the 90 Day series.
+
+Fig. 4. Effect of NS content on absorption of SCCs.
+
+compared to the control SCC.
+
+The comparison of 90-day cured SCCs containing NS with that of the control SCC revealed that for every 1.5% substitution of cementitious materials by NS, on average, a 5% reduction in the absorption of water after immersion and boiling was observed. The difference in the results observed for the 28- and 90-day absorption after immersion and boiling can be explained through the increase in fly ash reactivity, which produced additional hydrates to reduce the gap between capillary voids.
+
+### 4.2. Capillary absorption
+
+The average primary and secondary capillary absorption results obtained for 28- and 90-day curing, the percent reductions from 28- to 90-day curing age, as well as the percent difference between mixtures containing NS and the control SCC are presented in Table 6. The overall trend was decreasing capillary absorption with increasing NS content replacing a portion of the cementitious materials. On average at 28-day curing age, 10 and 7% reductions in primary and secondary capillary absorption coefficients, respectively, were observed for every 1.5% substitution of cementitious materials by NS when SCCs containing NS were compared to the control SCC. One possible explanation of this finding can be attributed to the highly reactive NS, which was able to reduce void sizes in the hydrated cement pastes through the consumption of free calcium hydroxides and production of additional C-S-H crystals. The higher surface area and smaller particle sizes of NS may have also resulted in better packing at the interfacial zones between cement paste and aggregates. Additionally, the NS's fine particles may have contributed to the development of discontinuous and tortuous pores in the concrete, thus, resulting in increased resistance to water absorption.
+
+The results for 90-day curing age displayed a similar trend to that of the 28-day curing, with generally decreasing capillary absorption with increasing NS content. The change in the primary capillary absorption coefficients of the SCCs containing NS from those of the control SCC ranged from 8 to 53% at a 90-day curing age. A decrease of 7% in secondary capillary absorption coefficients was observed for every 1.5% replacement of cementitious materials by NS, when compared to that of the control SCC. On the average, with the increase of curing age to 90 days, the studied SCCs containing NS experienced 11 and 27% reductions in primary and secondary capillary absorption, respectively. In addition to the chemical and physical contributions of NS, the extensions of curing age allowed for the increased pozzolanic reactivity of fly ash, which allowed for the production of additional C-H-S compounds to further bridge the connectivity of the pore structure.
+
+### 4.3. Volume of permeable void
+
+Fig. 5 documents the average volume of permeable voids, as a function of NS replacing a portion of the cementitious materials for 28- and 90-day cured test samples. The comparison of the 28-day cured SCCs
+
+containing NS with the control SCC revealed a nearly 5% reduction of void volume, for every 1.5% NS replacement of cementitious materials. This improvement can be attributed to the formation of C-H-S compounds from the reaction of the NS particles with calcium hydroxides, as well as the filling ability of the NS particles.
+
+The 90-day cured SCCs containing NS produced an average of a 4% reduction in void volume for every 1.5% NS replacement of cementitious materials. A nearly 20% reduction in void volume was observed once curing age was extended from 28 to 90 days. Although NS particles were able to reduce the pore volume, most likely, the volume of permeable void of the concrete mixtures did not change significantly. It is likely that the continuity of the pores in the concrete were changed, yet the overall pore volume did not alter drastically. Another explanation for this trend is that through increases in NS content and concrete specimen curing age, larger pores may have been subdivided into smaller pores.
+
+### 4.4. Water penetration
+
+Fig. 6 shows the average maximum depth of water penetrated into the test samples at different NS replacement levels. At the 28-day curing age, the resistance to water penetration was from 12 to 74% lower than that of the control SCC. Nearly 12% and 28% increases in resistance to water penetration was observed for the mixtures 1.5-NS and 3-NS, respectively, when compared to the control SCC. When NS replaced 7.5% cementitious materials, where the resistance to water penetration was about 74% higher than that of the control SCC.
+
+As for the 90-day cured SCCs, the water penetration depth of the studied SCCs containing NS decreased when compared to the control SCC. When compared to control SCC, the reduction varied from 25% for using 1.5% NS up to almost 80% when 7.5% NS was used. When the results of the 90-day cured SCCs were compared to those of the 28-day cured SCCs, an average of 32% reduction in water penetration depth was observed as NS replaced a portion of cementitious materials at the rate of 1.5% by weight. The improvement in the reduction of water penetration between the two curing ages can be attributed to the continued pozzolanic reactivity of fly ash, which contributed to the reduction of the size and frequency of interconnected pores.
+
+### 4.5. Rapid chloride penetration test (RCPT)
+
+Fig. 7 represents the average charges passed through the SCCs as a function of NS content. At 28-day, the transport of chloride ions into the SCCs reduced significantly with increases in NS content. The effect of NS content was almost non-existent at 90-day curing age. When compared to the control SCC, the 28-day cured SCCs containing NS showed 19, 21, and 28% reductions in chloride penetration when NS replaced 1.5, 3, and 4.5% by weight of cementitious materials, respectively. The charges passed through mixtures 6-NS and 7.5-NS were 45 and 59% lower, respectively, than the 28-day cured control SCC. The increased
+
+**Table 6**
+
+Primary and secondary capillary absorption of the studied SCCs ( $\times 10^{-5} \text{ mm}/\text{s}^{0.5}$ ).
+
+| Test type                      | Mixture ID | 28-day | 90-day | Reduction from 28- to 90-day (%) | Reduction from control for 28-day test (%) | Reduction from control for 90-day test (%) |
+|--------------------------------|------------|--------|--------|----------------------------------|--------------------------------------------|--------------------------------------------|
+| Primary capillary absorption   | 0-NS       | 38.07  | 35.73  | 6.1                              | –                                          | –                                          |
+|                                | 1.5-NS     | 35.00  | 32.80  | 6.3                              | 8.1                                        | 8.2                                        |
+|                                | 3-NS       | 31.60  | 30.73  | 2.7                              | 17                                         | 14                                         |
+|                                | 4.5-NS     | 26.33  | 22.13  | 15.9                             | 30.8                                       | 38.1                                       |
+|                                | 6-NS       | 22.70  | 18.33  | 19.2                             | 40.4                                       | 48.7                                       |
+|                                | 7.5-NS     | 19.50  | 16.80  | 13.8                             | 48.8                                       | 53                                         |
+| Secondary capillary absorption | 0-NS       | 13.37  | 9.70   | 27.4                             | –                                          | –                                          |
+|                                | 1.5-NS     | 7.97   | 5.80   | 27.2                             | 40.4                                       | 40.2                                       |
+|                                | 3-NS       | 6.87   | 5.17   | 24.7                             | 48.6                                       | 46.7                                       |
+|                                | 4.5-NS     | 5.83   | 4.37   | 25.1                             | 56.4                                       | 55                                         |
+|                                | 6-NS       | 5.07   | 3.50   | 30.9                             | 62.1                                       | 63.9                                       |
+|                                | 7.5-NS     | 4.27   | 3.10   | 27.3                             | 68.1                                       | 68                                         |
+
+![Figure 5: A line graph showing the effect of NS content on the volume of permeable voids of SCCs. The x-axis represents NS percentage (ranging from -1.5 to 9) and the y-axis represents the volume of permeable voids (%). Two data series are plotted: 28 Day (blue diamonds) and 90 Day (orange squares). Both series show a decreasing trend as NS percentage increases. The 28 Day series starts at approximately 15% for 0% NS and decreases to about 11% at 7.5% NS. The 90 Day series starts at approximately 12.5% for 0% NS and decreases to about 9% at 7.5% NS. Error bars are included for each data point.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+| NS percentage | 28 Day (Volume of permeable voids, %) | 90 Day (Volume of permeable voids, %) |
+|---------------|---------------------------------------|---------------------------------------|
+| 0             | 15.0                                  | 12.5                                  |
+| 1.5           | 14.2                                  | 10.8                                  |
+| 3.0           | 13.2                                  | 10.2                                  |
+| 6.0           | 11.8                                  | 9.5                                   |
+| 7.5           | 11.2                                  | 9.2                                   |
+
+Figure 5: A line graph showing the effect of NS content on the volume of permeable voids of SCCs. The x-axis represents NS percentage (ranging from -1.5 to 9) and the y-axis represents the volume of permeable voids (%). Two data series are plotted: 28 Day (blue diamonds) and 90 Day (orange squares). Both series show a decreasing trend as NS percentage increases. The 28 Day series starts at approximately 15% for 0% NS and decreases to about 11% at 7.5% NS. The 90 Day series starts at approximately 12.5% for 0% NS and decreases to about 9% at 7.5% NS. Error bars are included for each data point.
+
+Fig. 5. Effect of NS content on volume of permeable voids of SCCs.
+
+![Figure 6: A line graph showing the effect of NS content on water penetration depth of SCCs. The x-axis represents NS percentage (ranging from -1.5 to 9) and the y-axis represents the maximum penetrated depth (mm). Two data series are plotted: 28 Days (blue diamonds) and 90 Days (orange squares). Both series show a decreasing trend as NS percentage increases. The 28 Days series starts at approximately 12.5 mm for 0% NS and decreases to about 3.2 mm at 7.5% NS. The 90 Days series starts at approximately 10 mm for 0% NS and decreases to about 2 mm at 7.5% NS. Error bars are included for each data point.](ac99eff233b8fe51d30f499e7413c345_img.jpg)
+
+| NS percentage | 28 Days (Maximum penetrated depth, mm) | 90 Days (Maximum penetrated depth, mm) |
+|---------------|----------------------------------------|----------------------------------------|
+| 0             | 12.5                                   | 10.0                                   |
+| 1.5           | 11.0                                   | 7.5                                    |
+| 3.0           | 9.0                                    | 6.8                                    |
+| 4.5           | 6.0                                    | 5.0                                    |
+| 6.0           | 3.8                                    | 2.8                                    |
+| 7.5           | 3.2                                    | 2.0                                    |
+
+Figure 6: A line graph showing the effect of NS content on water penetration depth of SCCs. The x-axis represents NS percentage (ranging from -1.5 to 9) and the y-axis represents the maximum penetrated depth (mm). Two data series are plotted: 28 Days (blue diamonds) and 90 Days (orange squares). Both series show a decreasing trend as NS percentage increases. The 28 Days series starts at approximately 12.5 mm for 0% NS and decreases to about 3.2 mm at 7.5% NS. The 90 Days series starts at approximately 10 mm for 0% NS and decreases to about 2 mm at 7.5% NS. Error bars are included for each data point.
+
+Fig. 6. Effect of NS content on water penetration depth of SCCs.
+
+resistance to rapid chloride penetration is partially due to the pore structure modification of the SCCs due to the pozzolanic reactivity and filler effect of the NS. In addition, the NS may have affected dilution of the pore solution concentration ( $\text{OH}^-$  used up by chemical reaction) at an early age, which caused the reduction in electro-conductivity of the pore solution. Furthermore, the NS may have contributed to the finer porosity and a more precipitated C-S-H gel, decreasing the mobility of the chloride ions into the concrete pore solution.
+
+Significant reductions were seen in the quantity of charge passed through the test specimens once curing age was extended to 90 days. As it is well established RCPT is considerably related to ions exists in pore solution instead of passing the chloride ions through concrete. Fly ash, which is reactive in late ages, depleted the great amount of lime during the extended curing time (i.e. 90 days), which in turn, considerably
+
+reduced RCPT charges. Indeed, this reduces the positive effects of NS on RCPT which was highlighted on early ages where fly ash had lower reactivity [21].
+
+### 4.6. Rapid chloride migration test (RMT)
+
+The average migration coefficients of the studied SCCs containing NS, as a function of NS content, are shown in Fig. 8. The results show an overall decrease in the rapid migration coefficients with an increase in the NS. In comparison to the control SCC, the 28-day cured SCCs containing NS produced rapid migration coefficient reductions of 3 and 36% at the replacement levels of 1.5 and 7.5%, respectively. At the 90-day curing, the SCCs containing NS showed 2 and 28% reductions for the similar replacement levels of cementitious materials. The reduction of
+
+![Figure 7: Effect of NS content on rapid chloride penetration (RCPT) of SCCs. The graph plots Charge passed (coulombs) on the y-axis (0 to 7000) against NS percentage on the x-axis (-1.5 to 9). Two data series are shown: 28 Day (circles) and 90 Day (squares). Both series show a decreasing trend in charge passed as NS percentage increases. The 28 Day series starts at approximately 5600 coulombs at 0% NS and decreases to about 2300 coulombs at 7.5% NS. The 90 Day series remains relatively flat, starting at approximately 1500 coulombs at 0% NS and decreasing slightly to about 1200 coulombs at 7.5% NS.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+| NS percentage | 28 Day (Charge passed, coulombs) | 90 Day (Charge passed, coulombs) |
+|---------------|----------------------------------|----------------------------------|
+| 0             | 5600                             | 1500                             |
+| 1.5           | 4500                             | 1400                             |
+| 3             | 4400                             | 1400                             |
+| 4.5           | 4000                             | 1350                             |
+| 6             | 3100                             | 1300                             |
+| 7.5           | 2300                             | 1150                             |
+
+Figure 7: Effect of NS content on rapid chloride penetration (RCPT) of SCCs. The graph plots Charge passed (coulombs) on the y-axis (0 to 7000) against NS percentage on the x-axis (-1.5 to 9). Two data series are shown: 28 Day (circles) and 90 Day (squares). Both series show a decreasing trend in charge passed as NS percentage increases. The 28 Day series starts at approximately 5600 coulombs at 0% NS and decreases to about 2300 coulombs at 7.5% NS. The 90 Day series remains relatively flat, starting at approximately 1500 coulombs at 0% NS and decreasing slightly to about 1200 coulombs at 7.5% NS.
+
+Fig. 7. Effect of NS content on rapid chloride penetration (RCPT) of SCCs.
+
+![Figure 8: Effect of NS content on rapid chloride migration test (RMT) of SCCs. The graph plots Migration coefficient (m²/s × 10⁻¹²) on the y-axis (0 to 18) against NS percentage on the x-axis (-1.5 to 9). Two data series are shown: 28 Days (diamonds) and 90 Days (squares). Both series show a decreasing trend in migration coefficient as NS percentage increases. The 28 Days series starts at approximately 15.5 × 10⁻¹² m²/s at 0% NS and decreases to about 10.0 × 10⁻¹² m²/s at 7.5% NS. The 90 Days series starts at approximately 5.8 × 10⁻¹² m²/s at 0% NS and decreases to about 4.0 × 10⁻¹² m²/s at 7.5% NS.](c64e9e9f3b0b828a5f6ac70441877764_img.jpg)
+
+| NS percentage | 28 Days (Migration coefficient, $m^2/s \times 10^{-12}$ ) | 90 Days (Migration coefficient, $m^2/s \times 10^{-12}$ ) |
+|---------------|-----------------------------------------------------------|-----------------------------------------------------------|
+| 0             | 15.5                                                      | 5.8                                                       |
+| 1.5           | 15.0                                                      | 5.5                                                       |
+| 3             | 14.5                                                      | 5.4                                                       |
+| 4.5           | 13.5                                                      | 5.2                                                       |
+| 6             | 12.8                                                      | 4.8                                                       |
+| 7.5           | 10.0                                                      | 4.0                                                       |
+
+Figure 8: Effect of NS content on rapid chloride migration test (RMT) of SCCs. The graph plots Migration coefficient (m²/s × 10⁻¹²) on the y-axis (0 to 18) against NS percentage on the x-axis (-1.5 to 9). Two data series are shown: 28 Days (diamonds) and 90 Days (squares). Both series show a decreasing trend in migration coefficient as NS percentage increases. The 28 Days series starts at approximately 15.5 × 10⁻¹² m²/s at 0% NS and decreases to about 10.0 × 10⁻¹² m²/s at 7.5% NS. The 90 Days series starts at approximately 5.8 × 10⁻¹² m²/s at 0% NS and decreases to about 4.0 × 10⁻¹² m²/s at 7.5% NS.
+
+Fig. 8. Effect of NS content on rapid chloride migration test (RMT) of SCCs.
+
+rapid chloride migration coefficients can be attributed to the denser microstructure and reduced interconnectivity of the pore structure (as the larger voids became subdivided into smaller pores), due to the physico-chemical contributions of the NS at the early curing age, and to a lesser extent, due to the pozzolanic reactivity of the fly ash at the late curing age.
+
+### 4.7. Chloride diffusion
+
+The average chloride contents of 28-day cured SCCs at selected depths are given in Fig. 9. The inclusion of NS resulted in significant reductions of chloride content. In comparison to the control SCC, 3% replacement of the cementitious materials resulted in 12, 11, and 25% reductions in chloride content at the depths of 3, 7, and 15.5 mm, respectively.
+
+Once NS replaced cementitious materials at the level of 7.5%, the reductions in chloride content were 53, 45, and 55%, respectively.
+
+The NS particles were able to chemically enhance the concrete pastes by their rapid reactions with free calcium hydroxide; which seemed to be able to create less porous, denser gel structures, and a discontinuous pore system. In addition, nano-particles acted as kernels in the cement paste to make the calcium hydroxide crystals smaller, and accelerated the cement hydration due to their high reactivity. In addition to pore refinement and their distribution, along with the enhancement of pore structure, the presence of NS particles may have changed the chemical composition of the pore water, and consequently, the capacity of
+
+![Figure 9: Chloride content of 28-day studied SCCs after 35 days in salt bath. The graph shows chloride content (%) on the y-axis (0.04 to 0.34) versus depth (mm) on the x-axis (0 to 18). Six data series are plotted for different nano-silica (NS) dosages: 0-NS (diamonds), 1.5-NS (squares), 3-NS (triangles), 4.5-NS (crosses), 6-NS (asterisks), and 7.5-NS (circles). All series show a decreasing trend in chloride content with increasing depth, with higher NS dosages resulting in lower chloride content.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 9: Chloride content of 28-day studied SCCs after 35 days in salt bath. The graph shows chloride content (%) on the y-axis (0.04 to 0.34) versus depth (mm) on the x-axis (0 to 18). Six data series are plotted for different nano-silica (NS) dosages: 0-NS (diamonds), 1.5-NS (squares), 3-NS (triangles), 4.5-NS (crosses), 6-NS (asterisks), and 7.5-NS (circles). All series show a decreasing trend in chloride content with increasing depth, with higher NS dosages resulting in lower chloride content.
+
+Fig. 9. Chloride content of 28-day studied SCCs after 35 days in salt bath.
+
+binding chloride [18]. Furthermore, NS particles were able to fill the inter-granular space between cement particles and, thus, reduce the size and connectivity of the pore system.
+
+## 5. Comparison between nano-silica and micro-silica contained SCCs
+
+In addition to flow tests, four different hardened tests were selected to compare the SCCs containing NS and MS. These hardened tests were compression, rapid migration, water penetration, and chloride diffusion. A Thermo-gravimetric Analysis (TGA) test was also conducted to compare the degrees of reactivity of the NS and MS.
+
+### 5.1. Fresh properties
+
+The fresh properties of the companion SCCs containing NS and MS are presented in Table 7. To achieve the desired slump flow of 635 mm, the admixtures dosages used for the SCCs containing NS were higher than those used for the SCCs containing MS. The smaller particle size and higher surface area of the dry powder NS particles demanded a higher dosage of HRWRA. Although all concretes had low relative viscosities, the concretes containing MS produced lower  $T_{50}$ , due to their overall larger and broader particle size distribution. The passingabilities of the studied SCCs containing NS and MS were found to be moderate to high.
+
+### 5.2. Compressive strength
+
+The average compressive strengths of the selected SCCs containing NS and MS were compared and the results are shown in Fig. 10. Overall, minor differences in compressive strengths were seen between the two
+
+![Figure 10: Compressive strength comparison between SCCs containing NS and MS. The graph shows compressive strength (MPa) on the y-axis (50 to 90) versus NS or MS replacement (%) on the x-axis (0 to 9). Four data series are plotted: 28-Day NS (open circles), 90-Day NS (open squares), 28-Day MS (filled circles), and 90-Day MS (filled squares). Both NS and MS series show an increasing trend in compressive strength with replacement percentage, with MS consistently showing higher strength than NS.](635262c3456135a70f7585ae445951e7_img.jpg)
+
+Figure 10: Compressive strength comparison between SCCs containing NS and MS. The graph shows compressive strength (MPa) on the y-axis (50 to 90) versus NS or MS replacement (%) on the x-axis (0 to 9). Four data series are plotted: 28-Day NS (open circles), 90-Day NS (open squares), 28-Day MS (filled circles), and 90-Day MS (filled squares). Both NS and MS series show an increasing trend in compressive strength with replacement percentage, with MS consistently showing higher strength than NS.
+
+Fig. 10. Compressive strength comparison between SCCs containing NS and MS.
+
+silica types. On average, an approximately 7% higher compressive strength was obtained for the SCCs containing MS over that of the SCCs containing NS. The wider particle size distribution of MS, than that of NS, filled void sizes, resulting in higher density and strength. Additionally, agglomeration of the dry powder NS particles may have contributed to the lower strength for the SCCs containing NS [18,19].
+
+**Table 7**  
+Fresh properties of NS and MS contained SCCs.
+
+| NS or MS replacement (%) | Slump flow diameter (mm) |       | VSI |    | $T_{50}$ (sec) |      | J-ring diameter (mm) |      | HRWRA (kg/m <sup>3</sup> ) |      |
+|--------------------------|--------------------------|-------|-----|----|----------------|------|----------------------|------|----------------------------|------|
+|                          | NS                       | MS    | NS  | MS | NS             | MS   | NS                   | MS   | NS                         | MS   |
+| 0                        | 635                      | 635   | 1   | 1  | 1.04           | 1.04 | 25.4                 | 25.4 | 1.02                       | 1.02 |
+| 3                        | 635                      | 635   | 1   | 1  | 0.79           | 0.67 | 25.4                 | 50.8 | 3.24                       | 1.54 |
+| 4.5                      | 635                      | 647.7 | 1   | 1  | 1.01           | 0.59 | 25.4                 | 50.8 | 4.33                       | 1.75 |
+| 6                        | 647.7                    | 635   | 1   | 1  | 1.81           | 0.47 | 38.1                 | 50.8 | 5.75                       | 1.97 |
+| 7.5                      | 635                      | 635   | 1   | 1  | 1.66           | 0.31 | 38.1                 | 38.1 | 7.37                       | 2.26 |
+
+### 5.3. Rapid chloride migration (RMT)
+
+The average rapid migration coefficients of the selected SCCs containing NS and MS are shown in Fig. 11. In observing the 28-day results, the MS-based SCCs produced rapid migration coefficients that were lower than those of the SCCs containing NS. While no significant variations between low and high replacement of cementitious materials (i.e. 3 vs. 7.5%) were observed, on average, the SCCs containing MS produced rapid migration coefficients that were nearly 7% lower than those of the NS contained SCCs. A similar trend was observed for the 90-day cured test specimens. The 90-day cured SCCs containing MS also produced an average of 7% lower rapid migration coefficients than their equivalent NS concretes.
+
+### 5.4. Water penetration
+
+The average depth of water that penetrated into the selected SCCs was measured and the results are shown in Table 8. After 28- and 90-day curing, the percentage water penetration depth reduction from the SCCs containing NS to MS varied from 3.7 to 11.5% as the replacements of the cementitious materials increased from 3 to 7.5%, respectively. The 90-day cured test samples showed 0.50 to 8% reduction in water penetration depths from SCCs containing NS to the companion SCCs containing MS. As discussed earlier, the wider size distribution of the MS produced an internal void structure more conducive in resisting water penetration than the SCCs containing NS. The agglomerated dry powder NS also contributed to its inability to fill pore space as effectively as the MS.
+
+### 5.5. Chloride diffusion
+
+Selected mixtures for the 180-day cured SCCs containing NS and MS were tested against chloride ion diffusion. Chloride contents at selected depths were measured for the both concrete types and the results are shown in Table 9. The SCCs containing NS showed lower chloride contents for a 3% replacement level. However, with an increase of cementitious material replacement, the SCCs containing MS produced lower chloride contents, and the difference became more prominent as the replacement level increased. On average, the SCCs containing MS had  $-11.4$ ,  $8.2$ ,  $19.1$ , and  $22.3\%$  lower chloride contents when compared to those of the companion SCCs containing NS at 3, 4.5, 6, and 7.5% cementitious material replacement levels, respectively. As discussed earlier, the reduction in interconnected pores had a major influence on
+
+**Table 8**
+
+Water penetration depth comparison of NS and MS contained SCCs.
+
+| NS or MS replacement (%) | 28-day  |         | Reduction from NS to MS at 28-day (%) | 90-day  |         | Reduction from NS to MS at 90-day (%) |
+|--------------------------|---------|---------|---------------------------------------|---------|---------|---------------------------------------|
+|                          | NS (mm) | MS (mm) |                                       | NS (mm) | MS (mm) |                                       |
+| 0                        | 12.46   |         | –                                     | 9.94    |         | –                                     |
+| 3                        | 9.03    | 8.48    | 6.09                                  | 6.78    | 6.48    | 4.42                                  |
+| 4.5                      | 6.04    | 5.82    | 3.65                                  | 4.97    | 4.73    | 4.83                                  |
+| 6                        | 3.74    | 3.31    | 11.5                                  | 2.74    | 2.52    | 8.03                                  |
+| 7.5                      | 3.28    | 3.16    | 3.66                                  | 2.02    | 2.01    | 0.50                                  |
+
+the chloride ion movements.
+
+### 5.6. Thermogravimetric analysis of NS and MS
+
+Samples containing equal amounts of NS and MS were prepared. Both samples contained the same amount of lime ( $\text{Ca}(\text{OH})_2$ ) and cured for 28 days. The idea was to detect which of the two silica types consumed higher dosage of calcium hydroxide available in the paste, from which the degree of reactivity of the materials could be identified. The TGA analysis showed that the sample containing NS contained 4.52% of free calcium hydroxide, whereas the sample containing MS contained 4.92% of free calcium hydroxide. The lower availability of free lime indicated the higher pozzolanic reactivity of the NS as compared to that of the MS. However, this advantage was suppressed by the agglomeration of the dry powder NS, resulting in the better strength and transport properties displayed by the SCCs containing MS.
+
+### 5.7. Dispersion of NS
+
+The particle sizes of the dry powder NS varied from 15 to 20 nm, whereas only 2.88% of the MS particles were retained on 45- $\mu\text{m}$  sieve. Although the NS particles were finer than MS in their dry state, their surface area significantly changed once they were blended with water for particle size distribution analysis. As evident in Fig. 12, particle size analysis showed that MS particle sizes ranged from 0.2 to 502  $\mu\text{m}$ , and a higher size concentration was observed for the NS particles, which were within the 3.17 to 20  $\mu\text{m}$  interval. Also, from particle size distribution analysis, it can be concluded that although the NS particle sizes were the finest prior to blending for particle size distribution analysis purposes, due to the tendency of the NS to agglomerate in clusters, the MS covered a wider particle size range once blended. To investigate, this fundamental change during dispersion, Ghafari et al. [20] investigated the effect of dispersion methods (mechanical and ultrasonic) on bulk properties and sulfate resistance of NS-contained mortars. They stated that the aqueous form of NS resulted in more sulphate resistant and impermeable mortar than all other tested methods of dry powder NS. A higher level of cement replacement with NS was an effective approach in minimizing the negative effects of a poorly dispersed dry powder NS. Also, the agglomerated NS failed to serve as nucleation sites that could densify the cement paste and may have trapped mixing water within agglomerates during hydration that later resulted in weak and permeable zones [19].
+
+## 6. Conclusions
+
+The following conclusions are made based on the results of the experimental study:
+
+- (1) In comparison to the control SCC, inclusion of the NS improved compressive strength of the studied SCCs. The improvement in strength increased with increases in the NS content.
+- (2) A comparison between the SCCs containing NS and the control SCC revealed average reductions of 29 and 55% in primary and secondary capillary absorption coefficients, respectively.
+
+![Figure 11: A scatter plot comparing the Rapid Migration Coefficient (m²/s × 10⁻¹²) of MS-based SCCs (Y-axis) against NS-based SCCs (X-axis) for 28-day and 90-day cured samples. The data points for both 28-day and 90-day cured samples show a strong positive linear correlation, with the MS-based SCCs consistently having lower migration coefficients than the NS-based SCCs. The regression equation is MS_RMT-Coeff = 0.93 * NS_RMT-Coeff, with an R² value of 0.99. A dashed line represents the Line of Parity.](c2a906475839b5ca61fd3cb0ff9c3319_img.jpg)
+
+Figure 11: A scatter plot comparing the Rapid Migration Coefficient (m²/s × 10⁻¹²) of MS-based SCCs (Y-axis) against NS-based SCCs (X-axis) for 28-day and 90-day cured samples. The data points for both 28-day and 90-day cured samples show a strong positive linear correlation, with the MS-based SCCs consistently having lower migration coefficients than the NS-based SCCs. The regression equation is MS\_RMT-Coeff = 0.93 \* NS\_RMT-Coeff, with an R² value of 0.99. A dashed line represents the Line of Parity.
+
+**Fig. 11.** Rapid migration coefficient comparison between 28- and 90-day cured SCCs containing NS and MS.
+
+**Table 9**
+
+Chloride content comparison for NS and MS contained SCCs.
+
+| Age                   | Depth (mm) | Replacement percentage |       |       |       |       |       |       |       |       |  |
+|-----------------------|------------|------------------------|-------|-------|-------|-------|-------|-------|-------|-------|--|
+|                       |            | 0%                     |       | 3%    |       | 4.5%  |       | 6%    |       | 7.5%  |  |
+|                       |            | Control                | NS    | MS    | NS    | MS    | NS    | MS    | NS    | MS    |  |
+| 90-day                | 1          | 0.354                  | 0.203 | 0.224 | 0.165 | 0.205 | 0.158 | 0.103 | 0.157 | 0.102 |  |
+|                       | 3          | 0.291                  | 0.166 | 0.215 | 0.146 | 0.123 | 0.138 | 0.095 | 0.135 | 0.1   |  |
+|                       | 5          | 0.186                  | 0.137 | 0.158 | 0.124 | 0.117 | 0.117 | 0.104 | 0.114 | 0.098 |  |
+|                       | 7          | 0.11                   | 0.103 | 0.131 | 0.1   | 0.097 | 0.098 | 0.11  | 0.095 | 0.087 |  |
+|                       | 9.5        | 0.122                  | 0.103 | 0.118 | 0.1   | 0.084 | 0.098 | 0.091 | 0.094 | 0.083 |  |
+|                       | 12.5       | 0.107                  | 0.094 | 0.095 | 0.095 | 0.081 | 0.093 | 0.083 | 0.092 | 0.076 |  |
+|                       | 15.5       | 0.11                   | 0.09  | 0.089 | 0.087 | 0.077 | 0.082 | 0.072 | 0.075 | 0.07  |  |
+| Percentage difference | 1          | –                      | 9.4   | –     | 19.5  | –     | –53.4 | –     | –53.9 | –     |  |
+|                       | 3          | –                      | 22.8  | –     | –18.7 | –     | –45.3 | –     | –35.0 | –     |  |
+|                       | 5          | –                      | 13.3  | –     | –6.0  | –     | –12.5 | –     | –16.3 | –     |  |
+|                       | 7          | –                      | 21.4  | –     | –3.1  | –     | 10.9  | –     | –9.2  | –     |  |
+|                       | 9.5        | –                      | 12.7  | –     | –19.0 | –     | –7.7  | –     | –13.3 | –     |  |
+|                       | 12.5       | –                      | 1.1   | –     | –17.3 | –     | –12.0 | –     | –21.1 | –     |  |
+|                       | 15.5       | –                      | –1.1  | –     | –13.0 | –     | –13.9 | –     | –7.1  | –     |  |
+
+Note: “+” is for increase and “–” is for decrease.
+
+![Figure 12: Particle size distribution of NS and MS. The graph plots Sample (%) on the y-axis (0 to 12) against Particle size (µm) on a logarithmic x-axis (0.1 to 100). The Micro-silica (MS) distribution is shown as an orange dashed line with square markers, peaking at approximately 11% for a particle size of 0.5 µm. The Nano-silica (NS) distribution is shown as a grey solid line with circle markers, peaking at approximately 8.5% for a particle size of 8 µm.](33228b4227fa57e1477b27b9e07483e6_img.jpg)
+
+Figure 12: Particle size distribution of NS and MS. The graph plots Sample (%) on the y-axis (0 to 12) against Particle size (µm) on a logarithmic x-axis (0.1 to 100). The Micro-silica (MS) distribution is shown as an orange dashed line with square markers, peaking at approximately 11% for a particle size of 0.5 µm. The Nano-silica (NS) distribution is shown as a grey solid line with circle markers, peaking at approximately 8.5% for a particle size of 8 µm.
+
+**Fig. 12.** Particle size distribution of NS and MS.
+
+- (3) On average, the 28- and 90-day cured SCCs containing NS produced 16 and 21% lower volume of voids, respectively, than the control SCC.
+- (4) The water penetration depths of the SCCs containing NS were significantly below that of the control SCC by 12 to 74% and 25 to 80% at the 28- and 90-day curing ages, respectively.
+- (5) On average, the rapid migration coefficients decreased from 3 to 36% with increasing NS replacing a portion of cementitious materials at the 28 days curing age. The 28-day cured samples showed reduction of 2 to 28%.
+- (6) The 28-day cured SCCs containing NS produced averagely 35% fewer charges passing through than the control SCC. The reduction was at the level of 9% at the 90-day curing age.
+- (7) The SCCs containing MS had better resistance to water penetration than NS by an average of 5%. The rapid chloride migration coefficient of the SCCs containing MS was lower than that of the companion control SCC by an average of 7%.
+- (8) The TGA test showed slightly better pozzolanic reactivities for the NS as compared to that of the MS. However, the blending method to disperse powdered NS prior to batching was found insufficient to de-agglomerate wet NS particles, thus inhibiting the expected reactivity of the NS at the nano-level due to the reduction in its surface area.
+
+- (9) NS in form of powder could not provide additional benefit to MS due to agglomeration. Therefore, without warranting proper dispersion in the mix, using NS which is much more expensive than MS cannot provide more benefits to concrete properties. Particular attention to dispersion of NS (or use in aqueous form) should be considered.
+
+## **CRediT authorship contribution statement**
+
+**Nader Ghafouri:** Conceptualization, Supervision, Project administration, Writing - review & editing. **Borhan Moradi:** Investigation, Formal analysis. **Meysam Najimi:** Writing - review & editing. **Ariful Hasnat:** Data curation, Writing - original draft, Writing - review & editing.
+
+## **Declaration of Competing Interest**
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Acknowledgements
+
+Sincere thanks are extended to several producers who donated the materials. Their names are withheld to avoid any concern of marketing or private interest.
+
+## References
+
+- [1] C.I. Goodier, Development of self-compacting concrete, *Proc. Inst. Civil Eng.-Struct. Build.* 156 (4) (2003) 405–414.
+- [2] C.C. Yang, S.W. Cho, L.C. Wang, The relationship between pore structure and chloride diffusivity from ponding test in cement-based materials, *Mater. Chem. Phys.* 100 (2-3) (2006) 203–210.
+- [3] J. Szwabowski, B. Lazniewska-Piekarczyk, Air-entrainment problem in self-compacting concrete, *J. Civil Eng. Manag.* 15 (2) (2009) 137–147.
+- [4] N. Ghaffori, H. Diawara, A. Hasnat, Remediation of loss in flow properties of self-consolidating concrete under various combinations of transportation time and temperature, *Constr. Build. Mater.* 192 (2018) 508–514.
+- [5] O. Boukendakdj, S. Kenai, E.H. Kadri, F. Rouis, Effect of slag on the rheology of fresh self-compacted concrete, *Constr. Build. Mater.* 23 (7) (2009) 2593–2598.
+- [6] N. Ghaffori, R. Spitek, M. Najimi, Influence of limestone size and content on transport properties of self-consolidating concrete, *Constr. Build. Mater.* 127 (2016) 588–595.
+- [7] M. Jalal, A. Pouladkhan, O.F. Harandi, D. Jafari, Comparative study on effects of Class F fly ash, nano silica and silica fume on properties of high performance self compacting concrete, *Constr. Build. Mater.* 94 (2015) 90–104.
+- [8] S. Chithra, S.R.R.S. Kumar, K. Chinnaraju, F. Alfin Ashmita, A comparative study on the compressive strength prediction models for High Performance Concrete containing nano silica and copper slag using regression analysis and Artificial Neural Networks, *Constr. Build. Mater.* 114 (2016) 528–535.
+- [9] G. Li, Properties of high-volume fly ash concrete incorporating nano-SiO<sub>2</sub>, *Cem. Concr. Res.* 34 (6) (2004) 1043–1049.
+- [10] H. Li, H.-G. Xiao, J. Yuan, J. Ou, Microstructure of cement mortar with nano-particles, *Compos. B* 35 (2) (2004) 185–189.
+- [11] Y. Qing, Z. Zenan, K. Deyu, C. Rongshe, Influence of nano- SiO<sub>2</sub> addition on properties of hardened cement paste compared with silica fume, *Constr. Build. Mater.* 21 (2007) 539–545.
+- [12] B.-W. Jo, C.-H. Kim, G.-h. Tae, J.-B. Park, Characteristics of cement mortar with nano-SiO<sub>2</sub> particles, *Constr. Build. Mater.* 21 (6) (2007) 1351–1355.
+- [13] L. Senff, D. Hotza, W.L. Repette, V.M. Ferreira, J.A. Labrincha, Mortars with nano-SiO<sub>2</sub> and micro-SiO<sub>2</sub> investigated by experimental design, *Constr. Build. Mater.* 24 (8) (2010) 1432–1437.
+- [14] M. Jalal, E. Mansouri, M. Sharifipour, A.R. Pouladkhan, Mechanical, rheological, durability and microstructural properties of high performance self-compacting concrete containing SiO<sub>2</sub> micro and nanoparticles, *Mater. Des.* 34 (2012) 389–400.
+- [15] T. Ji, Preliminary study on the water permeability and microstructure of concrete incorporating nano-SiO<sub>2</sub>, *Cem. Concr. Res.* 35 (10) (2005) 1943–1947.
+- [16] M.-H. Zhang, H. Li, Pore structure and chloride permeability of concrete containing nano-particles for pavement, *Constr. Build. Mater.* 25 (2) (2011) 608–616.
+- [17] A.M. Said, M.S. Zeidan, M.T. Bassuoni, Y. Tian, Properties of concrete incorporating nano-silica, *Constr. Build. Mater.* 36 (2012) 838–844.
+- [18] T. Zhang, O.E. Gjørv, Diffusion behavior of chloride ions in concrete, *Cem. Concr. Res.* 26 (6) (1996) 907–917.
+- [19] N. Ghaffori, I. Batilov, M. Najimi, Influence of dispersion methods on sulfate resistance of nanosilica-contained mortars, *J. Mater. Civ. Eng.* 29 (7) (2017) 04017038, [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0001882](https://doi.org/10.1061/(ASCE)MT.1943-5533.0001882).
+- [20] N. Ghaffori, I. Batilov, M. Najimi, MohammadReza Sharbaf, Sodium sulfate resistance of mortars containing combined nanosilica and microsilica, *J. Mater. Civ. Eng.* 30 (7) (2018) 04018135, [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0002318](https://doi.org/10.1061/(ASCE)MT.1943-5533.0002318).
+- [21] P.A. Claisse, *Transport Properties of Concrete: Modelling the Durability of Structures*, 2nd ed., Woodhead Publishing, 2020.
+- [22] ASTM C33 / C33M-08, Standard Specification for Concrete Aggregates, ASTM International, West Conshohocken, PA, 2018, www.astm.org.
+- [23] ASTM C150 / C150M-05, Standard Specification for Portland Cement, ASTM International, West Conshohocken, PA, 2020, www.astm.org.
+- [24] ASTM C618-12a, Standard Specification for Coal Fly Ash and Raw or Calcined Natural Pozzolan for Use in Concrete, ASTM International, West Conshohocken, PA, 2019, www.astm.org.
+- [25] ASTM C1611 / C1611M-14, Standard Test Method for Slump Flow of Self-Consolidating Concrete, ASTM International, West Conshohocken, PA, 2018, www.astm.org.
+- [26] ASTM C1621 / C1621M-06, Standard Test Method for Passing Ability of Self-Consolidating Concrete by J-Ring, ASTM International, West Conshohocken, PA, 2017, www.astm.org.
+- [27] ASTM C39 / C39M-12, Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens, ASTM International, West Conshohocken, PA, 2021, www.astm.org.
+- [28] ASTM C642-13, Standard Test Method for Density, Absorption, and Voids in Hardened Concrete, ASTM International, West Conshohocken, PA, 2013, www.astm.org.
+- [29] ASTM C1585-13, Standard Test Method for Measurement of Rate of Absorption of Water by Hydraulic-Cement Concretes, ASTM International, West Conshohocken, PA, 2020, www.astm.org.
+- [30] ASTM C1202-12, Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Ion Penetration, ASTM International, West Conshohocken, PA, 2019, www.astm.org.
+- [31] BS EN-12390-8, Depth of penetration of water under pressure. British Standards Institution; 2000.
+- [32] ASTM C1556-11a(2016), Standard Test Method for Determining the Apparent Chloride Diffusion Coefficient of Cementitious Mixtures by Bulk Diffusion, ASTM International, West Conshohocken, PA, 2016, www.astm.org.
+- [33] NT BUILD 492. Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments, 1999.

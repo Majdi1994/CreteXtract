@@ -1,0 +1,197 @@
+
+
+# Effect of Glass Powder on Chloride Ion Transport and Alkali-aggregate Reaction Expansion of Lightweight Aggregate Concrete
+
+WANG Zhi<sup>1</sup>, SHI Caijun<sup>2\*</sup>, SONG Jianming<sup>3</sup>
+
+(1. College of Chemistry and Chemical Engineering, Chongqing University, Chongqing 400044, China; 2. College of Civil Engineering, Hunan University, Changsha 410082, China; 3. Xiamen University of Technology, Xiamen 361024, China)
+
+**Abstract:** The effects of glass powder on the strength development, chloride permeability and potential alkali-aggregate reaction expansion of lightweight aggregate concrete were investigated. Ground blast furnace slag, coal fly ash and silica fume were used as reference materials. The replacement of cement with 25% glass powder slightly decreases the strengths at 7 and 28 d, but shows no effect on 90 d's. Silica fume is very effective in improving both the strength and chloride penetration resistance, while ground glass powder is much more effective than blast furnace slag and fly ash in improving chloride penetration resistance of the concrete. When expanded shale or clay is used as coarse aggregate, the concrete containing glass powder does not exhibit deleterious expansion even if alkali-reactive sand is used as fine aggregate of the concrete.
+
+**Key words:** waste glass powder; fly ash; blast furnace slag; silica fume; lightweight aggregate; chloride permeability; alkali-aggregate reaction
+
+## 1 Introduction
+
+Lightweight concrete has been used for a number of applications and is also known for its good performance and durability<sup>[1]</sup>. In structural applications, the reduced self-weight of lightweight concrete will reduce gravity load and seismic inertial mass, resulting in reduced member size and foundation force<sup>[2]</sup>. The use of lightweight aggregate concrete in a structure is usually predicated on lower overall costs<sup>[1]</sup>. While lightweight concrete may cost more per unit volume meter than normal weight concrete, the structure may cost less as a result of reduced dead weight and lower foundation costs.
+
+Several papers have reported the water and chloride permeability of lightweight concrete is equal to or even lower than that of normal weight concrete<sup>[3-5]</sup> although lightweight aggregates are usually much more porous than normal weight aggregates. It is mainly contributed to the improved interface, more uniform structure and reduced internal stress before loading. It is reported<sup>[6]</sup> that a replacement of 25% normal-weight aggregate with water-saturated lightweight aggregate could eliminate the autogenous shrinkage. Actually, lightweight aggregate concrete even did not show measurable autogenous ex-
+
+panion<sup>[7]</sup>. Some recent studies have indicated that ground glass powder can be a very good pozzolanic material<sup>[8,9]</sup>. It can be expected that the use of these supplementary cementing materials will further improve the properties of lightweight aggregate concrete. Although ground glass powder has been mentioned in several documents for its use as a powder for self-consolidated concrete, potential alkali-aggregate reaction expansion resulting cracking in normal-weight concrete is still a concern. A previous study<sup>[10]</sup> indicated that the alkali-silica reaction (ASR) expansion of mortars containing ground glass powder decreased as the glass replacement level increased although ground glass was not as effective as coal fly ash in reducing the expansion. It required a 50% replacement of cement with ground glass in order to control the expansion of the mortars below 0.1%, as the limit specified in CSA 23.1. The expansion from glass powder itself was minimal if the particle size was smaller than 300  $\mu\text{m}$  although the expansion might still increase as the glass powder particle size increased. How the use of glass powder affects the transport of chloride ion in lightweight aggregate concrete, in comparison with coal fly ash, ground granulated blast furnace slag and silica fume, and whether the use of glass powder as a cement replacement would cause alkali-aggregate expansion in lightweight aggregate concrete are investigated.
+
+(Received: Mar. 21, 2008; Accepted: June 9, 2008)
+
+WANG Zhi (王智): Ph D; Assoc. Prof.; E-mail: cqwangzhi@126.com
+
+\* Corresponding author: SHI Caijun (史才军): Prof.; E-mail: scj@hnu.cn
+
+## 2 Experimental
+
+### 2.1 Raw materials
+
+Commercial ASTM Type I portland cement, which complies with the requirements of ASTM C 150 Specification was used. Three supplementary cementitious materials were used, which include coal fly ash, blast furnace slag and ground glass powder. The particle size distributions of the four materials are shown in Fig.1. The chemical composition and some physical properties of the cement, fly ash and glass powder, are also summarized in Table 1. The superplasticizer used was a polycarboxylate derivative-based superplasticizer. Expanded shale with a maximum size of 12.5 mm was used as the coarse aggregate, and siliceous sand with a fineness modulus of 2.89 was used as fine aggregate. The expanded shale was pre-soaked to saturated before used.
+
+### 2.2 Mixture design
+
+The concrete mixtures were designed following ACI 211.2-Standard practice for selecting proportions for lightweight concrete<sup>[11]</sup>. For the control batch, a design strength of 30 MPa (4200 Psi) at 28 days and a water-to-cement ratio of 0.48 were used as design criteria. Then different amounts of cement were replaced by coal fly ash, glass powder, blast furnace slag and silica fume, as shown in Table 2. A fixed water-to-binder ratio was
+
+used for all batches, but different amounts of superplasticizer were used for different batches so each batch had a slump of around 10 cm (4 inch).
+
+![Figure 1: Particle size distribution of different supplementary cementing materials. The graph plots Cumulative volume/% on the y-axis (0 to 100) against Particle size/μm on a logarithmic x-axis (0 to 1000). Four curves are shown: Portland cement (solid line), Slag (dashed line), Fly ash (dotted line), and Glass powder (dash-dot line). Portland cement has the finest particles, followed by slag, fly ash, and glass powder.](1ac0e11d90bece49015adc89be472a39_img.jpg)
+
+Figure 1: Particle size distribution of different supplementary cementing materials. The graph plots Cumulative volume/% on the y-axis (0 to 100) against Particle size/μm on a logarithmic x-axis (0 to 1000). Four curves are shown: Portland cement (solid line), Slag (dashed line), Fly ash (dotted line), and Glass powder (dash-dot line). Portland cement has the finest particles, followed by slag, fly ash, and glass powder.
+
+Fig.1 Particle size distribution of different supplementary cementing materials
+
+Table 1 Chemical composition of raw materials/wt %
+
+| Components                     | Portland cement | Coal fly ash | Glass powder | Blast furnace slag |
+|--------------------------------|-----------------|--------------|--------------|--------------------|
+| SiO <sub>2</sub>               | 20.33           | 47.8         | 72.5         | 35.3               |
+| Al <sub>2</sub> O <sub>3</sub> | 4.65            | 23.4         | 0.16         | 10.2               |
+| Fe <sub>2</sub> O <sub>3</sub> | 3.04            | 15.1         | 0.2          | 0.9                |
+| CaO                            | 61.78           | 3.36         | 9.18         | 39                 |
+| MgO                            | 3.29            | 0.81         | 3.65         | 12.2               |
+| SO <sub>3</sub>                | 3.63            | 1.33         | 0.39         | 0.8                |
+| Na <sub>2</sub> O              | 0.24            | 0.72         | 13.2         | Not analyzed       |
+| K <sub>2</sub> O               | 0.59            | 1.7          | 0.12         | Not analyzed       |
+| Density/(kg/m <sup>3</sup> )   | 3150            | 2520         | 2470         | 2910               |
+
+Table 2 Proportions of concrete mixtures/(kg/m<sup>3</sup>)
+
+| No. | Cement | Expanded shale | Sand | Water | Slag | Fly ash | Glass powder | Silica fume | w/c  |
+|-----|--------|----------------|------|-------|------|---------|--------------|-------------|------|
+| C0  | 420    | 560            | 780  | 200   |      |         |              |             | 0.48 |
+| C1  | 336    | 560            | 780  | 200   | 84   |         |              |             | 0.48 |
+| C2  | 210    | 560            | 780  | 200   | 210  |         |              |             | 0.48 |
+| C3  | 336    | 560            | 780  | 200   |      | 84      |              |             | 0.48 |
+| C4  | 210    | 560            | 780  | 200   |      | 210     |              |             | 0.48 |
+| C5  | 336    | 560            | 780  | 200   |      |         | 84           |             | 0.48 |
+| C6  | 210    | 560            | 780  | 200   |      |         | 210          |             | 0.48 |
+| C7  | 399    | 560            | 780  | 200   |      |         |              | 21          | 0.48 |
+| C8  | 378    | 560            | 780  | 200   |      |         |              | 42          | 0.48 |
+
+### 2.3 Specimen preparation and strength testing of hardened cylinders
+
+For each batch of concrete mixture, twenty-four 100 mm×200 mm (4×8 inch) cylinders were cast for compressive strength and chloride migration tests. After casting, the molded specimens covered with a plastic sheet were taken to a moisture room at 23±2 °C (73±3 F) and 100% relative humidity. These specimens were demolded 24 h after the casting and placed in lime saturated water for continued curing. Three cylinders were taken out for compression strength test at each testing age. The reported strength was an average of the three cylinders.
+
+### 2.4 Rapid chloride migration testing
+
+The test of the transport of chloride ion in the hardened lightweight aggregate concrete was carried out following the rapid chloride migration test method NT BUILD 492<sup>[12]</sup>. The test method recommends varied applied voltages and testing durations based on measured initial currents through tested specimens. In this study, testing specimens with height of 50 mm (2 inch) were taken from middle portion of the cylinders and vacuum-saturated before the test. A voltage of 60 V was used and the current was recorded at 30 min interval. At the end of the testing, tested specimens were axially split into two halves and then 0.1 N silver nitrate solution was
+
+used to spray on the freshly split sections to determine the chloride ion penetration depth. The non-steady-state migration coefficient  $D_{nssm}$  of  $\text{Cl}^-$  through the concrete specimens was calculated by using the following equation (1)<sup>[12]</sup>:
+
+$$D_{nssm} = \frac{0.0239(273 + T)L}{(U - 2)t} \left( x_d - 0.0238\sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right) \quad (1)$$
+
+where,  $D_{nssm}$  is the non-steady-state migration coefficient,  $\times 10^{-12} \text{ m}^2/\text{s}$ ;  $U$  the absolute value of the applied voltage, V;  $T$  the average value of the initial and final temperatures in the anolyte solution,  $^{\circ}\text{C}$ ;  $L$  the thickness of the specimen, mm;  $x_d$  the average value of the penetration depth, mm;  $t$  the test duration, hour.
+
+At each testing age, two specimens were tested for each batch and presented result is an average of the two specimens.
+
+### 2.5 Alkali-aggregate reaction expansion
+
+The rapid mortar bar test method ASTM C1260 was used to examine the alkali-aggregate reaction (AAR) expansion of different mortar bars. However, additional NaOH was added into the Portland cement to have total equivalent alkali content ( $\text{Na}_2\text{O}_e$ ) of 0.90% as specified by Canadian standard association specification CSA A23.2-25A<sup>[13]</sup>.
+
+A known alkali-reactive siliceous limestone sand from Spratt Quarry in Ottawa, Ontario, Canada was used. Spratt extensively investigated in Canada and designated as a standard alkali-reactive aggregate in the specification of the Canadian Standard Association. Some expanded
+
+shale was also crushed to sand size and used as replacement for Spratt sand to examine how the use of porous lightweight aggregate affects the alkali-aggregate reaction expansion. These sands were sieved and mixed in proportions as per ASTM C1260<sup>[14]</sup>.
+
+Three  $25 \text{ mm} \times 25 \text{ mm} \times 275 \text{ mm}$  mortar bars were prepared for each mixture in accordance with ASTM C227. The mixtures were proportioned to have an aggregate to cementitious material ratio of 2.25 and water to cementitious material ratio of 0.47. Immediately after casting, the molded specimens were taken into a moisture room at  $23 \pm 2 \text{ }^{\circ}\text{C}$ , covered with plastic sheet on the top. After 24 h in moulds, the specimens were demoulded, immersed in water in a closed container and maintained at  $80 \text{ }^{\circ}\text{C}$  for 24 h. Then, these specimens were measured for initial lengths and immersed in a 1 M sodium hydroxide solution in a closed container maintained at  $80 \text{ }^{\circ}\text{C}$  throughout the testing period. The length changes of these specimens were measured at 4, 7, 11, and 14 days as suggested by ASTM C1260. The measurements were performed very quickly so to avoid a significant cooling of the specimens. All tests were extended to 21 days for the further observation of the expansions.
+
+## 3 Results and Discussion
+
+### 3.1 Strength development
+
+Fig.2 shows the strength development of lightweight aggregate concretes containing different amounts of ground blast furnace slag, coal fly ash, ground glass powder and silica fume. The replacement of cement with
+
+![Figure 2: Effect of different supplementary cementing materials on strength development of lightweight aggregate concrete. The figure consists of four sub-graphs (a, b, c, d) showing Compressive strength (MPa) vs. Age (day) for control and various replacement materials.](ed14725db41dc9fb8e9460b1478f8366_img.jpg)
+
+Figure 2 consists of four sub-graphs (a, b, c, d) showing the effect of different supplementary cementing materials on the strength development of lightweight aggregate concrete. The y-axis for all graphs is 'Compressive strength/MPa' and the x-axis is 'Age/day' (0, 20, 40, 60, 80, 100).
+
+- (a) Ground blast furnace slag:** Control (diamonds), 25% slag (squares), 50% slag (triangles). Strength increases from ~15-25 MPa at day 0 to ~35-40 MPa at day 100.
+- (b) Coal fly ash:** Control (diamonds), 25% fly ash (squares), 50% fly ash (triangles). Strength increases from ~15-25 MPa at day 0 to ~35-40 MPa at day 100.
+- (c) Ground glass powder:** Control (diamonds), 25% glass powder (squares), 50% glass powder (triangles). Strength increases from ~15-25 MPa at day 0 to ~35-40 MPa at day 100.
+- (d) Silica fume:** Control (diamonds), 5% silica fume (squares), 10% silica fume (triangles). Strength increases from ~25-35 MPa at day 0 to ~45-50 MPa at day 100.
+
+Figure 2: Effect of different supplementary cementing materials on strength development of lightweight aggregate concrete. The figure consists of four sub-graphs (a, b, c, d) showing Compressive strength (MPa) vs. Age (day) for control and various replacement materials.
+
+Fig.2 Effect of different supplementary cementing materials on strength development of lightweight aggregate concrete
+
+25% or 50% slag slightly decreases the strength at 7 d, but shows no obvious effect at 28 and 90 d; replacement with 25% or 50% coal fly ash decreases the strength obviously, even at 90 d; replacement with 25% glass powder slightly decreases the strength at 7 and 28 d, but shows no effect at 90 days; while replacement with 50% glass significantly decreases the strength from 7 to 90 d. The replacement of the cement with 5 or 10% silica fume increases the strength significantly from 7 to 90 d.
+
+From the strength development aspect, it can be seen that among the four materials, silica fume is the most beneficial to the strength development of the concrete, followed by ground blast furnace slag, glass powder and coal fly ash. It is obvious that the glass powder is more reactive than the coal fly ash, which is consistent with the results in the Refs.[7, 9].
+
+### 3.2 Chloride ion migration resistance
+
+Fig.3 shows that, the replacement of the cement with 25% or 50% slag does not show an obvious effect on the chloride ion migration coefficient from 7 to 90 d. Replacement of the cement with 25% coal fly ash significantly increases the chloride ion migration coefficient at 7 d, but only slightly increases it at 28 d and slightly decreases it at 90 d. The replacement of the cement with 50% coal fly ash decreases the chloride ion migration coefficient very significantly from 7 to 90 d. However, the difference between the control and the 50% fly ash replacement batches also decreases very significantly with time.
+
+The replacement of 25% cement with glass powder
+
+increases the chloride ion megaton coefficient at 7 d, shows no effect at 28 d and decreases the chloride ion megaton coefficient at 180 d. As the glass replacement level increased to 50%, it further increases the chloride ion megaton coefficient at 7 d. However, it decreases very quickly from 7 to 28 d and the chloride ion migration coefficient of the concrete with 50% glass replacement even shows significantly lower chloride ion migration coefficient than the control batch at 28 d, even it does not change with time from 28 to 90 d.
+
+The replacement of the cement with 5% or 10% silica fume do not obviously change the chloride ion migration coefficient at 7 d, but it decreases significantly from 7 to 28 d. No obvious change could be observed when the age is increased from 28 to 90 d, the replacement of 10% cement with silica fume always shows lower chloride ion migration coefficient than the 5% replacement from 7 to 90 d. The results indicate that silica fume is beneficial to both strength improvement and reduction in chloride ion migration through the concrete.
+
+Although the strength of the concrete with 50% glass powder replacement is much lower than those of the concrete containing 5% or 10% silica fume at 90 d, they show almost the same chloride ion migration coefficient. This can be explained that the concrete with 50% glass powder still has a high porosity, but has very low portion of continuous pores, which is contributed to the transport of mass within concrete. From strength development, it
+
+![Figure 3: Four graphs (a, b, c, d) showing the effect of different supplementary cementing materials on chloride ion migration coefficient in lightweight aggregate concrete. The y-axis for all graphs is 'Chloride migration coefficient/(×10⁻¹² m²/s)' ranging from 0 to 100. The x-axis for all graphs is 'Age/day' ranging from 0 to 100. Each graph compares three series: control (diamond), with 25% slag (square), and with 50% slag (triangle).](9df11121dce75cf8f86a97e7d2840bd5_img.jpg)
+
+Figure 3 consists of four sub-graphs (a, b, c, d) showing the chloride ion migration coefficient over time (0 to 100 days) for different supplementary cementing materials. The y-axis is 'Chloride migration coefficient/(×10<sup>-12</sup> m<sup>2</sup>/s)' and the x-axis is 'Age/day'.
+
+- Graph (a):** Replacement of 25% cement with glass powder. The control series starts at ~42, 25% slag at ~38, and 50% slag at ~35. All series show a slight decrease over time, with 50% slag being the lowest at 90 days (~10).
+- Graph (b):** Replacement of 25% cement with coal fly ash. The control series starts at ~68, 25% slag at ~40, and 50% slag at ~70. The 50% slag series shows a sharp decrease to ~30 by 28 days, while the others decrease more gradually.
+- Graph (c):** Replacement of 25% cement with 50% coal fly ash. The control series starts at ~60, 25% slag at ~42, and 50% slag at ~90. The 50% slag series drops sharply to ~10 by 28 days, while the others decrease more gradually.
+- Graph (d):** Replacement of 25% cement with silica fume. The control series starts at ~42, 5% slag at ~35, and 10% slag at ~38. All series show a significant decrease by 28 days, with the 10% slag series remaining the lowest at 90 days (~10).
+
+Figure 3: Four graphs (a, b, c, d) showing the effect of different supplementary cementing materials on chloride ion migration coefficient in lightweight aggregate concrete. The y-axis for all graphs is 'Chloride migration coefficient/(×10⁻¹² m²/s)' ranging from 0 to 100. The x-axis for all graphs is 'Age/day' ranging from 0 to 100. Each graph compares three series: control (diamond), with 25% slag (square), and with 50% slag (triangle).
+
+Fig.3 Effect of different supplementary cementing materials on chloride ion migration coefficient in lightweight aggregate concrete
+
+can be seen that the concrete with 50% slag develops strength much faster than the concrete with 50% glass powder. However, the latter demonstrates lower chloride ion migration coefficient than the former at 28 and 90 d. This means that the use of slag can more effectively reduce the total porosity, but less effectively reduce the portion of continuous pores of the concrete than glass powder. Thus, the use of glass powder is very effective in reducing the continuous pores and the chloride ion migration of the concrete.
+
+### 3.3 Alkali-aggregate reaction
+
+The main concern for the use of glass powder as a cement replacement in concrete is alkali-aggregate reaction expansion if the aggregates are potential alkali-reactive. Fig.4 shows the expansion of mortar bars containing reactive Spratt sand and different replacements of portland cement with the glass powder. The expansion of mortar bar decreases as the glass replacement level increases. One possible explanation is that the highly reactive glass powder would react with lime and form a calcium silicate hydrate (C-S-H) with a low  $C/S$  ratio, which retains some alkalis within the C-S-H and decreases the available amount of alkalis for alkali-aggregate reactions. With respect to this reactive aggregate, it seems that it requires a replacement of 50% cement with the glass powder to reduce the expansion below 0.1% as specified in ASTM C1260 and CSA 23.2-25A.
+
+![Fig.4 Effect of glass powder replacement levels on AAR expansion. The graph plots Expansion (%) on the y-axis (0.00 to 1.00) against Time/day on the x-axis (0, 7, 14, 21, 28). Five data series are shown: Control (x), 10% glass powder (triangle), 20% glass powder (circle), 30% glass powder (square), and 50% glass powder (diamond). All series show increasing expansion over time, with the 50% glass powder series showing the lowest expansion, reaching approximately 0.15% at 21 days.](6bbc398f520a7bcc5491cab18d3e4cac_img.jpg)
+
+Fig.4 Effect of glass powder replacement levels on AAR expansion. The graph plots Expansion (%) on the y-axis (0.00 to 1.00) against Time/day on the x-axis (0, 7, 14, 21, 28). Five data series are shown: Control (x), 10% glass powder (triangle), 20% glass powder (circle), 30% glass powder (square), and 50% glass powder (diamond). All series show increasing expansion over time, with the 50% glass powder series showing the lowest expansion, reaching approximately 0.15% at 21 days.
+
+Fig.4 Effect of glass powder replacement levels on AAR expansion (cement  $\text{Na}_2\text{O}_c=0.90\%$ )
+
+The complete reaction of the 20% glass powder might consume most of the free  $\text{Ca}(\text{OH})_2$  in the system. Microstructural observation under a scanning electron microscope could obviously observe the improvement of interfacial zone between cement paste and aggregate, and the consumption of free lime<sup>[10]</sup>. As more glass powder is used to replace cement, more alkalis and  $\text{Ca}^{2+}$  will be incorporated into the pozzolanic reaction product C-S-H, which results in lower tendency for alkali-aggregate reaction and the associated expansion.
+
+### 3.4 Effect of aggregate on AAR expansion
+
+As expected, the use of lightweight expanded clay together with ground glass powder shows little expansion, as shown in Fig.5, which is much lower than the suggested criteria 0.1% and would not result any potential deleterious effects on the properties of the concrete. The results in Fig.5 also indicate that the expansion increases as the reactive sand replacement increases. As 2/3 of reactive sand is replaced by lightweight sand, the expansion is greatly reduced from 0.2% down to 0.06% at 14 d, which is well below 0.1% criterion. This indicates that the use of proper amount of porous lightweight aggregates can effectively reduce the expansion induced from alkali-aggregate reactions. It is well known that the use of crushed normal consumer glass as concrete aggregate cause large expansion<sup>[15-17]</sup>. However, the concrete made with porous lightweight aggregate made from waste consumer glasses does not show any expansion or cracking due to the porous structure of the aggregates, which is able to accommodate alkali-aggregate reaction products<sup>[18, 19]</sup>. Actually, the volume of lightweight aggregate is greater than 60% of the total volume of aggregate in lightweight concrete. This means that a replacement of cement with 20% or more glass powder may not cause deleterious expansion for lightweight concrete.
+
+![Fig.5 Effect of lightweight aggregate replacement on AAR expansion of mortar bars. The graph plots Expansion/% on the y-axis (0.00 to 0.60) against Time/day on the x-axis (0, 7, 14, 21, 28). Four data series are shown: 20% glass powder + 100% Lwt sand (x), 20% glass powder + 2/3 Lwt sand + 1/3 Spratt sand (circle), 20% glass powder + 1/3 Lwt sand + 2/3 Spratt sand (triangle), and 20% glass powder + 100% Spratt sand (square). The 20% glass powder + 100% Lwt sand series shows the highest expansion, reaching approximately 0.35% at 21 days, while the 20% glass powder + 100% Spratt sand series shows the lowest expansion, reaching approximately 0.06% at 14 days.](1a6d75c94d3fd49936527eadd25e9278_img.jpg)
+
+Fig.5 Effect of lightweight aggregate replacement on AAR expansion of mortar bars. The graph plots Expansion/% on the y-axis (0.00 to 0.60) against Time/day on the x-axis (0, 7, 14, 21, 28). Four data series are shown: 20% glass powder + 100% Lwt sand (x), 20% glass powder + 2/3 Lwt sand + 1/3 Spratt sand (circle), 20% glass powder + 1/3 Lwt sand + 2/3 Spratt sand (triangle), and 20% glass powder + 100% Spratt sand (square). The 20% glass powder + 100% Lwt sand series shows the highest expansion, reaching approximately 0.35% at 21 days, while the 20% glass powder + 100% Spratt sand series shows the lowest expansion, reaching approximately 0.06% at 14 days.
+
+Fig.5 Effect of lightweight aggregate replacement on AAR expansion of mortar bars
+
+## 4 Conclusions
+
+The replacement of cement with 25% glass powder slightly decreased the strengths at 7 and 28 d, but showed no effect at 90 d, a replacement with 25% glass powder significantly decreased the strength from 7 to 90 d. Among the four supplementary cementing materials, silica fume was the most effective in improving both the strength and chloride penetration resistance of the concrete, while ground glass powder was much more effective than blast furnace slag and coal fly ash in improving the chloride penetration resistance of the concrete.
+
+The alkali-aggregate reaction expansion of mortars containing ground glass powder decreased as the glass replacement level increased. It required a 50% replacement of cement with ground glass in order to control the expansion on the mortars below 0.1%. ASR expansion of mortars could be reduced by partial replacement of reactive aggregate with porous lightweight aggregate. It required a 60% replacement by volume in order to reduce the expansion of the mortars containing glass powder below 0.1%. The volume of lightweight aggregate is greater than 60% of the total volume of aggregate in lightweight concrete. This means that a replacement of cement with 20% or more glass powder may not cause deleterious expansion for lightweight concrete.
+
+## References
+
+- [1] ACI 213-03, *Guide for Structural Lightweight Aggregate Concrete*[S]. American Concrete Institute, Farmington Hills, Michigan, 2006
+- [2] Kowalsky M J, Priestley M J N, Seible F. Shear and Flexural Behaviour of Lightweight Concrete Bridge Columns in Seismic Regions[J]. *ACI Structural Journal*, 1999, 96(1): 136-143
+- [3] Holm T A, Bremner T W, Newman J B. Lightweight Aggregate Concrete Subject to Severe Weathering[J]. *Concrete International: Design and Construction*, 1984, 6(6): 49-54
+- [4] Lydon F D. Observations on the Density and Quality of Concrete[J]. *International Journal of Cement Composites and Lightweight Concrete*, 1987, 9(4): 205-216
+- [5] Chia K S, Zhang M H. Water Permeability and Chloride Penetrability of High-strength Lightweight Aggregate Concrete[J]. *Cement and Concrete Research*, 2002, 32(4): 639-645
+- [6] Bentur A, Igarashi S, Kovler K. Prevention of Autogenous Shrinkage in High Strength Concrete By Internal Curing Using Wet Lightweight Aggregates[J]. *Cement and Concrete Research*, 2001, 31(11): 1587-1591
+- [7] Shi C, Wu Y. Mix Design and Properties of Self-Consolidating Lightweight Concrete Containing Glass Powder[J]. *ACI Materials Journal*, 2005, 102(5): 355-363
+- [8] Dyer T D, Dhir R K. Chemical Reactions of Glass Cullet Used as Cement Component[J]. *Journal of Materials in Civil Engineering*, 2001, 13(6): 412-417
+- [9] Shi C, Wu Y, Riefler C, *et al*. Characteristics and Pozzolanic Reactivity of Glass Powders[J]. *Cement and Concrete Research*, 2005, 35(5): 987-993
+- [10] Shi C, Wu Y, Shao Y, Riefler C. *Alkali-Aggregate Reaction Expansion of Mortars Containing Glass Powders*[C]. In: Tang M, Deng M. Proceedings of the 12th International Conference on Alkali-Aggregate Reaction in Concrete. Beijing: International Academic Publisher, 2004: 789-795(in Chinese)
+- [11] ACI 211.2. *Standard Practice for Selecting Proportions for Structural Lightweight Concrete*[S]. American Concrete Institute, Farmington Hill, Michigan, 2003
+- [12] NT Build 492. *Chloride Migration Coefficient from Non-steady-state Migration Experiments*[S]. NORDTEST, Espoo, 2002
+- [13] CSA A23.2-25A. *Test Method for Detection of Alkali-Silica Reactive Aggregate by Accelerated Expansion of Mortar Bars*, CSA A23.2-00 *Methods of Test for Concrete*[S]. Canadian Standards Association, 2000
+- [14] ASTM C1202. *Electrical Indication of Concrete's Ability to Resist Chloride Ion/Penetration*, *Annual Book of ASTM Standards*[S]. C04.02, Concrete and Aggregates, American Society for Testing and Materials, 2002
+- [15] Schmidt A, Saia W H F. Alkali-aggregate Reaction Tests on Glass used for exposed Aggregate Wall Panel Work[J]. *ACI Materials Journal*, 1963, 60: 1235-1236
+- [16] Johnston C D. Waste Glass as Coarse Aggregate for Concrete[J]. *Journal of Testing and Evaluation*, 1974, 2(5): 344-350
+- [17] Meyer C, Baxter S, Jin W. Alkali-aggregate Reaction in Concrete with Waste Glass as Aggregate, Proceedings of 4<sup>th</sup> Materials Engineering Conference: Materials for the New Millennium[J]. *ASCE, Reston*, 1996, 1388-1397
+- [18] Collins R J, Bareham P D. Alkali-silica Reaction: Suppression of Expansion Using Porous Aggregate[J]. *Cement and Concrete Research*, 1987, 17: 89-96
+- [19] Ducman V, Mladenović A, Šuput J S. Lightweight Aggregate Based on Waste Glass and its Alkali-silica Reactivity[J]. *Cement and Concrete Research*, 2002, 32: 223-226

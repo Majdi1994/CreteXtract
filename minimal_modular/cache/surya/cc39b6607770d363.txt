@@ -1,0 +1,811 @@
+
+
+![Check for updates button](2dfa6ac3edfe874f68aa0cbccaa42322_img.jpg)
+
+Check for updates button
+
+![ASCE logo](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+ASCE logo
+
+# Influence of Metakaolin and Silica Fume on the Mechanical and Durability Performance of High-Strength Concrete Made with 100% Coarse Recycled Aggregate
+
+Uma Shankar Biswal<sup>1</sup> and Pasla Dinakar<sup>2</sup>
+
+**Abstract:** There is a strong need for a sustainable and ecofriendly approach from the construction industry toward mitigating climate change, as it is one of the critical sectors accountable for exploiting natural reserves and generating greenhouse gases. In order to resolve this issue, various supplementary cementitious materials (SCMs) and artificial aggregates are now in use. The use of recycled aggregate (RA) also seems to be a possible alternative to natural aggregate. However, the practical utilization of RA is rare. The amount of porous attached mortar and the source of the RA determines the quality of RA concrete (RAC). In this study, efforts were made to improve the quality of high-strength RAC, made with 100% RA, by incorporating metakaolin (MK) and silica fume (SF) using the well-known two-stage mixing approach (TSMA). In addition, DIN standards were followed to obtain the maximum particle packing of the aggregate. In total, 10 types of RAC were mixed—two comprising RACs at water-to-binder (w:b) ratios of 0.25 and 0.35, and eight mixes for obtaining a high-strength RAC. Both MK and SF were incorporated into those eight mixes at 10% and 15% replacement levels and w:b ratios of 0.25 and 0.35. The synergistic effects on fresh and hardened RACs, and their durability performance, considering DIN standards, the TSMA, and SCMs, were addressed. In this context, a comparative analysis showed positive results for using SF and MK in RAC, bearing in mind its mechanical and durability performance. DOI: 10.1061/(ASCE)HZ.2153-5515.0000687. © 2022 American Society of Civil Engineers.
+
+**Author keywords:** High-strength recycled aggregate concrete; Two-stage mixing approach; Waste management; Metakaolin; Silica fume.
+
+## Introduction
+
+Concrete is the most consumed artificial substance in the world, and the aggregates in it occupy around 70% of the volume. In previous times, these aggregates were assumed to be only volume-filling materials that contributed little to the strength of the concrete (Alexander and Mindess 2005; Neves et al. 2015). However, there is now a need to replace natural aggregates (NAs) with artificial ones in order to protect natural resources from overexploitation, and this indeed has a great impact on the strength of concrete (İpek et al. 2020). For example, when NA is completely replaced with recycled aggregate (RA), it significantly reduces the strength of the concrete (Behera et al. 2014; Duan and Poon 2014; Fathifazl et al. 2009). Therefore, most countries have only allowed the restricted use of RA by imposing certain regulations and procedures (Tam et al. 2018). The primary factor behind this restricted utilization lies in its lower-quality characteristics compared with NA, such as high water absorption, low density, and poor grading. Previous research has found that porous attached mortar is responsible for these quality issues (Tam et al. 2018; Wang et al. 2016; Zhou and Chen 2017).
+
+Researchers have made various attempts to make up for the performance of RA and to increase its replacement level in concrete. For example, RA performance can be enhanced either by removing the
+
+adhered mortar through physical, mechanical, and/or chemical treatments, or by strengthening the adhered mortar by covering the surface of the RA with cement slurry or solutions of pozzolanic materials (Kou and Poon 2012), treating it with polymer emulsions (Spaeth and Djerbi Tegguer 2013), and incorporating bacteria in the concrete (Sahoo et al. 2016). In addition, changes to standard mixing methods, such as the two-stage mixing approach (TSMA), the triple-mixing method, and the mortar-mixing approach, have produced substantial improvements to the properties of RA concrete (RAC) by forming a thin layer of cement, or a pozzolanic coating, on the surface of the RA, thereby reducing the porosity of the RA and enhancing the quality of the interfacial transition zone (ITZ) (Kong et al. 2010; Xuan et al. 2016). Furthermore, it has been found that combining RA and NA, depending on their gradation, is an effective way to increase the replacement level of RA in concrete (Bui et al. 2017). Other fruitful methods of manufacturing RAC with strength properties comparable with those of NA concrete (NAC) include the use of water-reducing admixtures and a slightly higher cement content (Beltrán et al. 2014; Sahoo et al. 2020).
+
+In addition, it has been found that the mechanical properties of RAC can be boosted by the incorporation of basalt fibers (Lu et al. 2020), steel fibers (Gao et al. 2017), glass fibers (Mlv and Pancharathi 2007), polypropylene fibers (Akça et al. 2015), and waste-plastic strips (Sobhan and Mashhad 2000) into the mix. Moreover, the characteristics of RAC have been significantly enriched through the incorporation of supplementary cementitious materials (SCMs), such as fly ash (Kou and Poon 2012), slag (Nandanam et al. 2021), rice-husk ash (Tangchirapat et al. 2008), silica fume (SF) (Dilbas et al. 2014), and metakaolin (MK) (Shi et al. 2016), into the mix. The use of mineral additives to improve the performance of RACs has been proven to be practicable, as many of the techniques mentioned require extra energy and time.
+
+High-strength concrete (HSC), with its lower water-to-binder (w:b) ratio, has been extensively used in recent decades because
+
+<sup>1</sup>Ph.D. Scholar, School of Infrastructure, Indian Institute of Technology Bhubaneswar, Bhubaneswar 752050, India. Email: usb10@iitbbs.ac.in
+
+<sup>2</sup>Associate Professor, School of Infrastructure, Indian Institute of Technology Bhubaneswar, Bhubaneswar 752050, India (corresponding author). Emails: pdinakar@rediffmail.com, pdinakar@iitbbs.ac.in
+
+Note. This manuscript was submitted on July 27, 2021; approved on November 11, 2021; published online on January 25, 2022. Discussion period open until June 25, 2022; separate discussions must be submitted for individual papers. This paper is part of the *Journal of Hazardous, Toxic, and Radioactive Waste*, © ASCE, ISSN 2153-5493.
+
+of its excellent workability and high strength (Gjørv 2008; Shen et al. 2021). Nevertheless, HSC mixes require a lot of cement, which emits carbon dioxide ( $\text{CO}_2$ ) gas in the calcination process during its manufacture. This negatively impacts the environment. The use of an optimal quantity of SCMs, such as SF and MK, reduces the quantity of cement required and improves the concrete quality (Acordi et al. 2020; Owaid et al. 2012).
+
+The calcining of high-quality kaolinite clay at temperatures ranging from 600°C to 900°C produces MK (Rashad 2013, 2015), which is regarded as an ecofriendly material because it emits less  $\text{CO}_2$  during production than cement (Badogiannis et al. 2015). Its use in HSC increases its durability properties, such as penetrability (chloride ingress, gas permeability, and water absorption) (Khatib et al. 2018; Narmatha and Felixkala 2016). The beneficial impact of MK is based on its filler effect, the acceleration of cement hydration, and its pozzolanic effect. When MK is used as a partial replacement in concrete, it absorbs the calcium hydroxide  $[\text{Ca}(\text{OH})_2]$  released during cement hydration and enhances the properties of the concrete by creating additional Ca silicate hydrate (C–S–H) gel. This accelerates the hydration process, which leads to a significant improvement in strength at an early stage. In addition, the finer MK particles cause pore refining, leading to a decrease in the diffusion of chloride ions, water, air, acid, and sulfates into the concrete (Brooks and Megat Johari 2001; Kadri et al. 2011). On the other hand, as a kind of industrial byproduct, SF is widely used in HSC for various reasons, such as improved mechanical and durability properties, through its pozzolanic activity (Sharaky et al. 2019; Villar-Cociña et al. 2020).
+
+Limited information is available on the influence of RA on high-performance concrete (Andreu and Miren 2014; Kou and Poon 2015). In addition, data on the influence of MK and SF on the behavior of high-strength RAC are scarce. Consequently, this study primarily focused on the development of high-strength RAC by utilizing 100% coarse RA, along with SF, and MK. The study also assessed variations in the mechanical and durability characteristics of RAC, so that it can be used in real-time construction with greater confidence.
+
+## Materials and Methods
+
+### Materials
+
+Ordinary Portland cement (OPC) 53 grade, following the requirements of IS:269:2015 (IS:269, BIS 2015), was used in the study. The SCMs included SF and MK. The OPC was partially replaced with SF and MK at 10% and 15% by weight, respectively. The physical properties of OPC, SF, and MK are given in Table 1. A scanning electron microscope (SEM) analysis of OPC, SF, and MK was performed using a Zeiss Merlin compact field emission SEM in order to study their surface morphologies. Backscattered SEM images of OPC, SF, and MK are displayed in Figs. 1(a–f). From the SEM images, it can clearly be seen that the particles of OPC and MK are relatively angular in shape and exhibit asymmetric grains, whereas the particles of SF are symmetrical and spherical in shape. In addition, the particles of SF and MK are much smaller than those of OPC, as confirmed by observing the specific surface area reported in Table 1.
+
+An energy dispersive spectroscopy (EDS) analysis was performed using the SEM with an Oxford Instruments EDS attachment. The spectra of OPC, SF, and MK thus obtained are shown in Figs. 1(b, d, and f), respectively. These images indicate that the primary elements present in OPC are Ca, oxygen (O), silicon (Si), and carbon (C); in SF, they are O, Si, and C; and in MK,
+
+**Table 1.** Properties of cementitious materials
+
+| Serial No. | Property studied      | Unit                   | OPC   | SF           | MK     |
+|------------|-----------------------|------------------------|-------|--------------|--------|
+| 1          | Color                 | —                      | gray  | Bluish black | Cream  |
+| 2          | Bulk density          | $\text{kg}/\text{m}^3$ | 1,135 | 570          | 356    |
+| 3          | Moisture              | %                      | <0.1  | <0.1         | <0.21  |
+| 4          | Specific gravity      | —                      | 3.14  | 2.19         | 2.59   |
+| 5          | Specific surface area | $\text{m}^2/\text{kg}$ | 324   | 21,000       | 15,000 |
+
+they are O, C, Si, and aluminum (Al). The respective weight percentages of the various elements found in OPC, SF, and MK are presented in Table 2.
+
+An X-ray powder diffraction (XRD) analysis of MK and SF was performed using a Bruker D8 Advance diffractometer to determine the crystal structure. The XRD patterns of MK and SF are illustrated in Figs. 2 and 3, respectively. A peak of quartz ( $\text{SiO}_2$ ) was found in the MK XRD pattern, confirming the existence of this mineral in crystalline form. The three main crystalline phases found in the MK were quartz, mullite ( $\text{Al}_6\text{O}_{13}\text{Si}_2$ ), and anatase ( $\text{TiO}_2$ ). In addition, a hump was observed between the  $2\theta$  angles from 15° to 32°, indicating the pozzolanic reactivity of MK. In the XRD pattern of SF, a broad hump was identified between the  $2\theta$  angles from 15° to 35°, indicating the amorphous nature of the mineral phases, or glassy phases, which are responsible for the excellent pozzolanic reactivity of SF.
+
+To determine the chemical constituents of OPC, SF, and MK, an X-ray fluorescence (XRF) analysis was performed. It can be understood from Table 3 that SF and MK contain higher percentages of  $\text{SiO}_2$  (94.38% and 53.40%, respectively) than OPC (20.02%), which is mainly responsible for the pozzolanic reaction. The OPC was found to have a greater lime content (64.28%), which is accountable for its hydraulic property, than MK or SF, which contained 0.54% and 0.41%, respectively.
+
+For the present study, two different size fractions of coarse RA (4–10 and 10–20 mm) were used (Fig. 4). Building demolition waste was collected from different sites. Then, samples were carefully chosen, crushed, cleaned, and sieved. The demolition waste was crushed using a single-toggle jaw crusher, followed by a vertical and horizontal shaft impact crusher, which can obtain a high proportion of coarse RAs with much less attached mortar.
+
+Well-graded sand ( $\text{SiO}_2$ ) was collected from the local Mahanadi riverbed, which had a maximum size of 4.75 mm. This sand was used as a fine aggregate (FA) to achieve a well-packed aggregate matrix. The properties of the aggregates are presented in Table 4. The attached mortar content was determined using the heat treatment method developed by De Juan and Gutiérrez (2009). It can be seen from Table 5 that the RA used mainly consisted of crushed concrete pieces. A commercially available superplasticizer (SP), based on polycarboxylate ether (PCE), was used to achieve a constant slump of  $100 \pm 20$  mm in the present study. This SP was used to compensate for the low workability that occurred due to the low w:b ratio and/or SCM.
+
+Tap water, free of all harmful substances and in compliance with IS 10500 (IS-10500, BIS 2012), was used to mix and cure the prepared concrete specimens for this study.
+
+### Mix Proportions
+
+A total of 10 concrete mixes were produced to assess the impact of SF and MK on the properties of RAC. The mixes were made by completely replacing coarse NA with coarse RA at w:b ratios of 0.25 and 0.35. For each w:b ratio, two mixes of RAC were made using OPC, while the other eight mixes were made by substituting the OPC with SF and MK at two replacement levels—10% and
+
+![Figure 1: SEM images and EDS spectra of OPC, SF, and MK.](d9d706121d1c4ba9ad2c793746382361_img.jpg)
+
+Figure 1 consists of six panels arranged in a 3x2 grid, showing SEM images and EDS spectra for three materials: OPC (Ordinary Portland Cement), SF (Silica Fume), and MK (Metakaolin).
+
+**Panel (a):** SEM image of OPC at 5,000X magnification. The image shows a dense, irregular aggregate structure. Technical data: EHT = 20.00 kV, WD = 4.8 mm, Signal A = AsB, Date: 27 Jun 2019, Time: 16:25:51. A scale bar indicates 2 µm.
+
+**Panel (b):** EDS spectrum of OPC. The x-axis represents energy in keV (0 to 20) and the y-axis represents intensity. The spectrum shows peaks for K, Ca, O, C, Si, Fe, Al, F, Mg, S, and Pt. The full scale is 9124 cts with a cursor at 0.000.
+
+**Panel (c):** SEM image of SF at 200X magnification. The image shows spherical particles with bright, reflective centers. Technical data: EHT = 20.00 kV, WD = 5.6 mm, Signal A = AsB, Date: 24 Oct 2019, Time: 12:37:55. A scale bar indicates 100 µm.
+
+**Panel (d):** EDS spectrum of SF. The x-axis represents energy in keV (0 to 20) and the y-axis represents intensity. The spectrum shows peaks for Si, Au, O, Ca, Na, C, K, and Pt. The full scale is 19628 cts with a cursor at 0.000.
+
+**Panel (e):** SEM image of MK at 75.00X magnification. The image shows a fibrous, layered structure. Technical data: EHT = 20.00 kV, WD = 4.2 mm, Signal A = AsB, Date: 13 Jun 2019, Time: 16:15:24. A scale bar indicates 200 nm.
+
+**Panel (f):** EDS spectrum of MK. The x-axis represents energy in keV (0 to 20) and the y-axis represents intensity. The spectrum shows peaks for Ti, Al, Fe, Pt, Ca, Mo, O, Si, S, and Ca. The full scale is 13075 cts with a cursor at 0.000.
+
+Figure 1: SEM images and EDS spectra of OPC, SF, and MK.
+
+**Fig. 1.** SEM images and EDS spectra of: (a and b) OPC; (c and d) SF; and (e and f) MK.
+
+**Table 2.** Weight percentage of different elements identified by EDS analysis
+
+| Material | C     | O     | F    | Mg   | Al    | Si    | S    | K    | Ca    | Fe   | Pt   | Ti   |
+|----------|-------|-------|------|------|-------|-------|------|------|-------|------|------|------|
+| OPC      | 4.67  | 39.68 | 0.11 | 0.73 | 1.72  | 7.42  | 0.36 | 0.29 | 40.71 | 2.66 | 1.65 | —    |
+| SF       | 7.8   | 59.87 | —    | —    | —     | 31.56 | —    | 0.29 | 0.36  | —    | —    | —    |
+| MK       | 19.53 | 54.52 | —    | 0.02 | 11.99 | 12.21 | 0.03 | —    | 0.06  | 0.18 | 1.45 | 0.01 |
+
+![XRD analysis of MK. The plot shows Intensity on the y-axis (0 to 6000) and 2 Theta on the x-axis (0 to 100). The legend indicates MK (solid line), Q-Quartz (Q), M-Mullite (M), and A-Anatase (A). The MK curve shows several peaks, with the most prominent ones labeled Q at approximately 28 degrees, M at 30 degrees, and A at 32 degrees. Other smaller peaks are labeled M, Q, Q, A, Q, M, and Q at various positions between 30 and 70 degrees.](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+XRD analysis of MK. The plot shows Intensity on the y-axis (0 to 6000) and 2 Theta on the x-axis (0 to 100). The legend indicates MK (solid line), Q-Quartz (Q), M-Mullite (M), and A-Anatase (A). The MK curve shows several peaks, with the most prominent ones labeled Q at approximately 28 degrees, M at 30 degrees, and A at 32 degrees. Other smaller peaks are labeled M, Q, Q, A, Q, M, and Q at various positions between 30 and 70 degrees.
+
+**Fig. 2.** XRD analysis of MK.![XRD analysis of SF. The plot shows Intensity on the y-axis (0 to 5000) and 2 theta on the x-axis (20 to 80). The legend indicates SF (solid line) and SiC-Silicon Carbide (SiC). The SF curve shows a broad peak around 25 degrees and several sharp peaks labeled SiC at approximately 35, 55, and 70 degrees.](b7251436a2a3c0d1c00c3e935df2a8f5_img.jpg)
+
+XRD analysis of SF. The plot shows Intensity on the y-axis (0 to 5000) and 2 theta on the x-axis (20 to 80). The legend indicates SF (solid line) and SiC-Silicon Carbide (SiC). The SF curve shows a broad peak around 25 degrees and several sharp peaks labeled SiC at approximately 35, 55, and 70 degrees.
+
+**Fig. 3.** XRD analysis of SF.
+
+15%. Based on the previous literature, these replacement levels have been found to have an optimal effect on the characteristics of RAC. A mixed design for all the concrete mixtures was conducted, considering the aggregates to be in a saturated-surface dry (SSD) state. For practical purposes, air-dried aggregates and extra water were used to maintain the SSD state. Different aggregate proportions were combined based on the recommendation of DIN 1045. The standard DIN B curve was adopted, as it provides better workability and particle packing (Biswal and Dinakar 2021a; Haktanir et al. 2012). The experimental and standard DIN B curves, along with the different fractions, are shown in Fig. 5.
+
+Details of the mix proportions used in the study to produce 1 m<sup>3</sup> of concrete are given in Table 6. The first two digits in the “Mix ID”
+
+**Table 3.** Chemical properties of cementitious materials
+
+| Chemical constituent           | OPC   | SF    | MK    |
+|--------------------------------|-------|-------|-------|
+| wt% (dried samples)            |       |       |       |
+| SiO <sub>2</sub>               | 20.02 | 94.38 | 53.40 |
+| Al <sub>2</sub> O <sub>3</sub> | 4.37  | 0.42  | 39.2  |
+| Fe <sub>2</sub> O <sub>3</sub> | 3.05  | 0.04  | 4.13  |
+| CaO                            | 64.28 | 0.54  | 0.41  |
+| MgO                            | 1.23  | 0.24  | 0.08  |
+| SO <sub>3</sub>                | 1.94  | 0.16  | 0.21  |
+| K <sub>2</sub> O               | 0.41  | 0.53  | 0.50  |
+| Na <sub>2</sub> O              | 0.11  | 0.19  | 0.12  |
+| CaCO <sub>3</sub>              | 3.23  | —     | —     |
+| Equivalent alkali              | 0.34  | —     | —     |
+| Free lime                      | 1.04  | —     | —     |
+| Chloride                       | 0.012 | —     | —     |
+| Loss of ignition               | 1.5   | 1.65  | 0.68  |
+
+column (i.e., 25 and 35) denote the w:b ratios of 0.25 and 0.35, respectively. The following letter, “R”, stands for RA, the next being the binder content, denoted by “C” (contains only OPC), “S” (contains a mixture of OPC and SF) or “M” (contains a mixture of OPC and MK). The last two digits (i.e., 00, 10, or 15) represent 0%, 10%, and 15% by weight SF or MK in the binder. Therefore, for example, Mix ID 35RS10 indicates that the mix contains 0.35 w:b, 100% RA, and 10% SF.
+
+### Sample Preparation and Experimental Methods
+
+For mixing the concrete, the sequence suggested by Biswal and Dinakar (2021b) was followed. A schematic is shown in Fig. 6. The experimental program was divided into two categories—mechanical properties and durability. The mechanical properties were assessed through determining the compressive strength, splitting tensile strength, modulus of elasticity (ME), and drying shrinkage. Surface resistivity, carbonation resistance, the chloride migration coefficient, and the rebar corrosion rate were used to measure the durability performance. For each of these tests, the mean of at least three samples was used to avoid the uncertainty inherent in concrete mixes.
+
+The mechanical properties were determined following ASTM guidelines. For compressive strength, a 100 × 100 × 100-mm cube was tested, as per ASTM C39 (ASTM-C39, ASTM 2010) after 3, 7, 28, and 90 days of curing. Cylinders with diameters of 100 mm and lengths of 200 mm were used to measure the split tensile strength after curing periods of 28 and 90 days, as per ASTM C496 (ASTM-C496, ASTM 1994). The static ME was determined using 150-mm-diameter and 300-mm-long cylinders, as per ASTM C469 (ASTM-C469, ASTM 2002) after 28 and 90 days of curing. The compressive strength, split tensile strength, and *E* tests were conducted on a closed-loop testing-machine unit (Controls Advantest-9). In the process of measuring *E*, the axial deformation resulting from the applied load was assessed using three symmetrically placed extensometers (Fig. 7).
+
+To measure the ionic conductivity of the RAC, a surface resistivity test was carried out using Wenner four-probe equipment on
+
+cylindrical samples with diameters of 100 mm and lengths of 200 mm.
+
+To study the behavior of the concrete in a contaminated chloride environment, a rapid chloride migration test was carried out, in compliance with NT Build 492 (NT Build 492, [NORDTEST 1999](#)), on disc specimens with diameters of 100 mm and lengths of 50 mm, cured for 90 days in normal water (NW). The specimen was split axially after a certain amount of time had passed. A silver nitrate ( $\text{AgNO}_3$ ) solution was sprayed onto one of the freshly split pieces. The visible white silver chloride ( $\text{AgCl}$ ) precipitation was then used to determine the chloride penetration depth, from which the chloride migration coefficient was determined.
+
+To measure the carbonation resistance, a cubic specimen,  $100 \times 100 \times 100$  mm, was placed inside an accelerated carbonation chamber, which maintained 60% relative humidity and 4%  $\text{CO}_2$  gas at a temperature 60°C for 90 days. The samples were then split into two and a phenolphthalein solution was sprayed onto the fresh surfaces to assess the carbonation depth.
+
+To study the corrosion performance of steel, a potentiodynamic polarization technique (Tafel plot), using a potentiostat, was employed to determine the corrosion rate at different concrete ages (Fig. 8). For this test, a steel rod, 8 mm in diameter and 100 mm in length, was placed in the center during the casting of a 100-mm-diameter, 200-mm-long cylinder. These cylindrical samples were kept under two curing conditions—chloride-contaminated water (or saltwater, SW) and NW (i.e., potable). A 3.5% sodium chloride ( $\text{NaCl}$ ) solution was used as the electrolyte in the test. To monitor the test, a  $\text{Ag}/\text{AgCl}$  electrode was used as the reference electrode. This reference electrode was kept near the cylindrical sample (Fig. 8) in order to reduce the IR-drop, ensuring a smooth ionic current flow ([Tait 1994](#)). On both sides of the open circuit potential, a potential of 250 mV was applied with a scan rate of 1 mV/s.
+
+![Figure 4 shows two blue plastic containers filled with coarse recycled aggregates (RAs) of varying sizes. The container on the left is labeled '10-20 mm' and contains larger, more angular stones. The container on the right is labeled '4-10 mm' and contains smaller, more rounded stones.](446fd00eff6eb62c8d5eefa8a8aa3238_img.jpg)
+
+Figure 4 shows two blue plastic containers filled with coarse recycled aggregates (RAs) of varying sizes. The container on the left is labeled '10-20 mm' and contains larger, more angular stones. The container on the right is labeled '4-10 mm' and contains smaller, more rounded stones.
+
+Fig. 4. Samples of coarse RAs of varying sizes.
+
+Table 4. Physical properties of aggregates
+
+| Serial No. | Property                                      | Test method                         | 20 mm | 10 mm | Fine aggregate | IS recommendation  |
+|------------|-----------------------------------------------|-------------------------------------|-------|-------|----------------|--------------------|
+| 1          | Specific gravity                              | IS 2386 (Part III) (IS 2386-3 2016) | 2.33  | 2.31  | 2.63           | —                  |
+| 2          | Water absorption                              | IS 2386 (Part III) (IS 2386-3 2016) | 3.06% | 5.50% | 0.6%           | <10% (IS 456-2000) |
+| 3          | Zone                                          | —                                   | —     | —     | 3              | —                  |
+| 4          | Aggregate impact value (recycled aggregate)   | IS 2386 (Part IV) (IS 2386-4 2016)  | 18%   | —     | —              | <30% (IS 383-2016) |
+| 5          | Aggregate crushing value (recycled aggregate) | IS 2386 (Part IV) (IS 2386-4 2016)  | 20%   | —     | —              | <30% (IS 383-2016) |
+| 6          | Attached mortar content                       | —                                   | 12.5% | 13.5% | —              | —                  |
+
+## Results and Discussion
+
+### Fresh Properties and Density
+
+The fresh properties, such as workability and plastic density, of the RAC were monitored immediately after mixing. The tested slump results for the different mixes are shown in Fig. 9. Since the slump value was fixed, the amount of SP in the mix was varied. It can be inferred from Fig. 9 that, with the addition of SF at a particular w/b ratio, the SP requirement increased, which is due to the high surface area of SF. A similar result has already been reported in previous studies ([Güneyisi et al. 2012](#); [Mazloom et al. 2004](#)).
+
+Similarly, the addition of MK in the mix reduced the workability of the RAC. It also required more SP to achieve the target slump value, which may be due to the asymmetrical, irregular, and finer particles of the MK ([Bai et al. 1999](#)). This reduced workability of the RAC with the incorporation of MK at higher w/b ratios has also been noted previously by Muduli and Mukharjee ([2019](#)). In addition, it can be observed that the requirement of SP is less for SF than for MK, which may be due to the SF particles being spherical, causing a ball-bearing effect.
+
+The variation in the density of the RAC is shown in Fig. 10. It can be seen that the density was reduced when OPC was replaced with SF in the concrete mix. A similar result was observed when the OPC was replaced with MK. This decrease in density was due to a reduction in the OPC content, which had the highest specific gravity among the mix constituents. The density was also reduced when the w/b ratio was increased. Because the specific gravity of SF is lower than for MK, the reduction in density was observed more in the case of SF than in MK. At 10% and 15% replacements of OPC with SF, the density decreased by 1.5% and 1.3%, respectively, at a w/b ratio of 0.25, while at a 0.35 w/b ratio, the density reductions were 1.5% and 0.8%, respectively. In the case of 10% and 15% replacements of OPC with MK, the density decreased by 0.7% and 0.4%, respectively, at a w/b ratio of 0.25, while at a w/b ratio of 0.35, the density reductions were 0.6% and 0.8%, respectively.
+
+### Compressive Strength
+
+The compressive strength results obtained for the different RAC mixes are shown in Fig. 11. After 3 days of curing at a 0.25 w/b ratio, it was observed that the compressive strength of all the RACs containing SCMs (25RS10, 25RS15, 25RM10, and 25RM15) was higher than for the RAC without SCMs (25RC00). In the case of 25RS10 and 25RS15, the compressive strength values came out to be 47.91 and 47.98 MPa, respectively, which were higher than the compressive strength of 25RC00, which came out to be 45 MPa. Moreover, in the case of 25RM10 and 25RM15, the compressive strength was found to be 59.86 and 50.43 MPa, respectively. A similar increase in compressive strength after 3 days has also been reported by Abd Elhakam et al. ([2012](#)) and Pedro et al. ([2017](#)). This increase could be due
+
+to a reduction in porosity of the RAC caused by the addition of ultrafine SCM particles.
+
+After 7 days, the compressive strength values of 25RS10 and 25RS15 came out to be 47.91 and 47.98 MPa, respectively—higher (6.4% and 6.62%) than the compressive strength of 25RC00, which came out to be 45 MPa. In the case of 25RM10 and 25RM15, the compressive strength increased by 33% and 12.06% to attain compressive strength values of 59.86 and 50.43 MPa, respectively.
+
+After 28 days, the compressive strength had also increased in all RACs. Small compressive strength rises were observed in 25RS10 (59.18 MPa) and 25RS15 (61.45 MPa) when compared with 25RC00 (57.83 MPa). However, in the case of 25RM10 and 25RM15, there was a significant increase in compressive strength (66.43 and 65.03 MPa, respectively). This is due to the pozzolanic effect of SCMs, in which the SCM interacts with  $\text{Ca}(\text{OH})_2$  to produce a C–S–H gel that provides additional strength. It was also
+
+noted that the compressive strength decreased with an increase in the amount of MK from 10% to 15%. This may be due to the clin-ker dilution effect (Dinakar et al. 2013; Khatib et al. 2018).
+
+After 90 days, the compressive strength rose even higher, reaching 61.26 MPa for 25RS10 and 63.00 MPa for 25RS15, when compared with 25RC00 (60.03 MPa). In the case of 25RM10 and 25RM15, a significant increase in compressive strength values was also observed (71.67 and 68.21 MPa, respectively).
+
+It can be inferred from the findings that high-strength ( $> 70$  MPa) RACs can be developed by incorporating 10% MK.
+
+Similarly, for w/b ratios of 0.35, with the inclusion of SCMs, there was a rise in compressive strength for all ages. The influence was minimal in the initial ages, intensifying at later ages due to further hydration and pozzolanic reactions. With the inclusion of SCM, a maximum compressive strength of 55.16 MPa was recorded for 35RM15. While the RAC containing SF showed a maximum compressive strength of 51.43 MPa, for 35RS15, this was observed at 90 days, which is 6.4% more than 35RC00, which had a compressive strength of 48.32 at the same age. The optimum values for SF and MK in the RACs made with w/b ratios of 0.35 were 15%, while this was 10% for the NACs (Çakır and Sofyanlı 2015).
+
+### Split Tensile Strength
+
+The split tensile strength values obtained for the concretes are illustrated in Fig. 12. The results indicate that RACs with w/b ratios of 0.25 and containing 15% SF had a significant impact on both the 28- and 90-day split tensile strength values. The maximum split tensile strength values obtained were 4.55 and 5.21 MPa, respectively, after 28 and 90 days of curing for 25RS15. Overall, the addition of MK positively impacted the 28-day split tensile strength. The maximum value obtained for 25MK10 was 4.32 MPa. However, further increasing the MK amount by 5% decreased the split tensile strength value to 4.11 MPa. This is due to the clin-ker dilution effect. Considering RACs with w/b ratios of 0.35, the split tensile strength values after 28 days of curing were 2.83 and 2.91 MPa for 35RS10 and 35RS15, respectively, compared with 2.63 MPa obtained for 35RC00. After 90 days of curing, the split tensile strength values for RACs with 10% and 15% SF were 3.25 and 3.33 MPa, respectively, compared with 2.99 MPa for 35RC00. Incorporating MK at 10% or 15% produced marginal improvements in the split tensile strength values at 28 days. The split tensile strength increased from 2.63 to 3.08 MPa and 3.14 MPa for 35MK10 and 35MK15, respectively. The 90-day split tensile strength values were 3.44 and 3.43 MPa for 35MK10 and 35MK15, respectively.
+
+The split concrete samples are shown in Fig. 13, where it can be seen that the RAC samples with w/b ratios of 0.25 exactly mirror
+
+**Table 5.** Constituents of coarse RA
+
+| Description                                                           | Wt% RCA |
+|-----------------------------------------------------------------------|---------|
+| Crushed concrete pieces, masonry mortar                               | 87      |
+| Unbound aggregates                                                    | 8       |
+| Clay masonry units (i.e., bricks and tiles)                           | 1.4     |
+| Other: Clay and soil, wood, plastic and rubber, metal, gypsum plaster | 0.12    |
+
+![Figure 5: A graph showing the cumulative percentage passing of aggregates versus sieve size (mm) on a log scale. The y-axis is 'Cumulative Percentage Passing (%)' from 0 to 100. The x-axis is 'Sieve Size (mm)' on a log scale from 0.1 to 35. Two curves are plotted: a solid line with square markers for 'Standard 'DIN B' curve' and a dashed line with diamond markers for 'Experimental Combined grading'. The legend also specifies the aggregate fractions: 20mm-30%, 10mm-34%, and Sand-36%. The experimental curve shows a higher percentage passing at finer sieve sizes compared to the standard curve.](096d7a8a21933900dad68d82ae8a97fb_img.jpg)
+
+Figure 5: A graph showing the cumulative percentage passing of aggregates versus sieve size (mm) on a log scale. The y-axis is 'Cumulative Percentage Passing (%)' from 0 to 100. The x-axis is 'Sieve Size (mm)' on a log scale from 0.1 to 35. Two curves are plotted: a solid line with square markers for 'Standard 'DIN B' curve' and a dashed line with diamond markers for 'Experimental Combined grading'. The legend also specifies the aggregate fractions: 20mm-30%, 10mm-34%, and Sand-36%. The experimental curve shows a higher percentage passing at finer sieve sizes compared to the standard curve.
+
+**Fig. 5.** Combined grades of aggregates used in the investigation.
+
+**Table 6.** Details of mix proportions used in this study
+
+| Mix ID | W:b  | OPC (kg/m <sup>3</sup> ) | SF (kg/m <sup>3</sup> ) | MK (kg/m <sup>3</sup> ) | Aggregates in kg/m <sup>3</sup> |       |              | Free water (kg/m <sup>3</sup> ) | SP (wt% binder) |
+|--------|------|--------------------------|-------------------------|-------------------------|---------------------------------|-------|--------------|---------------------------------|-----------------|
+|        |      |                          |                         |                         | 20 mm                           | 10 mm | Natural sand |                                 |                 |
+| 25RC00 | 0.25 | 680                      | 0                       | 0                       | 415                             | 466   | 562          | 170                             | 0.30            |
+| 35RC00 | 0.35 | 480                      | 0                       | 0                       | 458                             | 514   | 620          | 170                             | 0.25            |
+| 25RS10 | 0.25 | 612                      | 68                      | 0                       | 408                             | 459   | 553          | 170                             | 0.40            |
+| 25RS15 | 0.25 | 578                      | 102                     | 0                       | 405                             | 455   | 549          | 170                             | 0.45            |
+| 35RS10 | 0.35 | 437                      | 49                      | 0                       | 453                             | 509   | 614          | 170                             | 0.35            |
+| 35RS15 | 0.35 | 413                      | 73                      | 0                       | 451                             | 507   | 611          | 170                             | 0.40            |
+| 25RM10 | 0.25 | 612                      | 0                       | 68                      | 412                             | 462   | 558          | 170                             | 0.32            |
+| 25RM15 | 0.25 | 578                      | 0                       | 102                     | 410                             | 461   | 555          | 170                             | 0.60            |
+| 35RM10 | 0.35 | 437                      | 0                       | 49                      | 456                             | 512   | 617          | 170                             | 0.45            |
+| 35RM15 | 0.35 | 413                      | 0                       | 73                      | 455                             | 511   | 616          | 170                             | 0.5             |
+
+![Schematic diagram of the TSMA mix design procedure. The process starts with 'FA + RCA' in a blue circle, followed by a blue plus sign with '60s mixing' below it. This is followed by '1/2 Water' in a blue circle, another blue plus sign with '60s mixing' below it, then 'Cement + SCM' in a blue circle, a blue plus sign with '30s mixing' below it, '1/2 Water and SP' in a blue circle, a blue plus sign with '120s mixing' below it, and finally 'RAC' in a blue circle.](fc46871d72c65d3381d9201646d23439_img.jpg)
+
+Schematic diagram of the TSMA mix design procedure. The process starts with 'FA + RCA' in a blue circle, followed by a blue plus sign with '60s mixing' below it. This is followed by '1/2 Water' in a blue circle, another blue plus sign with '60s mixing' below it, then 'Cement + SCM' in a blue circle, a blue plus sign with '30s mixing' below it, '1/2 Water and SP' in a blue circle, a blue plus sign with '120s mixing' below it, and finally 'RAC' in a blue circle.
+
+**Fig. 6.** Schematic diagram of the TSMA used in this study. (Reprinted from *Cleaner Engineering Technology*, Vol. 5, U. S. Biswal and P. Dinakar, “A mix design procedure for fly ash and ground granulated blast furnace slag based treated recycled aggregate concrete,” 100314, © 2021, with permission from Elsevier.)
+
+![A photograph of the experimental setup for ME testing. It features two 'CONTROLS' brand testing machines. One machine is on the left, with a computer monitor displaying data. The other machine is on the right, with a sample being tested inside its transparent chamber. Various cables and sensors are connected to the machines.](1dba94e9a65ea5fbd805e44a5a2c8cd5_img.jpg)
+
+A photograph of the experimental setup for ME testing. It features two 'CONTROLS' brand testing machines. One machine is on the left, with a computer monitor displaying data. The other machine is on the right, with a sample being tested inside its transparent chamber. Various cables and sensors are connected to the machines.
+
+**Fig. 7.** Experimental setup for ME testing.
+
+![A photograph of the test setup for corrosion rate measurement. A concrete specimen is placed inside a transparent container filled with a liquid. A probe is inserted into the specimen. To the right, there is a computer monitor and an 'ACM Instruments Gill AC Guard' power supply unit with its indicator lights visible.](0872c27ab0a48c6e88ef4f09f773872f_img.jpg)
+
+A photograph of the test setup for corrosion rate measurement. A concrete specimen is placed inside a transparent container filled with a liquid. A probe is inserted into the specimen. To the right, there is a computer monitor and an 'ACM Instruments Gill AC Guard' power supply unit with its indicator lights visible.
+
+**Fig. 8.** Test setup for corrosion rate measurement.
+
+one another, which confirms that fracture surface passed through all the available aggregates, including virgin NA. For the RACs with a w:b ratio of 0.35, the failure plane passed through the interface between the virgin NA and the old mortar. Thus, it can be confirmed that the addition of SF and MK to the system improved the quality of the weak ITZ between the old attached and the new mortar.
+
+### Modulus of Elasticity
+
+The ME of RAC mainly depends on the density, volume, and stiffness of the RA. The ME results obtained for different replacement levels of SF and MK at different w:b ratios are shown in Fig. 14.
+
+A negligible impact of SF on the ME was observed after both 28 and 90 days of curing at all replacement levels with a w:b of 0.25.
+
+![A dual-axis bar chart showing fresh properties for different concrete mixes. The x-axis lists the mix IDs: 2.5RC00, 2.5RS10, 2.5RS15, 2.5RM10, 2.5RM15, 3.5RC00, 3.5RS10, 3.5RS15, 3.5RM10, and 3.5RM15. The left y-axis represents 'Slump (mm)' from 0.00 to 120.00. The right y-axis represents 'SP content (% wt of cement)' from 0.00 to 1.14. Light gray bars represent slump, and dark gray bars represent SP content.](112f3fc5dde002caf1c91da443844204_img.jpg)
+
+| MIX ID  | Slump (mm) | SP content (% wt of cement) |
+|---------|------------|-----------------------------|
+| 2.5RC00 | ~100       | ~0.25                       |
+| 2.5RS10 | ~102       | ~0.30                       |
+| 2.5RS15 | ~105       | ~0.35                       |
+| 2.5RM10 | ~100       | ~0.40                       |
+| 2.5RM15 | ~108       | ~0.50                       |
+| 3.5RC00 | ~95        | ~0.15                       |
+| 3.5RS10 | ~100       | ~0.20                       |
+| 3.5RS15 | ~102       | ~0.25                       |
+| 3.5RM10 | ~100       | ~0.30                       |
+| 3.5RM15 | ~102       | ~0.35                       |
+
+A dual-axis bar chart showing fresh properties for different concrete mixes. The x-axis lists the mix IDs: 2.5RC00, 2.5RS10, 2.5RS15, 2.5RM10, 2.5RM15, 3.5RC00, 3.5RS10, 3.5RS15, 3.5RM10, and 3.5RM15. The left y-axis represents 'Slump (mm)' from 0.00 to 120.00. The right y-axis represents 'SP content (% wt of cement)' from 0.00 to 1.14. Light gray bars represent slump, and dark gray bars represent SP content.
+
+**Fig. 9.** Fresh properties obtained from different concrete mixes.
+
+Compared with an initial ME of 29.9 GPa for 25RC00, the ME increased by 0.33% and 1% for 25RS10 and 25RS15, respectively, after 28 days. After 90 days, it increased from 30.5 GPa at 1.64% and 2.62% for 25RS10 and 25RS15, respectively.
+
+In the case of MK replacement, a marginal increase in the ME was observed after both 28 and 90 days of curing at all replacement levels with a w:b ratio of 0.25. Compared with the initial ME of 29.9 GPa for 25RC00, the ME increased by 3.68% and 4.01% for 25RM10 and 25RM15, respectively, after 28 days. After 90 days, a 10% incorporation of MK increased the ME by 5.9% from an initial value of 30.5 GPa for 25RM10. A further 5% increase of MK decreased the ME by 2.4% for 25RM15. Overall, a 15% incorporation of MK in RAC would result in a net increase in ME of 3.27%. The decrease in ME resulting from the 10% to 15% increase in MK incorporation is due to the dilution effect of MK in the system (Qiao et al. 2015). In the end, the maximum ME observed for 25RM10 after 90 days was 32.3 GPa.
+
+In the case of a w:b ratio of 0.35, there was an insignificant impact of SF on the ME after both 28 and 90 days of curing at all replacement levels. Compared with the initial ME of 26.5 GPa for 35RC00, the ME increased by 1.88% and 3.01% for 35RS10 and 35RS15, respectively, after 28 days. After 90 days, the ME increased from 27 GPa by 2.96% and 3.70% for 35RS10 and
+
+![Fig. 10. Fresh densities obtained from different concrete mixes. A bar chart showing Fresh Density (Kg/m³) for various mix IDs. The y-axis ranges from 2000 to 2400. The x-axis shows mix IDs: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A vertical dashed line separates w/b=0.25 (left) and w/b=0.35 (right) groups. All bars have error bars.](3121afa7ca030b22ee0345864ca6f38b_img.jpg)
+
+| Mix ID | Fresh Density (Kg/m³) |
+|--------|-----------------------|
+| 25RC00 | ~2295                 |
+| 25RS10 | ~2265                 |
+| 25RS15 | ~2255                 |
+| 25RM10 | ~2285                 |
+| 25RM15 | ~2285                 |
+| 35RC00 | ~2255                 |
+| 35RS10 | ~2235                 |
+| 35RS15 | ~2225                 |
+| 35RM10 | ~2245                 |
+| 35RM15 | ~2245                 |
+
+Fig. 10. Fresh densities obtained from different concrete mixes. A bar chart showing Fresh Density (Kg/m³) for various mix IDs. The y-axis ranges from 2000 to 2400. The x-axis shows mix IDs: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A vertical dashed line separates w/b=0.25 (left) and w/b=0.35 (right) groups. All bars have error bars.
+
+**Fig. 10.** Fresh densities obtained from different concrete mixes.
+
+![Fig. 11. Effect of SF and MK on the compressive strength of RAC at various curing times. A bar chart showing Compressive Strength (MPa) for various mix IDs at 3, 7, 28, and 90 days. The y-axis ranges from 0 to 80. The x-axis shows mix IDs: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A vertical dashed line separates w/b=0.25 (left) and w/b=0.35 (right) groups. A legend indicates curing times: 3days (white), 7days (diagonal lines), 28days (cross-hatch), 90days (solid black). All bars have error bars.](d864789b0d8384da1d22fd6a5d76bbdf_img.jpg)
+
+| Mix ID | 3days | 7days | 28days | 90days |
+|--------|-------|-------|--------|--------|
+| 25RC00 | ~45   | ~55   | ~60    | ~60    |
+| 25RS10 | ~48   | ~58   | ~62    | ~62    |
+| 25RS15 | ~48   | ~58   | ~62    | ~62    |
+| 25RM10 | ~58   | ~65   | ~70    | ~70    |
+| 25RM15 | ~50   | ~60   | ~65    | ~68    |
+| 35RC00 | ~32   | ~40   | ~45    | ~48    |
+| 35RS10 | ~35   | ~42   | ~48    | ~48    |
+| 35RS15 | ~32   | ~40   | ~45    | ~50    |
+| 35RM10 | ~35   | ~42   | ~48    | ~52    |
+| 35RM15 | ~35   | ~42   | ~48    | ~52    |
+
+Fig. 11. Effect of SF and MK on the compressive strength of RAC at various curing times. A bar chart showing Compressive Strength (MPa) for various mix IDs at 3, 7, 28, and 90 days. The y-axis ranges from 0 to 80. The x-axis shows mix IDs: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A vertical dashed line separates w/b=0.25 (left) and w/b=0.35 (right) groups. A legend indicates curing times: 3days (white), 7days (diagonal lines), 28days (cross-hatch), 90days (solid black). All bars have error bars.
+
+**Fig. 11.** Effect of SF and MK on the compressive strength of RAC at various curing times.
+
+35RS15, respectively. A similar trend for SF and MK has previously been observed by Bilir (2016) and Dadsetan and Bai (2017).
+
+Similarly, the addition of MK had a negligible impact on the ME after both 28 and 90 days of curing at all replacement levels. Compared with the initial ME of 26.5 GPa for 35RC00, the ME increased by 1.88% and 5.55% for 35RM10 and 35RM15, respectively, after 28 days. After 90 days, the ME increased from 27 GPa by 4.44% and 7.4% for 35RM10 and 35RM15, respectively. This dilution effect, observed previously, did not occur in this case because a fraction of the MK was absorbed by the  $\text{CaOH}_2$  already present in the coarse RA.
+
+The correlation between compressive strength and ME is illustrated in Fig. 15. It can be inferred that, with an increase in compressive strength, the ME will also increase. Also, from Fig. 15, it can be seen that the ME values of concretes made with coarse RA are lower than those proposed by the ACI and IS Code for
+
+![Fig. 12. Effect of SF and MK on the 28- and 90-day split tensile strength. A bar chart showing Split tensile Strength (MPa) for various mix IDs at 28 and 90 days. The y-axis ranges from 0 to 6. The x-axis shows mix IDs: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A vertical dashed line separates w/b=0.25 (left) and w/b=0.35 (right) groups. A legend indicates curing times: 28 days (white), 90 days (diagonal lines). All bars have error bars.](643d86ebba41e16a88461bfcb3741de6_img.jpg)
+
+| Mix ID | 28 days | 90 days |
+|--------|---------|---------|
+| 25RC00 | ~3.3    | ~3.4    |
+| 25RS10 | ~3.6    | ~3.7    |
+| 25RS15 | ~4.2    | ~4.3    |
+| 25RM10 | ~4.3    | ~4.5    |
+| 25RM15 | ~4.0    | ~4.4    |
+| 35RC00 | ~2.5    | ~2.6    |
+| 35RS10 | ~2.8    | ~2.9    |
+| 35RS15 | ~2.8    | ~3.1    |
+| 35RM10 | ~2.9    | ~3.2    |
+| 35RM15 | ~2.9    | ~3.2    |
+
+Fig. 12. Effect of SF and MK on the 28- and 90-day split tensile strength. A bar chart showing Split tensile Strength (MPa) for various mix IDs at 28 and 90 days. The y-axis ranges from 0 to 6. The x-axis shows mix IDs: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A vertical dashed line separates w/b=0.25 (left) and w/b=0.35 (right) groups. A legend indicates curing times: 28 days (white), 90 days (diagonal lines). All bars have error bars.
+
+**Fig. 12.** Effect of SF and MK on the 28- and 90-day split tensile strength.
+
+NAC. This may be due to the lower stiffness value of coarse RA compared with coarse NA (Belén et al. 2011; Ozbakkaloglu et al. 2018).
+
+### Drying Shrinkage
+
+The results obtained for the drying shrinkage of various concrete mixes made with w/b ratios of 0.35 and 0.25 are shown in Figs. 16 and 17, respectively. It can be seen that the incorporation of SF in the mix increased the drying shrinkage. By contrast, the incorporation of MK decreased the drying shrinkage in the RACs at all w/b ratios. For 35RC00, a drying shrinkage of 490 microstrains was observed after 105 days. Compared with 35RC00, the drying shrinkage values for 35RS10 and 35RS15 increased by 3.67% and 7.3%, respectively. On the other hand, the drying shrinkage decreased by 14.89% and 18.36% for 35RM10 and 35RM15, respectively.
+
+For 25RC00, a drying shrinkage of 272 microstrains was recorded after 105 days. Compared with 25RC00, the drying shrinkage increased by 6.6% and 20.2% for 35RS10 and 35RS15, respectively. In NAC, the inclusion of SF increased the drying shrinkage. This may be due to the increased capillary stress caused by the improved micropore structure of the paste matrix (Güneyisi et al. 2012). Similarly, relative to 35RC00, the drying shrinkage value decreased by 8.08% and 19.85% for 35RM10 and 35RM15, respectively. A similar finding was reported by Gleize et al. (2007). From Figs. 16 and 17, it can be seen that the drying shrinkage value decreased by 44% when the w/b ratio changed from 0.35 to 0.25. This may be due to the availability of a higher water content for the former ratio (Neville 2012).
+
+### Surface Resistivity
+
+A surface resistivity (SR) test is used for monitoring the ionic movement that is critical in measuring the durability performance of concrete. The SR values for all the concrete mixes with w/b ratios of 0.25 and 0.35 are shown in Figs. 18 and 19, from which it can be seen that the inclusion of SCMs greatly increased the SR of the RAC. With aging, the SR increased further. For w/b ratios of
+
+![Figure 13: Failure surfaces after split tensile test. (a) mix 25RS10; (b) 25RM15; (c) 35RS10; and (d) 35RM15. Each panel shows two vertical concrete specimens with visible aggregate and failure lines.](d4e9f8f6bf5d7853ecae9c9633900af1_img.jpg)
+
+Figure 13: Failure surfaces after split tensile test. (a) mix 25RS10; (b) 25RM15; (c) 35RS10; and (d) 35RM15. Each panel shows two vertical concrete specimens with visible aggregate and failure lines.
+
+**Fig. 13.** Failure surfaces after split tensile test: (a) mix 25RS10; (b) 25RM15; (c) 35RS10; and (d) 35RM15.
+
+![Figure 14: Bar chart showing Elastic Modulus (GPa) for various concrete mixes at 28 and 90 days. The chart is divided into two sections: w/b = 0.25 and w/b = 0.35. For each mix, two bars represent 28 days (white) and 90 days (hatched).](bedcca5cdf168e3508ef511d94ec514c_img.jpg)
+
+| Mix-Id | w/b = 0.25             | w/b = 0.35 |
+|--------|------------------------|------------|
+| 25RC00 | 29.5 (28d), 30.5 (90d) | -          |
+| 25RS10 | 30.0 (28d), 31.0 (90d) | -          |
+| 25RS15 | 30.5 (28d), 31.5 (90d) | -          |
+| 25RM10 | 31.0 (28d), 32.0 (90d) | -          |
+| 25RM15 | 31.5 (28d), 32.5 (90d) | -          |
+| 35RC00 | 26.5 (28d), 27.5 (90d) | -          |
+| 35RS10 | 27.0 (28d), 28.0 (90d) | -          |
+| 35RS15 | 27.5 (28d), 28.5 (90d) | -          |
+| 35RM10 | 28.0 (28d), 29.0 (90d) | -          |
+| 35RM15 | 28.5 (28d), 29.5 (90d) | -          |
+
+Figure 14: Bar chart showing Elastic Modulus (GPa) for various concrete mixes at 28 and 90 days. The chart is divided into two sections: w/b = 0.25 and w/b = 0.35. For each mix, two bars represent 28 days (white) and 90 days (hatched).
+
+**Fig. 14.** ME values of all concrete samples at 28 and 90 days.
+
+![Figure 15: Scatter plot showing the relationship between Elastic Modulus (GPa) and Compressive strength (MPa). The plot includes experimental data points, an ACI model, and an IS-code model. The R-squared value for the experimental data is 0.95.](925f55ce69802b9d3b00546382663ee2_img.jpg)
+
+| Compressive strength (MPa) | Experimental EM (GPa) | ACI EM (GPa) | IS-code EM (GPa) |
+|----------------------------|-----------------------|--------------|------------------|
+| 45                         | 26.5                  | -            | 33.5             |
+| 50                         | 27.5                  | 32.5         | 35.5             |
+| 55                         | 28.5                  | 34.5         | 37.0             |
+| 60                         | 29.5                  | 36.0         | 38.5             |
+| 65                         | 30.5                  | 37.5         | 40.0             |
+| 70                         | 31.5                  | 39.0         | 41.5             |
+
+Figure 15: Scatter plot showing the relationship between Elastic Modulus (GPa) and Compressive strength (MPa). The plot includes experimental data points, an ACI model, and an IS-code model. The R-squared value for the experimental data is 0.95.
+
+**Fig. 15.** Relationship between ME and compressive strength.
+
+0.25, compared with the SR of 40 K $\Omega$  cm for 25RC00, the SR increased by 217.5% and 400% for 25RS10 and 25RS15, respectively, after 365 days (Fig. 18), while the SR increased by 125% and 306% for 25RM10 and 25RM15, respectively. For w:b ratios
+
+of 0.35, the SR of 35RC00 was 25 K $\Omega$  cm. After 365 days, the SR increased by 150% and 360% for 35RS10 and 35RS15, respectively (Fig. 19). In addition, the SR increased by 224% and 400% for 35RM10 and 35RM15, respectively. This increase was due to refinement of the pores and microcracks in the RA and the formation of dense matrices during pozzolanic reaction (Tokay 2016).
+
+![Fig. 16. Drying shrinkage of RACs with a w:b ratio of 0.35. The graph plots Drying Shrinkage (micro strain) on the y-axis (0 to 600) against Age (day) on the x-axis (0 to 120). Five data series are shown: 35RC00 (black squares), 35RS10 (red circles), 35RS15 (blue triangles), 35RM10 (magenta inverted triangles), and 35RM15 (green diamonds). All series show an increasing trend in shrinkage over time, with 35RC00 reaching the highest value of approximately 480 micro strain at 120 days.](4e0ade2f41b66d5602160da5cc978274_img.jpg)
+
+Fig. 16. Drying shrinkage of RACs with a w:b ratio of 0.35. The graph plots Drying Shrinkage (micro strain) on the y-axis (0 to 600) against Age (day) on the x-axis (0 to 120). Five data series are shown: 35RC00 (black squares), 35RS10 (red circles), 35RS15 (blue triangles), 35RM10 (magenta inverted triangles), and 35RM15 (green diamonds). All series show an increasing trend in shrinkage over time, with 35RC00 reaching the highest value of approximately 480 micro strain at 120 days.
+
+Fig. 16. Drying shrinkage of RACs with a w:b ratio of 0.35.
+
+![Fig. 18. SR values of concrete with a w:b ratio of 0.25. The graph plots Resistivity (KΩ-cm) on the y-axis (0 to 200) against Age (Days) on the x-axis (0 to 450). Five data series are shown: 25RC00 (black squares), 25RS10 (red circles), 25RS15 (blue triangles), 25RM10 (magenta inverted triangles), and 25RM15 (green diamonds). The SR values increase over time, with 25RC00 reaching the lowest value (around 37 KΩ-cm) and 25RM15 reaching the highest value (around 165 KΩ-cm). Two horizontal dashed lines indicate 'Very Low' (around 37 KΩ-cm) and 'Low' (around 50 KΩ-cm) classes.](f519a5be118c846f631c992412353fb9_img.jpg)
+
+Fig. 18. SR values of concrete with a w:b ratio of 0.25. The graph plots Resistivity (KΩ-cm) on the y-axis (0 to 200) against Age (Days) on the x-axis (0 to 450). Five data series are shown: 25RC00 (black squares), 25RS10 (red circles), 25RS15 (blue triangles), 25RM10 (magenta inverted triangles), and 25RM15 (green diamonds). The SR values increase over time, with 25RC00 reaching the lowest value (around 37 KΩ-cm) and 25RM15 reaching the highest value (around 165 KΩ-cm). Two horizontal dashed lines indicate 'Very Low' (around 37 KΩ-cm) and 'Low' (around 50 KΩ-cm) classes.
+
+Fig. 18. SR values of concrete with a w:b ratio of 0.25.
+
+![Fig. 17. Drying shrinkage of RACs with a w:b ratio of 0.25. The graph plots Drying Shrinkage (Micro strain) on the y-axis (0 to 600) against Age (Day) on the x-axis (0 to 120). Five data series are shown: 25RC00 (black squares), 25RS10 (red circles), 25RS15 (blue triangles), 25RM10 (magenta inverted triangles), and 25RM15 (green diamonds). All series show an increasing trend in shrinkage over time, with 25RC00 reaching the highest value of approximately 320 micro strain at 120 days.](8ee3b76dd49f31624d287885bc2c81ee_img.jpg)
+
+Fig. 17. Drying shrinkage of RACs with a w:b ratio of 0.25. The graph plots Drying Shrinkage (Micro strain) on the y-axis (0 to 600) against Age (Day) on the x-axis (0 to 120). Five data series are shown: 25RC00 (black squares), 25RS10 (red circles), 25RS15 (blue triangles), 25RM10 (magenta inverted triangles), and 25RM15 (green diamonds). All series show an increasing trend in shrinkage over time, with 25RC00 reaching the highest value of approximately 320 micro strain at 120 days.
+
+Fig. 17. Drying shrinkage of RACs with a w:b ratio of 0.25.
+
+![Fig. 19. SR values of concrete with a w:b ratio of 0.35. The graph plots Resistivity (KΩ-cm) on the y-axis (0 to 250) against Age (Days) on the x-axis (0 to 450). Five data series are shown: 35RC00 (black squares), 35RS10 (red circles), 35RS15 (blue triangles), 35RM10 (magenta inverted triangles), and 35RM15 (green diamonds). The SR values increase over time, with 35RC00 reaching the lowest value (around 37 KΩ-cm) and 35RM15 reaching the highest value (around 100 KΩ-cm). Two horizontal dashed lines indicate 'Very Low' (around 37 KΩ-cm) and 'Low' (around 50 KΩ-cm) classes.](7c2f0efb2c5d10a52ce19ba33d9d3cec_img.jpg)
+
+Fig. 19. SR values of concrete with a w:b ratio of 0.35. The graph plots Resistivity (KΩ-cm) on the y-axis (0 to 250) against Age (Days) on the x-axis (0 to 450). Five data series are shown: 35RC00 (black squares), 35RS10 (red circles), 35RS15 (blue triangles), 35RM10 (magenta inverted triangles), and 35RM15 (green diamonds). The SR values increase over time, with 35RC00 reaching the lowest value (around 37 KΩ-cm) and 35RM15 reaching the highest value (around 100 KΩ-cm). Two horizontal dashed lines indicate 'Very Low' (around 37 KΩ-cm) and 'Low' (around 50 KΩ-cm) classes.
+
+Fig. 19. SR values of concrete with a w:b ratio of 0.35.
+
+It can be observed from Fig. 18 that, after 365 days of curing, all the concrete mixes with a w:b ratio of 0.25 fell in the “very low” chloride penetration class, as per AASHTO TP 95 (AASHTO 2011). Furthermore, it was found that, even in the earlier days of curing (0–60th day), the performance of the SF-based RAC was superior to the MK-based RAC. On the other hand, apart from 35RC00, all the RACs with w:b ratios of 0.35 fell into the “very low” chloride permeation class.
+
+### Rapid Chloride Migration Test
+
+The rapid chloride migration coefficient for the concrete was determined, per NT Build 492 (NT Build 492; NORDTEST 1999), by using the following equation:
+
+$$D_{nssm} = \frac{0.0239(273 + T)L}{(U - 2)t} \left( x_d - 0.0238\sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right) \quad (1)$$
+
+where  $D_{nssm}$  = non-steady-state migration coefficient  $\times 10^{-12}$  m<sup>2</sup>/s;  $U$  = absolute value of the applied voltage (V);
+
+$T$  = average value of the initial and final temperatures in the anolyte solution (°C);  $L$  = thickness of the specimen (mm);  $x_d$  = average value of the penetration depth (in mm), determined by measuring the depth of the white AgCl precipitation after spraying with 0.1-M AgNO<sub>3</sub> solution; and  $t$  = test duration (h).
+
+The results obtained from the rapid chloride migration test for various RACs made with w:b ratios of 0.25 and 0.35 are shown in Fig. 20. All the concretes with chloride migration values of  $< 8 \times 10^{-12}$  and  $< 2 \times 10^{-12}$  m<sup>2</sup>/s, belong to either the “good” or “very good” quality classes, respectively (Nadesan and Dinakar 2018; Tang 1996). Due to the penetration of some of the paste into pores in the aggregate, pore-structure refinement may have occurred. Previous experiments have also shown that the w:b ratio and the type of binder have an essential effect on chloride permeation (Chalee et al. 2009). Previous research has shown that SCMs can decrease the chloride ion penetration into RAC through latent hydraulic and pozzolanic properties, enabling higher proportions of coarse RA to be incorporated into the RAC (Ann et al. 2008).
+
+![Bar chart showing the influence of SF and MK on the chloride migration coefficient. The Y-axis is Migration Coefficient (x 10^-12 m^2/s) from 0 to 9. The X-axis is MIX ID with labels: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A horizontal line at 8 is labeled 'moderate', at 2 is 'good', and at 1 is 'very good'. The bars show values: 25RC00 (~4.2), 25RS10 (~3.5), 25RS15 (~2.8), 25RM10 (~1.8), 25RM15 (~1.5), 35RC00 (~7.5), 35RS10 (~6.5), 35RS15 (~5.8), 35RM10 (~5.2), 35RM15 (~4.0).](32cbf74724dd69f0603b24cf051810a9_img.jpg)
+
+Bar chart showing the influence of SF and MK on the chloride migration coefficient. The Y-axis is Migration Coefficient (x 10^-12 m^2/s) from 0 to 9. The X-axis is MIX ID with labels: 25RC00, 25RS10, 25RS15, 25RM10, 25RM15, 35RC00, 35RS10, 35RS15, 35RM10, 35RM15. A horizontal line at 8 is labeled 'moderate', at 2 is 'good', and at 1 is 'very good'. The bars show values: 25RC00 (~4.2), 25RS10 (~3.5), 25RS15 (~2.8), 25RM10 (~1.8), 25RM15 (~1.5), 35RC00 (~7.5), 35RS10 (~6.5), 35RS15 (~5.8), 35RM10 (~5.2), 35RM15 (~4.0).
+
+**Fig. 20.** Influence of SF and MK on the chloride migration coefficient.
+
+![Scatter plot showing the relationship between compressive strength and chloride migration coefficient. The Y-axis is Migration coefficient (x 10^-12 m^2/s) from 1 to 8. The X-axis is Compressive Strength (MPa) from 45 to 75. Data points are shown as black squares. A curve is fitted to the data with the equation y = 166 x e^-0.0655x and R^2 = 95.67.](ff2492be4fa814905acbad18f261b8a5_img.jpg)
+
+Scatter plot showing the relationship between compressive strength and chloride migration coefficient. The Y-axis is Migration coefficient (x 10^-12 m^2/s) from 1 to 8. The X-axis is Compressive Strength (MPa) from 45 to 75. Data points are shown as black squares. A curve is fitted to the data with the equation y = 166 x e^-0.0655x and R^2 = 95.67.
+
+**Fig. 21.** Relationship between the compressive strength and chloride migration coefficient.
+
+At a w:b ratio of 0.25, it was observed that 25RS15 had a better performance than 25RS10, while 25RM10 and 25RM15 were able to achieve a “very good” class, whereas the other RACs fell into the “good” class only (Tang 1996). It was found that the inclusion of MK increased the performance of RACs, especially those at a w:b ratio of 0.25.
+
+At a w:b ratio of 0.35, all the RACs were able to attain only a “good” class, even after incorporating different levels of SCMs. It was found that 35RS15 performed better than 35RS10, while 35RM15 achieved a comparatively better result than all the developed RACs.
+
+Furthermore, from Fig. 21, it can be inferred that an excellent correlation ( $R^2 = 95.67$ ) exists between the compressive strength and migration coefficient. It was observed that concrete mixes with high compressive strength values exhibit lower chloride migration values.
+
+![Three cross-sectional images of concrete showing carbonation depth. The labels below the images are 25RC00, 25RS10, and 35RM10. The images show pinkish-red stained areas representing carbonation depth in the concrete matrix.](8c49beafe7c55ea578abcaee4bdca0ba_img.jpg)
+
+Three cross-sectional images of concrete showing carbonation depth. The labels below the images are 25RC00, 25RS10, and 35RM10. The images show pinkish-red stained areas representing carbonation depth in the concrete matrix.
+
+**Fig. 22.** Cross sections showing the carbonation depth in different concrete mixes.
+
+### Accelerated Carbonation Test
+
+Carbonation-induced corrosion is most common in structural elements that are exposed to rain but shaded from glare and that have thinner concrete coverings over the reinforced steel (Belda Revert et al. 2018). As this carbonation process is quite slow in nature, accelerated carbonation has been used in laboratory experiments since the 1960s (Talakokula et al. 2016). The cubic specimen was split into two parts after the exposure period and the carbonation depth was measured. Fick’s first law (Tuutti 1982) was used to measure the  $\text{CO}_2$  diffusion coefficient, with help from the following equation:
+
+$$x = K\sqrt{t} \quad (2)$$
+
+where  $x$  = carbonation depth (mm);  $t$  = exposure time (years); and  $K$  = carbonation coefficient ( $\text{mm}/\sqrt{\text{year}}$ ).
+
+It is clear from Fig. 22 that, even at a w:b ratio of 0.35, no carbonation depth was observable. In all cases, the carbonation depth was found to be  $< 1$  mm, which confirms the carbonation coefficient of  $0.7 \text{ mm}/\sqrt{\text{year}}$ . It has also been reported from previous studies that, with up to 15% replacement MK in the system, the resistance of concrete to carbonation increases due to its pozzolanic and filler mechanisms (Muduli and Mukharjee 2020; Singh and Singh 2016). In addition, previous studies have found that the inclusion of  $> 10\%$  SF at a lower w:b ratio ( $< 0.5$ ) can have a positive role against carbonation-induced corrosion (Kulakowski et al. 2009).
+
+### Corrosion Rate
+
+The movement of chloride ions is primarily responsible for the corrosion of steel inside concrete, especially in coastal regions (Mather 2004). The performance of all concrete mixes against corrosion is shown in the form of Tafel plots in Figs. 23(a–d), with the observed corrosion rates being shown in Figs. 24 and 25. It can be inferred from the figures that the incorporation of SF and MK improves the performance of RAC. This can be confirmed by the lower corrosion rate.
+
+Tafel plots obtained for the w:b ratio of 0.25 and samples cured in NW for 90 and 365 days are provided in Figs. 23(a and b), respectively. After 90 days of curing in NW, it was found that the performance of RAC with OPC was poor compared with RAC made with MK and SF. This is confirmed by the lower open circuit potential value and higher corrosion rate for 25RC00. After 90 days of curing, it was found that the performances of 25RS10 and 25RM10 were superior to other concrete mixes. However, 25RS10 performed better than 25RM10. The Tafel plot outcomes for the RACs with w:b ratios of 0.25, which were cured in chloride-contaminated water for 90 and 365 days, are indicated in Figs. 23(c and d), respectively. When the concrete was cured in chloride-contaminated water for both 90 and 365 days, the presence of MK and SF improved the performance of the RAC. The 25MK15 mix showed superior performance over all the other concrete mixes.
+
+![Figure 23: Four polarization curves (a, b, c, d) showing Potential (mV) vs. Current (mA/cm²) for various concrete mixes (25RC00, 25RM10, 25RM15, 25RS10, 25RS15) under different curing conditions (NW and SW) and durations (90 and 365 days).](398674b42e3466add6d47f420c136494_img.jpg)
+
+Figure 23 consists of four subplots (a, b, c, d) showing polarization curves. The y-axis is Potential (mV) ranging from -300 to 300, and the x-axis is Current (mA/cm²) on a logarithmic scale. The legend for all plots includes: 25RC00 (red dashed), 25RM10 (blue dashed), 25RM15 (green dashed), 25RS10 (purple dashed), and 25RS15 (brown dashed).
+
+- (a) NW CURING (90 DAYS): Current range  $10^{-6}$  to  $10^{-3}$ .
+- (b) NW CURING (365 DAYS): Current range  $10^{-7}$  to  $10^{-3}$ .
+- (c) SW CURING (90 DAYS): Current range  $10^{-5}$  to  $10^{-3}$ .
+- (d) SW CURING (365 DAYS): Current range  $10^{-6}$  to  $10^{-3}$ .
+
+Figure 23: Four polarization curves (a, b, c, d) showing Potential (mV) vs. Current (mA/cm²) for various concrete mixes (25RC00, 25RM10, 25RM15, 25RS10, 25RS15) under different curing conditions (NW and SW) and durations (90 and 365 days).
+
+**Fig. 23** Current versus potential values of all concrete mixes with a w:b ratio of 0.25: (a) after 90 days of NW curing; (b) after 365 days of NW curing; (c) after 90 days of SW curing; and (d) after 365 days of SW curing.
+
+![Figure 24: Bar chart showing Corrosion rate (mpy) for concrete specimens with a w:b ratio of 0.25, comparing NW and SW curing for various mixes (25RC00, 25RS10, 25RS15, 25RM10, 25RM15).](42ff8b598a0818ca8b6ef30850ad5f4e_img.jpg)
+
+Figure 24 is a bar chart showing Corrosion rate (mpy) on the y-axis (0.00 to 0.07) versus Mix ID on the x-axis. The legend indicates NW (diagonal lines) and SW (cross-hatch). Error bars are shown for each bar.
+
+| Mix ID | NW Corrosion Rate (mpy) | SW Corrosion Rate (mpy) |
+|--------|-------------------------|-------------------------|
+| 25RC00 | ~0.031                  | ~0.037                  |
+| 25RS10 | ~0.022                  | ~0.028                  |
+| 25RS15 | ~0.014                  | ~0.017                  |
+| 25RM10 | ~0.014                  | ~0.019                  |
+| 25RM15 | ~0.007                  | ~0.011                  |
+
+Figure 24: Bar chart showing Corrosion rate (mpy) for concrete specimens with a w:b ratio of 0.25, comparing NW and SW curing for various mixes (25RC00, 25RS10, 25RS15, 25RM10, 25RM15).
+
+**Fig. 24.** Corrosion rate of steel embedded in concrete specimens made with a w:b ratio of 0.25.
+
+![Figure 25: Bar chart showing Corrosion rate (mpy) for concrete specimens with a w:b ratio of 0.35, comparing NW and SW curing for various mixes (35OPC, 35RS10, 35RS15, 35RM10, 35RM15).](602ada2a012ff3cc38d91de2eec5b450_img.jpg)
+
+Figure 25 is a bar chart showing Corrosion rate (mpy) on the y-axis (0.00 to 0.07) versus Mix ID on the x-axis. The legend indicates NW (diagonal lines) and SW (cross-hatch). Error bars are shown for each bar.
+
+| Mix ID | NW Corrosion Rate (mpy) | SW Corrosion Rate (mpy) |
+|--------|-------------------------|-------------------------|
+| 35OPC  | ~0.045                  | ~0.065                  |
+| 35RS10 | ~0.034                  | ~0.038                  |
+| 35RS15 | ~0.024                  | ~0.032                  |
+| 35RM10 | ~0.026                  | ~0.034                  |
+| 35RM15 | ~0.016                  | ~0.018                  |
+
+Figure 25: Bar chart showing Corrosion rate (mpy) for concrete specimens with a w:b ratio of 0.35, comparing NW and SW curing for various mixes (35OPC, 35RS10, 35RS15, 35RM10, 35RM15).
+
+**Fig. 25.** Corrosion rate of steel embedded in concrete specimens made with a w:b ratio of 0.35.
+
+When considering the corrosion performance of concrete made with a w:b ratio of 0.35, it can be seen from Figs. 24 and 25 that the corrosion rate was higher than its 0.25 counterpart. For both w:b ratios, it was found that the corrosion rate value was higher for
+
+RACs cured in SW compared with those cured in NW. After 365 days of curing in NW and SW, for both w:b ratios, the performance of all the RACs ranked in the following order: RACs with 15% MK, RACs with 15% SF, RACs with 10% MK, RACs with 10%
+
+**Table 7.** ANOVA of the compressive strength of SF-based RAC
+
+| Source          | Sum of squares | df | Mean square | F value | P value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 509.83         | 3  | 169.94      | 204.48  | <.00001 |
+| <b>A-w:b</b>    | 485.77         | 1  | 485.77      | 584.50  | <.00001 |
+| <b>B-SF</b>     | 34.43          | 1  | 34.43       | 41.43   | 0.0001  |
+| <b>AB</b>       | 5.14           | 1  | 5.14        | 6.19    | 0.0346  |
+| Residual        | 7.48           | 9  | 0.8311      | —       | —       |
+| Corrected total | 517.31         | 12 | —           | —       | —       |
+
+Note: df = degree of freedom.
+
+$R^2 = 0.9855$ , adjusted  $R^2 = 0.9807$ ;  $P \le 0.05$  indicates model is significant.
+
+**Table 8.** ANOVA of the split tensile strength of SF-based RAC
+
+| Source          | Sum of squares | df | Mean square | F value | P value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 6.61           | 3  | 2.20        | 34.81   | <.00001 |
+| <b>A-w:b</b>    | 4.58           | 1  | 4.58        | 72.29   | <.00001 |
+| <b>B-SF</b>     | 1.19           | 1  | 1.19        | 18.79   | 0.0019  |
+| <b>AB</b>       | 0.4654         | 1  | 0.4654      | 7.35    | 0.0240  |
+| Residual        | 0.5699         | 9  | 0.0633      | —       | —       |
+| Corrected total | 7.18           | 12 | —           | —       | —       |
+
+$R^2 = 0.9207$ , adjusted  $R^2 = 0.8942$ .
+
+**Table 9.** ANOVA of the ME of SF-based RAC
+
+| Source          | Sum of squares | Df | Mean square | F-value | P-value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 40.06          | 3  | 13.35       | 134.35  | <.00001 |
+| <b>A-w:b</b>    | 38.38          | 1  | 38.38       | 386.14  | <.00001 |
+| <b>B-SF</b>     | 2.43           | 1  | 2.43        | 24.42   | 0.0008  |
+| <b>AB</b>       | 0.4070         | 1  | 0.4070      | 4.09    | 0.0737  |
+| Residual        | 0.8946         | 9  | 0.0994      | —       | —       |
+| Corrected total | 40.96          | 12 | —           | —       | —       |
+
+$R^2 = 0.9782$ , adjusted  $R^2 = 0.9709$ .
+
+**Table 10.** ANOVA of the drying shrinkage of SF-based RAC
+
+| Source          | Sum of squares      | df | Mean square         | F value  | P value |
+|-----------------|---------------------|----|---------------------|----------|---------|
+| Model           | $1.507 \times 10^5$ | 3  | 50,226.09           | 869.26   | <.00001 |
+| <b>A-w:b</b>    | $1.376 \times 10^5$ | 1  | $1.376 \times 10^5$ | 2,380.88 | <.00001 |
+| <b>B-SF</b>     | 4,306.11            | 1  | 4,306.11            | 74.53    | <.00001 |
+| <b>AB</b>       | 98.18               | 1  | 98.18               | 1.70     | 0.2247  |
+| Residual        | 520.02              | 9  | 57.78               | —        | —       |
+| Corrected total | $1.512 \times 10^5$ | 12 | —                   | —        | —       |
+
+$R^2 = 0.9966$ , Adjusted  $R^2 = 0.9954$ .
+
+**Table 11.** ANOVA of the SR of SF based RAC
+
+| Source          | Sum of squares | df | Mean square | F value | P value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 41,845.10      | 3  | 13,948.37   | 240.43  | <.00001 |
+| <b>A-w:b</b>    | 10,440.78      | 1  | 10,440.78   | 179.97  | <.00001 |
+| <b>B-SF</b>     | 27,718.39      | 1  | 27,718.39   | 477.78  | <.00001 |
+| <b>AB</b>       | 4,422.39       | 1  | 4,422.39    | 76.23   | <.00001 |
+| Residual        | 522.13         | 9  | 58.01       | —       | —       |
+| Corrected total | 42,367.23      | 12 | —           | —       | —       |
+
+$R^2 = 0.9877$ , adjusted  $R^2 = 0.9836$ .
+
+**Table 12.** ANOVA of the corrosion rate of SF-based RAC
+
+| Source          | Sum of squares         | df | Mean square            | F value | P value |
+|-----------------|------------------------|----|------------------------|---------|---------|
+| Model           | 0.0012                 | 3  | 0.0004                 | 112.21  | <.00001 |
+| <b>A-w:b</b>    | 0.0004                 | 1  | 0.0004                 | 126.20  | <.00001 |
+| <b>B-SF</b>     | 0.0008                 | 1  | 0.0008                 | 229.21  | <.00001 |
+| <b>AB</b>       | $6.911 \times 10^{-6}$ | 1  | $6.911 \times 10^{-6}$ | 1.94    | 0.1968  |
+| Residual        | 0.0000                 | 9  | $3.557 \times 10^{-6}$ | —       | —       |
+| Corrected total | 0.0012                 | 12 | —                      | —       | —       |
+
+$R^2 = 0.9740$ , adjusted  $R^2 = 0.9653$ .
+
+**Table 13.** ANOVA of the compressive strength of MK-based RAC
+
+| Source          | Sum of squares | df | Mean square | F value | P value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 1,003.26       | 3  | 334.42      | 56.45   | <.00001 |
+| <b>A-w:b</b>    | 769.34         | 1  | 769.34      | 129.87  | <.00001 |
+| <b>B-MK</b>     | 254.18         | 1  | 254.18      | 42.91   | 0.0001  |
+| <b>AB</b>       | 0.8818         | 1  | 0.8818      | 0.1489  | 0.7086  |
+| Residual        | 53.31          | 9  | 5.92        | —       | —       |
+| Corrected total | 1,056.58       | 12 | —           | —       | —       |
+
+$R^2 = 0.9495$ , adjusted  $R^2 = 0.9327$ .
+
+**Table 14.** ANOVA of the split tensile strength of MK-based RAC
+
+| Source          | Sum of squares | df | Mean square | F value | P value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 5.47           | 3  | 1.82        | 38.76   | <.00001 |
+| <b>A-w:b</b>    | 4.64           | 1  | 4.64        | 98.67   | <.00001 |
+| <b>B-MK</b>     | 0.4220         | 1  | 0.4220      | 8.97    | 0.0151  |
+| <b>AB</b>       | 0.1173         | 1  | 0.1173      | 2.49    | 0.1487  |
+| Residual        | 0.4233         | 9  | 0.0470      | —       | —       |
+| Corrected total | 5.89           | 12 | —           | —       | —       |
+
+$R^2 = 0.9282$ , adjusted  $R^2 = 0.9042$ .
+
+**Table 15.** ANOVA of the ME of MK-based RAC
+
+| Source          | Sum of squares | df | Mean square | F value | P value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 42.50          | 3  | 14.17       | 46.16   | <.00001 |
+| <b>A-w:b</b>    | 39.01          | 1  | 39.01       | 127.11  | <.00001 |
+| <b>B-MK</b>     | 4.86           | 1  | 4.86        | 15.84   | 0.0032  |
+| <b>AB</b>       | 0.5920         | 1  | 0.5920      | 1.93    | 0.1983  |
+| Residual        | 2.76           | 9  | 0.3069      | —       | —       |
+| Corrected total | 45.26          | 12 | —           | —       | —       |
+
+$R^2 = 0.9390$ , adjusted  $R^2 = 0.9186$ .
+
+SF, and, lastly, RACs with OPC. This may be due to the stable Friedel salt formation in these concretes (Abbas et al. 2010). Similar results were obtained by a previous study in which the OPC was replaced with 15% MK (Güneyisi et al. 2013).
+
+### Statistical Analysis
+
+The statistical significances of the w:b ratio, SF, and MK on the mechanical and durability properties of the RACs were evaluated using ANOVA (Tables 7–18), using Design-Expert software (version 11.1.2.0). For all the statistical models, the variability was > 92%. In analyzing the ANOVA results (Tables 7–12), it was observed that the w:b ratio and SF had a significant impact on all the mechanical and durability properties. It should be emphasized that the models are considered significant if the  $P$  value is less than 0.05 (Pu et al. 2021). However, the interaction between w:b ratio and SF was found to only have a significant impact on the compressive strength, split tensile strength, and surface resistivity.
+
+**Table 16.** ANOVA of the drying shrinkage of MK-based RAC
+
+| Source          | Sum of squares      | df | Mean square         | F value  | P value |
+|-----------------|---------------------|----|---------------------|----------|---------|
+| Model           | $1.223 \times 10^5$ | 3  | 40,751.27           | 607.03   | <0.0001 |
+| <b>A:w:b</b>    | $1.135 \times 10^5$ | 1  | $1.135 \times 10^5$ | 1,690.96 | <0.0001 |
+| <b>B:MK</b>     | 11,642.40           | 1  | 11,642.40           | 173.42   | <0.0001 |
+| <b>AB</b>       | 850.89              | 1  | 850.89              | 12.67    | 0.0061  |
+| Residual        | 604.19              | 9  | 67.13               | —        | —       |
+| Corrected total | $1.229 \times 10^5$ | 12 | —                   | —        | —       |
+
+$R^2 = 0.9951$ , adjusted  $R^2 = 0.9934$ .
+
+**Table 17.** ANOVA of the surface resistivity of MK-based RAC
+
+| Source          | Sum of squares | df | Mean square | F value | P value |
+|-----------------|----------------|----|-------------|---------|---------|
+| Model           | 24,420.00      | 3  | 8,140.00    | 48.64   | <0.0001 |
+| <b>A:w:b</b>    | 3,627.73       | 1  | 3,627.73    | 21.68   | 0.0012  |
+| <b>B:MK</b>     | 20,595.94      | 1  | 20,595.94   | 123.06  | <0.0001 |
+| <b>AB</b>       | 1,098.89       | 1  | 1,098.89    | 6.57    | 0.0306  |
+| Residual        | 1,506.31       | 9  | 167.37      | —       | —       |
+| Corrected total | 25,926.31      | 12 | —           | —       | —       |
+
+$R^2 = 0.9419$ , adjusted  $R^2 = 0.9225$ .
+
+**Table 18.** ANOVA of the corrosion rate of MK-based RAC
+
+| Source          | Sum of squares | df | Mean square            | F value | P value |
+|-----------------|----------------|----|------------------------|---------|---------|
+| Model           | 0.0018         | 3  | 0.0006                 | 207.89  | <0.0001 |
+| <b>A:w:b</b>    | 0.0003         | 1  | 0.0003                 | 113.38  | <0.0001 |
+| <b>B:MK</b>     | 0.0016         | 1  | 0.0016                 | 526.88  | <0.0001 |
+| <b>AB</b>       | 0.0000         | 1  | 0.0000                 | 10.79   | 0.0095  |
+| Residual        | 0.0000         | 9  | $2.947 \times 10^{-6}$ | —       | —       |
+| Corrected total | 0.0019         | 12 | —                      | —       | —       |
+
+$R^2 = 0.9858$ , adjusted  $R^2 = 0.9810$ .
+
+For the MK-based RAC, the statistical analysis of the w:b ratio and MK effect on the mechanical and durability properties of the concrete are given in Tables 13–18. It was found that, among all the properties of the MK-based RAC, the w:b ratio and MK had a “significant” impact ( $P < 0.05$ ), while their interaction only had a significant impact on drying shrinkage, resistivity, and corrosion rate.
+
+## Conclusions
+
+The following observations can be made based on the replacement of OPC with SF and MK in a high-strength RAC:
+
+- (1) The inclusion of SF and MK decreased the workability of the concrete due to their fine particle sizes. They required more plasticizer on their surfaces to obtain an equivalent workability to OPC-only concrete.
+- (2) The use of SF and MK as replacements for OPC produced better compressive strength values for the RAC even at 28 days of curing. The inclusion of 15% MK in the system produced the optimal performance after 90 days of curing.
+- (3) After a longer period of exposure, the drying shrinkage of the RAC increased with the inclusion of SF, whereas it decreased with the incorporation of MK. It was also found that drying shrinkage decreased with a decrease in the w:b ratio.
+- (4) The surface resistivity test indicated that ionic movement through the RAC decreased with the replacement of 15% of OPC by SF and MK.
+- (5) All the high-strength concretes used in the study showed a high resistance to carbonation.
+- (6) The corrosion performance of the RAC improved with the inclusion of MK and SF in the system, with a significant reduction in
+
+corrosion resulting from a 15% replacement of OPC with MK and SF.
+
+The findings of this experimental study indicate that a desirable, high-performance RAC can be produced by incorporating appropriate amounts of SF or MK. However, additional research is required to investigate the microstructure of the produced concrete to further its practical use in the future.
+
+## Data Availability Statement
+
+All data, models, and code generated or used during the study appear in the published article.
+
+## Acknowledgments
+
+We gratefully acknowledge the support of IL&FS, New Delhi, India, for providing the treated recycled coarse aggregates for this project.
+
+## References
+
+- AASHTO. 2011. *Standard method of test for surface resistivity indication of concrete's ability to resist chloride ion penetration*. TP '95-11'. Washington, DC: AASHTO.
+- Abbas, R., S. A. Abo-El-Enein, and E.-S. Ezzat. 2010. "Properties and durability of metakaolin blended cements: Mortar and concrete." *Mater. Constr.* 60 (300): 33–49. <https://doi.org/10.3989/mc.2010.50609>.
+- Abd Elhakam, A., A. E. Mohamed, and E. Awad. 2012. "Influence of self-healing, mixing method and adding silica fume on mechanical properties of recycled aggregates concrete." *Constr. Build. Mater.* 35: 421–427. <https://doi.org/10.1016/j.conbuildmat.2012.04.013>.
+- Acordi, J., A. Luza, D. C. N. Fabris, F. Raupp-Pereira, A. De Noni Jr., and O. R. K. Montedo. 2020. "New waste-based supplementary cementitious materials: Mortars and concrete formulations." *Constr. Build. Mater.* 240: 117877. <https://doi.org/10.1016/j.conbuildmat.2019.117877>.
+- Akça, K. R., Ö. Çakır, and M. İpek. 2015. "Properties of polypropylene fiber reinforced concrete using recycled aggregates." *Constr. Build. Mater.* 98: 620–630. <https://doi.org/10.1016/j.conbuildmat.2015.08.133>.
+- Alexander, M., and S. Mindess. 2005. *Aggregates in concrete*. Boca Raton, FL: CRC Press.
+- Andreu, G., and E. Miren. 2014. "Experimental analysis of properties of high performance recycled aggregate concrete." *Constr. Build. Mater.* 52: 227–235. <https://doi.org/10.1016/j.conbuildmat.2013.11.054>.
+- Ann, K. Y., H. Y. Moon, Y. B. Kim, and J. Ryou. 2008. "Durability of recycled aggregate concrete using pozzolanic materials." *Waste Manage. (Oxford)* 28 (6): 993–999. <https://doi.org/10.1016/j.wasman.2007.03.003>.
+- ASTM. 1994. *Standard test method for splitting tensile strength of cylindrical concrete specimens*. ASTM-C496. West Conshohocken, PA: ASTM.
+- ASTM. 2002. *Standard test method for static modulus of elasticity and Poisson's ratio of concrete in compression*. ASTM-C469. West Conshohocken, PA: ASTM.
+- ASTM. 2010. *Standard test method for compressive strength of cylindrical concrete*. ASTM-C39. West Conshohocken, PA: ASTM.
+- Badogiannis, E. G., I. P. Sfikas, D. V. Voukia, K. G. Trezos, and S. G. Tsivilis. 2015. "Durability of metakaolin self-compacting concrete." *Constr. Build. Mater.* 82: 133–141. <https://doi.org/10.1016/j.conbuildmat.2015.02.023>.
+- Bai, J., S. Wild, B. B. Sabir, and J. M. Kinuthia. 1999. "Workability of concrete incorporating pulverized fuel ash and metakaolin." *Mag. Concr. Res.* 51 (3): 207–216. <https://doi.org/10.1680/macr.1999.51.3.207>.
+- Behera, M., S. K. Bhattacharyya, A. K. Minocha, R. Deoliya, and S. Maiti. 2014. "Recycled aggregate from C&D waste & its use in concrete—a breakthrough towards sustainability in construction sector: A review." *Constr. Build. Mater.* 68: 501–516. <https://doi.org/10.1016/j.conbuildmat.2014.07.003>.
+
+- Belda Revert, A., K. De Weerdt, K. Hornbostel, and M. R. Geiker. 2018. "Carbonation-induced corrosion: Investigation of the corrosion onset." *Constr. Build. Mater.* 162: 847–856. <https://doi.org/10.1016/j.conbuildmat.2017.12.066>.
+- Belén, G.-F., M.-A. Fernando, C. L. Diego, and S.-P. Sindy. 2011. "Stress–strain relationship in axial compression for concrete using recycled saturated coarse aggregate." *Constr. Build. Mater.* 25 (5): 2335–2342. <https://doi.org/10.1016/j.conbuildmat.2010.11.031>.
+- Beltrán, M. G., A. Barbudo, F. Agrela, A. P. Galvín, and J. R. Jiménez. 2014. "Effect of cement addition on the properties of recycled concretes to reach control concretes strengths." *J. Cleaner Prod.* 79: 124–133. <https://doi.org/10.1016/j.jclepro.2014.05.053>.
+- Bilir, T. 2016. "Investigation of performances of some empirical and composite models for predicting the modulus of elasticity of high strength concretes incorporating ground pumice and silica fume." *Constr. Build. Mater.* 127: 850–860. <https://doi.org/10.1016/j.conbuildmat.2016.10.054>.
+- BIS (Bureau of Indian Standards). 2012. *Indian standards drinking water specifications*. IS-10500. New Delhi, India: BIS.
+- BIS (Bureau of Indian Standards). 2015. *Indian standard ordinary Portland cement—Specification*. IS-269. New Delhi, India: BIS.
+- Biswal, U. S., and P. Dinakar. 2021a. "Effect of aggregate grading on the fresh and mechanical performance of recycled aggregate self compacting concrete." *Indian Concr. J.* 95 (5): 1–11.
+- Biswal, U. S., and P. Dinakar. 2021b. "A mix design procedure for fly ash and ground granulated blast furnace slag based treated recycled aggregate concrete." *Cleaner Eng. Technol.* 5: 100314. <https://doi.org/10.1016/j.clet.2021.100314>.
+- Brooks, J., and M. A. Megat Johari. 2001. "Effect of metakaolin on creep and shrinkage of concrete." *Cem. Concr. Compos.* 23 (6): 495–502. [https://doi.org/10.1016/S0958-9465\(00\)00095-0](https://doi.org/10.1016/S0958-9465(00)00095-0).
+- Bui, N. K., T. Satomi, and H. Takahashi. 2017. "Improvement of mechanical properties of recycled aggregate concrete basing on a new combination method between recycled aggregate and natural aggregate." *Constr. Build. Mater.* 148: 376–385. <https://doi.org/10.1016/j.conbuildmat.2017.05.084>.
+- Çakır, Ö., and Ö. Ö. Sofyanlı. 2015. "Influence of silica fume on mechanical and physical properties of recycled aggregate concrete." *HBRC J.* 11 (2): 157–166. <https://doi.org/10.1016/j.hbrcj.2014.06.002>.
+- Chalee, W., C. Jaturapatikul, and P. Chindaprasit. 2009. "Predicting the chloride penetration of fly ash concrete in seawater." *Mar. Struct.* 22 (3): 341–353. <https://doi.org/10.1016/j.marstruc.2008.12.001>.
+- Dadsetan, S., and J. Bai. 2017. "Mechanical and microstructural properties of self-compacting concrete blended with metakaolin, ground granulated blast-furnace slag and fly ash." *Constr. Build. Mater.* 146: 658–667. <https://doi.org/10.1016/j.conbuildmat.2017.04.158>.
+- De Juan, M. S., and P. A. Gutiérrez. 2009. "Study on the influence of attached mortar content on the properties of recycled concrete aggregate." *Constr. Build. Mater.* 23 (2): 872–877. <https://doi.org/10.1016/j.conbuildmat.2008.04.012>.
+- Dilbas, H., M. Şimşek, and Ö. Çakır. 2014. "An investigation on mechanical and physical properties of recycled aggregate concrete (RAC) with and without silica fume." *Constr. Build. Mater.* 61: 50–59. <https://doi.org/10.1016/j.conbuildmat.2014.02.057>.
+- Dinakar, P., P. K. Sahoo, and G. Sriram. 2013. "Effect of metakaolin content on the properties of high strength concrete." *Int. J. Concr. Struct. Mater.* 7 (3): 215–223. <https://doi.org/10.1007/s40069-013-0045-0>.
+- Duan, Z. H., and C. S. Poon. 2014. "Properties of recycled aggregate concrete made with recycled aggregates with different amounts of old adhered mortars." *Mater. Des.* 58: 19–29.
+- Fathifazl, G., A. Abbas, A. G. Razaqpur, O. B. Isgor, B. Fournier, and S. Foo. 2009. "New mixture proportioning method for concrete made with coarse recycled concrete aggregate." *J. Mater. Civ. Eng.* 21 (10): 601–611. [https://doi.org/10.1061/\(ASCE\)0899-1561\(2009\)21:10\(601\)](https://doi.org/10.1061/(ASCE)0899-1561(2009)21:10(601)).
+- Gao, D., L. Zhang, and M. Nokken. 2017. "Compressive behavior of steel fiber reinforced recycled coarse aggregate concrete designed with equivalent cubic compressive strength." *Constr. Build. Mater.* 141: 235–244. <https://doi.org/10.1016/j.conbuildmat.2017.02.136>.
+- Gjørv, O. E. 2008. "High-strength concrete." In *Developments in the formulation and reinforcement of concrete*, edited by S. Mindess, 153–170. Amsterdam, Netherlands: Elsevier.
+- Gléize, P. J. P., M. Cyr, and G. Escadeillas. 2007. "Effects of metakaolin on autogenous shrinkage of cement pastes." *Cem. Concr. Compos.* 29 (2): 80–87. <https://doi.org/10.1016/j.cemconcomp.2006.09.005>.
+- Güneyisi, E., M. Gesoğlu, F. Karaboğa, and K. Mermerdaş. 2013. "Corrosion behavior of reinforcing steel embedded in chloride contaminated concretes with and without metakaolin." *Composites, Part B* 45 (1): 1288–1295. <https://doi.org/10.1016/j.compositesb.2012.09.085>.
+- Güneyisi, E., M. Gesoğlu, S. Karaoğlu, and K. Mermerdaş. 2012. "Strength, permeability and shrinkage cracking of silica fume and metakaolin concretes." *Constr. Build. Mater.* 34: 120–130. <https://doi.org/10.1016/j.conbuildmat.2012.02.017>.
+- Haktanir, T., D. Karaboga, and B. Akay. 2012. "Mix proportioning of aggregates for concrete by three different approaches." *J. Mater. Civ. Eng.* 24 (5): 529–537. [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0000416](https://doi.org/10.1061/(ASCE)MT.1943-5533.0000416).
+- İpek, S., O. A. Ayodele, and K. Mermerdaş. 2020. "Influence of artificial aggregate on mechanical properties, fracture parameters and bond strength of concretes." *Constr. Build. Mater.* 238: 117756. <https://doi.org/10.1016/j.conbuildmat.2019.117756>.
+- Kadri, E.-H., S. Kenai, K. Eziane, R. Siddique, and G. De Schutter. 2011. "Influence of metakaolin and silica fume on the heat of hydration and compressive strength development of mortar." *Appl. Clay Sci.* 53 (4): 704–708. <https://doi.org/10.1016/j.clay.2011.06.008>.
+- Khatib, J. M., O. Baalbaki, and A. A. Elkordi. 2018. "Metakaolin." In *Waste and supplementary cementitious materials in concrete*, 493–511. Amsterdam, Netherlands: Elsevier. <https://doi.org/10.1016/B978-0-08-102156-9.00015-8>.
+- Kong, D., T. Lei, J. Zheng, C. Ma, J. J. Jiang, and J. J. Jiang. 2010. "Effect and mechanism of surface-coating pozzolanic materials around aggregate on properties and ITZ microstructure of recycled aggregate concrete." *Constr. Build. Mater.* 24 (5): 701–708. <https://doi.org/10.1016/j.conbuildmat.2009.10.038>.
+- Kou, S. C., and C. S. Poon. 2012. "Enhancing the durability properties of concrete prepared with coarse recycled aggregate." *Constr. Build. Mater.* 35: 69–76. <https://doi.org/10.1016/j.conbuildmat.2012.02.032>.
+- Kou, S. C., and C. S. Poon. 2015. "Effect of the quality of parent concrete on the properties of high performance recycled aggregate concrete." *Constr. Build. Mater.* 77: 501–508. <https://doi.org/10.1016/j.conbuildmat.2014.12.035>.
+- Kułakowski, M. P., F. M. Pereira, and D. C. C. D. Molin. 2009. "Carbonation-induced reinforcement corrosion in silica fume concrete." *Constr. Build. Mater.* 23 (3): 1189–1195. <https://doi.org/10.1016/j.conbuildmat.2008.08.005>.
+- Lu, D., H. Cao, Q. Shen, Y. Gong, C. Zhao, and X. Yan. 2020. "Dynamic characteristics and chloride resistance of basalt and polypropylene fibers reinforced recycled aggregate concrete." *Adv. Polym. Technol.* 2020: 6029047. <https://doi.org/10.1155/2020/6029047>.
+- Mather, B. 2004. "Concrete durability." *Cem. Concr. Compos.* 26 (1): 3–4. [https://doi.org/10.1016/S0958-9465\(02\)00122-1](https://doi.org/10.1016/S0958-9465(02)00122-1).
+- Mazloom, M., A. A. Ramezaniapour, and J. J. Brooks. 2004. "Effect of silica fume on mechanical properties of high-strength concrete." *Cem. Concr. Compos.* 26 (4): 347–357. [https://doi.org/10.1016/S0958-9465\(03\)00017-9](https://doi.org/10.1016/S0958-9465(03)00017-9).
+- Mlv, P., and R. K. Pancharathi. 2007. "Strength studies on glass fiber reinforced recycled aggregate concrete." *Asian J. Civ. Eng.* 8 (6): 677–690.
+- Muduli, R., and B. B. Mukharjee. 2019. "Effect of incorporation of metakaolin and recycled coarse aggregate on properties of concrete." *J. Cleaner Prod.* 209: 398–414. <https://doi.org/10.1016/j.jclepro.2018.10.221>.
+- Muduli, R., and B. B. Mukharjee. 2020. "Characteristics of concrete prepared with metakaolin and recycled coarse aggregates." In *Advances in sustainable construction materials and geotechnical engineering*, Lecture notes in civil engineering, edited by S. Shukla, S. Barai, and A. Mehta, 73–85. Singapore: Springer.
+- Nadesan, M. S., and P. Dinakar. 2018. "Influence of type of binder on high-performance sintered fly ash lightweight aggregate concrete." *Constr.*
+
+- Build. Mater.* 176: 665–675. <https://doi.org/10.1016/j.conbuildmat.2018.05.057>.
+- Nandanam, K., U. S. Biswal, and P. Dinakar. 2021. “Effect of fly ash, GGBS, and metakaolin on mechanical and durability properties of self-compacting concrete made with 100% coarse recycled aggregate.” *J. Hazard. Toxic Radioact. Waste* 25 (2): 04021002. [https://doi.org/10.1061/\(ASCE\)HZ.2153-5515.0000595](https://doi.org/10.1061/(ASCE)HZ.2153-5515.0000595).
+- Narmatha, M., and T. Felixkala. 2016. “Metakaolin—The best material for replacement of cement in concrete.” *IOSR J. Mech. Civ. Eng.* 13 (04): 66–71. <https://doi.org/10.9790/1684-1304016671>.
+- Neves, J., A. C. Diogo, A. C. Freire, and J. de Brito. 2015. “Aggregates.” In *Materials for construction and civil engineering*, edited by M. C. Gonçalves and F. Margarido, 857–896. Cham, Switzerland: Springer.
+- Neville, A. 2012. *Properties of concrete*. 5th ed. London, UK: Pearson.
+- NORDTEST. 1999. *Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments*. NT Build 492. Oslo, Norway: NORDTEST.
+- Owaid, H. M., R. B. Hamid, and M. R. Taha. 2012. “A review of sustainable supplementary cementitious materials as an alternative to all-Portland cement mortar and concrete.” *Aust. J. Basic Appl. Sci.* 6 (9): 287–303.
+- Ozbakkaloglu, T., A. Gholampour, and T. Xie. 2018. “Mechanical and durability properties of recycled aggregate concrete: Effect of recycled aggregate properties and content.” *J. Mater. Civ. Eng.* 30 (2): 04017275. [https://doi.org/10.1061/\(ASCE\)MT.1943-5533.0002142](https://doi.org/10.1061/(ASCE)MT.1943-5533.0002142).
+- Pedro, D., J. de Brito, and L. Evangelista. 2017. “Mechanical characterization of high performance concrete prepared with recycled aggregates and silica fume from precast industry.” *J. Cleaner Prod.* 164: 939–949. <https://doi.org/10.1016/j.jclepro.2017.06.249>.
+- Pu, Y., L. Li, Q. Wang, X. Shi, L. Fu, G. Zhang, C. Luan, and A. E.-F. Abomohrab. 2021. “Accelerated carbonation treatment of recycled concrete aggregates using flue gas: A comparative study towards performance improvement.” *J. CO<sub>2</sub> Util.* 43: 101362. <https://doi.org/10.1016/j.jcou.2020.101362>.
+- Qiao, C., W. Ni, and C. Wang. 2015. “Hydration and mechanical properties of cement-based materials with high use level of metakaolin.” *J. Build. Mater.* 18 (5): 757–762.
+- Rashad, A. M. 2013. “Metakaolin as cementitious material: History, scours, production and composition—A comprehensive overview.” *Constr. Build. Mater.* 41: 303–318. <https://doi.org/10.1016/j.conbuildmat.2012.12.001>.
+- Rashad, A. M. 2015. “Metakaolin: Fresh properties and optimum content for mechanical strength in traditional cementitious materials—A comprehensive overview.” *Rev. Adv. Mater. Sci.* 40 (1): 15–44.
+- Sahoo, K. K., M. Arakha, P. Sarkar, R. Davis, and S. Jha. 2016. “Enhancement of properties of recycled coarse aggregate concrete using bacteria.” *Int. J. Smart Nano Mater.* 7 (1): 22–38. <https://doi.org/10.1080/19475411.2016.1152322>.
+- Sahoo, S., U. S. Biswal, and D. Pasla. 2020. “Development and the performance evaluation of concretes by using recycled aggregate.” *Indian Concr. J.* 94 (1): 43–50.
+- Sharaky, I. A., F. A. Megahed, M. H. Seleem, and A. M. Badawy. 2019. “The influence of silica fume, nano silica and mixing method on the strength and durability of concrete.” *SN Appl. Sci.* 1 (6): 1–10. <https://doi.org/10.1007/s42452-019-0621-2>.
+- Shen, D., X. Liu, B. Zhou, X. Zeng, and J. Du. 2021. “Influence of initial cracks on the frequency of a 60-year-old reinforced-concrete box beam.” *Mag. Concr. Res.* 73 (3): 121–134. <https://doi.org/10.1680/jmacr.18.00276>.
+- Shi, C., Y. Li, J. Zhang, W. Li, L. Chong, and Z. Xie. 2016. “Performance enhancement of recycled concrete aggregate—A review.” *J. Cleaner Prod.* 112: 466–472. <https://doi.org/10.1016/j.jclepro.2015.08.057>.
+- Singh, N., and S. P. Singh. 2016. “Carbonation and electrical resistance of self compacting concrete made with recycled concrete aggregates and metakaolin.” *Constr. Build. Mater.* 121: 400–409. <https://doi.org/10.1016/j.conbuildmat.2016.06.009>.
+- Sobhan, K., and M. Mashhad. 2000. “Fatigue durability of stabilized recycled aggregate base course containing fly ash and waste-plastic strip reinforcement final report.” Accessed December 20, 2020. [rmrc.wisc.edu](http://rmrc.wisc.edu).
+- Spaeth, V., and A. Djerbi Tegguer. 2013. “Improvement of recycled concrete aggregate properties by polymer treatments.” *Int. J. Sustainable Built Environ.* 2 (2): 143–152. <https://doi.org/10.1016/j.ijbsbe.2014.03.003>.
+- Tait, W. S. 1994. *An introduction to electrochemical corrosion testing for practicing engineers and scientists*. Racine, WI: PairODocs Publications.
+- Talakokula, V., S. Bhalla, R. J. Ball, C. R. Bowen, G. L. Pesce, R. Kurchania, B. Bhattacharjee, A. Gupta, and K. Paine. 2016. “Diagnosis of carbonation induced corrosion initiation and progression in reinforced concrete structures using piezo-impedance transducers.” *Sens. Actuators, A* 242: 79–91. <https://doi.org/10.1016/j.sna.2016.02.033>.
+- Tam, V. W. Y., M. Soomro, and A. C. J. Evangelista. 2018. “A review of recycled aggregate in concrete applications (2000–2017).” *Constr. Build. Mater.* 172: 272–292. <https://doi.org/10.1016/j.conbuildmat.2018.03.240>.
+- Tang, L. 1996. “Chloride transport in concrete—measurement and prediction.” Ph.D. thesis, Dept. of Building Materials, Chalmers Univ. of Technology.
+- Tangchirapat, W., R. Buranasing, C. Jaturapatikkul, and P. Chindaprasirt. 2008. “Influence of rice husk-bark ash on mechanical properties of concrete containing high amount of recycled aggregates.” *Constr. Build. Mater.* 22 (8): 1812–1819. <https://doi.org/10.1016/j.conbuildmat.2007.05.004>.
+- Tokay, M. 2016. *Cement and concrete mineral admixtures*. Boca Raton, FL: CRC Press.
+- Tuutti, K. K. 1982. *Corrosion of steel in concrete*. Stockholm, Sweden: Cement-och betonginst.
+- Villar-Cociña, E., L. Rodier, H. Savastano, M. Leifrán, and M. F. Rojas. 2020. “A comparative study on the pozzolanic activity between bamboo leaves ash and silica fume: Kinetic parameters.” *Waste Biomass Valorization* 11 (4): 1627–1634. <https://doi.org/10.1007/s12649-018-00556-y>.
+- Wang, H., X. Sun, J. Wang, and P. Monteiro. 2016. “Permeability of concrete with recycled concrete aggregate and pozzolanic materials under stress.” *Materials* 9 (4): 252. <https://doi.org/10.3390/ma9040252>.
+- Xuan, D., B. Zhan, and C. S. Poon. 2016. “Assessment of mechanical properties of concrete incorporating carbonated recycled concrete aggregates.” *Cem. Concr. Compos.* 65: 67–74. <https://doi.org/10.1016/j.cemconcomp.2015.10.018>.
+- Zhou, C., and Z. Chen. 2017. “Mechanical properties of recycled concrete made with different types of coarse aggregate.” *Constr. Build. Mater.* 134: 497–506. <https://doi.org/10.1016/j.conbuildmat.2016.12.163>.

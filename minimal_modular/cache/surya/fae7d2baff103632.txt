@@ -1,0 +1,608 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# Effect of recycled aggregate treatment techniques on the durability of concrete: A comparative evaluation
+
+![Check for updates button](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+Check for updates button
+
+Syed Minhaj Saleem Kazmi<sup>a,b,1</sup>, Muhammad Junaid Munir<sup>a,b,1</sup>, Yu-Fei Wu<sup>a,b,\*</sup>, Indubhushan Patnaikuni<sup>b</sup>, Yingwu Zhou<sup>a</sup>, Feng Xing<sup>a</sup>
+
+<sup>a</sup> Guangdong Provincial Key Laboratory of Durability for Marine Civil Engineering, Shenzhen University, Shenzhen 518060, China
+
+<sup>b</sup> School of Engineering, RMIT University, 376-392 Swanston St, Melbourne, Victoria 3001, Australia
+
+###### H I G H L I G H T S
+
+- Effect of RA treatment techniques on the durability properties of RAC is explored.
+- Improved durability performance is observed for treated RA incorporated concrete.
+- Porosity of coarse aggregates can be used to predict the durability of concrete.
+
+## A R T I C L E I N F O
+
+###### Article history:
+
+Received 19 March 2020
+
+Received in revised form 27 May 2020
+
+Accepted 15 July 2020
+
+Available online 29 July 2020
+
+### Keywords:
+
+Durability properties
+
+Treated recycled aggregates
+
+Recycled aggregates
+
+Recycled aggregate concrete
+
+Microstructure analysis
+
+## A B S T R A C T
+
+The utilization of recycled aggregates (RA) in new construction has been promoted by many countries but the structural use of recycled aggregate concrete (RAC) is limited owing to inferior durability performance. The focus of this work is to study the effect of different RA treatment techniques on the durability properties of RAC. For this purpose, five different RA treatment methods such as immersion in acetic acid, immersion in acetic acid with rubbing, accelerated carbonation, immersion in acetic acid with accelerated carbonation and immersion in lime with accelerated carbonation are considered during the study. To investigate the effect of different RA treatment techniques on the durability properties of RAC, different durability tests such as water absorption, permeability, chloride ingress, acid attack and carbonation are performed. Improved resistance against water absorption, chloride penetration, carbonation, and acid attack is noticed for RAC having treated RA than RAC having untreated RA. Chloride migration coefficient values of RAC having RA treated through immersion in acetic acid with mechanical rubbing and immersion in lime with accelerated carbonation are observed very close to that for NAC. Moreover, scanning electron microscopy and mercury intrusion porosimetry results also show the enhanced microstructure, dense ITZ and improved porosity for RAC having treated RA than RAC having untreated RA, justifying the positive effect of RA treatment on the durability of RAC. Based on the results, immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques can be used to enhance the durability of RAC. Furthermore, regression models between physical properties of coarse aggregates and different mechanical and durability properties of concrete show that the porosity of coarse aggregates can be used to predict the mechanical and durability performance of concrete effectively, which may be a step towards the design guidelines of durable and eco-friendly concrete.
+
+© 2020 Elsevier Ltd. All rights reserved.
+
+## 1. Background
+
+Recycling of construction waste as recycled aggregates (RA) in the concrete structures is considered a promising method to overcome natural resource depletion and environmental pollution [1].
+
+Approximately, 20% reduction in the CO<sub>2</sub> emission and 60% saving of natural aggregate resources can be achieved by the utilization of RA [2]. Many countries around the globe are promoting the utilization of wastes in new construction materials [3–5]. Although a lot of studies have been focused on the utilization of RA in concrete, the structural use of recycled aggregate concrete (RAC) is still limited owing to its inferior durability performance [6].
+
+Durability is the concrete ability to uphold its shape, serviceability and strength after environmental exposure. The inferior
+
+\* Corresponding author.
+
+E-mail address: [yufei.wu@szu.edu.cn](mailto:yufei.wu@szu.edu.cn) (Y.-F. Wu).
+
+<sup>1</sup> Joint first author
+
+RAC durability performance than natural aggregate concrete (NAC) may be related to higher water absorption capacity and porosity of RA [7,8]. Old mortar attached to the RA surface and interfacial transition zone (ITZ) between old mortar and parent aggregate are the two key reasons behind the higher porosity and water absorption of RA [9–11]. Therefore, inferior durability performance such as poor chloride ion permeability [12], low resistance to carbonation [13,14], higher water absorption [15], low resistance to acid and sulfate attack [2,15] of RAC was observed by the past researchers compared to NAC, which forbids the utilization of RAC as structural concrete and restricts its usage to low-grade applications (i.e. road base material, etc.) [13,16,17].
+
+Researchers have tried to modify the durability performance of NAC and RAC by different methods [6,18–20]. Utilization of supplementary cementitious materials like fly ash can enhance the ITZ and cement paste in RAC resulting in enhanced durability behavior [21–23]. Two-stage and triple-step RAC mixing methods can also improve the RAC durability performance by the formation of the cement paste layer on the RA surface [24–26]. The improved packing density of RAC through coating the RA surface with silica fume [27], supplementary cementitious materials [28] and a paste of inorganic admixtures [18] also resulted in better durability behavior of resulting RAC than untreated RA incorporated concrete. Bacterial bio-deposition of calcite on the surface of RA is also an effective way to improve the RAC durability performance by decreasing the water absorption of RA through filling the pores of the attached old mortar [29].
+
+Removal of old mortar from the RA surface by heat grinding [30,31], mechanical grinding [32], and soaking of RA in the acid and water [33,34] can also decrease the water absorption and porosity of RA resulting in improved durability behavior of RAC. Although various treatment methods improved the durability performance of RAC having treated RA than RAC with untreated RA, inferior durability performance is observed for RAC having treated RA than NAC. Furthermore, large-scale applications of these RA treatment methods are quite limited due to difficult execution, further environmental problems and involvement of time and higher cost [6,35]. Moreover, high energy demand, CO<sub>2</sub> emission, a huge quantity of waste generation and a rise in sulfate and chloride contents of RA are the shortcomings related to the different treatment methods for the removal of old mortar from the RA surface [6,35].
+
+Among different treatment techniques, the immersion of RA in acetic acid solution [36] and accelerated carbonation of RA [6,10,35,37] are considered the best treatment procedures to enhance the performance of RAC owing to efficiency, economy, ease in execution and eco-friendly nature [6,35,36]. Acetic acid solution weakens and removes the old mortar attached to the RA surface by reacting with the cement hydration products and calcium carbonate (CaCO<sub>3</sub>) and produces waste by-product, which can be used as an admixture in the new concrete [36,38]. Similarly, RA are carbonated under pressure in the specially designed accelerated carbonation chambers to produce CaCO<sub>3</sub> in the pores, making the surface of RA dense and leading towards improved durability and mechanical performance of RAC [35,39].
+
+## 2. Significance
+
+Various countries around the globe are promoting the utilization of RA in new concrete [35,40,41]. Although a lot of studies have been focused on the utilization of RA in concrete, the structural use of RAC is still limited owing to its inferior durability performance [6,42,43]. Various studies are available in the literature regarding treatment methods of RA to enhance the inferior properties of RAC than NAC. As per literature, immersion in acetic acid and accelerated carbonation are the most environment-friendly
+
+and effective techniques to enhance RAC performance [35,36,44]. Moreover, these techniques are further improved in this study to obtain enhanced characteristics of RAC. Furthermore, scant work is present in the open literature regarding the influence of different RA treatment methods on the durability of RAC. The focus of this work is to study the effect of different RA treatment techniques on the water absorption, permeability, chloride ingress, acid attack and carbonation of RAC having a similar RA source. Five different RA treatment methods including immersion in acetic acid, immersion in acetic acid with rubbing, accelerated carbonation, immersion in acetic acid with accelerated carbonation and immersion in lime with accelerated carbonation were considered in this study. Furthermore, regression models between physical properties of coarse aggregates and different mechanical and durability properties of concrete are also developed in this study to predict the mechanical and durability properties of RAC, which may be an optimistic step towards the durable and sustainable design of concrete structures.
+
+## 3. Experimental program
+
+### 3.1. Materials
+
+Crushed granite pieces were used as natural aggregates (NA) in the study. RA (with a maximum of 20 mm size) were acquired from a concrete recycling facility. RA may be classified as class 1B, because the amount of all the impurities (i.e. brick pieces, asphalt, glass and ceramics etc.) was under 5% [16,45,46]. Tap water, river sand and Portland cement (P.II52.5R) were used in this study. The grading curves of sand, NA and RA are shown in Fig. 1. All the aggregates satisfy the ASTM C33:2016 [47] grading limits and the physical properties of NA and RA are shown in Table 1. The inferior properties of RA than NA may be related to the old mortar attached to the RA surface [21].
+
+### 3.2. Treatment methods of RA
+
+Accelerated carbonation method [35,48] was followed to carbonate the RA. For this reason, 40–70% moisture content of RA was achieved by pre-conditioning RA at 25 °C with a relative humidity of 50% for a week. Pre-conditioned RA were then placed in 100-liter capacity vacuum steel container having CO<sub>2</sub> concentration and a bar pressure of 100% and + 0.8, respectively. Carbonated RA (C-RA) were then taken out of the vacuum steel container after the duration of 24 h. Effectiveness of the accelerated carbonation treatment of RA mainly depends upon the number of reactive components in the mortar attached to the RA surface [48]. Therefore,
+
+![Figure 1: Particle size grading of sand, NA, and RA. The graph plots Percentage finer (%) on the y-axis (0 to 100) against Particle size (mm) on the x-axis (0 to 20). Four curves are shown: Sand (solid line with square markers), NA (dashed line with 'x' markers), RA (solid line with triangle markers), and ASTM C33 limits (dotted line with circle markers). The Sand curve is the steepest, followed by NA, RA, and then the ASTM C33 limits.](ff574e13f425f22e763f210fa455aca6_img.jpg)
+
+| Particle size (mm) | Sand (%) | NA (%) | RA (%) | ASTM C33 limits (%) |
+|--------------------|----------|--------|--------|---------------------|
+| 0                  | 0        | 0      | 0      | 0                   |
+| 2                  | 75       | 60     | 40     | 20                  |
+| 4                  | 95       | 85     | 65     | 45                  |
+| 6                  | 100      | 95     | 80     | 65                  |
+| 8                  | -        | 100    | 90     | 80                  |
+| 10                 | -        | -      | 100    | 90                  |
+| 12                 | -        | -      | -      | 100                 |
+| 14                 | -        | -      | -      | 100                 |
+| 16                 | -        | -      | -      | 100                 |
+| 18                 | -        | -      | -      | 100                 |
+| 20                 | -        | -      | -      | 100                 |
+
+Figure 1: Particle size grading of sand, NA, and RA. The graph plots Percentage finer (%) on the y-axis (0 to 100) against Particle size (mm) on the x-axis (0 to 20). Four curves are shown: Sand (solid line with square markers), NA (dashed line with 'x' markers), RA (solid line with triangle markers), and ASTM C33 limits (dotted line with circle markers). The Sand curve is the steepest, followed by NA, RA, and then the ASTM C33 limits.
+
+Fig. 1. Particle size grading of sand, NA, and RA.
+
+**Table 1**  
+Characteristics of coarse aggregates.
+
+| Properties                        | Aggregate type | RA    | A-RA  | AR-RA | C-RA  | AC-RA | LC-RA |
+|-----------------------------------|----------------|-------|-------|-------|-------|-------|-------|
+|                                   | NA             |       |       |       |       |       |       |
+| Bulk density (kg/m <sup>3</sup> ) | 1513           | 1414  | 1435  | 1467  | 1438  | 1444  | 1442  |
+| Adhered mortar (%)                | –              | 34.5  | 31    | 28    | 33.5  | 32    | 34    |
+| Crushing value (%)                | 27             | 31    | 30.17 | 29.25 | 30.46 | 29.64 | 30.74 |
+| Water absorption (%)              | 1.30           | 6.85  | 6.44  | 6.35  | 5.65  | 6.43  | 5.47  |
+| CO <sub>2</sub> uptake (%)        | –              | –     | –     | –     | 4.71  | 3.85  | 5.91  |
+| Specific gravity                  | 2.66           | 2.55  | 2.58  | 2.62  | 2.56  | 2.59  | 2.57  |
+| Porosity by MIP (%)               | 3.19           | 19.46 | 15.94 | 15.31 | 14.39 | 15.79 | 11.65 |
+
+an accelerated carbonated method of RA treatment was modified in this study to introduce further calcium into the openings of the attached mortar. For this purpose, RA were first immersed in the lime saturated water for 1 day and then dried for 3 days at 25 °C with 50% relative humidity. Afterward, RA were carbonated to obtain lime carbonated RA (LC-RA).
+
+Old mortar attached to the RA surface was removed by submerging the washed RA into the 3% acetic acid solution for 24 h to generate acetic acid immersed RA (A-RA) [36]. For effective removal of the attached mortar, A-RA were further rubbed with each other using a concrete mixer mechanically for 5 min to generate acetic acid immersed and mechanically rubbed RA (AR-RA). To observe the influence of accelerated carbonation method on the acid-treated RA, accelerated carbonation treatment method was also executed on the A-RA to generate acetic acid immersed and carbonated RA (AC-RA).
+
+### 3.3. Properties of materials
+
+Physical properties of untreated and treated coarse aggregates were evaluated through relevant testing standards. Specific gravity/water absorption, bulk density and crushing value of all the coarse aggregates were evaluated as per ASTM C127:2015 [49], ASTM C29:2016 [50] and BS 812-110 [51], respectively. The amount of CO<sub>2</sub> utilized by the attached mortar of RA to produce CaCO<sub>3</sub> in its pores is an important parameter to confirm the effectiveness of accelerated carbonation treatment of RA [35]. The quantity of CO<sub>2</sub> utilized during accelerated carbonation method was estimated using Eq. (1)
+
+$$WCO_2(\%) = \frac{\Delta M_{CO_2}}{M_{105}} \times 100 \quad (1)$$
+
+Where,  $WCO_2$  is the CO<sub>2</sub> quantity utilized by RA,  $M_{105}$  and  $\Delta M_{CO_2}$  are the RA mass at 105 °C and RA mass loss from 530 °C to 900 °C, respectively. To calculate the attached mortar content, RA were also submerged in a solution of sodium sulfate and then exposed to seven (07) freeze–thaw cycles. Afterward, the weight loss was recorded as recommended by Abbas et al. [52,53].
+
+### 3.4. Details of mix proportions and testing procedures
+
+Mixture details of the mixes prepared during the study are depicted in Table 2. To mix the concrete, a double shaft concrete mixer was used as per ASTM C192:2016 [54]. All the aggregates were oven-dried before concrete mixing and extra water was added to each mix depending upon the water absorption of coarse and fine aggregates to control the water content in concrete [8,16,44,55]. No segregation and bleeding were observed in any concrete mix and the slump value of all the mixes ranged between 100 and 150 mm. Six concrete cylinders (150 × 300 mm) and three concrete prisms (75 × 75 × 275 mm) were cast and cured for 28 days at 20 °C with a relative humidity of 95% to evaluate compressive strength [56], split tensile strength [57] and flexural
+
+strength [58] of all the mix proportions. Modulus of elasticity of all the concrete mixes was also calculated following the past study [7].
+
+To observe the durability of concrete mixes, six concrete cylinders (100 × 200 mm) for acid attack test and nine small cylindrical samples (100 × 50 mm) for water absorption, rapid chloride migration (RCM) and carbonation tests were prepared for each mix and cured at 20 °C with 95% relative humidity for 28 days. The water absorption test was conducted following ASTM C642:2013 [59]. After 28 days of curing, samples were dried for one day in the oven at 105 °C and oven-dried weight (A) was recorded. The oven-drying of all samples was repeated until two successive readings of oven-dried weight were similar/quite close. All the concrete samples were then immersed in water for one day and the saturated weight of specimens (B) was determined. Afterward, the samples were boiled in tap water for 5 h and allowed to cool naturally in water for 14 h. The samples were then taken out of the water and the surface moisture was removed with a towel. The soaked, boiled weight (C) of the samples was then measured. Finally, the immersed apparent weight (D) of all the samples was measured by suspending the samples in water, with the help of a wire mesh bucket. To calculate the absorption and density related properties of samples, following Eqs. (2) - (8) were used.
+
+$$\text{Water absorption after immersion (\%)} = \frac{(B - A)}{A} \times 100 \quad (2)$$
+
+$$\begin{aligned} \text{Water absorption after immersion and boiling (\%)} \\ = \frac{(C - A)}{A} \times 100 \end{aligned} \quad (3)$$
+
+$$\text{Dry bulk density (gm/cm}^3\text{)} = \frac{A}{C - D} \quad (4)$$
+
+$$\text{Bulk density after immersion (gm/cm}^3\text{)} = \frac{B}{C - D} \quad (5)$$
+
+$$\text{Bulk density after immersion and boiling (gm/cm}^3\text{)} = \frac{C}{C - D} \quad (6)$$
+
+$$\text{Apparent density (gm/cm}^3\text{)} = \frac{A}{A - D} \quad (7)$$
+
+$$\text{Volume of voids (\%)} = \frac{C - A}{C - D} \times 100 \quad (8)$$
+
+RCM test was performed following NT-Build 492-11 [60]. Firstly, the circular periphery of 100 × 50 mm cylindrical specimens was sealed with a rubber barrel. Afterward, sealed specimens were placed in the slanted platforms immersed in the chamber having an aqueous catholyte solution (5% NaCl with 0.2 mol/L KOH) on one side and anolyte solution (0.2 mol/L KOH) on the other side. RCM test was performed under room temperature with the voltage of about 30 V. Initial temperature of solution and current were measured and the test duration was decided based on
+
+**Table 2**  
+Details of mix proportion.
+
+| Mix ID | Cement (kg/m <sup>3</sup> ) | Sand (kg/m <sup>3</sup> ) | NA (kg/m <sup>3</sup> ) | RA (kg/m <sup>3</sup> ) | Effective water (kg/m <sup>3</sup> ) | Extra water (kg/m <sup>3</sup> ) |                 |
+|--------|-----------------------------|---------------------------|-------------------------|-------------------------|--------------------------------------|----------------------------------|-----------------|
+|        |                             |                           |                         |                         |                                      | Coarse aggregates                | Fine aggregates |
+| NAC    | 288                         | 529                       | 710                     | –                       | 134                                  | 9.2                              | 4.6             |
+| RAC    | 288                         | 529                       | –                       | 640                     | 134                                  | 43.8                             | 4.6             |
+| A-RAC  | 288                         | 529                       | –                       | 642                     | 134                                  | 41.3                             | 4.6             |
+| AR-RAC | 288                         | 529                       | –                       | 675                     | 134                                  | 42.9                             | 4.6             |
+| C-RAC  | 288                         | 529                       | –                       | 654                     | 134                                  | 37.0                             | 4.6             |
+| AC-RAC | 288                         | 529                       | –                       | 665                     | 134                                  | 42.7                             | 4.6             |
+| LC-RAC | 288                         | 529                       | –                       | 664                     | 134                                  | 36.3                             | 4.6             |
+
+the initial current value [60]. The final temperature reading of the solution was recorded at the end of the selected test duration and the power was turned off. The samples were then split in half after the RCM test and 0.1 M AgNO<sub>3</sub> solution was sprayed on the fractured surface of specimens to measure the chloride penetration depth. Non-steady state chloride migration coefficient ( $D_{RCM}$ ) was calculated using Eq. (9).
+
+$$D_{RCM} (\times 10^{-12} \text{ m}^2/\text{sec}) = \frac{0.0239(273+t)l}{(u-2)T} \left( p_d - 0.0238\sqrt{\frac{(273+t)lp_d}{u-2}} \right) \quad (9)$$
+
+Where,  $t$ ,  $l$ ,  $T$  and  $u$  are the average value of initial and final temperature (° C), depth of specimen (mm), test duration (hour), and absolute applied voltage (V), respectively. Moreover,  $p_d$  represents the average chloride penetration depth value (mm) determined through the fractured surface of the specimen after the test.
+
+Carbonation test was performed following a past study [61]. To avoid the CO<sub>2</sub> penetration, circular faces of all the specimens were first sealed with an epoxy-based paint. Then specimens were placed in a carbonation chamber and to accelerate the process 5% concentration of CO<sub>2</sub> at 20 °C with a relative humidity of 65% was maintained for 28 days. Afterward, samples were split in half and phenolphthalein solution was sprayed on the fractured surface of specimens to determine the carbonation depth. Similarly, an acid attack test was performed as per ASTM C267:2012 [62]. After the 28 days curing, three concrete cylinders from each mix were oven-dried, weighed and immersed in the 5% sulfuric acid (H<sub>2</sub>SO<sub>4</sub>) solution. After the immersion of 60 days, all the specimens were oven-dried, weighed and tested for the compressive strength as per ASTM C39:2018 [56]. Loss in compressive strength and weight change due to acid attack were calculated after the test.
+
+X-ray diffraction (XRD) analysis and thermogravimetric analysis were conducted on RA to study the influence of RA treatment techniques on mineralogical composition and thermal behavior of aggregates. Similarly, mercury intrusion porosimetry (MIP) and scanning electron microscopy (SEM) were also performed on concrete specimens to study the influence of different RA treatment methods on the microstructure characteristics and pore-structure of RAC following past studies [6,63].
+
+## 4. Results and discussions
+
+### 4.1. Characteristics of untreated and treated aggregates
+
+Physical properties such as density, specific gravity, water absorption, crushing value, amount of attached mortar with RA, CO<sub>2</sub> uptake for carbonated RA and porosity of all the untreated and treated aggregates are shown in Table 1. The positive effect of RA treatment is observed for all types of RA treatment methods adopted during this study, similar to previous researches [6,10]. A maximum drop in water absorption (i.e. 20%) is observed for the LC-RA than RA, which may be related to higher CO<sub>2</sub> uptake of LC-
+
+RA resulting in a greater amount of reaction product (CaCO<sub>3</sub>) to fill the pores of attached mortar [35]. Similarly, 18 and 21% reduction in porosity is observed in the A-RA and AR-RA than RA, respectively. Moreover, the RA crushing value (i.e., 31%) also decreases to 30 and 29% for A-RA and AR-RA, respectively. Enhanced properties of A-RA and AR-RA may be credited to the drop in the content of the attached mortar with the RA surface.
+
+### 4.2. Mechanical performance of RAC incorporating treated RA
+
+Table 3 shows the average 28-day compressive strength, modulus of elasticity, split tensile strength and flexural strength values of all the concrete specimens incorporating untreated and treated RA. All the specimens having RA show a drop in the compressive strength than NAC specimens. For example, about a 32% reduction in the compressive strength of RAC is observed compared to NAC, which may be ascribed to the weaker ITZ and porous old attached mortar with the RA [64,65]. However, the treatment of RA shows a positive impact on the compressive strength of RAC. For example, 11, 25, 14, 12 and 28% increase in 28-day compressive strength is observed for A-RAC, AR-RAC, C-RAC, AC-RAC and LC-RAC specimens, respectively, compared to RAC specimens. Removal of the old attached mortar due to acidic solution immersion of RA [36] and densification of pore-structure of the old attached mortar due to CaCO<sub>3</sub> deposition after accelerated carbonation reaction [6,48] may be the reasons for the rise in compressive strength of treated RA incorporated concrete specimens.
+
+Table 3 also depicts a reduction in the elastic modulus of RAC than NAC, which may be related to inferior characteristics of RA, similar to past studies [66,67]. Improvement in the modulus of elasticity of RAC having treated RA is observed in this work (Table 3). The maximum rise in the modulus of elasticity values is observed for the AR-RAC and LC-RAC specimens (i.e. 29 and 27%, respectively) compared to RAC specimens. Past studies also reported an increase in the elastic modulus of concrete specimens due to improved properties of RA after the acidic solution and carbonation treatment methods [36,48,63].
+
+Drop in the split tensile and flexural strength values is noticed for the RAC specimens than NAC specimens. For example, 22.8 and 41% reduction in the split tensile and flexural strength values is observed when the NA in the concrete are replaced with the RA. The reduction of split tensile and flexural strength values may be attributed to the old attached mortar with the RA [64,68]. However, the increase in the split tensile and flexural strength values is noticed for the treated RA incorporating concrete specimens. For example, LC-RAC specimens show 19 and 27% higher split tensile and flexural strengths than RAC, respectively, which is associated with the solidification of old attached mortar of RA by CaCO<sub>3</sub> precipitation [48]. Similarly, AR-RAC specimens show a rise of 23 and 60% in the split tensile and flexural strengths of concrete specimens than RAC specimens, respectively. This may be ascribed to the removal of old attached mortar from the surface of RA after the acidic solution immersion and rubbing treatment [36]. As
+
+**Table 3**  
+Mechanical properties of concrete specimens.
+
+| Concrete mix | Compressive strength (MPa) | Elastic Modulus (GPa) | Split tensile strength (MPa) | Flexural strength (MPa) |
+|--------------|----------------------------|-----------------------|------------------------------|-------------------------|
+| NAC          | 27.8                       | 28.6                  | 3.4                          | 7.1                     |
+| RAC          | 18.9                       | 18.5                  | 2.6                          | 4.1                     |
+| A-RAC        | 21.0                       | 21.4                  | 2.6                          | 4.5                     |
+| AR-RAC       | 23.5                       | 23.8                  | 3.2                          | 6.6                     |
+| C-RAC        | 21.6                       | 20.0                  | 2.8                          | 5.1                     |
+| AC-RAC       | 21.2                       | 20.7                  | 2.8                          | 4.7                     |
+| LC-RAC       | 24.8                       | 23.5                  | 3.1                          | 5.3                     |
+
+improved mechanical properties of RAC are observed for treated RA than untreated RA, the negative effects of RA can be reduced through treatment methods such as immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing.
+
+### 4.3. Durability performance of RAC incorporating treated RA
+
+#### 4.3.1. Water absorption, permeable voids and density
+
+Water absorption of all the concrete specimens is depicted in Fig. 2. An increase in the water absorption is noted for RAC than NAC, which may be related to the porous/weak nature of RA compared to NA [7,13,69]. Concrete specimens having carbonated RA (i.e. C-RAC and LC-RAC) show improved water absorption than RAC. For instance, 7 and 10% drop in the water absorption is noticed for C-RAC and LC-RAC specimens than RAC, respectively. Improvement of water absorption of concrete specimens with accelerated carbonation treated RA may be linked to the pore-structure densification of the RA resulting in improved durability performance [6]. Moreover, a noteworthy drop in the water absorption values is also observed for the concrete specimens having acid-treated RA. For, example, 7, 9 and 7% decrease in water absorption is noticed for the A-RAC, AR-RAC and AC-RAC specimens than RAC, respectively. The drop in the water absorption of concrete specimens with acid-treated RA may be owing to the removal of the old porous mortar from the RA surface [36]. A similar trend with higher water absorption values is observed for all the concrete specimens after boiling for 5.5 h (Fig. 2).
+
+Fig. 3 shows the volume of permeable voids for all the concrete specimens. It is noticed that the volume of pores increases for RAC than NAC, which may be related to the voids in the attached mortar and additional ITZ of RA. However, the volume of permeable voids decreases after the use of treated RA in concrete. For instance, the volume of permeable voids decreases from 19% to 17 and 18% for the AR-RAC and LC-RAC specimens than RAC, respectively. The reduction of permeable voids for the treated RA incorporated concrete may support to overcome the inferior durability performance of RAC. The density of all the concrete specimens is depicted in Fig. 4. The trend is observed quite similar for different types of densities of concrete specimens. Drop in the bulk density of concrete is noticed for RAC specimens than NAC. However, the treatment of RA results in denser RAC. For example, 1, 3, 3, 1 and 4% increase in the apparent density is noticed for the A-RAC, AR-RAC, C-RAC, AC-RAC and LC-RAC than RAC, respectively. The rise in the density of RAC may be owing to the removal and densification of old attached mortar from the RA surface after the acid treatment and accelerated carbonation treatment of RA, respectively [6,35,36]. Therefore, the inferior performance of RA can be curtailed through treatment methods including immersion in acetic acid with rubbing and immersion in lime with accelerated carbonation resulting in better performing RAC leading towards durable and sustainable structures.
+
+#### 4.3.2. Resistance against chloride ingress
+
+Corrosion in the reinforced concrete structures due to chloride ingress is considered as one of the most severe degradation mech-
+
+![Bar chart showing Water absorption (%) for NAC and various RAC mixes (RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC) before and after immersion and boiling. The y-axis ranges from 0 to 12%. NAC shows the lowest absorption (~5.8%). RAC shows higher absorption (~8.5%). Treated RAC mixes (A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC) show significantly higher absorption, with LC-RAC being the highest (~8.5%).](c82c7d8107cba121734a9cfba891216d_img.jpg)
+
+| Mix    | After immersion (%) | After immersion and boiling (%) |
+|--------|---------------------|---------------------------------|
+| NAC    | ~5.8                | ~6.2                            |
+| RAC    | ~8.5                | ~9.2                            |
+| A-RAC  | ~7.8                | ~8.8                            |
+| AR-RAC | ~7.5                | ~8.2                            |
+| C-RAC  | ~7.5                | ~8.5                            |
+| AC-RAC | ~7.5                | ~8.5                            |
+| LC-RAC | ~7.2                | ~8.5                            |
+
+Bar chart showing Water absorption (%) for NAC and various RAC mixes (RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC) before and after immersion and boiling. The y-axis ranges from 0 to 12%. NAC shows the lowest absorption (~5.8%). RAC shows higher absorption (~8.5%). Treated RAC mixes (A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC) show significantly higher absorption, with LC-RAC being the highest (~8.5%).
+
+Fig. 2. Water absorption of NAC and RAC having untreated and treated RA.
+
+![Bar chart showing Volume of permeable pores (%) for NAC and various RAC mixes (RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC). The y-axis ranges from 0 to 20%. NAC has the lowest volume (~14%). RAC has the highest volume (~18.5%). Treated RAC mixes show lower volumes, with LC-RAC being the lowest (~17.5%).](d6226b6d22b1babc1eeeb93e07cc9cc4_img.jpg)
+
+| Mix    | Volume of permeable pores (%) |
+|--------|-------------------------------|
+| NAC    | ~14                           |
+| RAC    | ~18.5                         |
+| A-RAC  | ~17.5                         |
+| AR-RAC | ~17.5                         |
+| C-RAC  | ~18                           |
+| AC-RAC | ~17.5                         |
+| LC-RAC | ~17.5                         |
+
+Bar chart showing Volume of permeable pores (%) for NAC and various RAC mixes (RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC). The y-axis ranges from 0 to 20%. NAC has the lowest volume (~14%). RAC has the highest volume (~18.5%). Treated RAC mixes show lower volumes, with LC-RAC being the lowest (~17.5%).
+
+Fig. 3. Volume of permeable pores in NAC and RAC having untreated and treated RA.
+
+![Bar chart showing Density (gm/cm³) for NAC and various RAC mixes (RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC) for Dry bulk density, Bulk density after immersion, Bulk density after immersion and boiling, and Apparent density. The y-axis ranges from 1.6 to 3.0. NAC has the highest dry bulk density (~2.35). RAC has the lowest dry bulk density (~2.05). Treated RAC mixes show higher dry bulk densities, with LC-RAC being the highest (~2.35). Apparent density is consistently the highest across all mixes.](a6a79139513e8df64dfc0b986a556f5f_img.jpg)
+
+| Mix    | Dry bulk density | Bulk density after immersion | Bulk density after immersion and boiling | Apparent density |
+|--------|------------------|------------------------------|------------------------------------------|------------------|
+| NAC    | ~2.35            | ~2.35                        | ~2.35                                    | ~2.6             |
+| RAC    | ~2.05            | ~2.2                         | ~2.2                                     | ~2.5             |
+| A-RAC  | ~2.1             | ~2.25                        | ~2.25                                    | ~2.55            |
+| AR-RAC | ~2.1             | ~2.3                         | ~2.3                                     | ~2.6             |
+| C-RAC  | ~2.1             | ~2.3                         | ~2.3                                     | ~2.6             |
+| AC-RAC | ~2.1             | ~2.25                        | ~2.25                                    | ~2.55            |
+| LC-RAC | ~2.15            | ~2.35                        | ~2.35                                    | ~2.6             |
+
+Bar chart showing Density (gm/cm³) for NAC and various RAC mixes (RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, LC-RAC) for Dry bulk density, Bulk density after immersion, Bulk density after immersion and boiling, and Apparent density. The y-axis ranges from 1.6 to 3.0. NAC has the highest dry bulk density (~2.35). RAC has the lowest dry bulk density (~2.05). Treated RAC mixes show higher dry bulk densities, with LC-RAC being the highest (~2.35). Apparent density is consistently the highest across all mixes.
+
+Fig. 4. Density of NAC and RAC having untreated and treated RA.
+
+anism [70]. Fig. 5 shows the results of the steady-state chloride migration coefficient for all the concrete specimens. The decrease in the chloride penetration resistance is noted for RAC than NAC. For example, a 32% rise in the steady-state chloride migration coefficient is noted for the RAC specimens than NAC. A similar decrease in the chloride resistance for RAC is also observed in past studies [71,72]. Reduction in the chloride resistance of RAC may be related to the rise in the porosity of the concrete specimens having porous RA [73]. Improvement in the chloride resistance is noted for the treated RA incorporated concrete specimens than untreated RA incorporated concrete specimens. For instance, 10, 24, 14, 11 and 24% decrease in the steady-state chloride migration coefficient is detected for the A-RAC, AR-RAC, C-RAC, AC-RAC and LC-RAC specimens than RAC, respectively. Improvement of chloride resistance of RAC having treated RA may be due to the densification by  $\text{CaCO}_3$  precipitation of porous attached mortar after accelerated carbonation treatment [6,10,48] and removal of attached mortar after acid treatment of RA [36]. Fig. 5 also depicts almost similar chloride migration coefficient values for AR-RAC and LC-RAC than NAC. Therefore, immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques can be adopted to overcome the inferior durability properties of RAC leading towards green construction.
+
+#### 4.3.3. Resistance against acid attack
+
+Acid resistance of concrete is one of the essential properties required in chemically aggressive environments. Owing to higher calcium compounds, concrete has little resistance towards acid attack [74]. Figs. 6 and 7 depict the loss in the weight and compressive strength of concrete specimens after 60 days of immersion in the acid solution. RAC specimens show decreased resistance against the acid attack than NAC. For example, NAC specimens show a loss in weight and compressive strength of 7 and 9%, which increases to 8 and 15% for RAC specimens, respectively. This may be related to the higher porosity and absorption capacity of RAC than NAC, which result in the penetration of acidic ions in the concrete and cause the dissolution of calcium hydroxide and decalcification of calcium silicate hydrate (C-S-H) in the concrete [75]. Similar results were also reported by past researchers [75,76]. Improvement in the resistance against acid attack is noted for the treated RA incorporated concrete than RAC having untreated RA. For example, 3, 13, 9, 4 and 13% drop in the weight loss is noticed for A-RAC, AR-RAC, C-RAC, AC-RAC and LC-RAC than RAC, respectively. Moreover, 13, 35, 16, 14 and 31% decrease in the compressive strength loss is also noticed for A-RAC, AR-RAC, C-RAC, AC-RAC and LC-RAC than RAC, respectively. Improvement of the resistance against acid attack may be owing to the lower porosity and water absorption capacity of RAC with treated RA compared to RAC having untreated RA, which result in lower penetration of acid in the concrete [6,36]. Based on the results, immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques can be employed to improve the acid resistance of RAC in chemically aggressive environments leading towards durable and cleaner construction.
+
+#### 4.3.4. Resistance against carbonation
+
+Fig. 8 shows the accelerated carbonation depth of all the concrete specimens. NAC specimens show an accelerated carbonation depth of 6 mm, which increases to 13 mm for RAC specimens. This may be owing to the higher porosity of RAC than NAC, which results in higher penetration of  $\text{CO}_2$  in the concrete [77]. However, the increase in the resistance against carbonation is noted for the treated RA incorporated concrete than RAC having untreated RA. For example, 4, 23, 2, 5 and 14% decrease in accelerated carbonation depth is noticed for A-RAC, AR-RAC, C-RAC, AC-RAC and LC-RAC than RAC, respectively. The rise in resistance against carbona-
+
+![Bar chart showing the Chloride migration coefficient (D_RCM) for various concrete types. The y-axis is D_RCM (x10^12 m^2/sec) ranging from 0 to 30. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest value (~27), followed by NAC (~21), A-RAC (~24), C-RAC (~23), AC-RAC (~24), and LC-RAC (~21). Error bars are present for all bars.](ed2fa033a401564314cdc32fe9732935_img.jpg)
+
+| Concrete Type | D <sub>RCM</sub> (x10 <sup>12</sup> m <sup>2</sup> /sec) |
+|---------------|----------------------------------------------------------|
+| NAC           | ~21                                                      |
+| RAC           | ~27                                                      |
+| A-RAC         | ~24                                                      |
+| AR-RAC        | ~21                                                      |
+| C-RAC         | ~23                                                      |
+| AC-RAC        | ~24                                                      |
+| LC-RAC        | ~21                                                      |
+
+Bar chart showing the Chloride migration coefficient (D\_RCM) for various concrete types. The y-axis is D\_RCM (x10^12 m^2/sec) ranging from 0 to 30. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest value (~27), followed by NAC (~21), A-RAC (~24), C-RAC (~23), AC-RAC (~24), and LC-RAC (~21). Error bars are present for all bars.
+
+Fig. 5. Chloride migration coefficient of NAC and RAC having untreated and treated RA.
+
+![Bar chart showing the Loss in weight (%) for various concrete types after acid immersion. The y-axis is Loss in weight (%) ranging from 0 to 10. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest loss (~8.2%), followed by NAC (~7.0%), A-RAC (~8.0%), C-RAC (~7.5%), AC-RAC (~7.8%), and LC-RAC (~7.2%). Error bars are present for all bars.](92c6488dfdf125bc1b7bb6a235394652_img.jpg)
+
+| Concrete Type | Loss in weight (%) |
+|---------------|--------------------|
+| NAC           | ~7.0               |
+| RAC           | ~8.2               |
+| A-RAC         | ~8.0               |
+| AR-RAC        | ~7.2               |
+| C-RAC         | ~7.5               |
+| AC-RAC        | ~7.8               |
+| LC-RAC        | ~7.2               |
+
+Bar chart showing the Loss in weight (%) for various concrete types after acid immersion. The y-axis is Loss in weight (%) ranging from 0 to 10. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest loss (~8.2%), followed by NAC (~7.0%), A-RAC (~8.0%), C-RAC (~7.5%), AC-RAC (~7.8%), and LC-RAC (~7.2%). Error bars are present for all bars.
+
+Fig. 6. Loss in weight of NAC and RAC having untreated and treated RA after acid immersion.
+
+![Bar chart showing the Reduction in compressive strength (%) for various concrete types after acid immersion. The y-axis is Reduction in compressive strength (%) ranging from 0 to 18. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest reduction (~14.8%), followed by NAC (~8.5%), A-RAC (~12.8%), C-RAC (~12.2%), AC-RAC (~12.5%), and LC-RAC (~10.2%). Error bars are present for all bars.](2c51e13558d27d3452dfec3fb73aaed1_img.jpg)
+
+| Concrete Type | Reduction in compressive strength (%) |
+|---------------|---------------------------------------|
+| NAC           | ~8.5                                  |
+| RAC           | ~14.8                                 |
+| A-RAC         | ~12.8                                 |
+| AR-RAC        | ~9.5                                  |
+| C-RAC         | ~12.2                                 |
+| AC-RAC        | ~12.5                                 |
+| LC-RAC        | ~10.2                                 |
+
+Bar chart showing the Reduction in compressive strength (%) for various concrete types after acid immersion. The y-axis is Reduction in compressive strength (%) ranging from 0 to 18. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest reduction (~14.8%), followed by NAC (~8.5%), A-RAC (~12.8%), C-RAC (~12.2%), AC-RAC (~12.5%), and LC-RAC (~10.2%). Error bars are present for all bars.
+
+Fig. 7. Compressive strength reduction of NAC and RAC having untreated and treated RA after acid immersion.
+
+tion may be related to the reduction in porosity of RAC having treated RA than RAC having untreated RA. The trend for the carbonation depth of concrete specimens is observed quite similar to the results of chloride penetration and water absorption in this work. Previously, Pedro et al. [78] also examined a similar trend for water absorption, chloride penetration and carbonation depth as all these properties are related to the greater porosity of RAC compared to NAC. Among different treatment techniques, RAC speci-
+
+![Bar chart showing Accelerated carbonation depth (mm) for various concrete mixtures. The y-axis ranges from 0 to 16 mm. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest depth at approximately 13.5 mm, followed by A-RAC at 12.8 mm, C-RAC at 13.0 mm, AC-RAC at 12.5 mm, LC-RAC at 11.5 mm, and NAC at 6.0 mm.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+| Mixture | Accelerated carbonation depth (mm) |
+|---------|------------------------------------|
+| NAC     | 6.0                                |
+| RAC     | 13.5                               |
+| A-RAC   | 12.8                               |
+| AR-RAC  | 10.5                               |
+| C-RAC   | 13.0                               |
+| AC-RAC  | 12.5                               |
+| LC-RAC  | 11.5                               |
+
+Bar chart showing Accelerated carbonation depth (mm) for various concrete mixtures. The y-axis ranges from 0 to 16 mm. The x-axis lists NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. RAC has the highest depth at approximately 13.5 mm, followed by A-RAC at 12.8 mm, C-RAC at 13.0 mm, AC-RAC at 12.5 mm, LC-RAC at 11.5 mm, and NAC at 6.0 mm.
+
+**Fig. 8.** Accelerated carbonation depth of NAC and RAC having untreated and treated RA.
+
+mens having RA treated through immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques show the best results. Therefore, immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques can be used to enhance the carbonation resistance of RAC.
+
+### 4.4. X-ray diffraction, thermogravimetric and microstructure analysis
+
+#### 4.4.1. X-ray diffraction (XRD) analysis
+
+Fig. 9 depicts the XRD patterns of untreated and treated RA. The major chemical compositions of untreated RA are portlandite ( $\text{Ca}(\text{OH})_2$ ), quartz ( $\text{SiO}_2$ ), and calcite ( $\text{CaCO}_3$ ). For acetic acid-treated RA (i.e., A-RA, AR-RA and AC-RA), the lower and smaller number of portlandite and calcite peaks are observed compared to untreated RA. This may be related to the reaction of acetic acid with portlandite and calcite after immersing RA in the solution of acetic acid to remove the porous adhered mortar [36]. For RA treated through accelerated carbonation technique (i.e., C-RA and LC-RA), higher peaks of calcite are observed than untreated RA. Furthermore, no presence of portlandite is observed in C-RA and LC-RA, which shows the conversion of portlandite to calcite during the carbonation treatment of RA [10,79]. XRD patterns show the improved chemical compositions of treated RA than untreated RA, which enhance the properties of resulting concrete.
+
+#### 4.4.2. Thermogravimetric analysis
+
+Fig. 10 depicts the thermogravimetric analysis of untreated and treated RA. Derivative thermogravimetric (DTG) curve of untreated RA shows the dehydration of  $\text{Ca}(\text{OH})_2$  at 430–520 °C and decomposition of  $\text{CaCO}_3$  from 530 to 900 °C [10]. For acetic acid-treated RA (i.e., A-RA, AR-RA and AC-RA), no dehydration of  $\text{Ca}(\text{OH})_2$  is observed between 430 and 520 °C. Moreover, the endothermic peaks of DTG curves related to the decomposition of  $\text{CaCO}_3$  from 530 to 900 °C are also observed lower for A-RA, AR-RA and AC-RA than RA. This may be owing to the reaction of acetic acid with  $\text{Ca}(\text{OH})_2$  and  $\text{CaCO}_3$  after immersing RA in the solution of acetic acid to remove the porous adhered mortar [36]. RA treated through accelerated carbonation technique (i.e., C-RA and LC-RA) also show DTG curves with no dehydration of  $\text{Ca}(\text{OH})_2$ . However, higher endothermic peaks of DTG curves are observed corresponding to the decomposition of  $\text{CaCO}_3$  from 530 to 900 °C for C-RA and LC-RA than untreated RA. This shows the  $\text{Ca}(\text{OH})_2$  conversion to  $\text{CaCO}_3$  during the carbonation treatment of RA [10,79,80].
+
+For untreated RA, a mass loss of 0.51 and 4.85% is observed corresponding to the  $\text{Ca}(\text{OH})_2$  dehydration and  $\text{CaCO}_3$  decomposition
+
+![XRD patterns of untreated and treated RA. The x-axis is 2θ (°) from 15 to 65. The y-axis shows intensity. Peaks are labeled with numbers 1, 2, 3, 32, 2, 2. A legend at the top right identifies: 1: Portlandite (Ca(OH)2), 2: Quartz (SiO2), 3: Calcite (CaCO3). The patterns show decreasing portlandite peaks and increasing calcite peaks for treated RA compared to untreated RA.](ab9eb65dcbc2696ec77b66f70f9e0e91_img.jpg)
+
+XRD patterns of untreated and treated RA. The x-axis is 2θ (°) from 15 to 65. The y-axis shows intensity. Peaks are labeled with numbers 1, 2, 3, 32, 2, 2. A legend at the top right identifies: 1: Portlandite (Ca(OH)2), 2: Quartz (SiO2), 3: Calcite (CaCO3). The patterns show decreasing portlandite peaks and increasing calcite peaks for treated RA compared to untreated RA.
+
+**Fig. 9.** XRD patterns of untreated and treated RA.
+
+between 430 and 520 °C and 530–900 °C, respectively. For A-RA, AR-RA and AC-RA, a mass loss of 0.40, 0.42 and 0.42% is observed corresponding to the  $\text{Ca}(\text{OH})_2$  dehydration, respectively. Similarly, A-RA, AR-RA and AC-RA show a mass loss of 4.49%, 4.46% and 4.24% corresponding to the decomposition of  $\text{CaCO}_3$ , respectively. Reduction in mass loss of A-RA, AR-RA and AC-RA than untreated RA is owing to the reaction of acetic acid with  $\text{Ca}(\text{OH})_2$  and  $\text{CaCO}_3$  of RA to eliminate the porous adhered mortar [36]. C-RA and LC-RA also show an 8% and 12% reduction in the mass loss compared to untreated RA corresponding to the  $\text{Ca}(\text{OH})_2$  dehydration, respectively. However, 31 and 32% higher mass loss related to the  $\text{CaCO}_3$  decomposition is noticed for C-RA and LC-RA than untreated RA, respectively. This is related to the pore-structure densification of the old attached mortar due to  $\text{CaCO}_3$  deposition after the carbonation treatment of RA [81,82]. Thermogravimetric analysis shows the enhanced properties of RA after adopting the treatment techniques, which result in improved performance of resulting RAC.
+
+#### 4.4.3. Scanning electron microscopy
+
+Scanning electron microscopy (SEM) tests were conducted to examine the effect of treatment methods of RA on the ITZ and microstructure of concrete specimens. Fig. 11 depicts the SEM images of all the concrete specimens. Dense ITZ, lower porosity and lesser microcracks are observed in the NAC specimens compared to RAC. The loose ITZ and porous microstructure of RAC may be related to the old attached mortar on the RA surface and explains the inferior performance of RAC. Previously, Lu et al. [81] also observed a similar type of microstructure for RAC. Similarly, enhanced microstructure with dense ITZ is noticed for RAC having treated RA than RAC, which shows the positive influence of treatment methods to enhance the RAC properties. In the case of A-RAC and AR-RAC, the dense microstructure is observed, which may be owing to the removal of the attached mortar after acid treatment of RA. Similarly, lower porosity and lesser cracks are noticed for C-RAC, AC-RAC and LC-RAC than RAC. This is owing to the deposition of  $\text{CaCO}_3$  and the filling of silica gel in the pore-structures of RA [81]. Furthermore,  $\text{CaCO}_3$  can react with the aluminate phase resulting in the development of strength [79,83]. In the previous study, Shi et al. [84] also reported the dense microstructure with a filling of RA pores owing to the formation of cotton-like and fiber-like silica gel and calcium products after the carbonation treatment resulting into improved properties of RAC.
+
+#### 4.4.4. Mercury intrusion porosimetry
+
+Mercury intrusion porosimetry (MIP) was performed to examine the result of treatment methods of RA on the pore-structure
+
+![Figure 10: Thermogravimetric analysis (TGA and DTG) of untreated and treated recycled aggregate (RA). The figure consists of six subplots: (i) RA, (ii) A-RA, (iii) AR-RA, (iv) C-RA, (v) AC-RA, and (vi) LC-RA. Each subplot shows DTG (%/min) on the left y-axis and TG (Mass loss %) on the right y-axis, plotted against Temperature (°C) from 0 to 1200. The DTG curves (dashed lines) show peaks corresponding to mass loss events. The TG curves (solid lines) show the cumulative mass loss percentage. The untreated RA (i) shows a major mass loss starting around 600°C. The treated RAs (ii-vi) show varying degrees of mass loss, with some treatments (like AC-RA and LC-RA) showing more significant mass loss at lower temperatures compared to untreated RA.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 10: Thermogravimetric analysis (TGA and DTG) of untreated and treated recycled aggregate (RA). The figure consists of six subplots: (i) RA, (ii) A-RA, (iii) AR-RA, (iv) C-RA, (v) AC-RA, and (vi) LC-RA. Each subplot shows DTG (%/min) on the left y-axis and TG (Mass loss %) on the right y-axis, plotted against Temperature (°C) from 0 to 1200. The DTG curves (dashed lines) show peaks corresponding to mass loss events. The TG curves (solid lines) show the cumulative mass loss percentage. The untreated RA (i) shows a major mass loss starting around 600°C. The treated RAs (ii-vi) show varying degrees of mass loss, with some treatments (like AC-RA and LC-RA) showing more significant mass loss at lower temperatures compared to untreated RA.
+
+Fig. 10. Thermogravimetric analysis of untreated and treated RA.
+
+of concrete specimens. Fig. 12 presents the pore size distribution and porosity of all the concrete specimens. RAC specimens show a higher pore size than NAC specimens. The porosity of 11% is observed for NAC specimens, which increases to 21.6% for RAC specimens. This may be owing to the old attached porous mortar with RA [85]. However, reduction in pore size and porosity of concrete specimens is noted for the treated RA incorporated concrete than RAC having untreated RA. For example, 25, 38, 19, 32 and 36% drop in the porosity is noticed for A-RAC, AR-RAC, C-RAC, AC-RAC and LC-RAC than RAC, respectively. This is owing to the removal and densification of old porous attached mortar from the RA sur-
+
+face after the acid treatment and accelerated carbonation treatment of RA, respectively [6,35,36]. Pore size reduction in RAC having treated RA is observed more prominent for pores less than 100 nm, similar to a previous study [82]. Results of porosity are observed consistent with the water absorption results of concrete specimens. Among different treatment techniques, RAC specimens having RA treated through immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques show the best results. Therefore, immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques can be used to enhance the performance of RAC.
+
+![Figure 11: Microstructure of NAC and RAC having untreated and treated RA. The figure consists of seven SEM images arranged in a grid. The top row shows NAC (left) and AR-RAC (right). The middle row shows RAC (left) and C-RAC (right). The bottom row shows A-RAC (left) and AC-RAC (right). The bottom center image is LC-RAC. Each image includes labels for 'Aggregate', 'Cement mortar', 'ITZ' (Interfacial Transition Zone), 'Pores', and 'Microcrack'. A 40 µm scale bar is present in the bottom right of each image. Technical data from the SEM software is visible at the bottom of each image, including date, time, magnification (2000x), vacuum mode, working distance (WD), detector (det), and pressure.](0ba998c66ef6a980bac9c0c12e9452bf_img.jpg)
+
+Figure 11: Microstructure of NAC and RAC having untreated and treated RA. The figure consists of seven SEM images arranged in a grid. The top row shows NAC (left) and AR-RAC (right). The middle row shows RAC (left) and C-RAC (right). The bottom row shows A-RAC (left) and AC-RAC (right). The bottom center image is LC-RAC. Each image includes labels for 'Aggregate', 'Cement mortar', 'ITZ' (Interfacial Transition Zone), 'Pores', and 'Microcrack'. A 40 µm scale bar is present in the bottom right of each image. Technical data from the SEM software is visible at the bottom of each image, including date, time, magnification (2000x), vacuum mode, working distance (WD), detector (det), and pressure.
+
+Fig. 11. Microstructure of NAC and RAC having untreated and treated RA.
+
+### 4.5. Relationships between different physical, mechanical and durability properties
+
+Physical properties (including water absorption, crushing value, adhered mortar content, and porosity) of coarse aggregates (i.e., NA and RA) are directly related to the durability and mechanical performance of resulting concrete [6,7,13,16,35]. Therefore, the pre-
+
+diction of different durability and mechanical properties of concrete using physical properties of coarse aggregates is an important step towards modeling of RAC. In this study, regression analysis was performed between four physical properties of coarse aggregates (i.e. water absorption, crushing value, attached mortar content, and porosity) and different mechanical and durability properties of concrete and empirical relationships were also pre-
+
+![Figure 12: MIP of all the concrete specimens. (a) Pore size distribution: A log-log plot showing Log differential intrusion (mL/g) on the y-axis (0.00 to 0.08) versus Pore size diameter (µm) on the x-axis (1 to 100,000). Seven series are shown: NAC (diamonds), RAC (squares), A-RAC (asterisks), AR-RAC (triangles), C-RAC (circles), AC-RAC (diamonds with a line), and LC-RAC (asterisks with a line). (b) Porosity (%): A bar chart showing Porosity (%) on the y-axis (0 to 25) for seven series: NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. The bars are hatched.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 12: MIP of all the concrete specimens. (a) Pore size distribution: A log-log plot showing Log differential intrusion (mL/g) on the y-axis (0.00 to 0.08) versus Pore size diameter (µm) on the x-axis (1 to 100,000). Seven series are shown: NAC (diamonds), RAC (squares), A-RAC (asterisks), AR-RAC (triangles), C-RAC (circles), AC-RAC (diamonds with a line), and LC-RAC (asterisks with a line). (b) Porosity (%): A bar chart showing Porosity (%) on the y-axis (0 to 25) for seven series: NAC, RAC, A-RAC, AR-RAC, C-RAC, AC-RAC, and LC-RAC. The bars are hatched.
+
+**Fig. 12.** MIP of all the concrete specimens: (a) pore size distribution and (b) porosity.
+
+sented. Tables 4–6 depict the regression equations obtained after curve fitting of the experimental data of this study considering the highest coefficient of determination.
+
+Table 4 shows the relationships between the physical properties of coarse aggregates and the mechanical properties of concrete based on regression analysis. A strong relationship is observed between the concrete compressive strength and water absorption and porosity of coarse aggregates. Similarly, the concrete split tensile strength shows a strong relationship with the porosity of
+
+coarse aggregates. Furthermore, a good relation is observed between flexural strength of concrete and crushing value, adhered mortar and porosity of coarse aggregates.
+
+Table 5 presents the relationships between the physical properties of coarse aggregates and durability properties of concrete based on regression analysis. Water absorption and carbonation of concrete show a strong relation with all the properties of coarse aggregates (including water absorption, crushing value, adhered mortar content, and porosity). Similarly, regression analysis shows a good relation of chloride migration coefficient, loss in compression strength and weight after the acid attack with the porosity of coarse aggregates. Based on the results, the porosity of coarse aggregates (particularly in the case of RA) can be considered as an important property to predict the durability performance of concrete. Table 6 shows the relationships between the mechanical and durability properties of concrete based on regression analysis. All the durability properties show a strong relationship with the mechanical properties of concrete.
+
+## 5. Summary & conclusions
+
+The focus of this work is to study the effect of different RA treatment techniques on the durability properties of RAC. For this purpose, five different RA treatment methods such as immersion in acetic acid, immersion in acetic acid with rubbing, accelerated carbonation, immersion in acetic acid with accelerated carbonation and immersion in lime with accelerated carbonation are considered during the study. Moreover, empirical relations between different physical properties of coarse aggregates and different mechanical and durability properties of concrete are also developed. Based on this study, the following conclusions are drawn:
+
+- For all types of RA treatment methods adopted during this study, treated RA show improved physical properties compared to untreated RA. Around 32, 23 and 41% decrease in the compressive, split tensile and flexural strength values is noticed for RAC with untreated RA than NAC, respectively. However, the treatment of RA demonstrates a positive influence on the mechanical properties of RAC.
+- An increase in the water absorption is noticed for RAC than NAC. However, 7 and 10% drop in the water absorption is noticed for C-RAC and LC-RAC specimens than RAC, respectively. Furthermore, 7, 9 and 7% reduction in water absorption is noticed for the A-RAC, AR-RAC and AC-RAC specimens than RAC, respectively. The decrease in the volume of permeable voids is also noticed for RAC incorporating treated RA than RAC having untreated RA.
+
+**Table 4**
+
+Relationships between physical properties of coarse aggregates and mechanical properties of concrete.
+
+| Dependent variable (y)       | Independent variable (x) | Predicted equation     | Coefficient of determination |
+|------------------------------|--------------------------|------------------------|------------------------------|
+| Compressive strength (MPa)   | Water absorption (%)     | $y = -0.56x + 18.23$   | 0.74                         |
+| Split tensile strength (MPa) |                          | $y = -4.61x + 18.99$   | 0.56                         |
+| Flexural strength (MPa)      |                          | $y = -1.27x + 12.30$   | 0.55                         |
+| Compressive strength (MPa)   | Crushing value (%)       | $y = 39.33e^{-0.01x}$  | 0.60                         |
+| Split tensile strength (MPa) |                          | $y = 41.49e^{-0.11x}$  | 0.56                         |
+| Flexural strength (MPa)      |                          | $y = -1.02x + 35.18$   | 0.69                         |
+| Compressive strength (MPa)   | Adhered mortar (%)       | $y = -3.32x + 102.87$  | 0.62                         |
+| Split tensile strength (MPa) |                          | $y = -28.76x + 111.79$ | 0.52                         |
+| Flexural strength (MPa)      |                          | $y = -8.65x + 73.78$   | 0.60                         |
+| Compressive strength (MPa)   | Porosity by MIP (%)      | $y = -1.66x + 51.40$   | 0.89                         |
+| Split tensile strength (MPa) |                          | $y = -13.68x + 53.73$  | 0.67                         |
+| Flexural strength (MPa)      |                          | $y = -3.64x + 33.12$   | 0.61                         |
+
+Where 'y' is the property of concrete and 'x' is the property of coarse aggregates
+
+**Table 5**  
+Relationships between physical properties of coarse aggregates and durability properties of concrete.
+
+| Dependent variable (y)                                           | Independent variable (x) | Predicted equation    | Coefficient of determination |
+|------------------------------------------------------------------|--------------------------|-----------------------|------------------------------|
+| Water absorption (%)                                             | Water absorption (%)     | $y = 5.24e^{0.06x}$   | 0.97                         |
+| Chloride migration coefficient ( $10^{-12}$ m <sup>2</sup> /sec) |                          | $y = 0.75x + 18.97$   | 0.32                         |
+| Compression strength loss after the acid attack (%)              |                          | $y = 7.68e^{0.07x}$   | 0.54                         |
+| Weight loss after the acid attack (%)                            |                          | $y = 6.67e^{0.02x}$   | 0.51                         |
+| Carbonation depth (mm)                                           |                          | $y = 5.52x^{0.44}$    | 0.89                         |
+| Water absorption (%)                                             | Crushing value (%)       | $y = 0.002x^{2.4}$    | 0.85                         |
+| Chloride migration coefficient ( $10^{-12}$ m <sup>2</sup> /sec) |                          | $y = 6.00e^{0.05x}$   | 0.32                         |
+| Compression strength loss after the acid attack (%)              |                          | $y = 0.47e^{0.11x}$   | 0.57                         |
+| Weight loss after the acid attack (%)                            |                          | $y = 0.42x^{0.86}$    | 0.40                         |
+| Carbonation depth (mm)                                           |                          | $y = 0.04e^{0.19x}$   | 0.87                         |
+| Water absorption (%)                                             | Adhered mortar (%)       | $y = 0.64e^{0.08x}$   | 0.83                         |
+| Chloride migration coefficient ( $10^{-12}$ m <sup>2</sup> /sec) |                          | $y = 20.33e^{0.004x}$ | 0.26                         |
+| Compression strength loss after the acid attack (%)              |                          | $y = 8.48e^{0.01x}$   | 0.52                         |
+| Weight loss after the acid attack (%)                            |                          | $y = 6.95e^{0.003x}$  | 0.38                         |
+| Carbonation depth (mm)                                           |                          | $y = 6.12e^{0.02x}$   | 0.94                         |
+| Water absorption (%)                                             | Porosity by MIP (%)      | $y = 4.50x^{0.20}$    | 0.99                         |
+| Chloride migration coefficient ( $10^{-12}$ m <sup>2</sup> /sec) |                          | $y = 0.35x + 18.26$   | 0.52                         |
+| Compression strength loss after the acid attack (%)              |                          | $y = 7.56e^{0.03x}$   | 0.69                         |
+| Weight loss after the acid attack (%)                            |                          | $y = 6.62e^{0.01x}$   | 0.66                         |
+| Carbonation depth (mm)                                           |                          | $y = 3.80x^{0.43}$    | 0.90                         |
+
+Where 'y' is the property of concrete and 'x' is the property of coarse aggregates
+
+**Table 6**  
+Relationships between mechanical and durability properties of concrete.
+
+| Dependent variable (y)                                           | Independent variable (x)     | Predicted equation      | Coefficient of determination |
+|------------------------------------------------------------------|------------------------------|-------------------------|------------------------------|
+| Water absorption (%)                                             | Compressive strength (MPa)   | $y = -0.26x + 13.29$    | 0.84                         |
+| Chloride migration coefficient ( $10^{-12}$ m <sup>2</sup> /sec) |                              | $y = 262.69x^{-0.78}$   | 0.85                         |
+| Compression strength loss after acid exposure (%)                |                              | $y = 1,133.70x^{-1.47}$ | 0.93                         |
+| Weight loss after acid exposure (%)                              |                              | $y = 33.04x^{-0.47}$    | 0.90                         |
+| Carbonation depth (mm)                                           |                              | $y = -0.80x + 29.67$    | 0.83                         |
+| Water absorption (%)                                             | Split tensile strength (MPa) | $y = -2.17x + 13.80$    | 0.66                         |
+| Chloride migration coefficient ( $10^{-12}$ m <sup>2</sup> /sec) |                              | $y = 63.79x^{-0.95}$    | 0.86                         |
+| Compression strength loss after acid exposure (%)                |                              | $y = 69.05e^{0.61x}$    | 0.95                         |
+| Weight loss after acid exposure (%)                              |                              | $y = 14.13x^{-0.58}$    | 0.92                         |
+| Carbonation depth (mm)                                           |                              | $y = -7.50x + 33.45$    | 0.80                         |
+| Water absorption (%)                                             | Flexural strength (MPa)      | $y = -0.61x + 10.68$    | 0.66                         |
+| Chloride migration coefficient ( $10^{-12}$ m <sup>2</sup> /sec) |                              | $y = 51.00x^{-0.48}$    | 0.80                         |
+| Compression strength loss after acid exposure (%)                |                              | $y = 54.19x^{-0.93}$    | 0.93                         |
+| Weight loss after acid exposure (%)                              |                              | $y = 12.36x^{-0.29}$    | 0.87                         |
+| Carbonation depth (mm)                                           |                              | $y = -2.13x + 22.84$    | 0.83                         |
+
+- An increase in the resistance against chloride penetration and carbonation is noted for the treated RA incorporated concrete than RAC having untreated RA. Chloride migration coefficient values for AR-RAC and LC-RAC are also noticed very close to that for NAC. The trend for the carbonation depth of concrete specimens is also observed quite similar to the results of chloride penetration and water absorption in this work. Furthermore, improvement in the resistance against acid attack is also observed for the treated RA incorporated concrete than RAC having untreated RA.
+
+- XRD patterns and thermogravimetric analysis show the enhanced properties of RA after adopting the treatment techniques, which result in improved performance of resulting RAC. SEM and MIP also show the enhanced microstructure with dense ITZ and improved porosity for RAC having treated RA than RAC having untreated RA, which show the positive influence of treatment methods to enhance the RAC properties.
+- Based on the results, immersion in lime with accelerated carbonation and immersion in acetic acid with rubbing techniques can be used to enhance the RAC properties leading towards sustainable and durable construction.
+- Regression models between physical properties of coarse aggregates and different durability and mechanical properties of concrete developed in this work show that the porosity of coarse
+
+aggregates can be used to predict the durability and mechanical performance of concrete effectively, which may be an optimistic step towards the durable and sustainable design of concrete structures.
+
+## CRediT authorship contribution statement
+
+**Syed Minhaj Saleem Kazmi:** Methodology, Formal analysis, Investigation, Validation, Writing - original draft. **Muhammad Junaid Munir:** Methodology, Formal analysis, Investigation, Validation, Writing - original draft. **Yu-Fei Wu:** Conceptualization, Resources, Supervision, Writing - review & editing. **Indubhushan Patnaikuni:** Supervision, Writing - review & editing. **Yingwu Zhou:** Writing - review & editing. **Feng Xing:** Writing - review & editing.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Acknowledgments
+
+This work was supported by Australian Research Council (DP200100631) and the Victoria-Jiangsu Program for Technology and Innovation R&D by the Department of Economic Development, Jobs, Transport and Resources, the state of Victoria, Australia. Authors acknowledge the scholarships to the student authors by RMIT University and the technical and financial support by the College of Civil Engineering, Shenzhen University. The authors also acknowledge the assistance of Yanxiang Ta, Yanchao Yue, Yu Hao Ren, Qianli Zhong, Bin Xi, and others during the experimental work.
+
+## References
+
+- M.J. Munir, S.M.S. Kazmi, Y.-F. Wu, I. Patnaikuni, J. Wang, Q. Wang, Development of a unified model to predict the axial stress-strain behavior of recycled aggregate concrete confined through spiral reinforcement, *Eng. Struct.* 218 (2020) 110851.
+- H. Guo, C. Shi, X. Guan, J. Zhu, Y. Ding, T.-C. Ling, H. Zhang, Y. Wang, Durability of recycled aggregate concrete – A review, *Cem. Concr. Compos.* 89 (2018) 251–259.
+- S.M.S. Kazmi, M.J. Munir, S. Abbas, M.A. Saleem, A. Khitab, M. Rizwan, Development of lighter and eco-friendly burnt clay bricks incorporating sugarcane bagasse ash, *Pak. J. Eng. Appl. Sci.* 21 (2017) 1–5.
+- M.J. Munir, A.U. Qazi, S.M.S. Kazmi, A. Khitab, S.Z. Ashiq, I. Ahmed, A literature review on alkali silica reactivity of concrete in Pakistan, *Pak. J. Sci.* 68 (1) (2016) 53–62.
+- M.J. Munir, S. Abbas, M.L. Nehdi, S.M.S. Kazmi, A. Khitab, Development of eco-friendly fired clay bricks incorporating recycled marble powder, *J. Mater. Civ. Eng.* 30 (5) (2018) 04018069.
+- D. Xuan, B. Zhan, C.S. Poon, Durability of recycled aggregate concrete prepared with carbonated recycled concrete aggregates, *Cem. Concr. Compos.* 84 (2017) 214–221.
+- S.M.S. Kazmi, M.J. Munir, Y.-F. Wu, I. Patnaikuni, Y. Zhou, F. Xing, Axial stress-strain behavior of macro-synthetic fiber reinforced recycled aggregate concrete, *Cem. Concr. Compos.* 97 (2019) 341–356.
+- M.J. Munir, Y.-F. Wu, S.M.S. Kazmi, I. Patnaikuni, Y. Zhou, F. Xing, Stress strain performance of steel spiral confined recycled aggregate concrete, *Cem. Concr. Compos.* 108 (2020) 103535.
+- I.F. Sáez del Bosque, W. Zhu, T. Howind, A. Matías, M.I. Sánchez de Rojas, C. Medina, Properties of interfacial transition zones (ITZs) in concrete containing recycled mixed aggregate, *Cem. Concr. Compos.* 81 (2017) 25–34.
+- J. Zhang, C. Shi, Y. Li, X. Pan, C.-S. Poon, Z. Xie, Performance Enhancement of Recycled Concrete Aggregates through Carbonation, *J. Mater. Civ. Eng.* 27 (11) (2015) 04015029.
+- K.P. Verian, W. Ashraf, Y. Cao, Properties of recycled concrete aggregate and their influence in new concrete production, *Resour. Conserv. Recycl.* 133 (2018) 30–49.
+- Z.H. Duan, C.S. Poon, Properties of recycled aggregate concrete made with recycled aggregates with different amounts of old adhered mortars, *Mater. Des.* 58 (2014) 19–29.
+- Y. Kim, A. Hanif, S.M.S. Kazmi, M.J. Munir, C. Park, Properties enhancement of recycled aggregate concrete through pretreatment of coarse aggregates – Comparative assessment of assorted techniques, *J. Cleaner Prod.* 191 (2018) 339–349.
+- P. Zhu, Y. Hao, H. Liu, D. Wei, S. Liu, L. Gu, Durability evaluation of three generations of 100% repeatedly recycled coarse aggregate concrete, *Constr. Build. Mater.* 210 (2019) 442–450.
+- J. Thomas, N.N. Thaickavil, P.M. Wilson, Strength and durability of concrete containing recycled concrete aggregates, *J. Build. Eng.* 19 (2018) 349–365.
+- S.M.S. Kazmi, M.J. Munir, Y.-F. Wu, I. Patnaikuni, Effect of macro-synthetic fibers on the fracture energy and mechanical behavior of recycled aggregate concrete, *Constr. Build. Mater.* 189 (2018) 857–868.
+- M. Wijayasundara, P. Mendis, L. Zhang, M. Sofi, Financial assessment of manufacturing recycled aggregate concrete in ready-mix concrete plants, *Resour. Conserv. Recycl.* 109 (2016) 187–201.
+- H. Choi, H. Choi, M. Lim, M. Inoue, R. Kitagaki, T. Noguchi, Evaluation on the mechanical performance of low-quality recycled aggregate through interface enhancement between cement matrix and coarse aggregate by surface modification technology, *Int. J. Concr. Struct. Mater.* 10 (1) (2016) 87–97.
+- S. Ghorbani, S. Sharifi, S. Ghorbani, V.W.Y. Tam, J. de Brito, R. Kurda, Effect of crushed concrete waste's maximum size as partial replacement of natural coarse aggregate on the mechanical and durability properties of concrete, *Resour. Conserv. Recycl.* 149 (2019) 664–673.
+- S.S.-u.-H. Gillani, A. Khitab, S. Ahmad, R.A. Khushnood, G.A. Ferro, S.M. Saleem Kazmi, L.A. Qureshi, L. Restuccia, Improving the mechanical performance of cement composites by carbon nanotubes addition, *Procedia Struct. Integrity* 3 (2017) 11–17.
+- S.-C. Kou, C.-S. Poon, M. Etxeberria, Influence of recycled aggregates on long term mechanical properties and pore size distribution of concrete, *Cem. Concr. Compos.* 33 (2) (2011) 286–291.
+- S.-C. Kou, C.-S. Poon, Long-term mechanical and durability properties of recycled aggregate concrete prepared with the incorporation of fly ash, *Cem. Concr. Compos.* 37 (2013) 12–19.
+- N. Singh, M.M.S. Arya, Utilization of coal bottom ash in recycled concrete aggregates based self compacting concrete blended with metakaolin, *Resour. Conserv. Recycl.* 144 (2019) 240–251.
+- V.W.-Y. Tam, X.-F. Gao, C.M. Tam, Comparing performance of modified two-stage mixing approach for producing recycled aggregate concrete, *Mag. Concr. Res.* 58 (7) (2006) 477–484.
+- V.W.Y. Tam, C.M. Tam, Y. Wang, Optimization on proportion for recycled aggregate in concrete using two-stage mixing approach, *Constr. Build. Mater.* 21 (10) (2007) 1928–1939.
+- V.W.Y. Tam, C.M. Tam, Diversifying two-stage mixing approach (TSMA) for recycled aggregate concrete: TSMA and TSMAsc, *Constr. Build. Mater.* 22 (10) (2008) 2068–2077.
+- A. Katz, Properties of concrete made with recycled aggregate from partially hydrated old concrete, *Cem. Concr. Res.* 33 (5) (2003) 703–711.
+- J. Li, H. Xiao, Y. Zhou, Influence of coating recycled aggregate surface with pozzolanic powder on properties of recycled aggregate concrete, *Constr. Build. Mater.* 23 (3) (2009) 1287–1291.
+- A.M. Grabiec, J. Klama, D. Zawal, D. Krupa, Modification of recycled concrete aggregate by calcium carbonate biodeposition, *Constr. Build. Mater.* 34 (2012) 145–150.
+- K. Bru, S. Touzé, F. Bourgeois, N. Lippiatt, Y. Ménard, Assessment of a microwave-assisted recycling process for the recovery of high-quality aggregates from concrete waste, *Int. J. Miner. Process.* 126 (2014) 90–98.
+- H. Tateyashiki, H. Shima, Y. Matsumoto, Y. Koga, Properties of concrete with high quality recycled aggregate by heat and rubbing method, *J. Crit. Incidents* 23 (2) (2001) 61–66.
+- O. Gjorv, K. Sakai, *Concrete Technology for a Sustainable Development in the 21st Century*, CRC Press, London, 2000.
+- V.W.Y. Tam, C.M. Tam, K.N. Le, Removal of cement mortar remains from recycled aggregate using pre-soaking approaches, *Resour. Conserv. Recycl.* 50 (1) (2007) 82–101.
+- A. Katz, Treatments for the improvement of recycled aggregate, *J. Mater. Civ. Eng.* 16 (6) (2004) 597–603.
+- D. Xuan, B. Zhan, C.S. Poon, Assessment of mechanical properties of concrete incorporating carbonated recycled concrete aggregates, *Cem. Concr. Compos.* 65 (2016) 67–74.
+- L. Wang, J. Wang, X. Qian, P. Chen, Y. Xu, J. Guo, An environmentally friendly method to improve the quality of recycled concrete aggregates, *Constr. Build. Mater.* 144 (2017) 432–441.
+- V.W.Y. Tam, A. Butera, K.N. Le, Carbon-conditioned recycled aggregate in concrete production, *J. Cleaner Prod.* 133 (2016) 672–680.
+- P. Chen, J. Wang, L. Wang, Y. Xu, X. Qian, H. Ma, Producing vaterite by CO<sub>2</sub> sequestration in the waste solution of chemical treatment of recycled concrete aggregates, *J. Cleaner Prod.* 149 (2017) 735–742.
+- J. Xiao, W. Li, C. Poon, Recent studies on mechanical properties of recycled aggregate concrete in China–A review, *Sci. China Technol. Sci.* 55 (6) (2012) 1463–1480.
+- Sohu Company, Heavy on January 1, 2019, Shanghai forced use of recycled sand aggregate, 2019. [https://m.sohu.com/a/284790687\\_806515](https://m.sohu.com/a/284790687_806515). (Accessed 14 January 2019).
+- M.J. Munir, Y.-F. Wu, S.M.S. Kazmi, I. Patnaikuni, Y. Zhou, F. Xing, Stress-strain behavior of spirally confined recycled aggregate concrete: An approach towards sustainable design, *Resour. Conserv. Recycl.* 146 (2019) 127–139.
+- S.M.S. Kazmi, M.J. Munir, Y. Wu, I. Patnaikuni, Mechanical and post-cracking performance of recycled aggregate concrete incorporating synthetic fibers, *IOP Conf. Ser. Mater. Sci. Eng.* 829 (2020) 012003.
+- M.J. Munir, S.M.S. Kazmi, Y. Wu, I. Patnaikuni, Influence of concrete strength on the stress-strain behavior of spirally confined recycled aggregate concrete, *IOP Conf. Ser. Mater. Sci. Eng.* 829 (2020) 012004.
+- S.M.S. Kazmi, M.J. Munir, Y.-F. Wu, I. Patnaikuni, Y. Zhou, F. Xing, Influence of different treatment methods on the mechanical behavior of recycled aggregate concrete: A comparative study, *Cem. Concr. Compos.* 104 (2019) 103398.
+- V.W.Y. Tam, Comparing the implementation of concrete recycling in the Australian and Japanese construction industries, *J. Cleaner Prod.* 17 (7) (2009) 688–702.
+- Common Wealth Scientific Industrial Research Organization, Guide for specification of recycled concrete aggregate for concrete production (H155–2002), Standards Australia, Australia, 2002.
+- ASTM C33:2016, Standard specification for concrete aggregates, American Society for Testing and Materials, West Conshohocken, PA, 2016.
+- B.J. Zhan, D.X. Xuan, C.S. Poon, Enhancement of recycled aggregate properties by accelerated CO<sub>2</sub> curing coupled with limewater soaking process, *Cem. Concr. Compos.* 89 (2018) 230–237.
+- ASTM C127:2015, Standard test method for relative density (specific gravity) and absorption of coarse aggregate, American Society for Testing and Materials, West Conshohocken, PA, 2015.
+- ASTM C29:2016, Standard test method for bulk density (“unit weight”) and voids in aggregate, American Society for Testing and Materials, West Conshohocken, PA, 2016.
+- BS 812-110, Testing aggregates. Methods for determination of aggregate crushing value (ACV), British Standards Institution, London, UK, 2014.
+
+- [52] A. Abbas, G. Fathifazl, O.B. Isgor, A.G. Razaqpur, B. Fournier, S. Foo, Durability of recycled aggregate concrete designed with equivalent mortar volume method, *Cem. Concr. Compos.* 31 (8) (2009) 555–563.
+- [53] A. Abbas, G. Fathifazl, O. Burkan Isgor, A. Razaqpur, B. Fournier, S. Foo, Proposed method for determining the residual mortar content of recycled concrete aggregates, *J. ASTM Int.* 5 (1) (2008) 1–12.
+- [54] ASTM C192:2016, Standard practice for making and curing concrete test specimens in the laboratory, American Society of Testing and Materials, West Conshohocken, PA, 2016.
+- [55] Y.-F. Wu, S.M.S. Kazmi, M.J. Munir, Y. Zhou, F. Xing, Effect of compression casting method on the compressive strength, elastic modulus and microstructure of rubber concrete, *J. Cleaner Prod.* 264 (2020) 121746.
+- [56] ASTM C39:2018, Standard test method for compressive strength of cylindrical concrete specimens, American Society for Testing and Materials, West Conshohocken, PA, 2018.
+- [57] ASTM C496:2017, Standard test method for splitting tensile strength of cylindrical concrete specimens, American Society of Testing and Materials, West Conshohocken, PA, 2017.
+- [58] ASTM C293:2016, Standard test method for flexural strength of concrete (using simple beam with center-point loading), American Society for Testing and Materials, West Conshohocken, PA, 2016.
+- [59] ASTM C642:2013, Standard test method for density, absorption, and voids in hardened concrete, American Society for Testing and Materials, West Conshohocken, PA, 2013.
+- [60] NT-Build 492-11, Chloride migration coefficient from non-steady state migration experiments, NordTest Project No. 1388-98, Espoo, Finland, 1999.
+- [61] L. Evangelista, J. de Brito, Durability performance of concrete made with fine recycled concrete aggregates, *Cem. Concr. Compos.* 32 (1) (2010) 9–14.
+- [62] ASTM C267:2012, Standard test methods for chemical resistance of mortars, grouts, and monolithic surfacings and polymer concretes, American Society of Testing Materials, West Conshohocken, PA, 2012.
+- [63] S. Luo, S. Ye, J. Xiao, J. Zheng, Y. Zhu, Carbonated recycled coarse aggregate and uniaxial compressive stress-strain relation of recycled aggregate concrete, *Constr. Build. Mater.* 188 (2018) 956–965.
+- [64] N. Kisku, H. Joshi, M. Ansari, S.K. Panda, S. Nayak, S.C. Dutta, A critical review and assessment for usage of recycled aggregate as sustainable construction material, *Constr. Build. Mater.* 131 (2017) 721–740.
+- [65] M. Behera, S.K. Bhattacharyya, A.K. Minocha, R. Deoliya, S. Maiti, Recycled aggregate from C&D waste & its use in concrete – A breakthrough towards sustainability in construction sector: A review, *Constr. Build. Mater.* 68 (2014) 501–516.
+- [66] J. Xiao, J. Li, C. Zhang, Mechanical properties of recycled aggregate concrete under uniaxial loading, *Cem. Concr. Res.* 35 (6) (2005) 1187–1194.
+- [67] U.J. Counto, The effect of the elastic modulus of the aggregate on the elastic modulus, creep and creep recovery of concrete, *Mag. Concr. Res.* 16 (48) (1964) 129–138.
+- [68] N.K. Bairagi, K. Ravande, V.K. Pareek, Behaviour of concrete with different proportions of natural and recycled aggregates, *Resour. Conserv. Recycl.* 9 (1) (1993) 109–126.
+- [69] M. Eckert, M. Oliveira, Mitigation of the negative effects of recycled aggregate water absorption in concrete technology, *Constr. Build. Mater.* 133 (2017) 416–424.
+- [70] B. Martín-Pérez, H. Zibara, R.D. Hooton, M.D.A. Thomas, A study of the effect of chloride binding on service life predictions, *Cem. Concr. Res.* 30 (8) (2000) 1215–1223.
+- [71] R. Neves, A. Silva, J. de Brito, R.V. Silva, Statistical modelling of the resistance to chloride penetration in concrete with recycled aggregates, *Constr. Build. Mater.* 182 (2018) 550–560.
+- [72] M. Bravo, J. de Brito, L. Evangelista, J. Pacheco, Durability and shrinkage of concrete with CDW as recycled aggregates: Benefits from superplasticizer's incorporation and influence of CDW composition, *Constr. Build. Mater.* 168 (2018) 818–830.
+- [73] T. Vieira, A. Alves, J. de Brito, J.R. Correia, R.V. Silva, Durability-related performance of concrete containing fine recycled aggregates from crushed bricks and sanitary ware, *Mater. Des.* 90 (2016) 767–776.
+- [74] T. Bakharev, J.G. Sanjayan, Y.B. Cheng, Resistance of alkali-activated slag concrete to acid attack, *Cem. Concr. Res.* 33 (10) (2003) 1607–1611.
+- [75] M.F. Alnahhal, U.J. Alengaram, M.Z. Jumaat, B. Alsubari, M.A. Alqedra, K.H. Mo, Effect of aggressive chemicals on durability and microstructure properties of concrete containing crushed new concrete aggregate and non-traditional supplementary cementitious materials, *Constr. Build. Mater.* 163 (2018) 482–495.
+- [76] K.J. Rao, K. Keerthi, S. Vasam, Acid resistance of quaternary blended recycled aggregate concrete, *Case Stud. Constr. Mater.* 8 (2018) 423–433.
+- [77] P. Amorim, J.D. Brito, L. Evangelista, Concrete made with coarse concrete aggregate: Influence of curing on durability, *ACI Mater. J.* 109 (2) (2012) 195–204.
+- [78] D. Pedro, J. de Brito, L. Evangelista, Influence of the use of recycled concrete aggregates from different sources on structural concrete, *Constr. Build. Mater.* 71 (2014) 141–151.
+- [79] B. Lu, C. Shi, J. Zhang, J. Wang, Effects of carbonated hardened cement paste powder on hydration and microstructure of Portland cement, *Constr. Build. Mater.* 186 (2018) 699–708.
+- [80] C. Liang, H. Ma, Y. Pan, Z. Ma, Z. Duan, Z. He, Chloride permeability and the caused steel corrosion in the concrete with carbonated recycled aggregate, *Constr. Build. Mater.* 218 (2019) 506–518.
+- [81] B. Lu, C. Shi, Z. Cao, M. Guo, J. Zheng, Effect of carbonated coarse recycled concrete aggregate on the properties and microstructure of recycled concrete, *J. Cleaner Prod.* 233 (2019) 421–428.
+- [82] S.Y. Abate, K.-I. Song, J.-K. Song, B.Y. Lee, H.-K. Kim, Internal curing effect of raw and carbonated recycled aggregate on the properties of high-strength slag-cement mortar, *Constr. Build. Mater.* 165 (2018) 64–71.
+- [83] P. He, C. Shi, Z. Tu, C.S. Poon, J. Zhang, Effect of further water curing on compressive strength and microstructure of CO<sub>2</sub>-cured concrete, *Cem. Concr. Compos.* 72 (2016) 80–88.
+- [84] C. Shi, Z. Wu, Z. Cao, T.C. Ling, J. Zheng, Performance of mortar prepared with recycled concrete aggregate enhanced by CO<sub>2</sub> and pozzolan slurry, *Cem. Concr. Compos.* 86 (2018) 130–138.
+- [85] Z. Pan, S. Wang, Y. Liu, B. Li, Z. Jia, Y. Zhang, J. Wang, The hydration, pore structure and strength of cement-based material prepared with waste soaking solution from acetic acid treatment of regenerated aggregates, *J. Cleaner Prod.* 235 (2019) 866–874.

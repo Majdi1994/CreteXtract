@@ -1,0 +1,808 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# Influence of pumice and zeolite on compressive strength, transport properties and resistance to chloride penetration of high strength self-compacting concretes
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Kianoosh Samimi <sup>a,b,\*</sup>, Siham Kamali-Bernard <sup>a</sup>, Ali Akbar Maghsoudi <sup>c</sup>, Mohammad Maghsoudi <sup>c</sup>, Hocine Siad <sup>d</sup>
+
+<sup>a</sup> LGCGM, Institut National des Sciences Appliquées de Rennes, CS 70839, 35708 Rennes Cedex 7, France
+
+<sup>b</sup> Research and Development Service, Imen Rah Consulting Engineering Co., No. 7, 4th St Khaled Eslamboli (vozara) Ave., Tehran, Iran
+
+<sup>c</sup> Civil Eng. Department of Shahid Bahonar University of Kerman, Iran
+
+<sup>d</sup> Department of Civil Engineering, Ryerson University, Toronto, ON, Canada
+
+## H I G H L I G H T S
+
+- Pumice and zeolite pozzolanic activity is related to  $f_c$  and transport properties.
+- The substitution of 10% of OPC by pumice increases  $f_c$  at both early and long terms.
+- Chloride penetration in HSSCCs with zeolite is lower than mixture with pumice.
+- HSSCCs with pumice and zeolite exhibit higher resistance to immersion and tidal conditions.
+
+## A R T I C L E I N F O
+
+###### Article history:
+
+Received 19 March 2017
+
+Received in revised form 12 June 2017
+
+Accepted 13 June 2017
+
+Available online 23 June 2017
+
+### Keywords:
+
+SCC
+
+Concrete
+
+Pumice
+
+Zeolite
+
+Durability
+
+Transport
+
+## A B S T R A C T
+
+This paper investigates the effect of two different natural pozzolan (pumice and zeolite) on compressive strength ( $f_c$ ), transport properties and resistance to chloride penetration both in immersion and tidal conditions when used in high strength self-compacting concrete (HSSCC). First, the chemical and mineralogical composition as well as the microstructure and the pozzolanic activity of the natural pozzolan are studied. Then, two percentages, 10% and 15%, of pumice and zeolite instead of Portland cement in HSSCC are investigated. Five concrete mixtures with a control mixture without any pozzolan are prepared and tested in both fresh and hardened states. The results show that the studied zeolite is a clinoptilolite that presents higher pozzolan activity compared to pumice. However, the compressive strength of mixtures containing zeolite remains low compared to control mixture. On the contrary, mixtures with pumice present compressive strength values close or higher than the ones of the control mix at both early and long term ages with a remarkable increase at long term. For durability purposes, the transport properties of the different mixtures are studied through capillary absorption, water absorption, water penetration, electrical resistivity, chloride migration and diffusion tests. The results show that, both pumice and zeolite pozzolan are found to have a significant effect on the increase of the resistance to chloride penetration in both immersion and tidal conditions. However, zeolite mixtures exhibit better resistance. This research shows that, the substitution of Portland cement by 15% of pumice or 10% of zeolite in HSSCC is affordable in all aspects.
+
+© 2017 Elsevier Ltd. All rights reserved.
+
+## 1. INTRODUCTION
+
+The concept of self-compacting concrete (SCC) was conceived by Okamura in the late 1980 s. According to his research [1], some health risks and environmental problems could be avoided (white
+
+finger syndrome, noise, vibrations ...). If it offers multiple benefits to their users, SCC is also an area of research that has a high growth potential. One disadvantage of SCC is its cost. The alternative to reduce the cost of the SCC is the use of mineral additives which replace a part of cement. Two features are important, the use of chemical additives and cement in large quantity which is necessary in the production of SCC to improve the passing ability, the filling ability and stability.
+
+\* Corresponding author.
+
+E-mail address: [Kianoosh.Samimi@insa-rennes.fr](mailto:Kianoosh.Samimi@insa-rennes.fr) (K. Samimi).
+
+Ordinary Portland cement (OPC), with a total production of around 3000 Mt/year, is the dominant binder used in the construction industries [2,3]. Estimates for global demand for the OPC show that cement consumption will reach nearly 6000 Mt/year in the next 40 years [3]. Environmental problems caused by 5–7% of CO<sub>2</sub> emissions from the cement industry are constantly increasing. Consequently, the use of pozzolan to replace a portion of the cement in concrete production can be as a convenient choice to reduce pollution and is more economical.
+
+The durability of structures situated in aggressive environments as marine environments (e.g. Persian Gulf side) and industrial area is important because they are constantly exposed to aggressive agent. Therefore, economic additions as well as durability issues are considered as vital issues and addressed by researchers around the world including Iran. Consequently, the purpose of this article is to study the influence of two natural pozzolan, widely available in Iran, and particularly pumice from Khash (south east of Iran), and zeolite from Semnan (center of Iran) on different properties of HSSCC.
+
+Pumice is one of the natural volcanic pozzolanic materials. Due to frequent volcanic eruption, it is found plentifully in the world and has been used with Portland cement or blended cement either individually or in combinations [4]. In 122 BCE, the Romans used the lightweight material made of pumice aggregate to build part of their temples with concrete. Recently pumice, due to its appropriate rheological behavior, mechanical and durability properties as well as its low cost has become of interest for researchers to further investigate their impact on the concrete. However, only few studies related to pumice exist in the literature. According to Ramezaniapour, pumice as a pozzolanic material increases the later age compressive strengths of SCC [4]. Application of natural zeolite in manufacture of pozzolanic cements started in the first decades of the 20th century and has been shown to be a growing trend in recent decades. Recently, the use of a large amount of natural zeolite in cement and concrete industry has been reported in China. It is reported that, volcanic material containing 45% of zeolite deposited in the Black Forest in Germany is used in the concrete industry in Germany, Switzerland and France [5]. Currently, very little information is available on the durability properties of HSSCC containing pumice and zeolite. Consequently, the investigation of SCC containing pumice and zeolite is beneficial and requires further investigation in fresh and hardened phases and durability properties. According to literature, the different studies focused on the mechanical properties and transport properties [6–11]. The studied transport properties are mainly obtained using chloride migration, water penetration, capillary absorption and electrical resistivity tests. However, one can observe a lack in the literature on the characterization of the microstructure and the pozzolanicity of these pozzolan, as well as on their performance in non-saturated conditions like in tidal zone in marine environment.
+
+This paper investigates and compares the effect of two different natural pozzolan (pumice and zeolite) on rheological behavior, compressive strength and transport properties of HSSCC at early ages and up to 365 days. The impact on the resistance to chloride penetration both in immersion and tidal conditions is also investigated. For this purpose, first, the chemical and mineralogical composition as well as the microstructure and the pozzolanic activity of the two natural pozzolan were studied. Then different tests such as slump flow, V-funnel, L-box, U-tube, J-Ring and sieve, were performed to study the fresh phase of HSSCC, and then mechanical testing was done on hardened states to evaluate the compressive strength of the different prepared mixtures. The tests concerning the transport phenomena were also performed at different ages in order to evaluate the durability properties with time including permeable pores, water absorption, absorption after immersion
+
+and boiling, capillary absorption, water penetration, chloride ion diffusion in non-steady state, chloride ion migration in non-steady state by electric field (RCMT), chloride diffusion ions in marine area and electrical resistivity. Finally, the resistance to chloride penetration of the different mixtures was evaluated in immersion and tidal conditions.
+
+## 2. Materials
+
+Five concrete mixtures were prepared with the same Portland cement type II content (450 kg/m<sup>3</sup>), constant W/C<sub>m</sub> ratio of 0.4 and constant gravel to sand ratio of G/S = 1. A concrete mixture based on Portland cement was used as the control concrete (HSL). In the other four formulations, HSP10, HSP15, HSZ10 and HSZ15 pumice and zeolite were used respectively as an addition with two different replacement percentages of 10% and 15% by Portland cement. A Portland cement with a specific gravity of 3.15 g/cm<sup>3</sup> and a Blaine fineness of 2900 cm<sup>2</sup>/g, in compliance with ASTM C150 was used.
+
+The pumice used in this study has a specific surface area of 4220 cm<sup>2</sup>/g and a specific gravity of 2.58 g/cm<sup>3</sup>. The used zeolite as shown in Table 1 is a siliceous zeolite since it contains a high amount of Silica. It has a specific surface area of 4060 cm<sup>2</sup>/g and a specific gravity of 2.25 g/cm<sup>3</sup>. The chemical analysis and particle size distribution (PSD) of cementitious materials are shown in Table 1 and Fig. 1 respectively.
+
+For all mix designs, crushed angular material of 6–12 mm nominal size was used as a coarse aggregate (gravel), and natural sand with a maximum size of 4 mm was used as a fine aggregate. The physical characteristics of gravel and sand according to ASTM C 27–88 and ASTM C128–97 respectively are shown in Table 2. Also, their particle size distributions are shown in Fig. 2. A high range water-reducing admixture (HRWRA), with a specific gravity of 1.11 g/cm<sup>3</sup> based on chains of modified poly-carboxylate ether (PCE 180), was used in all mixtures to produce HSSCC. Potable water was also used to prepare concrete mixes. The balance between high flow and high segregation resistance is made possible by the dispersing effect of HRWRA combined with cohesiveness of high concentration of fine particles in additional filler material. The dosage of superplasticizer is experimentally determined from tests on fresh concrete to obtain a slump flow diameter of 700 ± 30 mm for all HSSCCs. Table 3 shows the mix proportions of the mixtures. To enhance the stability of SCC mixes, 150 kg/m<sup>3</sup> limestone powder was used as filler in the five mixtures. By increasing the replacement level of additives from 10% to 15%, the viscosity of fresh concrete and the amount of superplasticizer required to achieve the desired slump flow is also increased. This last is very significant in the HSZ15 mixture and therefore, this mixture is considered to be uneconomical (Table 3). From this aspect, although natural zeolite is cheaper than Portland cement, the high demand of superplasticizer in concretes containing high levels of natural zeolite may result in more production costs. Some researchers concluded that a large amount of superplasticizer is required to produce concrete containing high percentage of zeolite replacement [8,12–18]. It can be justified by the following reasons: i) the fine microstructure of zeolite, ii) increase of volume paste and iii) high surface area of natural pozzolan.
+
+## 3. Microstructure investigation
+
+### 3.1. SEM analysis
+
+Observations by scanning electron microscopy (SEM) combined with the elemental microanalysis were performed on the studied pozzolans using a JSM 7100F SEM equipped with an Oxford EDS
+
+**Table 1**  
+Chemical analysis of Portland cement type II, limestone powder, pumice and zeolite.
+
+| Chemical analysis(% by mass)                          | Cement(type II) | Lime stonepowder | Pumice | Zeolite |
+|-------------------------------------------------------|-----------------|------------------|--------|---------|
+| Loss on ignition                                      | 1.3             | 42.88            | 2.26   | 11.94   |
+| SiO <sub>2</sub>                                      | 21.74           | 1.19             | 56.04  | 69.72   |
+| Al <sub>2</sub> O <sub>3</sub>                        | 5.0             | 0.85             | 27.61  | 13.54   |
+| Fe <sub>2</sub> O <sub>3</sub>                        | 4.0             | 0.3              | 0.25   | 1.26    |
+| CaO                                                   | 63.04           | 48.82            | 8.76   | 0.87    |
+| MgO                                                   | 2               | 1.58             | 4.52   | 2.45    |
+| SO <sub>3</sub>                                       | 2.3             | –                | –      | –       |
+| CO <sub>2</sub>                                       | –               | –                | –      | –       |
+| CaSO <sub>4</sub>                                     | –               | –                | –      | –       |
+| Cl                                                    | –               | –                | –      | –       |
+| Insoluble residue                                     | 0.60            | –                | –      | –       |
+| Alkalies(Na <sub>2</sub> O% + 0.658K <sub>2</sub> O%) | 1               | –                | –      | –       |
+| Na <sub>2</sub> O + K <sub>2</sub> O                  | –               | 4.27             | 0.41   | 0.13    |
+| Free CaO                                              | 1.4             | –                | –      | –       |
+| Humidity                                              | –               | 0.11             | 0.15   | 0.09    |
+| C <sub>3</sub> S                                      | 45.5            | –                | –      | –       |
+| C <sub>2</sub> S                                      | 28.0            | –                | –      | –       |
+| C <sub>3</sub> A                                      | 6.5             | –                | –      | –       |
+| C <sub>4</sub> AF                                     | 12.2            | –                | –      | –       |
+
+![Figure 1: Particle size distribution of fine materials. This is a log-log plot showing the percentage of material passing through different sieve sizes (0.01 to 1000 µm) for four materials: zeolite (purple line with diamond markers), limestone powder (black line with square markers), pumice (red line with triangle markers), and cement type II (green line with 'x' markers). Zeolite and cement type II have the finest particles, with 100% passing around 100 µm. Limestone powder and pumice have coarser particles, with 100% passing around 1000 µm.](a854aa286b14d26d27047ee5893ffaa7_img.jpg)
+
+Figure 1: Particle size distribution of fine materials. This is a log-log plot showing the percentage of material passing through different sieve sizes (0.01 to 1000 µm) for four materials: zeolite (purple line with diamond markers), limestone powder (black line with square markers), pumice (red line with triangle markers), and cement type II (green line with 'x' markers). Zeolite and cement type II have the finest particles, with 100% passing around 100 µm. Limestone powder and pumice have coarser particles, with 100% passing around 1000 µm.
+
+**Fig. 1.** Particle size distribution of fine materials.
+
+SDD detector. Fig. 3 presents SEM images of pumice powder as well as the corresponding chemical analysis. As indicated, pumice is composed of angular particle that looks like glass material. The main chemical elements present in this pozzolan are Si, Al, K, Na, Ca, Fe, Mg elements. SEM images of zeolite powder with chemical analyses are illustrated by Fig. 4. Zeolite appears to be composed of plate particles (< 2 µm of length) containing the following chemical elements Si, Al, Na, K, Fe, Ca, Mg.
+
+### 3.2. XRD analysis
+
+Analyses were performed on pozzolan powders using a Bruker D8 X-ray diffractometer with a monochromatic Cu source and a fast linear detector Lynx Eye. XRD results are shown in Fig. 5. XRD diffractogram of the studied zeolite corresponds to clinoptilolite which is one of siliceous natural zeolite. XRD diffractogram of pumice showed that is composed of admixture of a glassy phase, muscovite and anorthite minerals.
+
+## 4. Experimental program
+
+### 4.1. Mix design
+
+All concrete mixtures were prepared in a 150 L mixer. The batching sequence consisted of decant total of the fine and coarse
+
+**Table 2**  
+The physical characteristic of coarse and fine aggregate.
+
+| Physical characteristic | Gravel (6–12 mm) | Sand (0–4 mm) |
+|-------------------------|------------------|---------------|
+| Bulk density            | 2.72             | 2.75          |
+| Real gravity            | 2.68             | 2.58          |
+| S.S.D                   | 2.69             | 2.64          |
+| Water absorption (%)    | 0.625            | 2.315         |
+
+\* S.S.D: Saturated Surface Dry
+
+![Figure 2: Particle size distribution of aggregates (gravel and sand). This is a log-log plot showing the percentage of material passing through different sieve sizes (0.01 to 1000 mm) for two aggregates: sand (purple line with triangle markers) and gravel (red line with circle markers). Sand has a finer distribution, with 100% passing around 10 mm. Gravel has a coarser distribution, with 100% passing around 1000 mm.](7de072ceecb3e5ce59cf8fbdbdc89941_img.jpg)
+
+Figure 2: Particle size distribution of aggregates (gravel and sand). This is a log-log plot showing the percentage of material passing through different sieve sizes (0.01 to 1000 mm) for two aggregates: sand (purple line with triangle markers) and gravel (red line with circle markers). Sand has a finer distribution, with 100% passing around 10 mm. Gravel has a coarser distribution, with 100% passing around 1000 mm.
+
+**Fig. 2.** Particle size distribution of aggregates (gravel and sand).
+
+**Table 3**Mix design of HSSCC mixtures (kg/m<sup>3</sup>).
+
+| Mix name | W   | C     | w/c <sub>m</sub> | G   | S   | LP  | SP    | Z    | P    | pastevolume (l/m <sup>3</sup> ) |
+|----------|-----|-------|------------------|-----|-----|-----|-------|------|------|---------------------------------|
+| HSL      | 180 | 450   | 0.4              | 790 | 790 | 150 | 4.85  | –    | –    | 386.5                           |
+| HSP10    | 180 | 405   | 0.4              | 790 | 790 | 150 | 6.2   | –    | 45   | 390.9                           |
+| HSP15    | 180 | 382.5 | 0.4              | 790 | 790 | 150 | 6.8   | –    | 67.5 | 393.1                           |
+| HSZ10    | 180 | 405   | 0.4              | 790 | 790 | 150 | 8.94  | 45   | –    | 396                             |
+| HSZ15    | 180 | 382.5 | 0.4              | 790 | 790 | 150 | 21.62 | 67.5 | –    | 410.4                           |
+
+![Figure 3: SEM images and chemical analysis of pumice powder. The figure consists of four panels. The top-left panel is a high-magnification SEM image (x1,000) showing the porous, irregular structure of pumice powder. The top-right panel is a lower-magnification SEM image (5µm scale bar) showing two specific points for energy-dispersive X-ray (EDX) analysis, labeled 'Spectre 1' and 'Spectre 2'. The bottom-left panel is the EDX spectrum for Spectre 1, showing peaks for Si, O, Al, Na, Ca, K, Fe, and Mg. The bottom-right panel is the EDX spectrum for Spectre 2, showing peaks for Si, O, Al, Na, K, Ca, Fe, and Mg.](09af5b86cf9391543d22db5f2129b3ca_img.jpg)
+
+Figure 3: SEM images and chemical analysis of pumice powder. The figure consists of four panels. The top-left panel is a high-magnification SEM image (x1,000) showing the porous, irregular structure of pumice powder. The top-right panel is a lower-magnification SEM image (5µm scale bar) showing two specific points for energy-dispersive X-ray (EDX) analysis, labeled 'Spectre 1' and 'Spectre 2'. The bottom-left panel is the EDX spectrum for Spectre 1, showing peaks for Si, O, Al, Na, Ca, K, Fe, and Mg. The bottom-right panel is the EDX spectrum for Spectre 2, showing peaks for Si, O, Al, Na, K, Ca, Fe, and Mg.
+
+**Fig. 3.** SEM images and chemical analysis of pumice powder.
+
+aggregate placed into the mixer, and then mixed for 3 min. During this period, 2/3 of the water required was added. Next, cementitious materials were added and mixing was continued for one more minute. After this, the superplasticizer and the remaining water were introduced and the blend was mixed for 2 min. The mixer was covered with a plastic cover to minimize the evaporation of the mixing water.
+
+### 4.2. Casting and curing
+
+Cubic and cylindrical samples were cast in accordance with ASTM C31 (2012) and ASTM C511 (2013). After casting, samples were covered with two layers of plastic sheets and placed in temperature controlled room at  $22 \pm 2^\circ\text{C}$  for 24 h. All samples were demolded after 24 h and cured up to the age of testing in saturated lime solution to prevent possible leaching of  $\text{Ca}(\text{OH})_2$  from these specimens.
+
+### 4.3. Test procedure
+
+#### 4.3.1. Fresh concrete tests
+
+In order to evaluate the effects of pozzolan on the fresh properties of SCC slump flow, V-funnel, and L-box tests were performed
+
+according to the procedure recommended by EFNARC Committee and also sieve test, J-Ring test and U-tube were performed according to the procedure recommended by AFGC 2000, ASTM C1621 and BS EN206-1 respectively [19–21]. The slump flow test is one of the most commonly used experiments to measure the properties of SCC. This type of test can give indications as to the rheology of unconfined environment SCC. The spreading rate of the concrete is also an indication often taken into account ( $T_{50}$  e.g., time to reach a 500 mm spreading diameter, if it takes more than 5 s a large plastic viscosity is concluded and if the measured time is less than 1 s, it shows a lower viscosity. In these cases the risk of segregation and bleeding and creating aureole will increase).
+
+The ability of concrete to flow through a restricted area without blockage and segregation was evaluated using V-funnel test. The time of flow from the opening of outlet to the seizure of flow was recorded. The V-funnel flow time also depends on the type of application, but it is grouped into two classes [22]. VF1 class: flow time of less than 10 s and VF2 class: flow time of between 7 and 27 s. Although there are other test methods for assessing passing ability, e.g. L-box, the most common test method is the J-Ring test. The experimental flows of J-ring for concrete mixes based on ASTM C1621 are indicated in this study. L-box ratio was carried out
+
+![Figure 4: SEM images and chemical analysis of the studied zeolite. The top row shows two SEM images of zeolite particles. The left image is a high-magnification view with a scale bar of 1 μm and technical data: x6,500, 20.0kV SEI, JSM7100F 3/7/2016, WD 10.6mm. The right image is a lower-magnification view with a 5 μm scale bar, showing two specific points for spectra analysis labeled 'Spectre 1' and 'Spectre 2'. The bottom row shows two EDS spectra. 'Spectre 1' (left) has an x-axis from 0 to 8 and a y-axis (cps/ch) from 0 to 25, showing peaks for Si, O, Al, Ca, Na, Fe, K, and Ca. 'Spectre 2' (right) has an x-axis from 0 to 8 and a y-axis (cps/ch) from 0 to 60, showing peaks for Si, O, Al, Ca, Na, Fe, Mg, K, and Ca.](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 4: SEM images and chemical analysis of the studied zeolite. The top row shows two SEM images of zeolite particles. The left image is a high-magnification view with a scale bar of 1 μm and technical data: x6,500, 20.0kV SEI, JSM7100F 3/7/2016, WD 10.6mm. The right image is a lower-magnification view with a 5 μm scale bar, showing two specific points for spectra analysis labeled 'Spectre 1' and 'Spectre 2'. The bottom row shows two EDS spectra. 'Spectre 1' (left) has an x-axis from 0 to 8 and a y-axis (cps/ch) from 0 to 25, showing peaks for Si, O, Al, Ca, Na, Fe, K, and Ca. 'Spectre 2' (right) has an x-axis from 0 to 8 and a y-axis (cps/ch) from 0 to 60, showing peaks for Si, O, Al, Ca, Na, Fe, Mg, K, and Ca.
+
+Fig. 4. SEM images and chemical analysis of the studied zeolite.
+
+![Figure 5: XRD analysis of zeolite and pumice pozzolan. The plot shows Intensity (0 to 600) versus 2θ (5 to 60). Two main patterns are shown: 'Zeolite' (blue line) and 'Pumice' (red line). The Zeolite pattern has prominent peaks at approximately 10, 20, 25, 30, and 35 degrees. The Pumice pattern has peaks at approximately 10, 20, 25, 30, and 35 degrees. Data points for various minerals are overlaid: clinoptilolite (red circles), muscovite (purple triangles), Anorthite (green diamonds), and Anorthite sodian (blue squares).](b15e3860e0c96ed16ce77f032da6f107_img.jpg)
+
+Figure 5: XRD analysis of zeolite and pumice pozzolan. The plot shows Intensity (0 to 600) versus 2θ (5 to 60). Two main patterns are shown: 'Zeolite' (blue line) and 'Pumice' (red line). The Zeolite pattern has prominent peaks at approximately 10, 20, 25, 30, and 35 degrees. The Pumice pattern has peaks at approximately 10, 20, 25, 30, and 35 degrees. Data points for various minerals are overlaid: clinoptilolite (red circles), muscovite (purple triangles), Anorthite (green diamonds), and Anorthite sodian (blue squares).
+
+Fig. 5. XRD analysis of zeolite and pumice pozzolan; ● clinoptilolite- ▲; muscovite- ◆; Anorthite- ■; Anorthite sodian.
+
+on concrete mixes to measure the cohesiveness and ability of SCC to pass through reinforcements without segregation. The test of the U-box allows the mobility of confined concrete to be characterized and verifies that the installation of the concrete will not be opposite by phenomena unacceptable blockages, the value limit is equal  $H_2-H_1 = 10$  mm. Various tests can be used to characterize the resistance to static segregation of SCC to remain homogeneous
+
+after its placement until it begins to set. One such test is called “stability sieve”, developed by GTM [19] to assess the weight percentage milt ( $P_{\text{milt}}$  noted later). The acceptable limitations are as follow: i)  $0\% < P_{\text{milt}} < 15\%$ : Satisfactory stability, ii)  $15\% < P_{\text{milt}} < 30\%$ : Critical stability (segregation test necessary on site) and iii)  $P_{\text{milt}} > 30\%$ : Very poor stability (systematic segregation, unusable concrete).
+
+#### 4.3.2. Compressive strength
+
+Compressive strength of HSSCC mixes ( $f_c$ ) was measured on a total of 120 cubes of  $100 \times 100$  mm at 1, 3, 7, 14, 28, 90, 180 and 365 days of aging in accordance with BS 8110: part1: 1997. For each mixes, compressive strength was tested on three samples and the mean value were reported as the strength.
+
+#### 4.3.3. Hydration analysis
+
+4.3.3.1. *Evaporable and non-evaporable water content measurement*. The evaporable water content corresponds to the mass loss of water between  $105^\circ\text{C}$  and  $20^\circ\text{C}$  (Eq. 1). Also, the non-evaporable water content corresponds to the mass loss of water between  $1000^\circ\text{C}$  and  $105^\circ\text{C}$  (Eq. 2) [23]. The measurements were carried out on binder pastes. The powders obtained were put in crucibles and placed in a furnace. The samples are carried in the ambient temperature to  $1000^\circ\text{C}$  with a rate of  $10^\circ\text{C}$  per minute and a bearing 20 h at  $105^\circ\text{C}$  and 2 h at  $1000^\circ\text{C}$ . The evaporable water content and non-evaporable water content at  $105^\circ\text{C}$  are calculated by the following equations:
+
+$$W_e = \frac{W_{20^\circ\text{C}} - W_{105^\circ\text{C}}}{W_{20^\circ\text{C}}} \quad (1)$$
+
+$$W_{ne\text{at } 105^\circ\text{C}} = \frac{W_{105^\circ\text{C}} - W_{1000^\circ\text{C}}}{W_{105^\circ\text{C}}} \quad (2)$$
+
+Where
+
+$W_e$  is evaporable water content;  $W_{ne}$  is non-evaporable water content;  $W_{20^\circ\text{C}}$  is the mass in ambient air;  $W_{105^\circ\text{C}}$  is the mass of the sample after drying at  $105^\circ\text{C}$ ;  $W_{1000^\circ\text{C}}$  is the mass of the sample after heating at  $1000^\circ\text{C}$ .
+
+4.3.3.2. *Pozzolanicity by Chapelle test*. To evaluate the pozzolanic activity of the studied pumice and zeolite, the measurements based on modified Chapelle test was performed [24]. In this test, 1 g of pozzolan with 2 g of  $\text{CaO}$  in the presence of 250 ml of water is reacted for 16 h at  $90^\circ\text{C}$ . The uncombined lime is then dosed and the result is expressed as milligrams of  $\text{Ca}(\text{OH})_2$  fixed per gram of pozzolan.
+
+#### 4.3.4. Water absorption and permeable voids
+
+Absorption and permeability pore volume measurement was performed according to ASTM C 642-97 [25]. This determines by weighing; i) mass of a specimen concrete, ii) mass in the air (while still soaked in liquid), iii) mass in water and iv) dry mass. From these values, the water absorption, the percentage of absorption after immersion and boiling and the volume of permeable pore space (voids) in the hardened concrete are extracted. There are voids that communicate with the exterior surface of the concrete specimen or are interconnected with the surface. According to ASTM C642, permeable voids are considered as the voids that can absorb water when immersing concrete in water and boiling, or be emptied when drying it. The test was carried out after 7, 14, 28, 90, 180 and 365 days of curing in lime water on slices from cast cylinders with dimensions of  $100 \times 50$  mm. Three samples by concrete formulation were tested.
+
+#### 4.3.5. Capillary absorption (Sorptivity)
+
+This test measures the rate of water absorption by capillary suction, brought into contact with water without external hydraulic pressure. Before the measurements of sorptivity, the specimens are preconditioned according to AFREM recommendations [26,27]. The test was carried out on slices from cast cylinders with dimensions of  $100 \times 50$  mm (three samples per formulation). Higher the capillary absorption, the greater the material is able to be quickly invaded by the liquid in contact. The coefficient of
+
+sorptivity (S) after 24 h is measured for each formulation at different curing times (7, 14, 28, 90, 180 and 365 days).
+
+#### 4.3.6. Water penetration
+
+The rate of water penetration is a good parameter for comparing the permeability to water of concrete. This test was measured on three  $150 \times 150$  mm cube specimens by applying water under a pressure of 0.5 MPa for 72 h in accordance with BS EN 12390-8 (BSI, 2009) [28].
+
+#### 4.3.7. Migration in non-steady-state
+
+In this study, migration coefficient in non-steady-state conditions under electric fields by NT- BUILD 492 method [29] is investigated applying chloride depth penetration after RCMT test using  $\text{AgNO}_3$  solution. This test was appointed for different ages for 3, 7, 14, 28, 90, 180 days of curing in lime saturated water on slices of  $100 \times 50$  mm from cast cylinders.
+
+#### 4.3.8. Diffusion in non-steady-state
+
+The test of natural diffusion is a tedious test with a longer duration. Natural diffusion test was done according to ASTM C 1543-02 procedure [30]. Free chloride concentration in the samples was measured according to AFREM 1997 [26]. The test was carried out on slices of cylinders with dimension of  $100 \times 50$  mm (three samples per formulation). All surfaces of samples are sealed except the upper one by which chloride diffusion will happen as shown in Fig. 6. This seal is necessary to ensure a one-dimensional penetration of chloride [31]. The unsealed surface is exposed to saline solution for a fixed term. The samples with the age of 90 days are immersed in  $\text{NaCl}$  solution with the concentration of 165 g/l during 90 and 230 days. At the end of the natural diffusion test, the specimens were removed from the saline solution. In order to measure the free-chloride concentration profile in the tested specimen, different 3 mm-slices of concrete (with the precision of 0.2 mm) were cut from the unsealed surface using fully automatic device manufactured in this study (Fig. 7).
+
+The depth of penetration of chloride ions was measured using  $\text{AgNO}_3$  solution. The diffusion coefficient is then deduced using the formula proposed by V.Baroghel-Bouny et al. [32]:
+
+$$D_{ns(dif)} = \frac{x^2}{4t} \quad (3)$$
+
+Where:
+
+$D_{ns(dif)}$  is the apparent diffusion coefficient of chloride ions in the saturated condition ( $\text{m}^2/\text{s}$ ),  $x$  is the depth of penetration of chloride ions (m) and  $t$  is the immersion duration of the specimens in the saline solution (s).
+
+#### 4.3.9. Electrical resistivity
+
+Electrical resistivity is one of durability indicators of cementitious material. Usually, a high electrical resistivity is correlated to high resistance to chloride penetration and consequently high resistance to corrosion [33]. In this study, electrical resistivity was measured on three  $100 \times 200$  mm cylinders per mixture at the ages of 28, 90, 180 and 365 days according to FM 5-578 method [34].
+
+#### 4.3.10. Resistance to chloride penetration in marine environment
+
+To evaluate the resistance to chloride penetration of the studied HSSCCs in marine environment, two different exposure zones are considered and experimentally simulated: tidal zone and immersion zone. Immersion conditions were simulated by a total immersion of SCCs samples in saline solution. Tidal conditions were simulated by imposing wetting and drying cycles. Fig. 8 presents the apparatus manufactured in this study to simulate immersion and wetting drying tests. In chamber 2 (Ch.2), by using a water
+
+![Figure 6: Illustrations of the used immersion test according to ASTM C 1543-02. The left part is a schematic diagram showing a concrete sample in a resin-sealed container with a downward arrow labeled 'Diffusion'. The right part is a photograph of the actual test setup, showing a tray with six circular samples, each containing a concrete core, submerged in a liquid medium.](1dba94e9a65ea5fbd805e44a5a2c8cd5_img.jpg)
+
+Figure 6: Illustrations of the used immersion test according to ASTM C 1543-02. The left part is a schematic diagram showing a concrete sample in a resin-sealed container with a downward arrow labeled 'Diffusion'. The right part is a photograph of the actual test setup, showing a tray with six circular samples, each containing a concrete core, submerged in a liquid medium.
+
+Fig. 6. Illustrations of the used immersion test according to ASTM C 1543-02.
+
+![Figure 7: The used devise to obtain concrete powder samples at different depth from the exposure surface. The left image shows a mechanical drilling rig with a vertical coring bit. The right image is a close-up of the coring bit inside a concrete sample, showing the core being extracted.](0872c27ab0a48c6e88ef4f09f773872f_img.jpg)
+
+Figure 7: The used devise to obtain concrete powder samples at different depth from the exposure surface. The left image shows a mechanical drilling rig with a vertical coring bit. The right image is a close-up of the coring bit inside a concrete sample, showing the core being extracted.
+
+Fig. 7. The used devise to obtain concrete powder samples at different depth from the exposure surface.
+
+pump and electric valve, saline water was pumped and drained from chamber 1 (Ch.1) every 6 h to simulate tidal conditions. The test was carried out on slices of cylinders at 430 days of aging with dimensions of  $100 \times 50$  mm (three samples per formulation). All surfaces of samples are sealed except one, the upper surface; by which chloride diffusion will ingress in order to ensure a one-dimensional penetration of chlorides [31]. The samples sealed by resin are saturated in lime water for almost a week (up to arrival at the constant mass). The concentration of the saline solution prepared for tidal and immersion medium is identical and equal to 50 g/l. The duration of this test for both immersion and tidal conditions is fixed to 90 days in this study. At the end of the test,
+
+the depth of penetration of chloride ions was determined by spraying  $\text{AgNO}_3$  solution with the concentration of 0.1 M on split surfaces.
+
+## 5. Results and discussion
+
+### 5.1. Fresh state
+
+French National Guidelines (AFGC 2000) characterize fresh SCC, taking into account the three main characteristics: i) mobility in unconfined areas, ii) mobility in confined areas and iii) stability: that means the resistance to segregation and bleeding. Depending
+
+![Figure 8: Apparatus used to simulate chloride ion ingress in immersion and tidal zone. The left image is a photograph of the physical apparatus, showing two large white cylindrical chambers on a stand with a control panel. The right image is a schematic diagram of the system. It shows 'Chamber 1' (Immersion zone) and 'Chamber 2' (Tidal zone) containing concrete samples. A 'Water pump' circulates water through 'Water element' and 'Electric valve' between the chambers. An 'Automatic control unit' with an 'HMI' monitors 'Temperature indicator' in both chambers. A 'Data restoration unit' is connected to the system.](b241be04490fd12c763d098c5213e7c2_img.jpg)
+
+Figure 8: Apparatus used to simulate chloride ion ingress in immersion and tidal zone. The left image is a photograph of the physical apparatus, showing two large white cylindrical chambers on a stand with a control panel. The right image is a schematic diagram of the system. It shows 'Chamber 1' (Immersion zone) and 'Chamber 2' (Tidal zone) containing concrete samples. A 'Water pump' circulates water through 'Water element' and 'Electric valve' between the chambers. An 'Automatic control unit' with an 'HMI' monitors 'Temperature indicator' in both chambers. A 'Data restoration unit' is connected to the system.
+
+Fig. 8. Apparatus used to simulate chloride ion ingress in immersion and tidal zone.
+
+on the type of application, the mixes with slump flow values ranging from 550 to 850 mm are considered SCC [22]. The segregation tendency of concrete mixes was also evaluated by visual observation during slump flow test as aggregates separate from cement paste close to the edges of speared out concrete. The slump flow of all HSSCC mixes was near to  $700 \pm 30$  mm and no segregation was observed in the mixes (Table 4). The time of flow from V-funnel test are presented in Table 4. According to these result, all mixtures are in VF2 class. The L-box ratio is reported to be between 0.7 and 0.9 for normal SCC; however, a range of 0.8 to 1.0 is also proposed by EFNARC guidelines. Results of  $h_2/h_1$  ratios relative to this study are presented in Table 4. It can be seen that the values range from 0.77 to 0.93, which are within the specified limits for SCC. It should be noted that three bar L-box height was utilized in this study to simulate more congested reinforcements. The test of U-box was performed for all mixes and the results are presented in Table 4. It can be seen that the range of values is almost within the specified limits. The implementation of SCC, under only the effect of gravity requires a very high fluidity of the material but it is also essential that the concrete maintains a satisfactory stable and perfect homogeneity. By this manner, the stability sieve test for characterization the static segregation resistance of SCCs seems to be important. The percentage of segregation of mixtures concerning stability sieve test is presented in Table 4.
+
+### 5.2. Compressive strength of HSSCC mixtures
+
+The strength development of mixes based on average strength of three samples tested at each age is shown in Fig. 9. Compressive strength,  $f_c$ , of all samples for all ages is in the range of 7.04 to 79.7 MPa. The greatest resistance from 3 to 365 days happened for HSP10. The least resistance happened for HSZ15 at all ages. Concrete content of 10% pumice had a very positive effect on the strength from age of 3 days. On the other hand, their amount at 28 days of aging is almost similar to that of control mix. The compressive strength in concrete containing 10% of pumice is 1.06, 1.12, 1.09, 1.02, 1.09, 1.15 and 1.21 times higher than the one of the control concrete at 3, 7, 14, 28, 90, 180 and 365 days of aging respectively. Whereas, the amount of compressive strength in HSSCC containing 15% of pumice is closer to that in control concrete until age of 90 days. After 90 days of aging, the progress of the compressive strength in HSP15 is more remarkable in comparison with the compressive strength in control mix. Indeed, the increase of the compressive strength for SCC containing 10% and 15% of pumice is most visible at the long-term. The rate of increase of the compressive strength in these mixes (HSP10 and HSP15) is more remarkable at 180 and 365 days. On the contrary, zeolite had a negative impact in the process of increasing the compressive strength. Also, this is more impressive in HSZ15. According to the result illustrated in Fig. 9, the compressive strength of mixture containing 10% and 15% of natural zeolite were lower than that of control concrete at all ages. In this way it can be concluded that the use of zeolite as described here have negative effect on
+
+compressive strength in HSSCC compared to that of control concrete (HSL). These results are in a good agreement with the experimental results of previous studies performed on SCC composite based on 15% of natural zeolite [10]. However, this remark cannot be generalized to all mixture using zeolite. Different result could be found with the use of other type of superplasticizer for example. According to the results presented by Ahmadi.B et al., the use of 10% natural zeolite led to improvements in compressive strength of the concrete from 28 days of aging [35]. In another study, Ahmadi.B and Shekarchi.M show the mixtures containing of 10% and 15% of natural zeolite displayed higher strength than the control mixture at 3, 7, 28 and 90 days [12].
+
+### 5.3. Hydration analysis
+
+#### 5.3.1. Evaporable and non-evaporable water content measurement
+
+The main purpose of thermal analysis was conducted to measure the content of evaporable and non-evaporable water at 105 °C of binder pastes. These last have the same composition as the binder in the tests concretes but without limestone and using less amount of superplasticizer. The amount of evaporable water can be linked to the porosity. The non-evaporable water is considered as an important and reliable indicator of the hydration progress and in the modification of microstructure. In this way, thermal measurement of evaporable and non-evaporable water content can be useful to justify the mechanical behavior and durability properties of the studied HSSCCs.
+
+More evaporable water content indicates a high porosity and likely low mechanical strength. Moreover, the non-evaporable water content in paste can well justify the behavior of the sustainability of studied HSSCCs. More the non-evaporable water content presents pozzolanic-reaction stronger in the relative mix. The result relative to evaporable and non-evaporable water is shown in Fig. 10 and Fig. 11 respectively. According to this result, the amount of evaporable and the non-evaporable water decrease and increase with curing time respectively. Thereby, the amount of evaporable water in paste containing 10% of pumice is less compared to that in control mixture at all ages. For HSP15 sample, it was found that, this trend started from 7 days of age. According to these results, the quantity of porosity and compressive strength in mixture containing pumice can be well justified at each curing time by consideration the amount of evaporable and non-evaporable water. In the paste containing zeolite, the evaporable water content is higher compared to that in control mix, particularly in the paste with 15% of zeolite. This fact can be linked to the low mechanical behavior obtained with formulations containing zeolite pozzolan. On the other hand, the great non-evaporable water content in mixture containing zeolite can be associated to a high pozzolanic reaction.
+
+#### 5.3.2. Pozzolanicity
+
+Determining the amount of calcium hydroxide fixed by pumice and zeolite according to the modified Chapelle test
+
+**Table 4**
+
+Test results of fresh HSSCCs.
+
+| Mix name | Slump flow  |                        | L-box                          |                        |                        | V-funnel<br>t (s) |       | Sieve test<br>Segregation<br>(%) | J-ring |             | U-tube                                 |  |
+|----------|-------------|------------------------|--------------------------------|------------------------|------------------------|-------------------|-------|----------------------------------|--------|-------------|----------------------------------------|--|
+|          | Dia<br>(mm) | T <sub>50</sub><br>(s) | h <sub>2</sub> /h <sub>1</sub> | T <sub>20</sub><br>(s) | T <sub>40</sub><br>(s) | 1 min             | 5 min |                                  | ΔH(mm) | Dia<br>(mm) | h <sub>2</sub> -h <sub>1</sub><br>(mm) |  |
+| HSL      | 731.3       | 2.03                   | 0.93                           | 1.5                    | 2.2                    | 10                | 9     | 4.36                             | 15     | 702.5       | 10                                     |  |
+| HSP10    | 727.5       | 2.66                   | 0.84                           | 1.5                    | 3.5                    | 9.25              | 10.85 | 4.86                             | 10     | 715         | 15                                     |  |
+| HSP15    | 732.5       | 2                      | 0.926                          | 0.98                   | 1.88                   | 8.23              | 15.75 | 8.19                             | 25     | 647.5       | 5                                      |  |
+| HSZ10    | 685         | 3.45                   | 0.77                           | 2.18                   | 4.1                    | 12                | 22    | 8.33                             | 8      | 630         | 15                                     |  |
+| HSZ15    | 695         | 2.02                   | 0.86                           | 1.4                    | 2.5                    | 5                 | 7.85  | 11.62                            | 8      | 667.5       | 10                                     |  |
+
+![Fig. 9. Evolution of compressive strength, Rc, of HSSCC mixtures with curing time. This is a line graph showing the relationship between compressive strength (MPa) on the y-axis (0 to 90) and time on a logarithmic x-axis (1, 10, 100, 1000). Five mixtures are plotted: HSL (black squares), HSP10 (red diamonds), HSP15 (blue triangles), HSZ10 (green asterisks), and HSZ15 (purple crosses). All mixtures show an increasing trend in strength over time, with HSL and HSP15 reaching the highest strengths of approximately 65-80 MPa at 1000 days.](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+| Time | HSL | HSP10 | HSP15 | HSZ10 | HSZ15 |
+|------|-----|-------|-------|-------|-------|
+| 1    | 15  | 12    | 10    | 8     | 6     |
+| 10   | 40  | 45    | 42    | 35    | 28    |
+| 100  | 55  | 60    | 58    | 50    | 40    |
+| 1000 | 65  | 80    | 78    | 60    | 45    |
+
+Fig. 9. Evolution of compressive strength, Rc, of HSSCC mixtures with curing time. This is a line graph showing the relationship between compressive strength (MPa) on the y-axis (0 to 90) and time on a logarithmic x-axis (1, 10, 100, 1000). Five mixtures are plotted: HSL (black squares), HSP10 (red diamonds), HSP15 (blue triangles), HSZ10 (green asterisks), and HSZ15 (purple crosses). All mixtures show an increasing trend in strength over time, with HSL and HSP15 reaching the highest strengths of approximately 65-80 MPa at 1000 days.
+
+Fig. 9. Evolution of compressive strength,  $R_c$ , of HSSCC mixtures with curing time.
+
+![Fig. 10. Evaporable water content in the studied mixtures at different ages. This is a bar chart showing evaporable water content (%) on the y-axis (0 to 18) for five mixtures (HSL, HSP10, HSP15, HSZ10, HSZ15) at four ages: 3, 7, 14, and 90 days. The bars are colored with different patterns: dark blue (3), red diagonal (7), green diagonal (14), and purple checkered (90). The values are labeled on top of each bar.](891ff9b651838b7f59e9a1612a739e15_img.jpg)
+
+| Mixture | Age 3 | Age 7 | Age 14 | Age 90 |
+|---------|-------|-------|--------|--------|
+| HSL     | 15.2  | 12.6  | 10.6   | 10.3   |
+| HSP10   | 14.4  | 10.9  | 10.1   | 9.7    |
+| HSP15   | 15.32 | 11.3  | 10.3   | 9.45   |
+| HSZ10   | 16.6  | 13.2  | 10.7   | 10.35  |
+| HSZ15   | 16.64 | 13.3  | 11     | 10.5   |
+
+Fig. 10. Evaporable water content in the studied mixtures at different ages. This is a bar chart showing evaporable water content (%) on the y-axis (0 to 18) for five mixtures (HSL, HSP10, HSP15, HSZ10, HSZ15) at four ages: 3, 7, 14, and 90 days. The bars are colored with different patterns: dark blue (3), red diagonal (7), green diagonal (14), and purple checkered (90). The values are labeled on top of each bar.
+
+Fig. 10. Evaporable water content in the studied mixtures at different ages.
+
+![Fig. 11. Non-evaporable water content at 105 °C in the studied mixtures at different ages 3, 7, 14 and 90 days. This is a bar chart showing non-evaporable water content (%) on the y-axis (0 to 14) for five mixtures (HSL, HSP10, HSP15, HSZ10, HSZ15) at four ages: 3, 7, 14, and 90 days. The bars are colored with different patterns: dark blue (3), red diagonal (7), green diagonal (14), and purple checkered (90). The values are labeled on top of each bar.](0f3e3ea50bcceb86f6c524ab2b6f3e7a_img.jpg)
+
+| Mixture | Age 3 | Age 7 | Age 14 | Age 90 |
+|---------|-------|-------|--------|--------|
+| HSL     | 6.3   | 7.49  | 8.75   | 11.7   |
+| HSP10   | 6     | 7.49  | 8.77   | 11.31  |
+| HSP15   | 6.1   | 7.24  | 8.4    | 10.97  |
+| HSZ10   | 6.95  | 8.3   | 9.2    | 11.9   |
+| HSZ15   | 6.99  | 8.4   | 9.9    | 12.34  |
+
+Fig. 11. Non-evaporable water content at 105 °C in the studied mixtures at different ages 3, 7, 14 and 90 days. This is a bar chart showing non-evaporable water content (%) on the y-axis (0 to 14) for five mixtures (HSL, HSP10, HSP15, HSZ10, HSZ15) at four ages: 3, 7, 14, and 90 days. The bars are colored with different patterns: dark blue (3), red diagonal (7), green diagonal (14), and purple checkered (90). The values are labeled on top of each bar.
+
+Fig. 11. Non-evaporable water content at 105 °C in the studied mixtures at different ages 3, 7, 14 and 90 days.
+
+is a method of assessment for its pozzolanic activity. The amount of  $\text{Ca}(\text{OH})_2$  fixed by pumice is found to be equal to 170 mg and the one for zeolite is equal to 490 mg. This result shows a higher pozzolanic reaction of zeolite compared to pumice and is in a good agreement with those of non-evaporable measurements.
+
+### 5.4. Durability properties
+
+#### 5.4.1. Water absorption and permeable voids
+
+The test results of water absorption, absorption after immersion and boiling and void permeable are presented respectively in Figs. 12–14.
+
+The results indicated that using pumice instead of cement in concrete can reduce permeable pore, water absorption and absorption after immersion and boiling in comparison to control concrete. According to the results illustrated in Fig. 12, the water absorption in HSP10 is 1.03, 1.03, 1.04, 1.08, 1.14 and 1.16 times lower than the one of the control concrete at 7, 14, 28, 90, 180 and 365 days of aging respectively. Considering Fig. 13, the pumice pozzolan shows a positive effect on the results obtained by testing absorption after immersion and boiling when zeolite shows a negative effect. From the results shown in Fig. 13, the reducing trend in rate of absorption after immersion and boiling is very close to the results obtained for the water absorption. According to the result illustrated in Fig. 14, the HSSCC containing pumice shows good behavior in the reduction of the pore permeable rate compared to control concrete. Especially, this fact is more visible in the long term conservation. For concrete containing pumice, the reason can be found in the conversion of continuous pores to more discontinuous pores due to the pozzolanic reaction of this admixture. Its high content in alumina can contribute to the formation of additional hydration which can lead to lower connected porosity. However, concrete containing zeolite shows a completely opposite behavior. The amount of permeable pore in HSZ15 is greater than all the other formulations. The permeable pore for HSZ15 is 1.05, 1.05, 1.06, 1.09, 1.13 and 1.21 times higher than the one of the control concrete at the maturity of 7, 14, 28, 90, 180 and 365 days respectively. This behavior has a negative influence on the compressive strength. Indeed the increased void content decreases the load carrying capacity of concrete [36] and therefore, the compressive strength of HSZ10 and HSZ15 are decreased. According to these results, the amount of water absorption, absorption after immersion and boiling and permeable pore increases by increasing the additive level such as pumice and zeolite from 10% to 15% cement replacement. It is more visible in HSSCC containing zeolite. The consumption of higher amount of superplasticizer in mixtures containing zeolite has an effect on the compressive strength. Despite, the higher amount of non-evaporable water in paste with zeolite and its higher pozzolanic activity obtained with Chapelle test, the compressive strength of SCC with zeolite in this study is lower. There are two reasons for this; i) the highest amount of evaporable water and ii) the high consumption of superplasticizer to achieve the desired slump which ultimately leads to an increase of entrained air in concrete. This result is in agreement with the one of [36], the authors have found that increasing the percentage of replacement of zeolite, demand of superplasticizer and the amount of porosity increases and on the contrary compressive strength decreases. The three different properties studied here can be related to compressive strength as shown in Fig. 15 and
+
+16. A linear equation seems describe correctly the evolution of permeable pore, water absorption with compressive strength. Compressive strength increases with the decrease of these properties.
+
+#### 5.4.2. Capillary absorption (Sorptivity)
+
+The results of capillary absorption are given in Fig. 17. Because capillary pores are gradually filled with water, with the progression of time during the test, capillary absorption coefficient is reduced. The beneficial effect on reducing capillary absorption compared to the control concrete is observed from 90 days of curing for HSSCCs containing pumice. Moreover, this reduction is more sensitive by increasing the percentage of natural pozzolan. According to these results, the performance of HSZ10 and HSZ15 in reduction of capillary absorption coefficient in all ages is far better than other mixtures. The value of sorptivity in HSZ15 after 24 h of test for 7, 14, 28, 90, 180 and 365 days of curing are equal to 0.53, 0.48, 0.44, 0.41, 0.38 and 0.34  $\text{mm/h}^{0.5}$  respectively. The great difference of sorptivity between the control concrete and mixtures containing pozzolan is obtained after 365 days of aging. HSL presents a difference 1.05, 1.13, 1.31 and 1.7 times higher than the one of HSP10, HSP15, HSZ10 and HSZ15 respectively. By comparing the results of different conservation ages, we can see the decrease in the value of sorptivity coefficients with progress in curing time.
+
+The sorptivity may be reduced in long term due to the development of the pozzolanic reaction with time, which is also in agreement with the increasing of compressive strength. Fig. 18 presents the evolution of sorptivity with compressive strength. A linear relationship seems to link correctly these two properties. Sorptivity decreases with the increase of compressive strength. The correlation coefficients determined are 0.98 for HSL and HSZ15, 0.93 for HSP10 and 0.96 for HSP15 and HSZ10. Previously, Siad [37] has also mentioned a good correlation between the development of the mechanical strength and the reduction of capillary absorption.
+
+#### 5.4.3. Water penetration
+
+The penetration of water in concrete can cause physical and chemical damage. Water as a solvent is able to dissolve many cementitious components [38]. Many ions cause damage in concrete by the penetration of water in concrete. For this reason, the penetration of water in concrete can be used as an indicator in the study of concrete durability. The results are presented in Fig. 19. As can be seen, replacing Portland cement with 10% and 15% of two types of pozzolan led to a reduction in the depth of penetration. The maximum and minimum depth of penetration of water in the studied HSSCCs after 28 days of curing corresponds to HSL and HSZ15 respectively. The water penetration depth of control mixture was 1.1, 1.25, 2.22 and 2.85 times higher than that
+
+![Figure 12: A line graph showing Water absorption (%) versus Time (log scale) for five different HSSCC mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. The y-axis ranges from 3 to 7, and the x-axis ranges from 1 to 1000. All mixtures show a decreasing trend in water absorption over time. HSL (blue line with squares) has the lowest absorption, starting around 6.1% at 7 days and decreasing to about 3.4% at 365 days. HSP10 (red line with diamonds) starts around 5.8% and decreases to 3.5%. HSP15 (black line with triangles) starts around 5.7% and decreases to 3.3%. HSZ10 (green line with asterisks) starts around 6.5% and decreases to 4.5%. HSZ15 (purple line with crosses) starts around 6.6% and decreases to 5.0%.](64bacf564ff025df294b6d30341c76df_img.jpg)
+
+| Time (days) | HSL (%) | HSP10 (%) | HSP15 (%) | HSZ10 (%) | HSZ15 (%) |
+|-------------|---------|-----------|-----------|-----------|-----------|
+| 7           | 6.1     | 5.8       | 5.7       | 6.5       | 6.6       |
+| 14          | 5.9     | 5.6       | 5.5       | 6.3       | 6.4       |
+| 28          | 5.7     | 5.4       | 5.3       | 6.1       | 6.2       |
+| 90          | 5.0     | 4.8       | 4.7       | 5.5       | 5.6       |
+| 180         | 4.5     | 4.3       | 4.2       | 5.0       | 5.1       |
+| 365         | 4.0     | 3.8       | 3.7       | 4.5       | 4.6       |
+
+Figure 12: A line graph showing Water absorption (%) versus Time (log scale) for five different HSSCC mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. The y-axis ranges from 3 to 7, and the x-axis ranges from 1 to 1000. All mixtures show a decreasing trend in water absorption over time. HSL (blue line with squares) has the lowest absorption, starting around 6.1% at 7 days and decreasing to about 3.4% at 365 days. HSP10 (red line with diamonds) starts around 5.8% and decreases to 3.5%. HSP15 (black line with triangles) starts around 5.7% and decreases to 3.3%. HSZ10 (green line with asterisks) starts around 6.5% and decreases to 4.5%. HSZ15 (purple line with crosses) starts around 6.6% and decreases to 5.0%.
+
+Fig. 12. Absorption after immersion (%) of studied HSSCCs.
+
+![Figure 13: A line graph showing Absorption after immersion and boiling (%) versus Time (log scale) for five HSSCC mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. The y-axis ranges from 3 to 7.5, and the x-axis ranges from 1 to 1000. All mixtures show a decrease in absorption over time, with HSZ15 consistently showing the highest absorption and HSL the lowest.](10c82dcc5f2c237961329dd29d65859c_img.jpg)
+
+| Time | HSL (%) | HSP10 (%) | HSP15 (%) | HSZ10 (%) | HSZ15 (%) |
+|------|---------|-----------|-----------|-----------|-----------|
+| 10   | 6.2     | 6.0       | 6.3       | 6.8       | 6.9       |
+| 100  | 5.5     | 5.2       | 5.5       | 6.0       | 6.3       |
+| 200  | 4.5     | 4.2       | 4.5       | 5.2       | 5.5       |
+| 500  | 3.5     | 3.2       | 3.5       | 4.5       | 4.8       |
+
+Figure 13: A line graph showing Absorption after immersion and boiling (%) versus Time (log scale) for five HSSCC mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. The y-axis ranges from 3 to 7.5, and the x-axis ranges from 1 to 1000. All mixtures show a decrease in absorption over time, with HSZ15 consistently showing the highest absorption and HSL the lowest.
+
+Fig. 13. Absorption after immersion and boiling (%) of studied HSSCCs.
+
+![Figure 14: A line graph showing Permeable pore (%) versus Time (log scale) for five HSSCC mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. The y-axis ranges from 6 to 15, and the x-axis ranges from 1 to 1000. All mixtures show a decrease in permeable pore volume over time, with HSZ15 consistently showing the highest volume and HSL the lowest.](86089bb74e9c313a8c62cd0cb41c3e66_img.jpg)
+
+| Time | HSL (%) | HSP10 (%) | HSP15 (%) | HSZ10 (%) | HSZ15 (%) |
+|------|---------|-----------|-----------|-----------|-----------|
+| 10   | 13.8    | 13.5      | 13.3      | 14.0      | 14.2      |
+| 100  | 11.5    | 11.0      | 11.2      | 12.5      | 12.8      |
+| 200  | 10.0    | 9.5       | 9.8       | 11.5      | 11.8      |
+| 500  | 8.5     | 8.0       | 8.2       | 10.5      | 10.8      |
+
+Figure 14: A line graph showing Permeable pore (%) versus Time (log scale) for five HSSCC mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. The y-axis ranges from 6 to 15, and the x-axis ranges from 1 to 1000. All mixtures show a decrease in permeable pore volume over time, with HSZ15 consistently showing the highest volume and HSL the lowest.
+
+Fig. 14. Volume of permeable pore (voids) (%) of studied HSSCCs.
+
+![Figure 15: A scatter plot showing the relationship between Water absorption (%) and Compressive strength (MPa). The y-axis ranges from 0 to 8, and the x-axis ranges from 0 to 90. A negative linear regression line is shown with the equation y = -0.06x + 8.4 and R² = 0.9.](b712e7522f1bb7135730c7d1abb46d43_img.jpg)
+
+| Compressive strength (MPa) | Water absorption (%) |
+|----------------------------|----------------------|
+| 25                         | 6.5                  |
+| 30                         | 6.3                  |
+| 35                         | 6.2                  |
+| 40                         | 5.8                  |
+| 45                         | 5.5                  |
+| 50                         | 5.8                  |
+| 55                         | 5.5                  |
+| 60                         | 4.5                  |
+| 65                         | 4.0                  |
+| 70                         | 4.2                  |
+| 75                         | 3.5                  |
+| 80                         | 3.2                  |
+
+Figure 15: A scatter plot showing the relationship between Water absorption (%) and Compressive strength (MPa). The y-axis ranges from 0 to 8, and the x-axis ranges from 0 to 90. A negative linear regression line is shown with the equation y = -0.06x + 8.4 and R² = 0.9.
+
+Fig. 15. Relationship between water absorption and compressive strength.
+
+of HSP10, HSP15, HSZ10, and HSZ15 respectively. According to this result, the mixture of HSZ15 shows the best behavior to the penetration of water among the mixtures studied. This result is in good agreement with the work carried out by Ahmadi.B et al. They have also found that the amount of water penetration in the normal concrete with zeolite is lower than that of a mixture containing silica fume or fly ash [35].
+
+#### 5.4.4. Diffusion of chloride ions
+
+Chloride ions penetrate into concrete and cause, from a certain concentration in the pore solution, the local destruction of the passivation of the reinforcement and the initiation of localized corrosion. Chloride penetration in a natural environment takes place under the effect of two mechanisms: capillary absorption and diffusion. Diffusion due to a chloride concentration gradient of the
+
+![Figure 16: Scatter plot showing the relationship between the volume of permeable pore (%) and compressive strength (MPa). The data points show a negative correlation, fitted with a linear regression line: y = -0.11x + 17.86, R² = 0.89.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+Figure 16 is a scatter plot showing the relationship between the volume of permeable pore (%) on the y-axis (ranging from 0 to 16) and compressive strength (MPa) on the x-axis (ranging from 0 to 90). The data points show a negative correlation, fitted with a linear regression line:  $y = -0.11x + 17.86$ ,  $R^2 = 0.89$ .
+
+Figure 16: Scatter plot showing the relationship between the volume of permeable pore (%) and compressive strength (MPa). The data points show a negative correlation, fitted with a linear regression line: y = -0.11x + 17.86, R² = 0.89.
+
+Fig. 16. Relationship between the volume of permeable pore and compressive strength.
+
+![Figure 17: Sorptivity coefficients of the studied HSSCCs at different curing ages (mm/h^0.5). The plot shows sorptivity decreasing over time for six mix designs: HSL, HSP10, HSP15, HSZ10, and HSZ15. The x-axis is logarithmic time (1 to 1000 hours).](252ea48d02dce93965b91746fb376f35_img.jpg)
+
+Figure 17 is a line graph showing the sorptivity coefficients of the studied HSSCCs at different curing ages (mm/h<sup>0.5</sup>) on the y-axis (ranging from 0.2 to 0.9) against time on the x-axis (ranging from 1 to 1000 hours, logarithmic scale). Six mix designs are compared: HSL (black squares), HSP10 (red diamonds), HSP15 (blue triangles), HSZ10 (green asterisks), and HSZ15 (purple plus signs). All mix designs show a decrease in sorptivity over time.
+
+Figure 17: Sorptivity coefficients of the studied HSSCCs at different curing ages (mm/h^0.5). The plot shows sorptivity decreasing over time for six mix designs: HSL, HSP10, HSP15, HSZ10, and HSZ15. The x-axis is logarithmic time (1 to 1000 hours).
+
+Fig. 17. Sorptivity coefficients of the studied HSSCCs at different curing ages (mm/h<sup>0.5</sup>).
+
+![Figure 18: Evaluation of sorptivity according to the compressive strength. The plot shows sorptivity (mm/h^0.5) on the y-axis (0 to 0.9) versus compressive strength (MPa) on the x-axis (0 to 90). Six mix designs are shown with their respective linear regression equations and R-squared values.](dd330f8b8f6c16eae20c3a676b4eb804_img.jpg)
+
+Figure 18 is a scatter plot showing the evaluation of sorptivity according to the compressive strength. The y-axis is Sorptivity (mm/h<sup>0.5</sup>) (0 to 0.9) and the x-axis is Compressive strength (MPa) (0 to 90). Six mix designs are shown with their respective linear regression equations and R-squared values: HSL ( $y = -0.007x + 1.04$ ,  $R^2 = 0.98$ ), HSP10 ( $y = -0.007x + 1.06$ ,  $R^2 = 0.93$ ), HSP15 ( $y = -0.01x + 1.15$ ,  $R^2 = 0.96$ ), HSZ10 ( $y = -0.005x + 0.75$ ,  $R^2 = 0.96$ ), and HSZ15 ( $y = -0.01x + 0.76$ ,  $R^2 = 0.98$ ).
+
+Figure 18: Evaluation of sorptivity according to the compressive strength. The plot shows sorptivity (mm/h^0.5) on the y-axis (0 to 0.9) versus compressive strength (MPa) on the x-axis (0 to 90). Six mix designs are shown with their respective linear regression equations and R-squared values.
+
+Fig. 18. Evaluation of sorptivity according to the compressive strength.
+
+pore solution between the exposed area and concrete occurs in saturated medium. The penetration of chlorides in concrete depends on different factors, like the exposure conditions and the concrete transport properties [39]:
+
+- In marine environments, the amount of chloride in contact with the concrete depends on the location of the structure, provided that they are completely submerged or placed in the tidal zone or only in contact with the salt fog.
+
+![Bar chart showing Water penetration (mm) for five HSSCC mixes: HSL, HSP10, HSP15, HSZ10, and HSZ15. The values are 20, 18, 16, 9, and 7 respectively, with error bars.](b05a8a3551db31147979064952179990_img.jpg)
+
+| Mix   | Water penetration (mm) |
+|-------|------------------------|
+| HSL   | 20                     |
+| HSP10 | 18                     |
+| HSP15 | 16                     |
+| HSZ10 | 9                      |
+| HSZ15 | 7                      |
+
+Bar chart showing Water penetration (mm) for five HSSCC mixes: HSL, HSP10, HSP15, HSZ10, and HSZ15. The values are 20, 18, 16, 9, and 7 respectively, with error bars.
+
+Fig. 19. Water penetration in the studied HSSCCs after 28 days of curing.
+
+- Depending on the exposure conditions, mechanisms of chloride penetration can be a simple diffusion or diffusion combined with convection and advection. The change in temperature, rain and sun introduce variations which should also be taken into account.
+
+In order to qualify the resistance of a concrete against chloride ions penetration, diffusion coefficient measurements are usually recommended.
+
+**5.4.4.1. Migration in non-steady-state.** Migration coefficients of the different mixes are presented in Fig. 20. At early age, mixture with natural pozzolan exhibit higher migration coefficient value due to their higher porosities. At 180 days of aging, on the contrary, mixtures with pozzolan present lower migration coefficient values comparing to the one of the control mixture. At this age, the difference in coefficient of migration between HSSCCs with pumice and HSSCCs with zeolite is relatively low. Compared to control HSSCC, the migration coefficient value of HSP10, HSP15, HSZ10 and HSZ15 is, respectively, 1.31, 1.52, 2.29 and 2.89 times lower. Fig. 20 shows that the effect of aging in the decrease of migration coefficient is more important in mixtures containing pozzolan. A very fast decrease is observed in mixtures with zeolite while this decrease is slower and less significant in the case of pumice. From the age of 14 days, the zeolite pozzolan with 10% and 15% have a significant influence on the reduction of chloride ions penetration in comparison to that of control concrete. For concretes containing
+
+two percentages of pumice, until the age of 28 days, no improvement in the trend of reducing the amount of chloride ions migration is observed, and then at the age of 90 days the improvement is observed. This result can be explained at least partially by the lower connected porosity as can be expected from capillary absorption results. Other explanation of the positive impact of zeolite is related to the pozzolanic reaction of this pozzolan and consequently in the consumption of calcium hydroxide which lead in an increase in tortuosity and a reduction of  $\text{OH}^-$  in the pore solution. Consequently, the conductivity and chloride penetration of chloride ions decrease.
+
+Fig. 21 shows the penetration resistance levels of chloride ions as given in Tange Jepsen et al., 2001 [40]. According to the results illustrated in Fig. 20, all formulations showed good resistance against chloride penetration after 90 days of aging. Moreover, the mixture contained 15% of zeolite also showed very good resistance against chloride penetration after 180 days of curing.
+
+The quality of concrete is also evaluated based on the measurement of the current passed through the application of 30V to the sample. This means that the higher the current, the less the resistance of concrete to chloride penetration is. Fig. 22 shows that there is a linear relationship between migration coefficient and initial current. The measurement of initial current seems to be a good durability indicator that can be directly related to the migration coefficient. Fig. 23 presents a linear relationship between the square root of migration coefficient and chloride penetration depth after 24 h of exposure to migration test. The correlation ( $R^2 = 0.99$ )
+
+![Line graph showing Migration coefficient Dnssm (x10^-12 m^2/s) versus Time (log scale) for five HSSCC mixes: HSL, HSP10, HSP15, HSZ10, and HSZ15. All mixes show a decreasing trend over time, with zeolite mixes (HSZ10, HSZ15) showing a much faster decrease.](ae05c5a58b4f9ae5751c216b280b0f72_img.jpg)
+
+| Mix   | 1 day | 14 days | 28 days | 90 days | 180 days |
+|-------|-------|---------|---------|---------|----------|
+| HSL   | 24    | 15      | 10      | 5       | 3        |
+| HSP10 | 32    | 24      | 18      | 10      | 5        |
+| HSP15 | 32    | 20      | 15      | 8       | 4        |
+| HSZ10 | 32    | 20      | 12      | 5       | 3        |
+| HSZ15 | 32    | 18      | 8       | 4       | 2        |
+
+Line graph showing Migration coefficient Dnssm (x10^-12 m^2/s) versus Time (log scale) for five HSSCC mixes: HSL, HSP10, HSP15, HSZ10, and HSZ15. All mixes show a decreasing trend over time, with zeolite mixes (HSZ10, HSZ15) showing a much faster decrease.
+
+Fig. 20. Migration coefficient of different mixes at different ages.
+
+- $D < 2 \times 10^{-12} \text{ m}^2/\text{s}$ : Very good resistance against chloride ingress.
+- $D < 8 \times 10^{-12} \text{ m}^2/\text{s}$ : Good resistance against chloride ingress.
+- $D < 16 \times 10^{-12} \text{ m}^2/\text{s}$ : Moderate resistance against chloride ingress.
+- $D > 16 \times 10^{-12} \text{ m}^2/\text{s}$ : Not suitable for aggressive environment.
+
+Fig. 21. Levels of resistance to penetration of chloride ions [40]
+
+suggests between these two parameters that the migration coefficient depends more specific to depth of penetration. Moreover, from NT BUILD 492 standard, varying parameters such as the initial current, the secondary voltage and test duration are very effective on the quantity of migration coefficient. Chloride depth penetration after RCMT test, highlighted by  $\text{AgNO}_3$  solution, for the different mixtures is illustrated in Fig. 24 and Fig. 25.
+
+5.4.4.2. *Diffusion in non-steady-state*. The results relative to the depth of penetration and to the coefficient of chloride diffusion are illustrated in Fig. 26 and Fig. 27 respectively. As shown in Fig. 26, the depth of penetration of chloride ions in all HSSCCs increased by increasing the duration of immersion in saline solution. For 90 and 230 days of immersion, the depth of chloride
+
+penetration in all HSSCCs containing pozzolan is less than control concrete. This fact is more significant by increasing the percentage of pozzolan. The HSSCC containing 15% of zeolite shows the best performance in comparison to the other formulations. According to Fig. 27, the same conclusions can be done for the different coefficients of the different mixtures. HSSCCs containing pozzolan shows remarkable improvement on reducing the coefficient of diffusion compared to that of control mixture.
+
+The chloride ions exist in concrete in two forms: free chloride and binding chloride. The binding chloride can be found in the form of a complex salt such as calcium monochloroaluminate hydrate, it can be also fixed on C-S-H. It's assumed that this bound chloride cannot initiate corrosion. However, the free chloride ions which are highly mobile have a key role in the corrosion of reinforcement. The free chloride content is usually determined by measuring water-soluble chloride content. In this study, only free chloride content will be considered and analyzed. The water soluble chloride content was measured on concrete powders obtained from the exposure surface using the device illustrated in Fig. 7. The results of water-soluble chloride profile are plotted in Fig. 28, and it is indicated that, comparing to control mixture, HSSCCs with natural pozzolan present lower chloride penetration depths with a value between 30 mm and 33 mm for a control mixture, between 27 mm and 30 mm for HSSCC with 15% of pumice and between 18 mm and 21 mm for HSSCCs with zeolite and HSSCC with 10%
+
+![Figure 22: Scatter plot showing the evolution of initial current (mA) versus migration coefficient (Dnssm) [×10⁻¹² m²/s]. The data points show a strong positive linear correlation, with a regression line y = 5.26x and R² = 0.98.](b8261918596971c3801af23435c5ea50_img.jpg)
+
+| Migration coefficient (Dnssm) [×10⁻¹² m²/s] | Initial current (mA) |
+|---------------------------------------------|----------------------|
+| 0.0                                         | 0                    |
+| 0.5                                         | 10                   |
+| 1.0                                         | 20                   |
+| 1.5                                         | 30                   |
+| 2.0                                         | 40                   |
+| 2.5                                         | 50                   |
+| 3.0                                         | 60                   |
+| 3.5                                         | 70                   |
+| 4.0                                         | 80                   |
+| 4.5                                         | 90                   |
+| 5.0                                         | 100                  |
+| 5.5                                         | 110                  |
+| 6.0                                         | 120                  |
+| 6.5                                         | 130                  |
+| 7.0                                         | 140                  |
+| 7.5                                         | 150                  |
+| 8.0                                         | 160                  |
+| 8.5                                         | 170                  |
+| 9.0                                         | 180                  |
+
+Figure 22: Scatter plot showing the evolution of initial current (mA) versus migration coefficient (Dnssm) [×10⁻¹² m²/s]. The data points show a strong positive linear correlation, with a regression line y = 5.26x and R² = 0.98.
+
+Fig. 22. Evolution of initial current according to migration coefficient of the studied HSSCCs.
+
+![Figure 23: Scatter plot showing the evolution of chloride penetration depth (mm) versus the square root of the migration coefficient (√Dnssm) [×10⁻¹² m²/s]. The data points show a strong positive linear correlation, with a regression line y = 6.08x and R² = 0.99.](70f5f44cb855bbb0c203c00187b2113e_img.jpg)
+
+| √Dnssm (×10⁻¹² m²/s) | Depth of penetration (mm) |
+|----------------------|---------------------------|
+| 0.0                  | 0                         |
+| 0.5                  | 5                         |
+| 1.0                  | 10                        |
+| 1.5                  | 15                        |
+| 2.0                  | 20                        |
+| 2.5                  | 25                        |
+| 3.0                  | 30                        |
+| 3.5                  | 35                        |
+| 4.0                  | 40                        |
+| 4.5                  | 45                        |
+| 5.0                  | 50                        |
+| 5.5                  | 55                        |
+| 6.0                  | 60                        |
+| 6.5                  | 65                        |
+| 7.0                  | 70                        |
+
+Figure 23: Scatter plot showing the evolution of chloride penetration depth (mm) versus the square root of the migration coefficient (√Dnssm) [×10⁻¹² m²/s]. The data points show a strong positive linear correlation, with a regression line y = 6.08x and R² = 0.99.
+
+Fig. 23. Evolution of chloride penetration depth according to migration coefficient of the studied HSSCCs.
+
+of pumice. This in turn mean that, the pozzolanic reaction of pumice and zeolite lead to a lower permeability and consequently to lower chloride ingress into the concrete. This effect is more sig-
+
+nificant when using zeolite. The chloride penetration depths deduced from water-soluble chloride profiles are higher than those measured using a colorimetric method based on  $\text{AgNO}_3$  solution.
+
+![Chloride penetration depth in HSL concrete at 3 days Chloride penetration depth in HSL concrete at 7 days Chloride penetration depth in HSL concrete at 14 days Chloride penetration depth in HSP10 concrete at 3 days Chloride penetration depth in HSP10 concrete at 7 days Chloride penetration depth in HSP10 concrete at 14 days Chloride penetration depth in HSP15 concrete at 3 days Chloride penetration depth in HSP15 concrete at 7 days Chloride penetration depth in HSP15 concrete at 14 days Chloride penetration depth in HSZ10 concrete at 3 days Chloride penetration depth in HSZ10 concrete at 7 days Chloride penetration depth in HSZ10 concrete at 14 days Chloride penetration depth in HSZ15 concrete at 3 days Chloride penetration depth in HSZ15 concrete at 7 days Chloride penetration depth in HSZ15 concrete at 14 days](33809b11cc711711ebb7be1282fcd4b7_img.jpg)
+
+| 3 days | 7 days | 14 days |
+|--------|--------|---------|
+| HSL    | HSL    | HSL     |
+| HSP10  | HSP10  | HSP10   |
+| HSP15  | HSP15  | HSP15   |
+| HSZ10  | HSZ10  | HSZ10   |
+| HSZ15  | HSZ15  | HSZ15   |
+
+Chloride penetration depth in HSL concrete at 3 days Chloride penetration depth in HSL concrete at 7 days Chloride penetration depth in HSL concrete at 14 days Chloride penetration depth in HSP10 concrete at 3 days Chloride penetration depth in HSP10 concrete at 7 days Chloride penetration depth in HSP10 concrete at 14 days Chloride penetration depth in HSP15 concrete at 3 days Chloride penetration depth in HSP15 concrete at 7 days Chloride penetration depth in HSP15 concrete at 14 days Chloride penetration depth in HSZ10 concrete at 3 days Chloride penetration depth in HSZ10 concrete at 7 days Chloride penetration depth in HSZ10 concrete at 14 days Chloride penetration depth in HSZ15 concrete at 3 days Chloride penetration depth in HSZ15 concrete at 7 days Chloride penetration depth in HSZ15 concrete at 14 days
+
+Fig. 24. Chloride penetration depth after RCMT test in the different studied HSSCCs at 3, 7 and 14 days of aging.
+
+![Chloride penetration depth in HSL concrete at 28 days Chloride penetration depth in HSL concrete at 90 days Chloride penetration depth in HSL concrete at 180 days Chloride penetration depth in HSP10 concrete at 28 days Chloride penetration depth in HSP10 concrete at 90 days Chloride penetration depth in HSP10 concrete at 180 days Chloride penetration depth in HSP15 concrete at 28 days Chloride penetration depth in HSP15 concrete at 90 days Chloride penetration depth in HSP15 concrete at 180 days Chloride penetration depth in HSZ10 concrete at 28 days Chloride penetration depth in HSZ10 concrete at 90 days Chloride penetration depth in HSZ10 concrete at 180 days Chloride penetration depth in HSZ15 concrete at 28 days Chloride penetration depth in HSZ15 concrete at 90 days Chloride penetration depth in HSZ15 concrete at 180 days](ace13edeb79bdfa129ed84fbb4ac44e5_img.jpg)
+
+| 28 days | 90 days | 180 days |
+|---------|---------|----------|
+| HSL     | HSL     | HSL      |
+| HSP10   | HSP10   | HSP10    |
+| HSP15   | HSP15   | HSP15    |
+| HSZ10   | HSZ10   | HSZ10    |
+| HSZ15   | HSZ15   | HSZ15    |
+
+Chloride penetration depth in HSL concrete at 28 days Chloride penetration depth in HSL concrete at 90 days Chloride penetration depth in HSL concrete at 180 days Chloride penetration depth in HSP10 concrete at 28 days Chloride penetration depth in HSP10 concrete at 90 days Chloride penetration depth in HSP10 concrete at 180 days Chloride penetration depth in HSP15 concrete at 28 days Chloride penetration depth in HSP15 concrete at 90 days Chloride penetration depth in HSP15 concrete at 180 days Chloride penetration depth in HSZ10 concrete at 28 days Chloride penetration depth in HSZ10 concrete at 90 days Chloride penetration depth in HSZ10 concrete at 180 days Chloride penetration depth in HSZ15 concrete at 28 days Chloride penetration depth in HSZ15 concrete at 90 days Chloride penetration depth in HSZ15 concrete at 180 days
+
+Fig. 25. Chloride penetration depth after RCMT test in the different studied HSSCCs at 28, 90 and 180 days of aging.
+
+![Bar chart showing the depth of chloride ions penetration (mm) in HSSCCs at 90 and 230 days of aging. The y-axis ranges from 0 to 25 mm. The x-axis shows five mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. Dark blue bars represent 90 days and red hatched bars represent 230 days. Data values are labeled on top of each bar.](b3df5964338063224492c01f09e4fed6_img.jpg)
+
+| Mixture | 90 days (mm) | 230 days (mm) |
+|---------|--------------|---------------|
+| HSL     | 15.08        | 20.2          |
+| HSP10   | 10.76        | 17.83         |
+| HSP15   | 11           | 14.73         |
+| HSZ10   | 9.92         | 13.6          |
+| HSZ15   | 9.41         | 13.42         |
+
+Bar chart showing the depth of chloride ions penetration (mm) in HSSCCs at 90 and 230 days of aging. The y-axis ranges from 0 to 25 mm. The x-axis shows five mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. Dark blue bars represent 90 days and red hatched bars represent 230 days. Data values are labeled on top of each bar.
+
+Fig. 26. Depth of chloride ions penetration in the studied HSSCCs at 90 days of aging after 90 and 230 days of immersion in saline solution.
+
+![Bar chart showing the chloride diffusion coefficient Dns(dif) [×10⁻¹² m²/s] in HSSCCs at 90 and 230 days of aging. The y-axis ranges from 0 to 9. The x-axis shows five mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. Dark blue bars represent 90 days and red hatched bars represent 230 days. Data values are labeled on top of each bar.](e95f47f7a4c01c8889d6d46919b4c73d_img.jpg)
+
+| Mixture | 90 days (×10⁻¹² m²/s) | 230 days (×10⁻¹² m²/s) |
+|---------|-----------------------|------------------------|
+| HSL     | 7.2                   | 5.2                    |
+| HSP10   | 3.7                   | 3.2                    |
+| HSP15   | 3.9                   | 2.7                    |
+| HSZ10   | 3.18                  | 2.34                   |
+| HSZ15   | 2.68                  | 2.28                   |
+
+Bar chart showing the chloride diffusion coefficient Dns(dif) [×10⁻¹² m²/s] in HSSCCs at 90 and 230 days of aging. The y-axis ranges from 0 to 9. The x-axis shows five mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. Dark blue bars represent 90 days and red hatched bars represent 230 days. Data values are labeled on top of each bar.
+
+Fig. 27. Chloride diffusion coefficient in HSSCCs at 90 days of aging after 90 and 230 days of immersion in saline solution.
+
+![Line graph showing the water-soluble chloride penetration profile. The y-axis is Concentration of water-soluble chloride (mol/m³) from 0 to 700. The x-axis is Water soluble distance from surface (m) from 0.003 to 0.033. Six series are shown: HSL (blue squares), HSP10 (red circles), HSP15 (red triangles), HSZ10 (green asterisks), and HSZ15 (purple plus signs). All series show a decreasing trend in chloride concentration as distance from the surface increases.](011fecb4a85637472f0c697a6cbdb15d_img.jpg)
+
+| Water soluble distance from surface (m) | HSL (mol/m³) | HSP10 (mol/m³) | HSP15 (mol/m³) | HSZ10 (mol/m³) | HSZ15 (mol/m³) |
+|-----------------------------------------|--------------|----------------|----------------|----------------|----------------|
+| 0.003                                   | 400          | 380            | 450            | 600            | 420            |
+| 0.006                                   | 350          | 320            | 350            | 350            | 300            |
+| 0.009                                   | 300          | 200            | 250            | 250            | 180            |
+| 0.012                                   | 280          | 150            | 150            | 120            | 100            |
+| 0.015                                   | 250          | 100            | 100            | 80             | 50             |
+| 0.018                                   | 200          | 80             | 80             | 50             | 40             |
+| 0.021                                   | 150          | 50             | 50             | 20             | 20             |
+| 0.024                                   | 100          | 20             | 20             | 10             | 10             |
+| 0.027                                   | 50           | 10             | 10             | 5              | 5              |
+| 0.030                                   | 20           | 5              | 5              | 2              | 2              |
+| 0.033                                   | 10           | 2              | 2              | 1              | 1              |
+
+Line graph showing the water-soluble chloride penetration profile. The y-axis is Concentration of water-soluble chloride (mol/m³) from 0 to 700. The x-axis is Water soluble distance from surface (m) from 0.003 to 0.033. Six series are shown: HSL (blue squares), HSP10 (red circles), HSP15 (red triangles), HSZ10 (green asterisks), and HSZ15 (purple plus signs). All series show a decreasing trend in chloride concentration as distance from the surface increases.
+
+Fig. 28. Water-soluble chloride penetration profile in the different studied HSSCCs.
+
+This can be explained by the less sensitivity of the colorimetric method to the low values of chloride content and likely to the possible ingress of chloride into sound zone of the sample during the conservation time between the end of the diffusion test and the
+
+measurement of water soluble chloride. In term of water soluble chloride content, control HSSCC exhibited a higher value from 6 mm from the exposure surface. This can be explained by the higher capillary absorption of the control concrete compared to
+
+![Fig. 29. Evolution of the electrical resistivity with curing time. This is a line graph showing the relationship between electrical resistivity (in kΩ.cm) on the y-axis (0 to 120) and time in days on the x-axis (0 to 400). Five data series are plotted: HSL (black squares, light blue line), HSP10 (red diamonds, dark blue line), HSP15 (black triangles, red line), HSZ10 (green asterisks, grey line), and HSZ15 (purple pluses, purple line). All series show an increasing trend in electrical resistivity over time, with HSZ15 having the highest resistivity and HSL the lowest.](f4d72193f77f6646a2a1f4baaa927154_img.jpg)
+
+| Time (days) | HSL (kΩ.cm) | HSP10 (kΩ.cm) | HSP15 (kΩ.cm) | HSZ10 (kΩ.cm) | HSZ15 (kΩ.cm) |
+|-------------|-------------|---------------|---------------|---------------|---------------|
+| 0           | 20          | 20            | 20            | 45            | 55            |
+| 100         | 28          | 35            | 38            | 55            | 68            |
+| 200         | 30          | 42            | 55            | 68            | 82            |
+| 350         | 40          | 60            | 78            | 90            | 105           |
+
+Fig. 29. Evolution of the electrical resistivity with curing time. This is a line graph showing the relationship between electrical resistivity (in kΩ.cm) on the y-axis (0 to 120) and time in days on the x-axis (0 to 400). Five data series are plotted: HSL (black squares, light blue line), HSP10 (red diamonds, dark blue line), HSP15 (black triangles, red line), HSZ10 (green asterisks, grey line), and HSZ15 (purple pluses, purple line). All series show an increasing trend in electrical resistivity over time, with HSZ15 having the highest resistivity and HSL the lowest.
+
+Fig. 29. Evolution of the electrical resistivity with curing time.
+
+![Fig. 30. Evolution of the electrical resistivity according to migration coefficient. This is a scatter plot with a regression line. The y-axis is electrical resistivity (kΩ.cm) from 0 to 90, and the x-axis is the migration coefficient (Dnssm) in units of 10^-12 m^2/s from 0 to 16. Blue circles represent data points, and a red line represents the regression. The equation y = 80.59e^-0.11x and R^2 = 0.87 are shown in a box.](fdcfba1180dc160c7d539c5fb2a6c1e6_img.jpg)
+
+| Migration coefficient (Dnssm) [×10 <sup>-12</sup> m <sup>2</sup> /s] | Electrical resistivity (kΩ.cm) |
+|----------------------------------------------------------------------|--------------------------------|
+| 2.0                                                                  | 82                             |
+| 2.5                                                                  | 68                             |
+| 3.0                                                                  | 68                             |
+| 3.5                                                                  | 55                             |
+| 4.0                                                                  | 42                             |
+| 5.0                                                                  | 30                             |
+| 5.5                                                                  | 52                             |
+| 7.0                                                                  | 38                             |
+| 7.5                                                                  | 40                             |
+| 8.0                                                                  | 28                             |
+| 13.0                                                                 | 20                             |
+| 14.0                                                                 | 18                             |
+| 14.5                                                                 | 18                             |
+
+Fig. 30. Evolution of the electrical resistivity according to migration coefficient. This is a scatter plot with a regression line. The y-axis is electrical resistivity (kΩ.cm) from 0 to 90, and the x-axis is the migration coefficient (Dnssm) in units of 10^-12 m^2/s from 0 to 16. Blue circles represent data points, and a red line represents the regression. The equation y = 80.59e^-0.11x and R^2 = 0.87 are shown in a box.
+
+Fig. 30. Evolution of the electrical resistivity according to migration coefficient.
+
+![Fig. 31. Depth of chloride ions penetration in HSSCCs at age of 430 days after 90 days of immersion and tidal in saline solution. This is a bar chart comparing the depth of chloride penetration (in mm) for five mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. For each mixture, two bars are shown: immersion (red checkered pattern) and tidal (dark blue dotted pattern). Error bars are included for each data point.](62ad98a4bc47922b5cf47de04571dae8_img.jpg)
+
+| Mixture | Immersion (mm) | Tidal (mm) |
+|---------|----------------|------------|
+| HSL     | 11.6           | 12.73      |
+| HSP10   | 9.29           | 10.33      |
+| HSP15   | 8.95           | 9.3        |
+| HSZ10   | 9.07           | 10.25      |
+| HSZ15   | 8              | 10.16      |
+
+Fig. 31. Depth of chloride ions penetration in HSSCCs at age of 430 days after 90 days of immersion and tidal in saline solution. This is a bar chart comparing the depth of chloride penetration (in mm) for five mixtures: HSL, HSP10, HSP15, HSZ10, and HSZ15. For each mixture, two bars are shown: immersion (red checkered pattern) and tidal (dark blue dotted pattern). Error bars are included for each data point.
+
+Fig. 31. Depth of chloride ions penetration in HSSCCs at age of 430 days after 90 days of immersion and tidal in saline solution.
+
+![Figure 32: Chloride penetration depth of HSSCCs samples after 90 days of test. The figure is a 5x2 grid of photographs. The left column is labeled 'Immersion zone' and the right column is labeled 'Tidal zone'. Each row represents a different sample: HSL, HSP10, HSP15, HSZ10, and HSZ15. In each photograph, a blue line highlights the chloride penetration depth, which is visibly deeper in the tidal zone samples compared to the immersion zone samples.](97fe9069356cc2a84e8e70673e405958_img.jpg)
+
+Figure 32: Chloride penetration depth of HSSCCs samples after 90 days of test. The figure is a 5x2 grid of photographs. The left column is labeled 'Immersion zone' and the right column is labeled 'Tidal zone'. Each row represents a different sample: HSL, HSP10, HSP15, HSZ10, and HSZ15. In each photograph, a blue line highlights the chloride penetration depth, which is visibly deeper in the tidal zone samples compared to the immersion zone samples.
+
+**Fig. 32.** Chloride penetration depth of HSSCCs samples after 90 days of test highlighted using  $\text{AgNO}_3$  solution, left): in immersion condition, right): in tidal condition.
+
+mixtures with pozzolan at 90 days of aging. Higher capillary absorption suggests higher connected porosity and consequently higher free chloride content in the concrete.
+
+#### 5.4.5. Electrical resistivity
+
+The results of electrical resistivity for the different mixtures are presented in Fig. 29, and it is clearly shows the significant influence of zeolite on the increase of the electrical resistivity at the different tested ages of 28, 90, 180 and 365 days. At the age of 28 days, the electrical resistivity of mixture with 15% of zeolite is 2.8 times higher than the one of the control mixture. The substitution of 10% and 15% of Portland cement by pumice also increases the electrical resistivity of the concrete; this increase is observed at 90 days of aging onward showing the benefic effect of this natural pozzolan too. However, zeolite seems to have higher effect on the increase of the electrical resistivity. This can be related to its pozzolanic reaction leading to dense microstructure and a lower concentration in  $\text{OH}^-$  in pore solution, ultimately increasing electrical resistivity and enhancement durability of concrete against chloride ingress.
+
+According to Fig. 29, aging has a benefic influence on the increase of electrical resistivity which is expected due to the continuous hydration of the binder. However, this increase is more
+
+important when pumice and zeolite pozzolan are used. It's also higher with 15% of pozzolan compared to 10% of pozzolan.
+
+The electrical resistivity in concrete is increased when chloride migration coefficient decreased [41,42]. This can be clearly observed in Fig. 30. These results about the increasing effect of natural zeolite on electrical resistivity are in agreement with the research work done by Ahmadi and Shekarchi [35] and Feng and Peng [43].
+
+#### 5.4.6. Resistance to chloride penetration in marine environment
+
+The results of depth of chloride ions penetration in HSSCCs at age of 430 days after 90 days of immersion and tidal in saline solution are given in Fig. 31 and illustrated in Fig. 32. The chloride penetration depth in all the mixtures is higher in tidal conditions compared to immersion conditions due to the concrete surface drying. Its value for HSL, HSP10, HSP15, HSZ10 and HSZ15 is respectively, 1.1, 1.11, 1.04, 1.13 and 1.27 times higher in wetting – drying conditions compared to saturated conditions. This increase in chloride penetration should be higher in more severe drying conditions like in the case of the presence of wind and sun. Compared to control HSSCC, mixtures with natural pozzolan exhibit higher resistance to chloride ingress both in immersion and tidal conditions, showing the beneficial use of pumice and zeolite.
+
+## 6. Conclusions
+
+This study focus on the effect of two different natural pozzolan (pumice and zeolite) on compressive strength, transport properties and resistance to chloride penetration both in immersion and tidal conditions when used in high strength self-compacting concrete (HSSCC). The main results of this study are presented as follows:
+
+- 1) Mineralogical and pozzolanic activity analyses have shown that the studied zeolite is a clinoptilolite that presents higher pozzolan activity compared to pumice. This last pozzolan contains glass materials, muscovite and anorthite minerals.
+- 2) Pumice but more zeolite, enhances the viscosity and demand in superplasticizer; this demand increases with increasing the percentage replacement of pozzolan.
+- 3) HSSCCs containing zeolite, despite the high pozzolanicity of this pozzolan, show high porosity and low compressive strength,  $f_c$ , compared to control HSSCC. This is due to rheology problems related to the compatibility of the studied zeolite with some concrete components and in particular with the used superplasticizer. On the other hand, mixtures containing pumice exhibit at least comparable compressive strength to that of the control mixture. A significant increase in  $f_c$  is observed at long term.
+- 4) Zeolite improves sensitively the resistance of concrete to water and ion ingress both at early age and long term, whereas pumice pozzolan improves this resistance only at long term. Also, with increasing the percentage of pozzolan this improvement is more considerable.
+- 5) There is a close relationship between different transport properties such as chloride diffusion coefficient, electrical resistivity, capillary absorption and profoundness of water penetration.
+- 6) The depth of penetration of chloride ions in all mixtures is more important in tidal condition compared to that of the immersion condition. However, compared to control mixture, mixtures with natural pozzolan exhibit higher resistance to chloride penetration both in immersion and tidal conditions. Zeolite pozzolan gives better performances compared to pumice.
+- 7) Taking into account all the results, the partial substitution of OPC by 15% of pumice or 10% of zeolite is affordable for all aspects including economic and environmental issues. An improvement in the mixture design when using zeolite by the use of other type of superplasticizer should be an interesting way to maintain good durability properties without decreasing the mechanical strength.
+
+## Acknowledgements
+
+The authors would like to thank Mr. Jean-Yves Brossault for its assistance with some laboratory measurements. The authors acknowledge the CMEBA center of Rennes1 University for their help in SEM observations. The authors would like to specifically thank Mr. Rahmatolah Hakimi President of the company Imenrah for the financial support of this research. The soil mechanical lab of Kerman province of Iran for its help in some experimental test.
+
+## References
+
+- [1] V. Boel, K. Audenaert, G. De Schutter, G. Heirman, L. Vandewalle, B. Desmet, J. Vantomme, Transport properties of self-compacting concrete with limestone filler or fly ash, *Materials and Structures* 40 (2007) 507–516, <http://dx.doi.org/10.1617/s11527-006-9159-z>.
+- [2] M. Juenger, F. Winnefeld, J. Provis, J. Ideker, Advances in alternative cementitious binders, *Cement and Concrete Research* 41 (2011) 1232–1243, <http://dx.doi.org/10.1016/j.cemconres.2010.11.012>.
+- [3] F. Pacheco-Torgal, Z. Abdollahnejad, A.F. Camões, M. Jamshidi, Y. Ding, Durability of alkali-activated binders: a clear advantage over Portland cement or an unproven issue, *Construction and Building Materials* 30 (2012) 400–405, <http://dx.doi.org/10.1016/j.conbuildmat.2011.12.017>.
+- [4] A.A. Ramezanianpour, M. Samadian, M. Mahdikhani, Engineering properties and durability of self-consolidating concretes (SCC) containing volcanic pumice ash, *Asian journal of civil engineering, Building and Housing* 13 (2012) 521–530.
+- [5] Hauri F (2006) Natural zeolite from southern Germany: applications in concrete. In: Bowman RS, Delap SE, editors. Proceedings of 7th international conference on the occurrence, properties, and utilization of natural zeolites. Socorro, pp 130–131
+- [6] Ahmadi B (2010) Feasibility study of using natural zeolite as pozzolanic material in concrete. MSc thesis, University of Tehran
+- [7] M. Shekarchi, J.E. Nejad, B. Ahmadi, M. Rahimi, Improving concrete properties by using natural zeolite, Part I - Mechanical and durability properties, *Iran Conc J* 30 (2008) 34–42.
+- [8] N. Feng, H. Yang, L. Zu, The strength effect of mineral admixture on cement concrete, *Cem Concr Res* 18 (1988) 464–472, [http://dx.doi.org/10.1016/0008-8846\(88\)90081-6](http://dx.doi.org/10.1016/0008-8846(88)90081-6).
+- [9] G.Z. Li, N. Feng, X.W. Zang, High-strength and flowing concrete with a zeolitic mineral admixture, *ASTM Cem Concr Aggr* 12 (1990) 61–69, <http://dx.doi.org/10.1520/CCA10273>.
+- [10] M. Najjima, J. Sobhani, B. Ahmadi, M. Shekarchi, An experimental study on durability properties of concrete containing zeolite as a highly reactive natural pozzolan, *Construction and Building Materials* 35 (2012) 1023–1033, <http://dx.doi.org/10.1016/j.conbuildmat.2012.04.038>.
+- [11] A.A. Ramezanianpour, A.Z. Pilvar, M. Mahdikhani, F. Moodi, Practical evaluation of relationship between concrete resistivity, water penetration, rapid chloride penetration and compressive strength, *Construction and Building Materials* 25 (2011) 2472–2479, <http://dx.doi.org/10.1016/j.conbuildmat.2010.11.069>.
+- [12] B. Ahmadi, M. Shekarchi, Use of natural zeolites as a supplementary cementitious material, *Cement and Concrete Composites* 32 (2010) 134–141, <http://dx.doi.org/10.1016/j.cemconcomp.2009.10.006>.
+- [13] Pargar F, Valipour M, Shekarchi M, Tahmasbi F (2010) Study on the effect of exposure conditions on the chloride diffusion of concretes incorporating silica fume, metakaolin and zeolite located in Qeshm Island. *Iranian concrete Journal* 35.
+- [14] C. Bilim, Properties of cement mortars containing clinoptilolite as a supplementary cementitious material, *Constr Build Mater* 25 (2011) 3175–3180, <http://dx.doi.org/10.1016/j.conbuildmat.2011.02.006>.
+- [15] D. Jana, A new look to an old pozzolan, clinoptilolite – a promising pozzolan in concrete, in: *Proceedings of the 29th ICMA conference on cement microscopy*, Curran Associates Inc, Quebec City, 2007, pp. 168–206.
+- [16] Tokushige H, Kamehima H, Kawakami M, BIER T.A (2009) Effect of use of natural zeolite as a mineral admixture and an aggregate on physical properties of cement mortar and porous concrete. In: Proceedings of the 4th international conference on construction materials: performance, innovations and structural implications. Nagoya. pp 1231–1236.
+- [17] B. Uzal, L. Turanli, P.K. Mehta, High-volume natural pozzolan concrete for structural applications, *ACI Mater J* 104 (2007) 535–538.
+- [18] N. Feng, G. Li, X. Zang, High-strength and flowing concrete with a zeolitic mineral admixture, *ASTM Cement Concr Aggr* 12 (1990) 61–69, <http://dx.doi.org/10.1520/CCA10273>.
+- [19] AFGC. Interim recommendations for use of Self-Compacting Concrete, Association Française de Génie Civil; 2002.
+- [20] ASTM C 1621/C 1621M., Standard Test Method for Passing Ability of Self-Consolidating Concrete by J-Ring. WSDOT standards; 2013.
+- [21] BS EN206-1. Specification, performance, production and conformity. European standards for concrete; 2000.
+- [22] EFNARC. Specifications and guidelines for self-consolidating concrete. Surrey, UK: European Federation of Suppliers of Specialist Construction Chemicals (EFNARC); 2002.
+- [23] Samimi K (2016) Contribution to the study of the durability of BAPs in aggressive environments: effects of natural pozzolans. Dissertation, France: INSA de Rennes
+- [24] NF P18-513. Détermination de la quantité d'hydroxide de calcium fixé. Essai chapelle modifié; 2012.
+- [25] ASTM C 642 – 97, Standard Test Method for Density, Absorption, and Voids in Hardened Concrete1. United States; 2008.
+- [26] AFPC-AFREM. Méthodes recommandées pour la mesure des grandeurs associées à la durabilité. Compte-rendu des journées techniques AFPC-AFREM « Durabilité des bétons ». Toulouse; 1997.
+- [27] GranDuBe. « Grandeurs associées à la Durabilité des Bétons », sous la direction de G. Arligue et H. Hornain. Presses de l'Ecole Nationale des Ponts et Chaussées; 2007.
+- [28] BSI, BS EN 12390-8: 2012: Testing hardened concrete, Depth of penetration of water under pressure, BSI, London, UK, 2009.
+
+- [29] Nordtest Method NT Build 492. Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments; 1999.
+- [30] ASTM C 1543–02 standard. Standard Test Method for Determining the Penetration of Chloride Ion into Concrete by Ponging.
+- [31] F. Deby, Rapport de synthèse sur les mesures de migration des chlorures, LMDC/INSA-Univ, Toulouse, 2010.
+- [32] V. Baroghel-Bouny, P. Belin, M. Mautzsch, D. Henry, AgNO<sub>3</sub> spray tests: advantages, weaknesses, and various applications to quantify chloride ingress into concrete. Part 2: Non-steady-state migration tests and chloride diffusion coefficients, Materials and structures 40 (2007) 783–799, <http://dx.doi.org/10.1617/s11527-007-9236-y>.
+- [33] H. Siad, A. Alyousif, O.K. Keskin, S.B. Keskin, M. Lachemi, M. Sahmaran, K.M.A. Hossain, Influence of limestone powder on mechanical, physical and self-healing behavior of Engineered Cementitious Composites, Construction and Building Materials 99 (2015) 1–10, <http://dx.doi.org/10.1016/j.conbuildmat.2015.09.007>.
+- [34] Florida Method of Test For Concrete Resistivity as an Electrical Indicator of its Permeability, FM 5-578; 2004.
+- [35] B. Ahmadi, J. Sobhani, M. Shekarchi, M. Najimi, Transport properties of ternary concrete mixtures containing natural zeolite with silica fume or fly ash, Magazine of Concrete Research 66 (2014) 150–158, <http://dx.doi.org/10.1680/macr.13.00224>.
+- [36] F.A. Sabet, N. Ali Libre, M. Shekarchi, Mechanical and durability properties of self-consolidating high performance concrete incorporating natural zeolite, silica fume and fly ash, Construction and Building Materials 44 (2013) 175–184, <http://dx.doi.org/10.1016/j.conbuildmat.2013.02.069>.
+- [37] Siad H (2010) Influence of the type of mineral addition on the physical and mechanical behavior and durability of self-compacting concrete. Dissertation, France: INSA de Rennes.
+- [38] F. Bernard, S. Kamali-Bernard, Performance simulation and quantitative analysis of cement-based materials subjected to leaching, Computational Materials Science 50 (2010) 218–226, <http://dx.doi.org/10.1016/j.commatsci.2010.08.002>.
+- [39] Schutter G.D, Audenaert.K (2007) Report 38: Durability of Self-Compacting Concrete-State-of-the-Art Report of RILEM Technical Committee 205-DSC (Vol. 38). RILEM publications.
+- [40] Tange Jepsen M, Munch-Petersen C, Bager D (2001) Durability of resource saving “green” types of concrete, featured at the proceedings FIB-symposium “Concrete and environment”. Berlin; October.
+- [41] K.B. Sanish, N. Neithalath, M. Santhanam, Monitoring the evolution of material structure in cement pastes and concretes using electrical property measurements, Construction and Building Materials 49 (2013) 288–297, <http://dx.doi.org/10.1016/j.conbuildmat.2013.08.038>.
+- [42] P.A. Claisse, H.I. Elsayad, E. Ganjian, Modelling the rapid chloride permeability test, Cement and Concrete Research 40 (2010) 405–409, <http://dx.doi.org/10.1016/j.cemconres.2009.10.004>.
+- [43] N. Feng, G.F. Peng, Applications of natural zeolite to construction and building materials in China, Construction and Building Materials 19 (2005) 579–584, <http://dx.doi.org/10.1016/j.conbuildmat.2005.01.013>.

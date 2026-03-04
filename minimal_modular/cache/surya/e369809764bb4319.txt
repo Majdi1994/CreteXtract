@@ -1,0 +1,660 @@
+
+
+# Performance of Self Compacting Concrete Exposed to Marine Environment
+
+MehwishAsad<sup>1</sup>, Muhammad Asad Bhatti<sup>2</sup>, Muhammad Safdar<sup>3</sup>
+
+<sup>1</sup>MA Engineering Consultant, Pakistan
+
+<sup>2</sup>Mott MacDonald, Pakistan
+
+<sup>3</sup>MES, Pakistan
+
+Ayub Elahi<sup>4</sup>
+
+<sup>4</sup>Department of Civil Engineering,  
+University of Engineering & Technology, Taxila
+
+**Abstract:-** Enhanced durability of concrete plays a crucial role in the serviceability of structures in marine environments. In this study, performance of self compacting concrete (SCC) blended with Fly Ash (FA) and Silica Fume (SF) in the form of binary and ternary mixtures in the simulated marine environment is investigated. This study aimed at utilization of high volumes of FA, up to 60% replacement of Ordinary Portland Cement (OPC), for development of sustainable and durable SCC located in marine environment. SCC was examined for fresh as well as hardened state characteristics like flowability, compressive strength, split tensile strength and durability characteristics such as sorptivity and chloride ion penetration resistance. The results showed that SCC can be prepared with FA and SF up to 40% and 10% replacement of OPC respectively. There was a remarkable improvement in the durability performance of SCC in ternary mixtures containing 30% FA and 10% SF. At later ages, SCC in ternary mixtures showed improved strength in marine environment. The experimental investigation indicated improved performance of high-volume FA based SCC in marine environments.
+
+## I. INTRODUCTION
+
+Self-compacting concrete (SCC) is a special type of innovative concrete which can be placed and compacted under its own weight, without any vibration effort and without segregation and bleeding due to cohesiveness. SCC completely fills the formwork even in the situation of heavy reinforcement. The concept of SCC was given by Okamura in 1986, and the prototype was at the University of Tokyo in 1988 [1,2]. SCC has many advantages in comparison to conventional concrete, including: (1) speedy construction; (2) reducing labor cost and noise pollution; (3) better placement due to improved workability (4) good filling ability of concrete in densely reinforced structural members; (5) good interfacial transitional zone between mortar and aggregate or reinforcement; (6) improved durability. SCC has key fresh properties like flowability, passing ability and segregation resistance. Fresh characteristics of SCC are mainly achieved by increasing fines, particle size less than 0.125mm as defined by The European Federation of Specialist Construction Chemicals and Concrete Systems (EFNARC) [3]. Because it requires more utilization of Ordinary Portland Cement (OPC) and chemical admixtures for attaining fresh characteristics, the SCC didn't become
+
+popular as conventional concrete in construction industry. High OPC content usually introduces problems like high heat of hydration and high shrinkage, which in turn leads to severe cracking and damages the structural integrity by the attack of harmful substances into the concrete matrix [4]. Moreover, the consumption of natural resources and carbon dioxide emissions associated with OPC can cause serious environmental impacts [5]. In past few years, numerous efforts [5–12] have been done for producing sustainable SCC by replacing OPC with supplementary cementitious materials (SCMs) such as fly ash (FA), silica fume (SF), nano silica (NS), ground granulated blast-furnace slag (GGBS) and metakaolin (MK). Replacing OPC with these SCMs not only improves the performance of concrete but also lowers the cost of SCC. In addition, use of SCMs in construction industry minimizes the landfilling and undesirable depletion of natural resources.
+
+Marine concrete is subjected to some of the harshest conditions in the engineering environment [13]. The actual life of marine concrete structures is usually much shorter than the designed service time due to various attacks from seawater [14],[15]. Chloride-induced reinforcement corrosion is regarded as the primary durability issues [16],[17]. The seawater chemically interacts with the cementitious materials and deteriorate the concrete exposed in the marine environment [18]. Chlorides, present in seawater, directly affect durability of concrete by instigating corrosion of the reinforcement steel. It is important to safeguard steel reinforcement from corrosion for long-term serviceability of concrete. Since all aggressive ions and chemicals penetrate through microcracks and porous structure of concrete, deformation and transport properties such as shrinkage, permeability, capillary absorption, porosity, and chloride diffusion are widely used to determine concrete durability. It is well-known that densification of concrete improves the microstructure and lowers the ingress of external aggressive ions. Blending OPC with SCMs is effective in densification of the microstructure and reducing the external attack on concrete.
+
+FA from thermal power plants [19] and SF from silicon metal alloys or silicon metal production [20],[21] have been used as SCMs in construction industry for last few decades. It is evident from the previous research [22],[23],[24],[25],[26] that the addition of these SCMs improve the performance and microstructure of concrete due to their pozzolanic reactivity and ability to fill the
+
+micropores respectively. FA and SF, being pozzolanic in nature, designated type II additives following the EFNARC guidelines could significantly be used in improving the long-term performance of concrete.
+
+Previously, researchers investigated properties of SCC in marine environments using blends of OPC and SCMs at lower replacement levels. Further detailed information on the optimum utilization of SCMs in SCC for durability indicators is limited. There is a knowledge gap in examining the performance of SCC modified with mineral admixture such as SF and FA, at higher replacement levels, in the marine environment. This study aims at performance-based investigation of SCC, designed using varying proportions of SF, FA and binary admixtures (SF+FA) as replacement of OPC up to 70%, in simulated marine environment. High volume FA based SCC was examined for durability indicators including the chloride migration and sorptivity besides fresh and other hardened characteristics. The significance of this research is utilization of high-volume FA, which otherwise be landfilled, in development of sustainable SCC in marine environment.
+
+## II. MATERIALS AND METHODS
+
+### A. Materials
+
+ASTM type II OPC was used to produce various mixtures. In addition, SF and Class F FA were used as mineral admixtures. Table 1 summarizes physical properties and chemical composition of the OPC, FA and SF.
+
+Natural crushed limestone aggregate (NCA) having maximum size of 12mm and specific gravity 2.67 was sourced from Margala Hill quarry. Natural siliceous sand from Lawrencepur Qibla Bandi was used as natural fine aggregates (NFA). Particle size distribution of NCA and NFA is shown in Figure 1. Characteristics of NCA and NFA are presented in table 2. The petrographic thin section analysis of NCA was carried out to check potential alkali aggregate reactivity. Petrographic description is shown in Figure 2. It was revealed that NCA has neither alkali carbonate (ACR) nor alkali silica (ASR) reaction potential. NCA therefore, be safely used as an aggregate with OPC.
+
+A third generation polycarboxylate based superplasticizer, consisting of 48.15% maximum solid content, was used as water reducing admixture.
+
+| Available items                             | FA    | SF    | OPC   |
+|---------------------------------------------|-------|-------|-------|
+| SiO <sub>2</sub> (Silica)                   | 54.12 | 93.48 | 20.77 |
+| Al <sub>2</sub> O <sub>3</sub> (Alumina)    | 15.42 | 0.39  | 5.2   |
+| Fe <sub>2</sub> O <sub>3</sub> (Iron Oxide) | 2.16  | 0.16  | 3.5   |
+| CaO (Lime)                                  | 5.9   | 1.12  | 62.89 |
+| MgO (Magnesia)                              | 0.8   | 0.22  | 2.2   |
+| SO <sub>3</sub> (Sulphuric Anhydride)       | 1.6   | 0.34  | 2.56  |
+| LOI (Loss on Ignition)                      | 4.8   | 3.32  | 2.04  |
+| IR (Insoluble Residue)                      | -     | -     | 0.56  |
+| Physical Requirements:                      |       |       |       |
+| Standard Consistency                        | -     | -     | 29.45 |
+| Initial setting time(minutes)               | -     | -     | 130   |
+| Final setting time (minutes)                | -     | -     | 185   |
+| Fineness (Blaine)(cm <sup>2</sup> /gm)      | -     | -     | 3046  |
+| Le-Chatlier's expansion(mm)                 | -     | -     | 1     |
+
+Table 1: Temperature and wildlife count in the three areas covered by the study
+
+|                            | NCA                    | NFA                    |
+|----------------------------|------------------------|------------------------|
+| Los Angeles Abrasion Value | 18.96%                 | -                      |
+| Crushing Value             | 23.81%                 | -                      |
+| Impact Value               | 17.45%                 | -                      |
+| Specific Gravity           | 2.67                   | 2.72                   |
+| Water Absorption           | 0.80%                  | 1.20%                  |
+| Fineness Modulus           | -                      | 1.84                   |
+| Unit Weight (Rodded)       | 1557 kg/m <sup>3</sup> | 1540 kg/m <sup>3</sup> |
+| Unit Weight (Loose)        | 1446 kg/m <sup>3</sup> | 1443 kg/m <sup>3</sup> |
+| Flakiness Index            | 26.40%                 | -                      |
+| Elongation Index           | 20.50%                 | -                      |
+
+Table 2: Characteristics of NCA and NFA
+
+![Fig. 1: Particle size distribution of aggregates. A line graph showing % Passing the sieve vs Sieve Size (mm) for NCA (Natural Coarse Aggregate) and NFA (Natural Fine Aggregate). NFA is fine, peaking at 100% passing at 1mm. NCA is coarse, peaking at 100% passing at 10mm.](e863446d7d263c68be9402afd63668ac_img.jpg)
+
+Fig. 1: Particle size distribution of aggregates
+
+Fig. 1: Particle size distribution of aggregates. A line graph showing % Passing the sieve vs Sieve Size (mm) for NCA (Natural Coarse Aggregate) and NFA (Natural Fine Aggregate). NFA is fine, peaking at 100% passing at 1mm. NCA is coarse, peaking at 100% passing at 10mm.
+
+![Fig. 2: Petrographic Image of coarse aggregates. Six micrographs (a-f) showing different textures and mineral compositions of coarse aggregates under a microscope.](48f188337e3ba41df38fab9ac0afb1bd_img.jpg)
+
+Fig. 2: Petrographic Image of coarse aggregates
+
+Fig. 2: Petrographic Image of coarse aggregates. Six micrographs (a-f) showing different textures and mineral compositions of coarse aggregates under a microscope.
+
+### B. Simulation of Marine Environment in laboratory
+
+The exposure conditions of reinforced concrete structures in real marine environment can be classified into atmospheric (A), tidal (T), and submerged (S) zones [27]. A test chamber was designed to simulate marine environment considering submerged zones. Seawater was simulated in accordance with ASTM D1141 [28] that has the ion
+
+concentration as mentioned in table 3. The temperature of simulated seawater was maintained at about 20°C. To achieve this temperature, the test chamber was installed with aquarium rods and a small electric pump was installed for continuous circulation of dissolved salts. A blower was arranged on top of the test chamber to balance the humidity and temperature distribution of the air.
+
+| Conc.[mg/l]        | $Cl^-$ | $Na^+$ | $Mg^{2+}$ | $SO_4^{2-}$ | $Ca^{2+}$ | $K^+$ | $CO_3^{2-}$ |
+|--------------------|--------|--------|-----------|-------------|-----------|-------|-------------|
+| Simulated Water    | 21870  | 11862  | 1080      | 2911        | 443       | 401   | 151         |
+| ASTM D1141-98 [28] | 19845  | 11024  | 1314      | 2766        | 418       | 397   | 145         |
+
+Table 3: Concentrations of the main ions in simulated marine water
+
+### C. Mix Proportions and sample preparation
+
+Mix design was carried out with the trial-and-error method in accordance with EFNARC specifications [3]. A total of 57 concrete mixtures were designed with a constant water/binder ratio of 0.32 and a total binder content of 600kg/m<sup>3</sup>, 550kg/m<sup>3</sup> and 500kg/m<sup>3</sup>. Concrete mixtures
+
+contain SF and FA at various replacement levels by weight of concrete. Table 4 represents each variation as a weight of constituents for 1m<sup>3</sup> of concrete. The abbreviations for labeling the mixtures were adopted in such a way that each designation clearly defines the main parameters and their replacement levels.
+
+| Concrete Mix ID                                     | w/b  | Water | Binder (kg/m <sup>3</sup> ) |      |     | Aggregates (kg/m <sup>3</sup> ) |      | SP (%) |
+|-----------------------------------------------------|------|-------|-----------------------------|------|-----|---------------------------------|------|--------|
+|                                                     |      |       | OPC                         | SF   | FA  | NFA                             | NCA  |        |
+| Mix Type-I (Binder content 600kg/m <sup>3</sup> )   |      |       |                             |      |     |                                 |      |        |
+| C600                                                | 0.32 | 192   | 600                         | 0    | 0   | 840                             | 960  | 1.2    |
+| 600M10FA                                            | 0.32 | 192   | 540                         | 0    | 60  | 840                             | 960  | 1.2    |
+| 600M20FA                                            | 0.32 | 192   | 480                         | 0    | 120 | 840                             | 960  | 1.1    |
+| 600M30FA                                            | 0.32 | 192   | 420                         | 0    | 180 | 840                             | 960  | 1.08   |
+| 600M40FA                                            | 0.32 | 192   | 360                         | 0    | 240 | 840                             | 960  | 1      |
+| 600M50FA                                            | 0.32 | 192   | 300                         | 0    | 300 | 840                             | 960  | 0.99   |
+| 600M60FA                                            | 0.32 | 192   | 240                         | 0    | 360 | 840                             | 960  | 0.98   |
+| 600M5SF10FA                                         | 0.32 | 192   | 510                         | 30   | 60  | 840                             | 960  | 1.1    |
+| 600M10SF10FA                                        | 0.32 | 192   | 480                         | 60   | 60  | 840                             | 960  | 1.2    |
+| 600M5SF20FA                                         | 0.32 | 192   | 450                         | 30   | 120 | 840                             | 960  | 1.01   |
+| 600M10SF20FA                                        | 0.32 | 192   | 420                         | 60   | 120 | 840                             | 960  | 1.08   |
+| 600M5SF30FA                                         | 0.32 | 192   | 390                         | 30   | 180 | 840                             | 960  | 1      |
+| 600M10SF30FA                                        | 0.32 | 192   | 360                         | 60   | 180 | 840                             | 960  | 1.02   |
+| 600M5SF40FA                                         | 0.32 | 192   | 330                         | 30   | 240 | 840                             | 960  | 0.95   |
+| 600M10SF40FA                                        | 0.32 | 192   | 300                         | 60   | 240 | 840                             | 960  | 0.98   |
+| 600M5SF50FA                                         | 0.32 | 192   | 270                         | 30   | 300 | 840                             | 960  | 0.85   |
+| 600M10SF50FA                                        | 0.32 | 192   | 240                         | 60   | 300 | 840                             | 960  | 0.88   |
+| 600M5SF60FA                                         | 0.32 | 192   | 210                         | 30   | 360 | 840                             | 960  | 0.87   |
+| 600M10SF60FA                                        | 0.32 | 192   | 180                         | 60   | 360 | 840                             | 960  | 0.92   |
+| Mix Type-II (Binder content 550kg/m <sup>3</sup> )  |      |       |                             |      |     |                                 |      |        |
+| C550                                                | 0.32 | 176   | 550                         | 0    | 0   | 881                             | 969  | 1.4    |
+| 550M10FA                                            | 0.32 | 176   | 495                         | 0    | 55  | 881                             | 969  | 1.4    |
+| 550M20FA                                            | 0.32 | 176   | 440                         | 0    | 110 | 881                             | 969  | 1.31   |
+| 550M30FA                                            | 0.32 | 176   | 385                         | 0    | 165 | 881                             | 969  | 1.3    |
+| 550M40FA                                            | 0.32 | 176   | 330                         | 0    | 220 | 881                             | 969  | 1.27   |
+| 550M50FA                                            | 0.32 | 176   | 275                         | 0    | 275 | 881                             | 969  | 1.2    |
+| 550M60FA                                            | 0.32 | 176   | 220                         | 0    | 330 | 881                             | 969  | 1.17   |
+| 550M5SF10FA                                         | 0.32 | 176   | 467.5                       | 27.5 | 55  | 881                             | 969  | 1.36   |
+| 550M10SF10FA                                        | 0.32 | 176   | 440                         | 55   | 55  | 881                             | 969  | 1.39   |
+| 550M5SF20FA                                         | 0.32 | 176   | 412.5                       | 27.5 | 110 | 881                             | 969  | 1.32   |
+| 550M10SF20FA                                        | 0.32 | 176   | 385                         | 55   | 110 | 881                             | 969  | 1.4    |
+| 550M5SF30FA                                         | 0.32 | 176   | 357.5                       | 27.5 | 165 | 881                             | 969  | 1.2    |
+| 550M10SF30FA                                        | 0.32 | 176   | 330                         | 55   | 165 | 881                             | 969  | 1.3    |
+| 550M5SF40FA                                         | 0.32 | 176   | 302.5                       | 27.5 | 220 | 881                             | 969  | 1.1    |
+| 550M10SF40FA                                        | 0.32 | 176   | 275                         | 55   | 220 | 881                             | 969  | 1.15   |
+| 550M5SF50FA                                         | 0.32 | 176   | 247.5                       | 27.5 | 275 | 881                             | 969  | 1.01   |
+| 550M10SF50FA                                        | 0.32 | 176   | 220                         | 55   | 275 | 881                             | 969  | 1.09   |
+| 550M5SF60FA                                         | 0.32 | 176   | 192.5                       | 27.5 | 330 | 881                             | 969  | 1      |
+| 550M10SF60FA                                        | 0.32 | 176   | 165                         | 55   | 330 | 881                             | 969  | 1.05   |
+| Mix Type-III (Binder content 500kg/m <sup>3</sup> ) |      |       |                             |      |     |                                 |      |        |
+| C500                                                | 0.32 | 160   | 500                         | 0    | 0   | 900                             | 1000 | 1.51   |
+| 500M10FA                                            | 0.32 | 160   | 450                         | 0    | 50  | 900                             | 1000 | 1.5    |
+| 500M20FA                                            | 0.32 | 160   | 400                         | 0    | 100 | 900                             | 1000 | 1.5    |
+| 500M30FA                                            | 0.32 | 160   | 350                         | 0    | 150 | 900                             | 1000 | 1.45   |
+| 500M40FA                                            | 0.32 | 160   | 300                         | 0    | 200 | 900                             | 1000 | 1.41   |
+| 500M50FA                                            | 0.32 | 160   | 250                         | 0    | 250 | 900                             | 1000 | 1.3    |
+| 500M60FA                                            | 0.32 | 160   | 200                         | 0    | 300 | 900                             | 1000 | 1.29   |
+| 500M5SF10FA                                         | 0.32 | 160   | 425                         | 25   | 50  | 900                             | 1000 | 1.3    |
+| 500M10SF10FA                                        | 0.32 | 160   | 400                         | 50   | 50  | 900                             | 1000 | 1.38   |
+| 500M5SF20FA                                         | 0.32 | 160   | 375                         | 25   | 100 | 900                             | 1000 | 1.32   |
+| 500M10SF20FA                                        | 0.32 | 160   | 350                         | 50   | 100 | 900                             | 1000 | 1.4    |
+| 500M5SF30FA                                         | 0.32 | 160   | 325                         | 25   | 150 | 900                             | 1000 | 1.23   |
+| 500M10SF30FA                                        | 0.32 | 160   | 300                         | 50   | 150 | 900                             | 1000 | 1.3    |
+| 500M5SF40FA                                         | 0.32 | 160   | 275                         | 25   | 200 | 900                             | 1000 | 1.28   |
+| 500M10SF40FA                                        | 0.32 | 160   | 250                         | 50   | 200 | 900                             | 1000 | 1.34   |
+| 500M5SF50FA                                         | 0.32 | 160   | 225                         | 25   | 250 | 900                             | 1000 | 1.17   |
+| 500M10SF50FA                                        | 0.32 | 160   | 200                         | 50   | 250 | 900                             | 1000 | 1.22   |
+| 500M5SF60FA                                         | 0.32 | 160   | 175                         | 25   | 300 | 900                             | 1000 | 1.11   |
+
+|              |      |     |     |    |     |     |      |      |
+|--------------|------|-----|-----|----|-----|-----|------|------|
+| 500M10SF60FA | 0.32 | 160 | 150 | 50 | 300 | 900 | 1000 | 1.08 |
+|--------------|------|-----|-----|----|-----|-----|------|------|
+
+Table 4: Mix proportions of SCC for 1m<sup>3</sup> of concrete
+
+Sample preparation was carried out in accordance with the EFNARC specifications [3]. The fresh properties for certain workability parameters including slump flow, T<sub>500</sub>, L-Box and J-ring were determined according to EFNARC [3] guidelines. Mechanical properties, i.e., axial compression test, ultrasonic pulse velocity and splitting tensile strength test were determined according to the American Standards ASTM C39 [29], ASTM C597 [30] and ASTM C496 [31] respectively. Water absorption and chloride ion penetration in all specimens were determined according to ASTM C1585 [32] and NT Build 492 [33] respectively.
+
+## III. RESULTS AND DISCUSSION
+
+### A. Fresh Properties
+
+Figure 3 indicates the results of workability parameters i.e., slump flow with and without J-Ring, T<sub>500</sub> and Visual stability index (VSI). All mixes were classified as SF2/VS2 type SCC as per EFNARC guidelines [3]. It was noticeable that slump flow continues to increase with the increase in amount of FA. The increase in flow is most probably because of ball bearing effect due to spherical nature of FA [3]. Similar results are reported by different researchers [34], [35], [36], [37] & [38]. With the addition of SF, the slump flow decreases with increasing levels of replacement. The decrease in slump is attributed to larger specific surface area of SF, the same is reported previously by several researchers [35], [39] & [40].
+
+The passing ability (PA) of SCC is assessed using L-Box with three bars. All samples showed PA>0.8. PA significantly reduces with increasing FA, this is attributed to the cohesiveness of mixtures [3]&[41].
+
+![Figure 3(a): A dual-axis chart showing Slump Flow (mm) and T500 (sec) for various Mix Type-I compositions. The x-axis lists mix types: C600, 600M10FA, 600M20FA, 600M30FA, 600M40FA, 600M50FA, 600M60FA, 600M5SF10FA, 600M10SF10FA, 600M5SF20FA, 600M10SF20FA, 600M5SF30FA, 600M10SF30FA, 600M5SF40FA, 600M10SF40FA, 600M5SF50FA, 600M10SF50FA, 600M5SF60FA, and 600M10SF60FA. The left y-axis represents Slump Flow (mm) from 660 to 760. The right y-axis represents T500 (sec) from 0 to 6. The chart includes four data series: Slump Flow (blue bars), Slump Flow with J-Ring (orange bars), Target Slump Flow (horizontal blue line at 700 mm), and T500 (yellow line).](1a6d75c94d3fd49936527eadd25e9278_img.jpg)
+
+| Mix Type     | Slump Flow (mm) | Slump Flow with J-Ring (mm) | T <sub>500</sub> (sec) |
+|--------------|-----------------|-----------------------------|------------------------|
+| C600         | 713             | 702                         | 4.1                    |
+| 600M10FA     | 719             | 708                         | 4.0                    |
+| 600M20FA     | 732             | 720                         | 3.9                    |
+| 600M30FA     | 739             | 728                         | 3.8                    |
+| 600M40FA     | 744             | 735                         | 3.8                    |
+| 600M50FA     | 733             | 720                         | 3.8                    |
+| 600M60FA     | 725             | 715                         | 3.8                    |
+| 600M5SF10FA  | 724             | 719                         | 3.8                    |
+| 600M10SF10FA | 720             | 711                         | 3.8                    |
+| 600M5SF20FA  | 719             | 710                         | 3.8                    |
+| 600M10SF20FA | 718             | 708                         | 3.8                    |
+| 600M5SF30FA  | 716             | 706                         | 3.8                    |
+| 600M10SF30FA | 720             | 715                         | 3.8                    |
+| 600M5SF40FA  | 721             | 718                         | 3.8                    |
+| 600M10SF40FA | 717             | 712                         | 3.8                    |
+| 600M5SF50FA  | 715             | 709                         | 3.8                    |
+| 600M10SF50FA | 708             | 702                         | 3.8                    |
+| 600M5SF60FA  | 705             | 700                         | 3.8                    |
+| 600M10SF60FA | 703             | 698                         | 3.8                    |
+
+(a)
+
+Figure 3(a): A dual-axis chart showing Slump Flow (mm) and T500 (sec) for various Mix Type-I compositions. The x-axis lists mix types: C600, 600M10FA, 600M20FA, 600M30FA, 600M40FA, 600M50FA, 600M60FA, 600M5SF10FA, 600M10SF10FA, 600M5SF20FA, 600M10SF20FA, 600M5SF30FA, 600M10SF30FA, 600M5SF40FA, 600M10SF40FA, 600M5SF50FA, 600M10SF50FA, 600M5SF60FA, and 600M10SF60FA. The left y-axis represents Slump Flow (mm) from 660 to 760. The right y-axis represents T500 (sec) from 0 to 6. The chart includes four data series: Slump Flow (blue bars), Slump Flow with J-Ring (orange bars), Target Slump Flow (horizontal blue line at 700 mm), and T500 (yellow line).
+
+![Graph (a) showing Slump Flow and T500 for Mix Type-II. The Y-axis is Slump Flow (mm) from 660 to 750. The X-axis lists mix types: C550, 550M10FA, 550M20FA, 550M30FA, 550M40FA, 550M50FA, 550M60FA, 550M5SF10FA, 550M10SF10FA, 550M5SF20FA, 550M10SF20FA, 550M5SF30FA, 550M10SF30FA, 550M5SF40FA, 550M10SF40FA, 550M5SF50FA, 550M10SF50FA, 550M5SF60FA, 550M10SF60FA. The legend shows: Slump Flow (blue bars), Slump Flow with J-Ring (orange bars), Target Slump Flow (horizontal blue line at 700 mm), and T500 (yellow line).](46f43cb4ffd47565e7c0ca306d461435_img.jpg)
+
+**Mix Type-II**
+
+| Mix Type     | Slump Flow (mm) | Slump Flow with J-Ring (mm) | T500 (sec) |
+|--------------|-----------------|-----------------------------|------------|
+| C550         | 708             | 698                         | 4.0        |
+| 550M10FA     | 720             | 715                         | 4.0        |
+| 550M20FA     | 727             | 718                         | 3.9        |
+| 550M30FA     | 736             | 728                         | 3.8        |
+| 550M40FA     | 737             | 727                         | 3.7        |
+| 550M50FA     | 725             | 718                         | 3.8        |
+| 550M60FA     | 720             | 713                         | 4.0        |
+| 550M5SF10FA  | 717             | 708                         | 4.0        |
+| 550M10SF10FA | 713             | 702                         | 4.0        |
+| 550M5SF20FA  | 710             | 700                         | 4.0        |
+| 550M10SF20FA | 708             | 698                         | 4.0        |
+| 550M5SF30FA  | 715             | 708                         | 4.0        |
+| 550M10SF30FA | 718             | 708                         | 4.0        |
+| 550M5SF40FA  | 717             | 705                         | 4.0        |
+| 550M10SF40FA | 718             | 705                         | 4.0        |
+| 550M5SF50FA  | 710             | 702                         | 4.0        |
+| 550M10SF50FA | 708             | 700                         | 4.0        |
+| 550M5SF60FA  | 708             | 700                         | 4.0        |
+| 550M10SF60FA | 708             | 695                         | 4.0        |
+
+Graph (a) showing Slump Flow and T500 for Mix Type-II. The Y-axis is Slump Flow (mm) from 660 to 750. The X-axis lists mix types: C550, 550M10FA, 550M20FA, 550M30FA, 550M40FA, 550M50FA, 550M60FA, 550M5SF10FA, 550M10SF10FA, 550M5SF20FA, 550M10SF20FA, 550M5SF30FA, 550M10SF30FA, 550M5SF40FA, 550M10SF40FA, 550M5SF50FA, 550M10SF50FA, 550M5SF60FA, 550M10SF60FA. The legend shows: Slump Flow (blue bars), Slump Flow with J-Ring (orange bars), Target Slump Flow (horizontal blue line at 700 mm), and T500 (yellow line).
+
+(b)
+
+![Graph (b) showing Slump Flow and T500 for Mix Type-III. The Y-axis is Slump Flow (mm) from 660 to 760. The X-axis lists mix types: C500, 500M10FA, 500M20FA, 500M30FA, 500M40FA, 500M50FA, 500M60FA, 500M5SF10FA, 500M10SF10FA, 500M5SF20FA, 500M10SF20FA, 500M5SF30FA, 500M10SF30FA, 500M5SF40FA, 500M10SF40FA, 500M5SF50FA, 500M10SF50FA, 500M5SF60FA, 500M10SF60FA. The legend shows: Slump Flow (blue bars), Slump Flow with J-Ring (orange bars), Target Slump Flow (horizontal blue line at 700 mm), and T500 (yellow line).](0ad3f61f997eb05afb341fc46024bf2b_img.jpg)
+
+**Mix Type-III**
+
+| Mix Type     | Slump Flow (mm) | Slump Flow with J-Ring (mm) | T500 (sec) |
+|--------------|-----------------|-----------------------------|------------|
+| C500         | 708             | 698                         | 4.5        |
+| 500M10FA     | 720             | 712                         | 4.4        |
+| 500M20FA     | 728             | 718                         | 4.3        |
+| 500M30FA     | 736             | 722                         | 4.2        |
+| 500M40FA     | 742             | 730                         | 4.1        |
+| 500M50FA     | 738             | 725                         | 4.0        |
+| 500M60FA     | 732             | 722                         | 4.0        |
+| 500M5SF10FA  | 728             | 715                         | 4.0        |
+| 500M10SF10FA | 725             | 705                         | 4.0        |
+| 500M5SF20FA  | 722             | 708                         | 4.0        |
+| 500M10SF20FA | 728             | 718                         | 4.0        |
+| 500M5SF30FA  | 718             | 708                         | 4.0        |
+| 500M10SF30FA | 715             | 705                         | 4.0        |
+| 500M5SF40FA  | 718             | 698                         | 4.0        |
+| 500M10SF40FA | 718             | 698                         | 4.0        |
+| 500M5SF50FA  | 712             | 702                         | 4.0        |
+| 500M10SF50FA | 718             | 708                         | 4.0        |
+| 500M5SF60FA  | 712             | 700                         | 4.0        |
+| 500M10SF60FA | 715             | 698                         | 4.0        |
+
+Graph (b) showing Slump Flow and T500 for Mix Type-III. The Y-axis is Slump Flow (mm) from 660 to 760. The X-axis lists mix types: C500, 500M10FA, 500M20FA, 500M30FA, 500M40FA, 500M50FA, 500M60FA, 500M5SF10FA, 500M10SF10FA, 500M5SF20FA, 500M10SF20FA, 500M5SF30FA, 500M10SF30FA, 500M5SF40FA, 500M10SF40FA, 500M5SF50FA, 500M10SF50FA, 500M5SF60FA, 500M10SF60FA. The legend shows: Slump Flow (blue bars), Slump Flow with J-Ring (orange bars), Target Slump Flow (horizontal blue line at 700 mm), and T500 (yellow line).
+
+(c)
+
+![Two photographs showing the Visual Stability Index (VSI) for Mix Type-I. The left image shows a circular sample labeled 'VSI-0' and 'VSI-1'. The right image shows a close-up of the sample being measured with a ruler.](c1c7af7ea36be0323047962df57d75b0_img.jpg)
+
+Two photographs showing the Visual Stability Index (VSI) for Mix Type-I. The left image shows a circular sample labeled 'VSI-0' and 'VSI-1'. The right image shows a close-up of the sample being measured with a ruler.
+
+![Two photographs showing the Visual Stability Index (VSI) for Mix Type-II. The left image shows a circular sample labeled 'VSI-2' and 'VSI-3'. The right image shows a close-up of the sample being measured with a ruler.](0872c27ab0a48c6e88ef4f09f773872f_img.jpg)
+
+Two photographs showing the Visual Stability Index (VSI) for Mix Type-II. The left image shows a circular sample labeled 'VSI-2' and 'VSI-3'. The right image shows a close-up of the sample being measured with a ruler.
+
+(d)
+
+Fig. 3: a) Slump flow and T500 for Mix Type-I, b) Slump flow and T500 for Mix Type-II, c) Slump flow and T500 for Mix Type-III, d) Visual stability index (VSI)
+
+(a)
+
+![Line graph (a) showing Passing Ability versus Mix Type. The Y-axis ranges from 0.82 to 0.96. The X-axis lists mix types: Control, 10FA, 20FA, 30FA, 40FA, 50FA, 60FA, 5SF10FA, 10SF10FA, 5SF20FA, 10SF20FA, 5SF30FA, 10SF30FA, 5SF40FA, 10SF40FA, 5SF50FA, 10SF50FA, 5SF60FA, and 10SF60FA. Three lines represent different binder contents: 600kg/m³ (blue), 550kg/m³ (orange), and 500kg/m³ (grey).](023b142f90e1253702ac88b18380d3ec_img.jpg)
+
+| Mix Type | Binder 600kg/m³ | Binder 550kg/m³ | Binder 500kg/m³ |
+|----------|-----------------|-----------------|-----------------|
+| Control  | 0.90            | 0.89            | 0.88            |
+| 10FA     | 0.88            | 0.87            | 0.87            |
+| 20FA     | 0.87            | 0.86            | 0.86            |
+| 30FA     | 0.87            | 0.85            | 0.85            |
+| 40FA     | 0.87            | 0.84            | 0.85            |
+| 50FA     | 0.86            | 0.84            | 0.85            |
+| 60FA     | 0.85            | 0.83            | 0.86            |
+| 5SF10FA  | 0.88            | 0.88            | 0.87            |
+| 10SF10FA | 0.89            | 0.90            | 0.88            |
+| 5SF20FA  | 0.89            | 0.90            | 0.88            |
+| 10SF20FA | 0.90            | 0.91            | 0.89            |
+| 5SF30FA  | 0.91            | 0.91            | 0.90            |
+| 10SF30FA | 0.91            | 0.92            | 0.91            |
+| 5SF40FA  | 0.92            | 0.92            | 0.92            |
+| 10SF40FA | 0.92            | 0.92            | 0.92            |
+| 5SF50FA  | 0.92            | 0.92            | 0.91            |
+| 10SF50FA | 0.93            | 0.93            | 0.91            |
+| 5SF60FA  | 0.94            | 0.93            | 0.91            |
+| 10SF60FA | 0.94            | 0.92            | 0.91            |
+
+Line graph (a) showing Passing Ability versus Mix Type. The Y-axis ranges from 0.82 to 0.96. The X-axis lists mix types: Control, 10FA, 20FA, 30FA, 40FA, 50FA, 60FA, 5SF10FA, 10SF10FA, 5SF20FA, 10SF20FA, 5SF30FA, 10SF30FA, 5SF40FA, 10SF40FA, 5SF50FA, 10SF50FA, 5SF60FA, and 10SF60FA. Three lines represent different binder contents: 600kg/m³ (blue), 550kg/m³ (orange), and 500kg/m³ (grey).
+
+![Two photographs showing the L-Box Ratio for Mix Type-III. The left image shows a rectangular L-shaped mold on a surface. The right image shows a close-up of the mold being filled with a material.](48d61f7cf40bacce4d63f9e98ea225fb_img.jpg)
+
+Two photographs showing the L-Box Ratio for Mix Type-III. The left image shows a rectangular L-shaped mold on a surface. The right image shows a close-up of the mold being filled with a material.
+
+(b)
+
+Fig. 4: a) L-Box Ratio, b) L-Box experiment
+
+### B. Compressive Strength
+
+Figure 5 indicates the experimental results of compressive strength at 7, 14, 28 and 91 days period of maturity. It has been observed that the initial rate of strength gain for mixes containing FA was low that increases with age and gains maximum strength at 91 days in this study. The possible reason of delay in strength is the slow pozzolanic reactions in concrete due to low calcium content in Class F FA that might resulted in the development of calcium silicate hydrate (C-S-H) gel which causes densification of SCC thus, results in increasing compressive strength with the age, as reported earlier by a few researchers [43],[44]. This effect was more significant with higher replacement levels [42]. In all design types, the optimum value of FA was observed to be at 40% replacement of OPC that gives the maximum 28 days compressive strength. The strength development was 87%, 84%, 82%, 76%, 72% and 65% for 10%, 20%, 30%, 40%, 50% and 60% replacement of OPC with FA, respectively for
+
+Mix Type-I. Strength development for Mix Type-II and III was 95%, 93%, 91%, 87%, 81%, 76% and 97%, 94%, 93%, 89%, 85%, 80% for same replacement levels. Strength development was rapid in mixes containing lesser amounts of FA. It was observed that there was an enhancement in strength by adding binary admixtures (SF+FA). Strength of control mixes decreased when cured in simulated sea water. Strength of mixes containing FA, when cured in sea water, showed decrease in strength at early age as compared to the strength of similar mixes cured in normal water. Similar findings are discussed in previous research [51]. The strength of mixes containing binary admixtures (SF+FA) showed similar strength at early age in both types of curing. However, at later ages, binary admixtures (SF+FA) showed improved strength when cured in sea water as compared to normal water cured specimens. The improvement in strength at later ages, is due to pozzolanic reactivity of FA that made the concrete resilient to sea water.
+
+![Figure 5: Compressive Strength (MPa) vs. Mix Type-I and Mix Type-II. The figure consists of two bar charts, (a) and (b), showing compressive strength at 7, 14, 28, and 91 days for various mix designs. Chart (a) shows Mix Type-I with designs C600, 600M10FA, 600M20FA, 600M30FA, 600M40FA, 600M50FA, 600M60FA, 600M5SF10FA, 600M10SF10..., 600M5SF20FA, 600M10SF20..., 600M5SF30FA, 600M10SF30..., 600M5SF40FA, 600M10SF40..., 600M5SF50FA, 600M10SF50..., 600M5SF60FA, and 600M10SF60.... Chart (b) shows Mix Type-II with designs C550, 550M10FA, 550M20FA, 550M30FA, 550M40FA, 550M50FA, 550M60FA, 550M5SF1..., 550M10SF1..., 550M5SF2..., 550M10SF2..., 550M5SF3..., 550M10SF3..., 550M5SF4..., 550M10SF4..., 550M5SF5..., 550M10SF5..., 550M5SF6..., and 550M10SF6.... Both charts show strength in MPa on the y-axis and mix designs on the x-axis. For each mix, four bars represent 7 Days (blue), 14 Days (orange), 28 Days (grey), and 91 Days (yellow). Additionally, for Mix Type-I, lines represent 7 Days (Sea Water Curing) (blue line) and 14 Days (Sea Water Curing) (green line). For Mix Type-II, lines represent 7 Days (Sea Water Curing) (blue line) and 14 Days (Sea Water Curing) (green line).](27b22513fc27a0ff5f230b062ad3112f_img.jpg)
+
+(a)
+
+Compressive Strength (MPa)
+
+Mix Type-I
+
+7 Days 14 Days 28 Days
+
+7 Days (Sea Water Curing) 14 Days (Sea Water Curing)
+
+(b)
+
+Compressive Strength (MPa)
+
+Mix Type-II
+
+7 Days 14 Days 28 Days
+
+7 Days (Sea Water Curing) 14 Days (Sea Water Curing)
+
+Figure 5: Compressive Strength (MPa) vs. Mix Type-I and Mix Type-II. The figure consists of two bar charts, (a) and (b), showing compressive strength at 7, 14, 28, and 91 days for various mix designs. Chart (a) shows Mix Type-I with designs C600, 600M10FA, 600M20FA, 600M30FA, 600M40FA, 600M50FA, 600M60FA, 600M5SF10FA, 600M10SF10..., 600M5SF20FA, 600M10SF20..., 600M5SF30FA, 600M10SF30..., 600M5SF40FA, 600M10SF40..., 600M5SF50FA, 600M10SF50..., 600M5SF60FA, and 600M10SF60.... Chart (b) shows Mix Type-II with designs C550, 550M10FA, 550M20FA, 550M30FA, 550M40FA, 550M50FA, 550M60FA, 550M5SF1..., 550M10SF1..., 550M5SF2..., 550M10SF2..., 550M5SF3..., 550M10SF3..., 550M5SF4..., 550M10SF4..., 550M5SF5..., 550M10SF5..., 550M5SF6..., and 550M10SF6.... Both charts show strength in MPa on the y-axis and mix designs on the x-axis. For each mix, four bars represent 7 Days (blue), 14 Days (orange), 28 Days (grey), and 91 Days (yellow). Additionally, for Mix Type-I, lines represent 7 Days (Sea Water Curing) (blue line) and 14 Days (Sea Water Curing) (green line). For Mix Type-II, lines represent 7 Days (Sea Water Curing) (blue line) and 14 Days (Sea Water Curing) (green line).
+
+![Bar chart showing Compressive Strength (MPa) for Mix Type-III at 7, 14, 28, and 91 days for various mix designs. The y-axis ranges from 0 to 55 MPa. The x-axis lists mix designs: C500, 500M10FA, 500M20FA, 500M30FA, 500M40FA, 500M50FA, 500M60FA, 500M5SF10FA, 500M10SF10FA, 500M5SF20FA, 500M10SF20FA, 500M5SF30FA, 500M10SF30FA, 500M5SF40FA, 500M10SF40FA, 500M5SF50FA, 500M10SF50FA, 500M5SF60FA, and 500M10SF60FA. The legend indicates: 7 Days (blue), 14 Days (orange), 28 Days (grey), 91 Days (yellow), 7 Days (Sea Water Curing) (dark blue), 14 Days (Sea Water Curing) (green).](bedcca5cdf168e3508ef511d94ec514c_img.jpg)
+
+| Mix Design   | 7 Days | 14 Days | 28 Days | 91 Days | 7 Days (Sea Water Curing) | 14 Days (Sea Water Curing) |
+|--------------|--------|---------|---------|---------|---------------------------|----------------------------|
+| C500         | 30     | 45      | 45      | 45      | 35                        | 35                         |
+| 500M10FA     | 28     | 43      | 43      | 43      | 34                        | 32                         |
+| 500M20FA     | 25     | 40      | 40      | 40      | 32                        | 28                         |
+| 500M30FA     | 22     | 38      | 38      | 38      | 28                        | 28                         |
+| 500M40FA     | 20     | 36      | 36      | 36      | 25                        | 25                         |
+| 500M50FA     | 18     | 35      | 35      | 35      | 22                        | 22                         |
+| 500M60FA     | 15     | 34      | 34      | 34      | 20                        | 20                         |
+| 500M5SF10FA  | 28     | 42      | 42      | 42      | 35                        | 32                         |
+| 500M10SF10FA | 28     | 44      | 44      | 44      | 36                        | 34                         |
+| 500M5SF20FA  | 25     | 42      | 42      | 42      | 34                        | 32                         |
+| 500M10SF20FA | 28     | 42      | 42      | 42      | 35                        | 32                         |
+| 500M5SF30FA  | 25     | 40      | 40      | 40      | 32                        | 30                         |
+| 500M10SF30FA | 28     | 41      | 41      | 41      | 34                        | 32                         |
+| 500M5SF40FA  | 25     | 40      | 40      | 40      | 30                        | 30                         |
+| 500M10SF40FA | 25     | 40      | 40      | 40      | 30                        | 30                         |
+| 500M5SF50FA  | 25     | 40      | 40      | 40      | 30                        | 30                         |
+| 500M10SF50FA | 28     | 41      | 41      | 41      | 34                        | 32                         |
+| 500M5SF60FA  | 22     | 38      | 38      | 38      | 28                        | 28                         |
+| 500M10SF60FA | 25     | 38      | 38      | 38      | 30                        | 28                         |
+
+Bar chart showing Compressive Strength (MPa) for Mix Type-III at 7, 14, 28, and 91 days for various mix designs. The y-axis ranges from 0 to 55 MPa. The x-axis lists mix designs: C500, 500M10FA, 500M20FA, 500M30FA, 500M40FA, 500M50FA, 500M60FA, 500M5SF10FA, 500M10SF10FA, 500M5SF20FA, 500M10SF20FA, 500M5SF30FA, 500M10SF30FA, 500M5SF40FA, 500M10SF40FA, 500M5SF50FA, 500M10SF50FA, 500M5SF60FA, and 500M10SF60FA. The legend indicates: 7 Days (blue), 14 Days (orange), 28 Days (grey), 91 Days (yellow), 7 Days (Sea Water Curing) (dark blue), 14 Days (Sea Water Curing) (green).
+
+(c)
+
+![Figure 5: a) Compressive Strength for Mix Type-I (Control panel of MC1 UET compression testing machine showing settings like LO, REF 2500 KN, RATE 8 KN/S, and a large blue bar graph). b) Compressive Strength for Mix Type-II (Close-up of a cylindrical concrete specimen being tested in a compression machine).](aaec7c7044d764c324cdb35c0201da6f_img.jpg)
+
+Figure 5: a) Compressive Strength for Mix Type-I (Control panel of MC1 UET compression testing machine showing settings like LO, REF 2500 KN, RATE 8 KN/S, and a large blue bar graph). b) Compressive Strength for Mix Type-II (Close-up of a cylindrical concrete specimen being tested in a compression machine).
+
+Fig. 5: a) Compressive Strength for Mix Type-I, b) Compressive Strength for Mix Type-II, c) Compressive Strength for Mix Type-III, d) Experimental Setup
+
+### C. Splitting Tensile Strength
+
+The split tensile test method does not give true tensile strength but the failure pattern of specimens under splitting action of loads gives a fair idea about the tensile strength of the material [45]. Split tensile strength at 28 and 91 days are shown in Figure 6. It was observed that the replacement of OPC with FA and SF affected the split tensile strength at 28 days and 91 days in similar way as it affected the compressive strength. The results are in line with that of compressive strength. 28 days tensile strength continues to
+
+decrease in mixes containing FA only and with the addition of SF 28 days tensile strength becomes comparable with control mix. On contrary, tensile strength increases significantly with age for all mixes and the maximum tensile strength was noticed in mixes containing 30%FA+10%SF. The increase in split tensile strength was ascribed to the filling effects of fine particles of binary admixtures. Split tensile strength was recorded max 11% and 12 % of compressive strength at 28 days and 91 days respectively for mix containing 30%FA+10%SF.
+
+![Three bar charts (a), (b), and (c) showing Split Tensile Strength (MPa) for various mix types at 28 and 91 days. Chart (a) is for 600 kg/m³ binder, (b) for 550 kg/m³, and (c) for 500 kg/m³. Each chart compares 28-day (grey) and 91-day (yellow) strengths across different mix types.](f519a5be118c846f631c992412353fb9_img.jpg)
+
+**(a) Mix Type with 600 kg/m<sup>3</sup> Binder**
+
+| Mix Type     | 28 Days (MPa) | 91 Days (MPa) |
+|--------------|---------------|---------------|
+| C600         | ~3.8          | ~4.0          |
+| 600M10FA     | ~3.5          | ~4.2          |
+| 600M20FA     | ~3.8          | ~4.1          |
+| 600M30FA     | ~3.6          | ~4.1          |
+| 600M40FA     | ~3.5          | ~3.9          |
+| 600M50FA     | ~3.3          | ~3.8          |
+| 600M60FA     | ~2.5          | ~3.2          |
+| 600M5SF10FA  | ~3.8          | ~4.2          |
+| 600M10SF10FA | ~3.5          | ~4.2          |
+| 600M5SF20FA  | ~3.8          | ~4.1          |
+| 600M10SF20FA | ~3.5          | ~4.2          |
+| 600M5SF30FA  | ~3.8          | ~4.2          |
+| 600M10SF30FA | ~3.5          | ~4.3          |
+| 600M5SF40FA  | ~3.2          | ~4.1          |
+| 600M10SF40FA | ~3.5          | ~4.2          |
+| 600M5SF50FA  | ~3.2          | ~3.9          |
+| 600M10SF50FA | ~3.5          | ~4.1          |
+| 600M5SF60FA  | ~2.8          | ~3.8          |
+| 600M10SF60FA | ~3.0          | ~3.8          |
+
+**(b) Mix Type with 550 kg/m<sup>3</sup> Binder**
+
+| Mix Type     | 28 Days (MPa) | 91 Days (MPa) |
+|--------------|---------------|---------------|
+| C550         | ~3.5          | ~3.8          |
+| 550M10FA     | ~3.2          | ~3.8          |
+| 550M20FA     | ~3.5          | ~3.9          |
+| 550M30FA     | ~3.2          | ~3.8          |
+| 550M40FA     | ~3.0          | ~3.7          |
+| 550M50FA     | ~2.5          | ~3.5          |
+| 550M60FA     | ~2.2          | ~3.3          |
+| 550M5SF10FA  | ~3.5          | ~3.9          |
+| 550M10SF10FA | ~3.2          | ~4.0          |
+| 550M5SF20FA  | ~3.5          | ~3.8          |
+| 550M10SF20FA | ~3.2          | ~4.0          |
+| 550M5SF30FA  | ~3.5          | ~4.0          |
+| 550M10SF30FA | ~3.2          | ~4.1          |
+| 550M5SF40FA  | ~3.0          | ~3.8          |
+| 550M10SF40FA | ~3.5          | ~4.0          |
+| 550M5SF50FA  | ~2.8          | ~3.8          |
+| 550M10SF50FA | ~3.2          | ~4.0          |
+| 550M5SF60FA  | ~2.5          | ~3.5          |
+| 550M10SF60FA | ~3.0          | ~3.8          |
+
+**(c) Mix Type with 500 kg/m<sup>3</sup> Binder**
+
+| Mix Type     | 28 Days (MPa) | 91 Days (MPa) |
+|--------------|---------------|---------------|
+| C500         | ~3.5          | ~4.1          |
+| 500M10FA     | ~3.3          | ~4.0          |
+| 500M20FA     | ~3.2          | ~3.9          |
+| 500M30FA     | ~3.1          | ~3.9          |
+| 500M40FA     | ~2.8          | ~3.6          |
+| 500M50FA     | ~2.5          | ~3.4          |
+| 500M60FA     | ~2.2          | ~3.2          |
+| 500M5SF10FA  | ~3.2          | ~4.1          |
+| 500M10SF10FA | ~3.7          | ~4.2          |
+| 500M5SF20FA  | ~3.3          | ~4.1          |
+| 500M10SF20FA | ~3.3          | ~4.1          |
+| 500M5SF30FA  | ~3.5          | ~4.3          |
+| 500M10SF30FA | ~3.7          | ~4.4          |
+| 500M5SF40FA  | ~3.2          | ~4.0          |
+| 500M10SF40FA | ~3.5          | ~4.2          |
+| 500M5SF50FA  | ~3.2          | ~3.9          |
+| 500M10SF50FA | ~3.2          | ~4.0          |
+| 500M5SF60FA  | ~2.6          | ~3.4          |
+| 500M10SF60FA | ~2.8          | ~3.5          |
+
+Three bar charts (a), (b), and (c) showing Split Tensile Strength (MPa) for various mix types at 28 and 91 days. Chart (a) is for 600 kg/m³ binder, (b) for 550 kg/m³, and (c) for 500 kg/m³. Each chart compares 28-day (grey) and 91-day (yellow) strengths across different mix types.
+
+![Figure 6(d): Experimental Setup showing a cylindrical concrete specimen being tested for split tensile strength using a hydraulic press and a split mold.](3668a836db39d25d24b56180a9c9a7fb_img.jpg)
+
+Figure 6(d): Experimental Setup showing a cylindrical concrete specimen being tested for split tensile strength using a hydraulic press and a split mold.
+
+(d)
+
+Fig. 6: a) Split tensile strength for C600, b) Split tensile strength for C550, c) Split tensile strength for C500, d) Experimental Setup
+
+The variation of ultrasonic pulse velocity in design mixes at 91 days is presented in Figure 7. The UPV has also been compared with compressive strength at the same age. It was revealed that the UPV variation was in close relation that of the compressive strength. The UPV was lower for mixes with higher FA content that was improved by the addition of SF. All the mixes had UPV in the range of 3.59km/s to 4.62km/s. The maximum UPV value of 4.62km/s was obtained in mix containing 10%SF+40%FA. UPV value was observed to decrease with increase in the content of FA in SCC mixes and the minimum value
+
+3.59km/s was recorded in mix with 60% FA. Generally, the UPV is a function of porosity, and it decreases with the increasing of porosity [46]. The presence of pores, non-homogeneity, feeble particle packing, and miscellaneous imperfections are the probable causes for the observed drops in UPV values [47]. The concrete is categorized as “excellent,” “good,” “doubtful,” “poor,” and “very poor” for UPV values of 4500 m/s and above, 3500–4500; 3000–3500; 2000–3000; and 2000 m/s, respectively, in line with previous research [48].
+
+![Figure 7: Comparison of Compressive Strength and Ultrasonic pulse velocity for Mix Type I, II & II. The chart shows UPV (km/s) on the left Y-axis (2.5 to 5.5) and Compressive Strength (MPa) on the right Y-axis (0 to 60) for 19 mix types. Three data series are plotted: Mix Type 1 (blue bars), Mix Type 2 (orange bars), and Mix Type 3 (grey bars). Corresponding line graphs show the compressive strength (fc') for each mix type.](0ac183e926716c7de215c87c38e61dbc_img.jpg)
+
+| Mix Type | Mix Type 1 (UPV km/s) | Mix Type 2 (UPV km/s) | Mix Type 3 (UPV km/s) | Mix Type 1 (fc' MPa) | Mix Type 2 (fc' MPa) | Mix Type 3 (fc' MPa) |
+|----------|-----------------------|-----------------------|-----------------------|----------------------|----------------------|----------------------|
+| 1        | 4.45                  | 4.45                  | 4.45                  | 45                   | 45                   | 45                   |
+| 2        | 4.40                  | 4.40                  | 4.40                  | 45                   | 45                   | 45                   |
+| 3        | 4.35                  | 4.35                  | 4.35                  | 45                   | 45                   | 45                   |
+| 4        | 4.30                  | 4.30                  | 4.30                  | 45                   | 45                   | 45                   |
+| 5        | 4.25                  | 4.25                  | 4.25                  | 45                   | 45                   | 45                   |
+| 6        | 4.20                  | 4.20                  | 4.20                  | 45                   | 45                   | 45                   |
+| 7        | 4.15                  | 4.15                  | 4.15                  | 45                   | 45                   | 45                   |
+| 8        | 4.40                  | 4.40                  | 4.40                  | 45                   | 45                   | 45                   |
+| 9        | 4.40                  | 4.40                  | 4.40                  | 45                   | 45                   | 45                   |
+| 10       | 4.45                  | 4.45                  | 4.45                  | 45                   | 45                   | 45                   |
+| 11       | 4.45                  | 4.45                  | 4.45                  | 45                   | 45                   | 45                   |
+| 12       | 4.40                  | 4.40                  | 4.40                  | 45                   | 45                   | 45                   |
+| 13       | 4.40                  | 4.40                  | 4.40                  | 45                   | 45                   | 45                   |
+| 14       | 4.45                  | 4.45                  | 4.45                  | 45                   | 45                   | 45                   |
+| 15       | 4.50                  | 4.50                  | 4.50                  | 45                   | 45                   | 45                   |
+| 16       | 4.35                  | 4.35                  | 4.35                  | 45                   | 45                   | 45                   |
+| 17       | 4.40                  | 4.40                  | 4.40                  | 45                   | 45                   | 45                   |
+| 18       | 4.30                  | 4.30                  | 4.30                  | 45                   | 45                   | 45                   |
+| 19       | 4.35                  | 4.35                  | 4.35                  | 45                   | 45                   | 45                   |
+
+Figure 7: Comparison of Compressive Strength and Ultrasonic pulse velocity for Mix Type I, II & II. The chart shows UPV (km/s) on the left Y-axis (2.5 to 5.5) and Compressive Strength (MPa) on the right Y-axis (0 to 60) for 19 mix types. Three data series are plotted: Mix Type 1 (blue bars), Mix Type 2 (orange bars), and Mix Type 3 (grey bars). Corresponding line graphs show the compressive strength (fc') for each mix type.
+
+Fig. 7: Comparison of Compressive Strength and Ultrasonic pulse velocity for Mix Type I, II & II
+
+### D. Sorptivity
+
+The sorptivity coefficient was measured at 28 and 91 days. The results are shown in Figure 8. It was revealed that the sorptivity was gradually reduced with binary admixtures and with age in all type of mixes. The concrete with 60%FA exhibited about 90% of control mix sorptivity. The concrete with binary admixtures further reduced the sorptivity. On average, concrete with binary admixtures 10%SF+60%FA exhibited about 81% of sorptivity as measured for control mix. The FA particles are finer comparing to OPC as the FA had a higher specific surface
+
+area of  $430 \text{ m}^2\text{kg}^{-1}$  whereas OPC had a specific surface area of  $360 \text{ m}^2\text{kg}^{-1}$  [44]. It is an established fact through literature [49][50] that FA as a binder reduce the interconnecting voids and reduce the thickness of transition zone between the binder and aggregates. Therefore, the concrete composed of FA has lower capillary pores. The use of FA and SF blends together in the ternary system seemed to be the most effective in the reduction of sorptivity index [48]. For example, the least sorptivity  $0.0028 \text{ mm/sec}^{1/2}$  was recorded for 10%SF+60%FA concrete in all mix types. This is also in line with the results of previous research [48].
+
+![Bar chart showing Sorptivity coefficient (mm/sec^1/2) for Mix Type I, II & III across various mix compositions. The Y-axis ranges from 0.0000 to 0.0040. The X-axis shows Control, 10FA, 20FA, 30FA, 40FA, 50FA, 60FA, 5SF+10FA, 10SF+10FA, 5SF20FA, 10SF20FA, 5SF30FA, 10SF30FA, 5SF40FA, 10SF40FA, 5SF50FA, 10SF50FA, 5SF60FA, and 10SF60FA. Mix Type-I is blue, Mix Type-II is orange, and Mix Type-III is grey. Sorptivity generally decreases as FA content increases, with binary admixtures showing the lowest values.](dd330f8b8f6c16eae20c3a676b4eb804_img.jpg)
+
+| Mix Composition | Mix Type-I (mm/sec <sup>1/2</sup> ) | Mix Type-II (mm/sec <sup>1/2</sup> ) | Mix Type-III (mm/sec <sup>1/2</sup> ) |
+|-----------------|-------------------------------------|--------------------------------------|---------------------------------------|
+| Control         | ~0.0038                             | ~0.0037                              | ~0.0036                               |
+| 10FA            | ~0.0037                             | ~0.0036                              | ~0.0035                               |
+| 20FA            | ~0.0036                             | ~0.0035                              | ~0.0034                               |
+| 30FA            | ~0.0035                             | ~0.0034                              | ~0.0033                               |
+| 40FA            | ~0.0034                             | ~0.0033                              | ~0.0032                               |
+| 50FA            | ~0.0033                             | ~0.0032                              | ~0.0031                               |
+| 60FA            | ~0.0032                             | ~0.0031                              | ~0.0030                               |
+| 5SF+10FA        | ~0.0031                             | ~0.0030                              | ~0.0029                               |
+| 10SF+10FA       | ~0.0030                             | ~0.0029                              | ~0.0028                               |
+| 5SF20FA         | ~0.0029                             | ~0.0028                              | ~0.0027                               |
+| 10SF20FA        | ~0.0028                             | ~0.0027                              | ~0.0026                               |
+| 5SF30FA         | ~0.0027                             | ~0.0026                              | ~0.0025                               |
+| 10SF30FA        | ~0.0026                             | ~0.0025                              | ~0.0024                               |
+| 5SF40FA         | ~0.0025                             | ~0.0024                              | ~0.0023                               |
+| 10SF40FA        | ~0.0024                             | ~0.0023                              | ~0.0022                               |
+| 5SF50FA         | ~0.0023                             | ~0.0022                              | ~0.0021                               |
+| 10SF50FA        | ~0.0022                             | ~0.0021                              | ~0.0020                               |
+| 5SF60FA         | ~0.0021                             | ~0.0020                              | ~0.0019                               |
+| 10SF60FA        | ~0.0020                             | ~0.0019                              | ~0.0018                               |
+
+Bar chart showing Sorptivity coefficient (mm/sec^1/2) for Mix Type I, II & III across various mix compositions. The Y-axis ranges from 0.0000 to 0.0040. The X-axis shows Control, 10FA, 20FA, 30FA, 40FA, 50FA, 60FA, 5SF+10FA, 10SF+10FA, 5SF20FA, 10SF20FA, 5SF30FA, 10SF30FA, 5SF40FA, 10SF40FA, 5SF50FA, 10SF50FA, 5SF60FA, and 10SF60FA. Mix Type-I is blue, Mix Type-II is orange, and Mix Type-III is grey. Sorptivity generally decreases as FA content increases, with binary admixtures showing the lowest values.
+
+Fig. 8: Sorptivity coefficient for Mix Type I, II & III
+
+### E. Non steady state chloride migration coefficient
+
+The durability of concrete in marine environment is mainly dependent on its resistance towards  $\text{Cl}^-$  ion penetration. Non steady state chloride migration coefficient ( $D_{nssm}$ ) was determined according to NT build 492 [33]. Through published literature, it was summarized that  $D_{nssm}$  is inversely related to the quality of concrete [52],[53],[54],[55],[56].  $D_{nssm}$  was measured at 91 days of concrete maturity and reported in Figure 9. It was revealed that with the addition of FA, concrete showed more resistance towards chloride ion penetration. And concrete with binary admixtures (SF+FA) showed even better resistance towards chlorides till 10%SF+30%FA that gives the maximum value of  $D_{nssm}$   $1.746 \times 10^{-12} \text{ m}^2/\text{s}$ . After this level of replacement, the resistance of concrete towards
+
+chlorides becomes almost steady. According to Chinese standard JGJ/T 193–2009 [55], the chloride penetration resistance is evaluated as five levels (poor, relatively poor, relatively good, good and very good) based on the value of  $D_{nssm}$ , and the chloride penetration resistance being very good for  $D_{nssm}$  less than  $1.5 \times 10^{-12} \text{ m}^2/\text{s}$  [52][54]. Whereas [53] concluded, using the coulomb and surface resistivity limits, that  $D_{nssm}$  value between  $12 \times 10^{-12} \text{ m}^2/\text{s}$  and  $17 \times 10^{-12} \text{ m}^2/\text{s}$  represent the cut off between the moderate to high chloride penetration resistance, and  $20 \times 10^{-12} \text{ m}^2/\text{s}$  to  $25 \times 10^{-12} \text{ m}^2/\text{s}$  may represent the limit between the low to moderate chloride penetration resistance of concrete. All the mixes, in this study, showed good chloride penetration resistance as the maximum recorded value of  $D_{nssm}$  was  $6.323 \times 10^{-12} \text{ m}^2/\text{s}$ .
+
+![Bar chart showing Non steady state chloride migration coefficient (x10-12 m2/s) for various Mix Design Types (Control, 10FA, 20FA, 30FA, 40FA, 50FA, 60FA, 5SF+10FA, 10SF+10FA, 5SF20FA, 10SF20FA, 5SF30FA, 10SF30FA, 5SF40FA, 10SF40FA, 5SF50FA, 10SF50FA, 5SF60FA, 10SF60FA) comparing Mix Type-I (blue bars) and Mix Type-II (orange bars). Error bars represent standard error. The y-axis ranges from 0 to 7. Mix Type-II generally shows higher chloride migration coefficients than Mix Type-I across most mix designs.](98ee20ceb85cd84e2415b20b1eda1bcf_img.jpg)
+
+| Mix Design Type | Mix Type-I (Blue) | Mix Type-II (Orange) |
+|-----------------|-------------------|----------------------|
+| Control         | 4.8               | 5.8                  |
+| 10FA            | 4.2               | 4.8                  |
+| 20FA            | 3.7               | 4.6                  |
+| 30FA            | 3.3               | 4.1                  |
+| 40FA            | 2.8               | 3.7                  |
+| 50FA            | 2.6               | 3.6                  |
+| 60FA            | 2.4               | 3.4                  |
+| 5SF+10FA        | 2.3               | 3.2                  |
+| 10SF+10FA       | 2.1               | 3.1                  |
+| 5SF20FA         | 2.2               | 2.7                  |
+| 10SF20FA        | 1.8               | 2.8                  |
+| 5SF30FA         | 1.8               | 2.7                  |
+| 10SF30FA        | 1.6               | 2.6                  |
+| 5SF40FA         | 1.8               | 2.4                  |
+| 10SF40FA        | 1.7               | 2.4                  |
+| 5SF50FA         | 1.8               | 2.3                  |
+| 10SF50FA        | 1.9               | 2.3                  |
+| 5SF60FA         | 2.1               | 2.6                  |
+| 10SF60FA        | 2.2               | 2.5                  |
+
+Bar chart showing Non steady state chloride migration coefficient (x10-12 m2/s) for various Mix Design Types (Control, 10FA, 20FA, 30FA, 40FA, 50FA, 60FA, 5SF+10FA, 10SF+10FA, 5SF20FA, 10SF20FA, 5SF30FA, 10SF30FA, 5SF40FA, 10SF40FA, 5SF50FA, 10SF50FA, 5SF60FA, 10SF60FA) comparing Mix Type-I (blue bars) and Mix Type-II (orange bars). Error bars represent standard error. The y-axis ranges from 0 to 7. Mix Type-II generally shows higher chloride migration coefficients than Mix Type-I across most mix designs.
+
+Fig. 9: Non steady state chloride migration coefficient for Mix Type I, II & II. Error bars represent the standard error
+
+## IV. CONCLUSIONS
+
+Class F FA and SF was used as a partial replacement of OPC in developing SCC, in line with EFNARC [3] guidelines, with improved characteristics for marine environment. Compressive strength was evaluated for normal water curing and simulated sea water curing in controlled environment. The experimental work evaluated the effectiveness of partial replacement of OPC on the mechanical and durability characteristics of SCC. Following conclusions are drawn:
+
+- SCC can be prepared in binary and ternary mixes using FA up to 40% and SF up to 10% replacement level of OPC. Further increase in FA affected the flowability and early age compressive strength of SCC. Increase in SF drastically affected the flowability of concrete.
+- With the addition of FA, SCC showed a decrease in compressive strength at early age. However, compressive strength was improved at later ages in normal water as well as in sea water. The maximum strength was achieved in SCC with binary admixture 10%SF+40%FA.
+- The tensile strength increases significantly with age for all mixes and the maximum tensile strength was noticed in SCC containing 30%FA+10%SF. Split tensile strength
+
+was recorded max 11% and 12 % of compressive strength at 28 days and 91 days respectively.
+
+- The UPV was lower for mixes with higher percentage FA that was improved with the addition of SF. All the mixes had UPV in the range of 3.59 km/s to 4.62 km/s. The maximum UPV value of 4.62 km/s was obtained in SCC containing 10%SF+40%FA.
+- It was revealed that the sorptivity was gradually reduced with binary admixtures and with age in all type of mixes. The concrete with 60%FA exhibited about 90% of control mix sorptivity. The concrete with binary admixtures further reduced the sorptivity. On average, concrete with binary admixtures 10%SF+60%FA exhibited about 81% of control mix sorptivity.
+- With the addition of FA, concrete showed more resistance towards chloride ion penetration. And concrete with binary admixtures 10%SF+30%FA showed maximum resistance towards chlorides.
+- **Data Availability:** The data used to support the findings of this study are available from the corresponding author upon request.
+- **Conflicts of Interest:** The authors declare that they have no conflicts of interest.
+
+## ACKNOWLEDGMENTS
+
+The authors gratefully acknowledge the Chief executive officer, S K Hydro (Pvt)ltd, for the supply of materials and technical support.
+
+## REFERENCES
+
+- [1.] Okamura H, Self'-compacting high-performance concrete,"Concr Int Design Constr 1997;19(7):50–4.
+- [2.] Ozawa K. Development of high performance concrete based on the durability design of concrete structures. EASEC-2 1989;1:445–50.
+- [3.] EFNARC, "The European Guidelines for Self-Compacting Concrete: Specification, Production and Use," Eur. Guidel. Self Compact. Concr. 68 (2005)
+- [4.] A. Boukhelkhal, L. Azzouz, S. Kenaiet al., "Combined effects of mineral additions and curing conditions on strength and durability of self-compacting mortars exposed to aggressive solutions in the natural hot-dry climate in North African desert region," Construction and Building Materials 197 (2019) 307–318.
+- [5.] Mostafa Jalal, Alireza Pouladkhan, Omid FasihHaranidiet al. "Comparative study on effects of Class F fly ash, nano silica and silica fume on properties of high performance self compacting concrete," Construction and Building Materials 94 (2015) 90–104
+- [6.] S. Dadsetan, J. Bai, "Mechanical and microstructural properties of self-compacting concrete blended with metakaolin, ground granulated blast-furnace slag and fly ash," Construction and Building Materials 146 (2017) 658–667.
+- [7.] P. Dinakar, M. Kartik Reddy, M. Sharma, "Behaviour of self compacting concrete using Portland pozzolana cement with different levels of fly ash," Materials & Design 46 (2013) 609–616.
+- [8.] H. Zhao, W. Sun, X. Wu, B.o. Gao, "The properties of the self-compacting concrete with fly ash and ground granulated blast furnace slag mineral admixtures," Journal of Cleaner Production 95 (2015) 66–74.
+- [9.] R. Kurda, J. de Brito, J.D. Silvestre, "Water absorption and electrical resistivity of concrete with recycled concrete aggregates and fly ash," Cement and Concrete Composites 95 (2019) 169–182.
+- [10.] B.H. Nagaratanam, M.A. Mannan, M.E. Rahmanet al, "Strength and microstructural characteristics of palm oil fuel ash and fly ash as binary and ternary blends in Self-Compacting concrete," Construction and Building Materials 202 (2019) 103–120.
+- [11.] N. Pathak, R. Siddique, "Effects of elevated temperatures on properties of self-compacting-concrete containing fly ash and spent foundry sand," Construction and Building Materials 34 (2012) 512–521.
+- [12.] B. Rai, S. Kumar, K. Satish, "Effect of quarry waste on self-compacting concrete containing binary cementitious blends of fly ash and cement," Advances in Materials Science and Engineering 2016 (2016) 1–11.
+- [13.] A. Nazanin, M. Sajjad, S.J Ali Akbar, "Durability of self-consolidating concrete and mortar mixtures containing ternary and quaternary cement blends exposed to simulated marine environment," Construction and Building Materials 259 (2020) 119767
+- [14.] D.V. Val, M.G. Stewart, "Life-cycle cost analysis of reinforced concrete structures in marine environments," Struct. Saf. 25 (4) (2003) 343–362.
+- [15.] H. Zhao, X. Yu, C. Xiaodong, et al., "Mechanical properties and volumetric deformation of early-age concrete containing CaO-MgO blended expansive agent and temperature rising inhibitor," Construction and Building Materials 299 (2021) 123977
+- [16.] A. Costa, J. Appleton, "Case studies of concrete deterioration in a marine environment in Portugal," Cement Concr. Compos. 24 (1) (2002) 169–179.
+- [17.] S.D. Cramer, B.S. Covino, S.J. Bullard, et al., "Corrosion prevention and remediation strategies for reinforced concrete coastal bridges," Cement Concr. Compos. 24 (1) (2002) 101–117.
+- [18.] Y. Yong, Z. Deju, G. Shuaicheng, Z. Zuhua, et al., "A review on the deterioration and approaches to enhance the durability of concrete in the marine environment," Cement and Concrete Composites 113 (2020) 103695
+- [19.] I. Navarrete, F. Vargas, P. Martinez, et al., "Flue gas desulfurization (FGD) fly ash as a sustainable, safe alternative for cement-based materials," J. Clean. Prod., 283 (2021), Article 124646
+- [20.] S. Pranav, S. Aggarwal, E. Yang, et al., "Alternative materials for wearing course of concrete pavements: a critical review," Construct. Build. Mater., 236 (2020), Article 117609
+- [21.] J. Seelapureddy, J. Bommisetty, M.V.S. Rao, "Effect of metakaolin and micro silica on strength characteristics of standard grades of self-compacting concrete," Mater. Today Proc., 45 (2) (2020), pp. 884–890
+- [22.] T. Hemalatha, A. Ramaswamy, "A review on fly ash characteristics towards promoting high volume utilization in developing sustainable concrete," J. Clean. Prod., 147 (2017), pp. 546–559
+- [23.] V. Vishwakarma, D. Ramachandran, "Green Concrete mix using solid waste and nanoparticles as alternatives-A review," Construct. Build. Mater., 162 (2018), pp. 96–103
+- [24.] M. Gruszczyński, M. Lenart, "Durability of mortars modified with the addition of amorphous aluminum silicate and silica fume," Theor. Appl. Fract. Mech., 107 (2020), Article 102526
+- [25.] B.V. Kavyateja, J.G. Jawahar, C. Sashidhar Effectiveness of alccofine and fly ash on mechanical properties of ternary blended self
+
+- compacting concrete Mater. Today Proc., 33 (1) (2020), pp. 73-79
+- [26.] G. Tyagi, A. Singhal, S. Routroy, et al., "Radiation Shielding Concrete with alternate constituents: an approach to address multiple hazards," J. Hazard Mater., 404 (B) (2021), Article 124201
+- [27.] Nanqiao You, Jinjie Shi, Yamei Zhang, "Corrosion behaviour of low-carbon steel reinforcement in alkali-activated slag-steel slag and Portland cement-based mortars under simulated marine environment," Corrosion Science 175 (2020) 108874
+- [28.] ASTM D1141 – 98, "Standard Practice for the Preparation of Substitute Ocean Water," Am. Soc. Test. Mater., West Conshohocken, USA, 2020
+- [29.] ASTM C39/C39M-17B, "Standard test method for compressive strength of cylindrical concrete specimens," Am. Soc. Test. Mater., West Conshohocken, USA, 2018
+- [30.] ASTM C597/C597M-16, "Standard Test Method for Pulse Velocity Through Concrete," Am. Soc. Test. Mater., West Conshohocken, USA, 2020
+- [31.] ASTM C496/C496M-17, "Standard Test Method for Splitting Tensile Strength of Cylindrical Concrete Specimens," Am. Soc. Test. Mater., West Conshohocken, USA, 2021
+- [32.] ASTM C1585-20, "Standard Test Method for Measurement of Rate of Absorption of Water by Hydraulic Cement Concretes," Am. Soc. Test. Mater., West Conshohocken, USA, 2021
+- [33.] NT Build 492: "Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments," 1999.
+- [34.] C. Jithendral, S. Elavenil, "Effects of Silica Fume on Workability and Compressive Strength Properties of Aluminosilicate Based Flowable Geopolymer Mortar under Ambient Curing," Silicon. 12, (2020) 1965–1974
+- [35.] Antoni, L. Chandra, D. Hardjito, "The impact of using fly ash, silica fume and calcium carbonate on the workability and compressive strength of mortar," Procedia Engineering 125 (2015) 773–779
+- [36.] A. Jain, R. Gupta, S. Chaudhary, "Sustainable development of self-compacting concrete by using granite waste and fly ash," Construct. Build. Mater., 262 (2020), p. 120516
+- [37.] P. Promsawat, B. Chatveera, G. Sua-iam, et al., "Properties of self-compacting concrete prepared with ternary Portland cement-high volume fly ash-calcium carbonate blends," Case Stud. Constr. Mater., 13 (2020), Article e00426
+- [38.] G. Sua-iam, B. Chatveera, "A study on workability and mechanical properties of eco-sustainable self-compacting concrete incorporating PCB waste and fly ash," Journal of Cleaner Production 329 (2021) 129523
+- [39.] S. Anjali, P.K. Mehta, K. Rakesh, "Performance of binary admixtures (Fly Ash and Silica Fume) on Self Compacting concrete," Materials Today: Proceedings 58 (2022) 970–977
+- [40.] C. Jithendral, S. Elavenil, "Effects of Silica Fume on Workability and Compressive Strength Properties of Aluminosilicate Based Flowable Geopolymer Mortar under Ambient Curing," Silicon. 12, (2020) 1965–1974
+- [41.] B. Naraindas, A. Paul, T. Tafsirojjaman, et al., "Synergic effect of metakaolin and groundnut shell ash on the behavior of fly ash-based self-compacting geopolymer concrete," Construction and Building Materials 311 (2021) 125327
+- [42.] H.T. Timothy Zhi, E.R. Muhammad, H.L. Hieng, "Sustainable lightweight self-compacting concrete using oil palm shell and fly ash," Construction and Building Materials 264 (2020) 120590
+- [43.] J. Abhishek Jain, C. Sandeep, G. Rajesh, "Mechanical and microstructural characterization of fly ash blended self-compacting concrete containing granite waste," Construction and Building Materials 314 (2022) 125480
+- [44.] K.S. Ashish, "Effect of class F fly ash on the durability properties of concrete," Sustainable Environment Research 28 (2018) 25e31
+- [45.] M. Bilal, E. Ayub, B. Salim, A. Babar, "Mechanical and durability performance of recycled aggregate concrete incorporating low calcium bentonite," Construction and Building Materials 237 (2020) 117760
+- [46.] S. Hossein, A. Farhad, "Effect of specimen shape, silica fume, and curing age on durability properties of self-compacting concrete incorporating coarse recycled concrete aggregates," Construction and Building Materials 228 (2019) 117054
+- [47.] S. Navdeep, K. Pawan Kumar, G. Paresh, "Reviewing the behavior of high volume fly ash based self-compacting concrete" Journal of Building Engineering 26 (2019) 100882
+- [48.] G. Erhan, G. Mehmet, B. Emad, et al., "Strength and permeability properties of self-compacting concrete with cold bonded fly ash lightweight aggregate" Construction and Building Materials 74 (2015) 17-24
+- [49.] Kuroda M, Watanabe T, Terashi N, "Increase of bond strength at interfacial transition zone by the use of fly ash." Cement Concr Res 2000;30:253e8.
+- [50.] Saha AK, Sarker PK, "Compressive strength of mortar containing ferronickel slag as replacement of natural sand," Procedia Eng 2017;171:689e94.
+- [51.] D. Ramachandran, R. P. George, V. Vinita, et al., "Strength and Durability Studies of Fly Ash Concrete in Sea Water Environments Compared with Normal and Superplasticizer Concrete," KSCE Journal of Civil Engineering (2017) 21(4):1282-1290
+- [52.] M Xinqi, Q. Wenjun, Z. Peng, et al., "Influence of recycled powder on chloride penetration resistance of green reactive powder concrete," Construction and Building Materials 251 (2020) 119049
+- [53.] N. Clay, F. John, B. Paolo, et al., "Chloride migration characteristics and reliability of reinforced concrete highway structures in
+
+- Pennsylvania,” *Construction and Building Materials* 231 (2020) 117045
+- [54.] Y. Jin, Z. Linghao, H. Xingyang, et al., “Improving durability of heat-cured high volume fly ash cement mortar by wet-grinding activation,” *Construction and Building Materials* 289 (2021) 123157
+- [55.] “Ministry of Housing and Urban-Rural Construction of the People’s Republic of China. Standard for Inspection and Assessment of Concrete Durability,” JGJ/T 193-2009; China Building Industry Press: Beijing, China, 2009.
+- [56.] L. Shiming, Z. Miaomiao, D. Xinxin, et al., “High-Durability Concrete with Supplementary Cementitious Admixtures Used in Corrosive Environments,” *Crystals* 2021, 11, 196.

@@ -1,0 +1,521 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+# Durability of metakaolin Self-Compacting Concrete
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Efstratios G. Badogiannis<sup>a,\*</sup>, Ioannis P. Sfikas<sup>a</sup>, Dimitra V. Voukia<sup>a</sup>, Konstantinos G. Trezos<sup>a</sup>,  
+Sotirios G. Tsivilis<sup>b</sup>
+
+<sup>a</sup> National Technical University of Athens, School of Civil Engineering, Laboratory of Reinforced Concrete, 5 Heroon Polytechniou, 15773 Athens, Greece
+
+<sup>b</sup> National Technical University of Athens, School of Chemical Engineering, Laboratory of Analytical and Inorganic Chemistry, 9 Heroon Polytechniou, 15773 Athens, Greece
+
+## H I G H L I G H T S
+
+- The durability of SCC mixtures incorporating mk is generally enhanced.
+- The capillary pore system is more affected by mk than the open pore system.
+- The chloride penetration resistance is enhanced by more than two classes.
+- The surface water permeability of the mk concrete appears to be inferior.
+- The sorptivity and the chloride migration coefficients correlate well with  $f_{cc}$ .
+
+## A R T I C L E I N F O
+
+*Article history:*  
+Received 27 October 2014  
+Received in revised form 15 February 2015  
+Accepted 18 February 2015  
+Available online 7 March 2015
+
+*Keywords:*  
+Self-Compacting Concrete  
+Metakaolin  
+Durability  
+Open porosity  
+Sorptivity  
+Water permeability  
+Gas permeability  
+Chloride penetrability
+
+## A B S T R A C T
+
+The aim of this study is to evaluate the durability of Self-Compacting Concrete (SCC) incorporating metakaolin (mk). For the mixture preparation, cement or limestone powder were replaced by mk at different levels. The estimated properties (open porosity, sorptivity, water and gas permeability, chloride penetrability) were evaluated against a reference mixture (without mk). The incorporation of mk improved durability, but not the near surface water permeability of the concrete. Equations expressing the effect of the replacement level on the examined properties were formulated, whenever appropriate. The most enhancing effect of mk as a replacement material was observed in the chloride penetration resistance.
+
+© 2015 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+After the introduction of EN 206-1:2000 [1], which was recently updated to EN 206:2013 [2], concrete performance has been specified not only on the basis of its mechanical characteristics, but also in terms of its durability properties. Durability improvement can be achieved to a great extent by the incorporation of supplementary cementitious materials (SCM) in the mixture. Due to their high pozzolanic activity and filling effect, SCMs can lead to the production of a more consistent, cohesive and dense concrete, which exhibits enhanced mechanical characteristics [3–8] and reduced permeability [3,6,9–12]. Among other cementitious materials, such as silica fume (sf), granulate blast-furnace slag (ggbfs)
+
+and (pulverized) fly ash (pfa), that are frequently used for the production of concrete, metakaolin (mk), is a material with a feasible growing implementation in the concrete industry.
+
+Metakaolin,  $Al_2Si_2O_7$ , is a known material even before the 1960s, but its application either as a pozzolanic material in cement or as SCM in concrete, gained the interest of researchers only after the early 1980s [13–15]. Metakaolin is a thermally activated pozzolanic material that is obtained by the calcination of kaolinitic clay at moderate temperatures ranging from 650 to 800 °C. The main characteristic of mk is its high reactivity with calcium hydroxide,  $Ca(OH)_2$ , and its ability to accelerate cement hydration. Compared to other SCMs, like sf or pfa, the pozzolanic action of mk is expected to be more significant due to its high concentration of silica and alumina. Specifically, the calcium to silicon (C/S) ratio of the produced calcium silica hydrates (C–S–H gel) is expected to be higher than the corresponding ratios for sf and pfa, thus leading to a considerably improved concrete microstructure and to the
+
+\* Corresponding author.
+
+E-mail addresses: [badstrat@central.ntua.gr](mailto:badstrat@central.ntua.gr) (E.G. Badogiannis), [gsfikas@gmail.com](mailto:gsfikas@gmail.com) (I.P. Sfikas), [dimitra\\_vouk@hotmail.com](mailto:dimitra_vouk@hotmail.com) (D.V. Voukia), [ctrezos@central.ntua.gr](mailto:ctrezos@central.ntua.gr) (K.G. Trezos), [stsiv@central.ntua.gr](mailto:stsiv@central.ntua.gr) (S.G. Tsivilis).
+
+ultimate enhancement of the overall performance of concrete, in terms of strength, porosity, permeability, chloride ion diffusivity, freezing and thawing resistance, etc. [17–19]. Moreover, as all other ultrafine pozzolans, mk significantly contributes to filling small pores and voids and, thus, densifies the interfacial transition zone due to the microfiller effect. The latter action is usually referred to as physical action [20].
+
+Additionally to the sustainable performance enhancement of concrete, through its improved durability, mk is also considered as a sustainable and environmental-friendly material, due to the limited CO<sub>2</sub> emissions during its production process. Thus, when it is used as a replacement material of Portland cement, a significant reduction of the total CO<sub>2</sub> emissions is achieved. The major disadvantage of mk is the high cost of production, compared to cement. However, this could be mainly attributed to its currently low production rates. A higher implementation in the cement and concrete industry, on the basis of its technological and environmental merit, could potentially decrease the production cost of mk and, consecutively, the final cost of mk concrete.
+
+## 2. Literature review
+
+In previous studies that were conducted with regard to the effects of SCMs, and in particular mk, in concrete, a significant enhancement of the mechanical characteristics and the durability properties of the hardened concrete specimens was generally observed [21,22], providing sound arguments regarding the need for further investigation of the effects of mk and its potential for increased future usage. Various researchers have reported a remarkable improvement of the major mechanical properties (such as the compressive and the splitting tensile strengths) of both Normally Vibrated Concrete (NVC) and Self-Compacting Concrete (SCC) mixtures, in which cement was replaced by mk at various percentage levels [9,15,16,19,23–28]. In order to evaluate the durability of concrete, several laboratory methods have been implemented in previous relevant studies, mainly concerning the transport properties of the hardened concrete, i.e. the ability of ions and fluids to move through its pore system.
+
+Khatib and Clay (2003) [23] measured the water absorption by capillary rise in NVC specimens incorporating mk as a replacement material of cement up to 20% by mass of total binder (b) and reported that water penetration due to capillary action was reduced for mixtures incorporating mk. Razak et al. (2004) [24] found that a 10% replacement of cement by mk (by weight<sup>1</sup>) in NVC mixtures significantly decreased the initial surface absorption, the water absorption and the sorptivity of concrete. Furthermore, it was observed that the level of pozzolanic reaction was almost complete during the initial 28 days curing period of mk mixtures. Siddique and Klaus (2009) [15] reported that, for 5 and 10% cement replacement by mk in NVC mixtures, the sorptivity was reduced. In contrast, an increase in the sorptivity was observed for a replacement level of 15%. Another observation was that the compressive strength is inversely related with sorptivity (i.e. higher strength leads to lower sorptivity). The water absorption was reduced for all the examined mixtures incorporating mk. In the same study, it was also reported that mk/b replacement levels higher than 15% were not found to be improving the inner core durability, even though the surface durability properties were enhanced. Badogiannis and Tsvilis (2009) [9] reported that NVC incorporating mk exhibits significantly lower chloride permeability, gas permeability and sorptivity. A high reduction of gas permeability, in the order of 50%, was observed in concrete with 20% cement replacement by mk. Shekarchi et al. (2010) [25] reported that transport
+
+properties comprising water penetration, gas permeability, water absorption, electrical resistivity and ionic diffusion of NVC specimens were improved up to 50%, 37%, 28%, 450% and 47%, respectively, for 15% cement replacement by mk. More recently, Güneyisi et al. (2012) [16] reported that the increase of the cement replacement level by mk in NVC mixtures results in a decrease in both the apparent gas permeability of concrete and the water sorptivity. However, it was observed that the magnitude of the maximum reduction was different for each measured property (for a replacement level of 15% and a water-to-cement ratio of 0.25, the reduction reached 52% and 30% for the gas permeability and the water sorptivity, respectively). Ramezanianpour and Bahrami (2012) [27] found that NVC concretes incorporating mk exhibited lower water penetration depth, whereas the replacement of cement by 10% mk resulted in the most enhanced sorptivity, compared to other tested replacement levels in the range from 0% to 15%, regardless of water-to-binder ratio and testing age. Furthermore, exponential relationships between all measured properties (chloride penetrability as measured by passing electric charge, surface resistivity, water penetration depth and sorptivity) and the compressive strength were also reported. Hassan et al. (2012) [19] reported that highly durable SCC mixtures can be produced using a high mk content with an optimum level of cement replacement of 20% (as extracted from a tested range from 0% to 25%). Dinakar et al. (2013) [28] found that the water permeability, the absorption and the chloride penetrability are reduced when the replacement level of cement by mk in high-strength NVC mixtures is gradually increased from 5% to 15%. This enhancing effect was attributed to the filler effect of mk particles, which was considered to substantially reduce the permeability or porosity of the concrete.
+
+## 3. Research objectives
+
+The aim of the present study, which is part of a wider research project on SCC incorporating mineral admixtures [8,10,29–31], is to investigate the effect of mk on the durability of SCC mixtures. For this purpose, mk was used as a replacement material of either cement or limestone powder, at various percentage levels. In total, nine different mixtures of SCC were examined:
+
+- one reference SCC mixture that did not incorporate mk;
+- four SCC mixtures in which a hydraulic material (cement) was replaced at different levels with a finer pozzolanic material (mk), aiming at the investigation of the combined effect of the pozzolanic reactivity of mk and its physical action, regarding packing density enhancement; and
+- four SCC mixtures in which an inert fine material (limestone powder) was replaced at different levels by a pozzolanic material (mk) of a similar fineness, mainly focusing on the effect of the pozzolanic reactivity of metakaolin.
+
+The results regarding the fresh properties and the mechanical characteristics of the aforementioned SCC mixtures were recently published and discussed in another research study [8].
+
+## 4. Materials and mixtures
+
+### 4.1. Constituent materials
+
+For the purposes of the current study, metakaolin (mk) of high purity was used. The chemical analysis of the commercial kaolin (k), from which mk was produced, as well as the physical properties of mk are shown in Table 1. An estimation of the kaolin (k) mineralogy was performed, based on the characteristic X-Ray Diffraction (XRD) peaks of each mineral (Fig. 1). The kaolin was found to contain kaolinite and detectable amounts of illite and quartz.
+
+A typical Portland composite (CEM II/B-M (P-W-L) 42.5 N) cement (c), conforming to EN 197-1:2011 [32], was used for the production of all SCC mixtures. The specific surface of the cement particles, when calculated by grain size analysis, is 0.70 m<sup>2</sup>/g.
+
+<sup>1</sup> All replacement levels in this manuscript are expressed as % by weight of total binder.
+
+
+
+![Fig. 2. Grading curves of fine materials. A semi-logarithmic plot showing the percentage of material passing through different sieve sizes (0.01 to 1000 μm) for three fine materials: cement (c), limestone powder (lp), and metakaolin (mk). The curves show that metakaolin is the finest material, followed by limestone powder, and then cement.](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+Fig. 2. Grading curves of fine materials. A semi-logarithmic plot showing the percentage of material passing through different sieve sizes (0.01 to 1000 μm) for three fine materials: cement (c), limestone powder (lp), and metakaolin (mk). The curves show that metakaolin is the finest material, followed by limestone powder, and then cement.
+
+Fig. 2. Grading curves of fine materials.
+
+![Fig. 3. Grading curves of aggregates. A semi-logarithmic plot showing the percentage of material passing through different sieve sizes (0.001 to 100 mm) for four aggregate types: sand (s) 0/4 mm, small gravel (g1) 4/8 mm, medium gravel (g2) 8/16 mm, and an aggregate mixture. The curves show that the aggregate mixture is the finest, followed by sand, small gravel, and medium gravel.](b7251436a2a3c0d1c00c3e935df2a8f5_img.jpg)
+
+Fig. 3. Grading curves of aggregates. A semi-logarithmic plot showing the percentage of material passing through different sieve sizes (0.001 to 100 mm) for four aggregate types: sand (s) 0/4 mm, small gravel (g1) 4/8 mm, medium gravel (g2) 8/16 mm, and an aggregate mixture. The curves show that the aggregate mixture is the finest, followed by sand, small gravel, and medium gravel.
+
+Fig. 3. Grading curves of aggregates.
+
+pozzolanic effect appears to have been already completed at the age of 28 days. The observed increase of the compressive strength at 360 days has been attributed solely to the extended curing.
+
+#### 4.2.4. Durability tests
+
+The durability of the SCC mixtures was evaluated on the basis of their water and gas permeability and of the chlorides penetration resistance, at 28 days. The tests that were conducted are further described below.
+
+**Table 6**
+
+Average value ( $m$ ) and standard deviation ( $sd$ ) of the cube compressive strength,  $f_{cc}$  ( $N/mm^2$ ), of concrete specimens at 28 and 360 days (as published in Sfikas et al. 2014 [8]).
+
+| $f_{cc}$   | RM   | SCC1 | SCC2 | SCC3 | SCC4 | SCC5 | SCC6 | SCC7 | SCC8 |
+|------------|------|------|------|------|------|------|------|------|------|
+| $m_{28}$   | 62.3 | 62.9 | 67.2 | 73.4 | 74.9 | 67.6 | 81.2 | 79.8 | 91.0 |
+| $sd_{28}$  | 1.1  | 0.9  | 1.8  | 3.5  | 3.3  | 1.2  | 1.0  | 0.8  | 1.6  |
+| $m_{360}$  | 73.7 | 74.6 | 73.9 | 81.0 | 81.4 | 73.7 | 76.0 | 82.5 | 87.3 |
+| $sd_{360}$ | 2.7  | 0.9  | 2.4  | 3.8  | 1.2  | 3.2  | 1.0  | 1.6  | 1.1  |
+
+The open porosity ( $p$ ) was evaluated by weighting a fully saturated 100 mm edge cubic specimen immersed in water and in air. The specimen was weighed again after being oven dried at 105 °C until constant mass. The drying period of the specimens ranged between 4 and 7 days. The open porosity,  $p$  (%), was calculated by the combination of the three masses [39].
+
+The sorptivity ( $S$ ) was, then, assessed by placing one surface of the dry 100 mm edge cubic specimen in marginal contact with water. The weight change due to the water uptake (capillary absorption) was recorded and the sorptivity,  $S$  ( $mm/min^{0.5}$ ), was calculated [40].
+
+The near surface water permeability of concrete was determined by non-steady state tests, which were performed on the side of a 150 mm edge cubic specimen. The specimen was oven-dried at 105 °C until constant mass, with the drying period ranging from 7 to 10 days. After cooling down to ambient temperature, an initial water pressure of 120  $kN/mm^2$  was applied to the side surface of each specimen and the gradual water pressure decrease, as a function of time,  $\ln T$  ( $T$  in s), was recorded at predefined intervals for 15 min. By the extrapolation of the polynomial curve, describing the undisturbed pressure decrease, the time point,  $\ln T_{Patm}$  ( $T_{Patm}$  in s), when the pressure would drop down to the atmospheric pressure,  $P_{atm}$ , was estimated. This time point is defined as the pressure equalisation time, higher values of which indicate a less permeable concrete. This method of permeability evaluation was initially proposed by a relevant doctoral thesis [31], and is still under ongoing experimental evaluation. The main advantage of this method is that it mainly evaluates the permeability of the near surface concrete, the quality of which is very significant to the durability of the final product.
+
+Gas permeability tests were performed to a 50 mm thick concrete segment that was extracted from the middle zone of a standard cylinder (diameter: 100 mm, length: 200 mm). The segment was oven-dried at 105 °C until constant mass. The drying period of the segments ranged between 4 and 7 days. Then, a modified commercial triaxial cell for 100 mm diameter specimens, operating to maximum cell pressure of 0.7  $N/mm^2$ , was used for the determination of the nitrogen dioxide ( $N_2$ ) gas permeability of the specimens. The equipment used, as well as the detailed procedure is described in a previous study [41]. The gas permeability coefficient,  $K_c$  ( $m^2$ ), was then estimated [42].
+
+**Table 4**  
+Mixture proportions ( $kg/m^3$ ) and ratios.
+
+| Description                      | Symbol       | RM   | SCC1 | SCC2  | SCC3  | SCC4  | SCC5  | SCC6  | SCC7  | SCC8  |
+|----------------------------------|--------------|------|------|-------|-------|-------|-------|-------|-------|-------|
+| Cement                           | c            | 350  | 326  | 313   | 301   | 280   | 350   | 350   | 350   | 350   |
+| Metakaolin                       | mk           | 0    | 24   | 37    | 49    | 70    | 24    | 37    | 49    | 70    |
+| Limestone powder                 | lp           | 175  | 175  | 175   | 175   | 175   | 151   | 138   | 126   | 105   |
+| Sand, 0/4 mm                     | s            | 1050 | 1050 | 1050  | 1050  | 1050  | 1050  | 1050  | 1050  | 1050  |
+| Small gravel, 4/8 mm             | g1           | 150  | 150  | 150   | 150   | 150   | 150   | 150   | 150   | 150   |
+| Medium gravel, 8/16 mm           | g2           | 350  | 350  | 350   | 350   | 350   | 350   | 350   | 350   | 350   |
+| Effective water                  | w            | 210  | 210  | 210   | 210   | 210   | 210   | 210   | 210   | 210   |
+| Superplasticizer                 | pce          | 4.5  | 6.0  | 5.0   | 4.9   | 6.0   | 4.5   | 5.5   | 5.5   | 6.3   |
+| Total weight binder <sup>*</sup> | W            | 2290 | 2291 | 2290  | 2290  | 2291  | 2290  | 2291  | 2291  | 2291  |
+| binder <sup>*</sup>              | b            | 350  | 350  | 350   | 350   | 350   | 374   | 387   | 399   | 420   |
+| Water-to-cement                  | w/c          | 0.60 | 0.64 | 0.67  | 0.70  | 0.75  | 0.60  | 0.60  | 0.60  | 0.60  |
+| Water-to-binder                  | w/b          | 0.60 | 0.60 | 0.60  | 0.60  | 0.60  | 0.56  | 0.54  | 0.52  | 0.50  |
+| c replacement level              | mk/b         | 0.0% | 6.9% | 10.6% | 14.0% | 20.0% |       |       |       |       |
+| lp replacement level             | mk/(mk + lp) | 0.0% |      |       |       |       | 13.7% | 21.1% | 28.0% | 40.0% |
+
+<sup>\*</sup> Binder refers to the sum of all cementitious materials, i.e. cement and mk.
+
+**Table 5**  
+Fresh concrete test results and classification (as published in Sfikas et al. 2014 [8]).
+
+| Description                 | RM  | SCC1 | SCC2 | SCC3 | SCC4 | SCC5 | SCC6 | SCC7 | SCC8 |
+|-----------------------------|-----|------|------|------|------|------|------|------|------|
+| Slump-flow class            | SF2 | SF3  | SF2  | SF1  | SF1  | SF1  | SF2  | SF2  | SF1  |
+| Slump-flow viscosity class  | VS2 | VS1  | VS1  | VS1  | VS1  | VS2  | VS1  | VS1  | VS2  |
+| V-funnel viscosity class    | VF1 | VF1  | VF1  | VF1  | VF1  | VF2  | VF1  | VF1  | VF2  |
+| L-box passing ability class | PA2 | PA2  | PA2  | PA1  | PA2  | PA2  | PA2  | PA2  | PA2  |
+
+**Table 7**  
+Chloride penetration resistance classes at 28 days (Tang (1996) [49]).
+
+| Chloride migration coefficient<br>$D_{nssm} \times 10^{-12} \text{ m}^2/\text{s}$ | Chloride penetration resistance         |
+|-----------------------------------------------------------------------------------|-----------------------------------------|
+| >16                                                                               | Not suitable for aggressive environment |
+| 8–16                                                                              | Moderate                                |
+| 2–8                                                                               | Good                                    |
+| <2                                                                                | Very good                               |
+
+The chloride penetrability was estimated by calculating the chloride migration coefficient,  $D_{nssm}$  ( $\times 10^{-12} \text{ m}^2/\text{s}$ ), using a well-established non-steady-state migration experiment [43]. One 50 mm thick segment, extracted from the middle zone of a cylindrical specimen, was maintained for 24 h under a potential difference, between a cathode solution of 10% sodium chloride (NaCl) by mass and an anode solution of sodium hydroxide (NaOH), 0.3 N. It should be noted that the specimens were not dried and preconditioned in a vacuum container, as suggested by the test method, due to equipment limitations. However, given that all specimens of the present study have received the same pre-treatment, i.e. full saturation until the age of testing, the relative effect of chloride penetration is expected to be comparable.
+
+At this point it is worth mentioning that the aim of the vacuum saturation with a carbon hydroxide solution,  $\text{Ca}(\text{OH})_2$ , is to achieve an even ions distribution within the pore solution and, thus, to ensure a uniform chloride penetration throughout the specimen. However, many researchers [44–46] have questioned the effectiveness of this preconditioning method, mainly due to the effect of the pre-drying process on the porosity. Further targeted research, investigating the effect of different preconditioning methods on the resulting chloride penetrability, would be valuable.
+
+After the test completion, the determination of the chloride penetration depth was performed by a colorimetric method [47,48]. Specifically, the tested specimen was axially split into two pieces and one of the two fractured surfaces was sprayed with a 0.1 M silver nitrate ( $\text{AgNO}_3$ ) solution. The average depth of chloride penetration was determined from the colour change in the area where the presence of chlorides chemically leads to the formation of silver chloride (AgCl). The coefficient  $D_{nssm}$  was further calculated in accordance with NordTest Build 492 method [43] and the mixtures were further classified, as suggested by Tang (1996) [49] (Table 7).
+
+## 5. Results and discussion
+
+In Table 8, the experimental results for the open porosity ( $p$ ), the sorptivity ( $S$ ), the water permeability ( $\ln T_{\text{Patm}}$ ), the gas permeability coefficient ( $K_c$ ) and the chloride migration coefficient ( $D_{nssm}$ ) are presented. In the following sections, the measured values are being discussed.
+
+### 5.1. Open porosity
+
+The open porosity,  $p$  (%), of RM was slightly improved with the replacement of either cement or lp by mk (Fig. 4). The high variation of the estimated values for the first group of mixtures makes it impossible to correlate  $p$  with the increasing level of cement replacement by mk. However, it is clear that all values are lower than for the RM. The highest reduction is observed for mixture SCC3 ( $\text{mk}/b = 14.0\%$ ). Regarding the second group of mixtures, the improvement is bigger for lower lp replacement levels
+
+![Bar chart showing Open porosity, p (%) for different concrete mixtures. The y-axis ranges from 0 to 25. The x-axis shows RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. For each group, three bars represent reference mix (green), cement replacement (blue hatched), and lp replacement (red hatched). Values are: RM (19.6), SCC1/SCC5 (14.8, 16.6, 18.1, 18.4), SCC2/SCC6 (12.7, 18.4, 18.1), SCC3/SCC7 (16.6, 18.9), and SCC4/SCC8 (16.6, 18.9).](c82c7d8107cba121734a9cfba891216d_img.jpg)
+
+| Concrete Mix | Reference mix | Cement replacement | lp replacement |
+|--------------|---------------|--------------------|----------------|
+| RM           | 19.6          | -                  | -              |
+| SCC1/SCC5    | 14.8          | 16.6               | 18.1           |
+| SCC2/SCC6    | 12.7          | 18.4               | 18.1           |
+| SCC3/SCC7    | 16.6          | 18.9               | 18.9           |
+| SCC4/SCC8    | 16.6          | 18.9               | 18.9           |
+
+Bar chart showing Open porosity, p (%) for different concrete mixtures. The y-axis ranges from 0 to 25. The x-axis shows RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. For each group, three bars represent reference mix (green), cement replacement (blue hatched), and lp replacement (red hatched). Values are: RM (19.6), SCC1/SCC5 (14.8, 16.6, 18.1, 18.4), SCC2/SCC6 (12.7, 18.4, 18.1), SCC3/SCC7 (16.6, 18.9), and SCC4/SCC8 (16.6, 18.9).
+
+Fig. 4. Open porosity,  $p$  (%).
+
+(mixture SCC5,  $\text{mk}/\{\text{mk} + \text{lp}\} = 13.7\%$ ) and the enhancing effect of mk is gradually diminished for higher mk levels of replacement. Although a decreasing correlation is macroscopically observed between the open porosity and the increasing mk/b replacement level, the variation is rather high. On the other hand, a good correlation between the open porosity and the  $\text{mk}/\{\text{mk} + \text{lp}\}$  replacement level is only achieved when the RM is ignored, due to the local minimum for SCC5 and the adverse effect of higher replacement levels.
+
+### 5.2. Sorptivity
+
+The sorptivity,  $S$  ( $\text{mm}/\text{min}^{0.5}$ ), appears to be more susceptible to the mk addition as a replacement material (Fig. 5) than the open porosity. This may mean that the effect of mk, as a replacement material, is more essential for the capillary pore system of the SCC specimens, which is evaluated by this method, than for the open pore system. The improvement of the sorptivity varies between 6 and 41% when mk replaces cement. A general decreasing trend is observed for higher replacement levels. These findings are not in agreement with the study of Ramenzianpour and Bahrami (2012) [27], where for a similar replacement level ( $\text{mk}/b = 10\%$ ) the most enhanced sorptivity (local minimum) was observed. However, other studies [9,28] have confirmed the decreasing trend for higher replacement levels. In the case where mk replaces lp, the improvement varies between 22 and 53% and appears to be systematically higher. The corresponding linear correlations between the sorptivity and the cement or lp replacement levels by mk are shown in Figs. 6 and 7, respectively. It is evident that for the examined ranges of replacement levels, i.e. up to 20% or 40% for  $\text{mk}/b$  and the  $\text{mk}/\{\text{mk} + \text{lp}\}$  respectively, the correlations do not include any turning point (local minimum). The inverse relation between the sorptivity and the compressive strength, as observed by Siddique and Klaus (2011) [50], is also evident in this study for a range of strengths between approximately 60 and 95  $\text{N}/\text{mm}^2$ , regardless of the replacement case (Fig. 8).
+
+### 5.3. Water permeability
+
+Higher water permeability, as it is expressed by the  $\ln T_{\text{Patm}}$  values (Fig. 9), is observed for SCC mixtures incorporating mk. As shown in Fig. 10, the pressure equalisation times appear to be linearly decreasing for higher  $\text{mk}/b$  replacement levels, thus depicting more permeable surface concrete. Regarding the second group of mixtures, a local minimum is evident for mixture SCC7 ( $\text{mk}/\{\text{mk} + \text{lp}\} = 28\%$ ), as illustrated in Fig. 11. However, the value for mixture SCC8 ( $\text{mk}/\{\text{mk} + \text{lp}\} = 40\%$ ) is considered to be overestimated due to an experimental fault, a hypothesis that can only be confirmed through further research. By excluding this value the linear regression exhibits a very high regression coefficient and is similar to the corresponding linear regression of the values for the first group of mixtures, though slightly steeper.
+
+**Table 8**  
+Durability properties of SCC mixtures.
+
+|      | Open porosity | Sorptivity                          | Water permeability                              | Gas permeability coefficient           | Chloride migration coefficient                       |
+|------|---------------|-------------------------------------|-------------------------------------------------|----------------------------------------|------------------------------------------------------|
+|      | $p$<br>%      | $S$<br>$\text{mm}/\text{min}^{0.5}$ | $\ln T_{\text{Patm}}$<br>$T_{\text{Patm}}$ in s | $K_c$<br>$\times 10^{-17} \text{ m}^2$ | $D_{nssm}$<br>$\times 10^{-12} \text{ m}^2/\text{s}$ |
+| RM   | 19.6          | 0.2435                              | 7.97                                            | 5.16                                   | 21.75                                                |
+| SCC1 | 14.8          | 0.2098                              | 7.66                                            | 3.39                                   | 6.58                                                 |
+| SCC2 | 18.1          | 0.1788                              | 7.30                                            | 5.01                                   | 4.79                                                 |
+| SCC3 | 12.7          | 0.1549                              | 7.34                                            | 3.53                                   | 2.61                                                 |
+| SCC4 | 16.6          | 0.1226                              | 7.04                                            | 3.69                                   | 1.42                                                 |
+| SCC5 | 16.6          | 0.1638                              | 6.97                                            | 4.87                                   | 5.86                                                 |
+| SCC6 | 18.4          | 0.1461                              | 6.94                                            | 5.56                                   | 3.62                                                 |
+| SCC7 | 18.4          | 0.1130                              | 6.48                                            | 3.58                                   | 2.47                                                 |
+| SCC8 | 18.9          | 0.1017                              | 7.95                                            | 4.17                                   | 0.77                                                 |
+
+![Bar chart showing Sorptivity, S (mm/min)^0.5, for different concrete mixes. The y-axis ranges from 0.00 to 0.30. The x-axis shows RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The legend indicates: reference mix (green), cement replacement (blue hatched), and lp replacement (red). Data values are: RM (0.24), SCC1/SCC5 (0.21), SCC2/SCC6 (0.18), SCC3/SCC7 (0.15), SCC4/SCC8 (0.12).](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+| Mix       | reference mix | cement replacement | lp replacement |
+|-----------|---------------|--------------------|----------------|
+| RM        | 0.24          |                    |                |
+| SCC1/SCC5 |               | 0.21               | 0.16           |
+| SCC2/SCC6 |               | 0.18               | 0.15           |
+| SCC3/SCC7 |               | 0.15               | 0.11           |
+| SCC4/SCC8 |               | 0.12               | 0.10           |
+
+Bar chart showing Sorptivity, S (mm/min)^0.5, for different concrete mixes. The y-axis ranges from 0.00 to 0.30. The x-axis shows RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The legend indicates: reference mix (green), cement replacement (blue hatched), and lp replacement (red). Data values are: RM (0.24), SCC1/SCC5 (0.21), SCC2/SCC6 (0.18), SCC3/SCC7 (0.15), SCC4/SCC8 (0.12).
+
+Fig. 5. Sorptivity,  $S$  ( $\text{mm}/\text{min}^{0.5}$ ).
+
+![Bar chart showing Pressure equalisation time, ln T_Patm (T_Patm in s), for different concrete mixes. The y-axis ranges from 5.5 to 8.5. The x-axis shows RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The legend indicates: reference mix (green), cement replacement (blue hatched), and lp replacement (red). Data values are: RM (8.0), SCC1/SCC5 (7.7), SCC2/SCC6 (7.3), SCC3/SCC7 (7.3), SCC4/SCC8 (8.0).](ac99eff233b8fe51d30f499e7413c345_img.jpg)
+
+| Mix       | reference mix | cement replacement | lp replacement |
+|-----------|---------------|--------------------|----------------|
+| RM        | 8.0           |                    |                |
+| SCC1/SCC5 |               | 7.7                | 7.0            |
+| SCC2/SCC6 |               | 7.3                | 6.9            |
+| SCC3/SCC7 |               | 7.3                | 6.5            |
+| SCC4/SCC8 |               | 7.0                | 8.0            |
+
+Bar chart showing Pressure equalisation time, ln T\_Patm (T\_Patm in s), for different concrete mixes. The y-axis ranges from 5.5 to 8.5. The x-axis shows RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The legend indicates: reference mix (green), cement replacement (blue hatched), and lp replacement (red). Data values are: RM (8.0), SCC1/SCC5 (7.7), SCC2/SCC6 (7.3), SCC3/SCC7 (7.3), SCC4/SCC8 (8.0).
+
+Fig. 9. Pressure equalisation time,  $\ln T_{\text{Patm}}$  ( $T_{\text{Patm}}$  in s).
+
+![Line graph showing Sorptivity, S (mm/min)^0.5, versus mk/b replacement level (by weight) from 0% to 20%. The y-axis ranges from 0.00 to 0.30. A linear regression line is shown with the equation S = -0.62 mk/b + 0.25 and R^2 = 0.99.](e1dda754c2c88a8ad0b968aea4fc0786_img.jpg)
+
+| mk/b replacement level (%) | S (mm/min) <sup>0.5</sup> |
+|----------------------------|---------------------------|
+| 0                          | 0.25                      |
+| 5                          | 0.21                      |
+| 10                         | 0.18                      |
+| 15                         | 0.15                      |
+| 20                         | 0.12                      |
+
+Line graph showing Sorptivity, S (mm/min)^0.5, versus mk/b replacement level (by weight) from 0% to 20%. The y-axis ranges from 0.00 to 0.30. A linear regression line is shown with the equation S = -0.62 mk/b + 0.25 and R^2 = 0.99.
+
+Fig. 6. Sorptivity,  $S$  ( $\text{mm}/\text{min}^{0.5}$ ), versus mk/b replacement level (%).
+
+![Line graph showing Pressure equalisation time, ln T_Patm (T_Patm in s), versus mk/b replacement level (by weight) from 0% to 20%. The y-axis ranges from 5.5 to 8.5. A linear regression line is shown with the equation ln T_Patm = -4.65 mk/b + 7.94 and R^2 = 0.94.](80530169c7b6298ce012a85b906caeb3_img.jpg)
+
+| mk/b replacement level (%) | ln T_Patm (T_Patm in s) |
+|----------------------------|-------------------------|
+| 0                          | 8.0                     |
+| 5                          | 7.7                     |
+| 10                         | 7.3                     |
+| 15                         | 7.3                     |
+| 20                         | 7.0                     |
+
+Line graph showing Pressure equalisation time, ln T\_Patm (T\_Patm in s), versus mk/b replacement level (by weight) from 0% to 20%. The y-axis ranges from 5.5 to 8.5. A linear regression line is shown with the equation ln T\_Patm = -4.65 mk/b + 7.94 and R^2 = 0.94.
+
+Fig. 10. Pressure equalisation time,  $\ln T_{\text{Patm}}$  ( $T_{\text{Patm}}$  in s), versus mk/b replacement level (%).
+
+![Line graph showing Sorptivity, S (mm/min)^0.5, versus mk/{mk+lp} replacement level (by weight) from 0% to 40%. The y-axis ranges from 0.00 to 0.30. A linear regression line is shown with the equation S = -0.36 mk/{mk+lp} + 0.23 and R^2 = 0.92.](29ac39bfd74e57a92045649f83cad949_img.jpg)
+
+| mk/{mk+lp} replacement level (%) | S (mm/min) <sup>0.5</sup> |
+|----------------------------------|---------------------------|
+| 0                                | 0.25                      |
+| 5                                | 0.21                      |
+| 10                               | 0.18                      |
+| 15                               | 0.15                      |
+| 20                               | 0.12                      |
+| 25                               | 0.10                      |
+| 30                               | 0.08                      |
+| 35                               | 0.06                      |
+| 40                               | 0.04                      |
+
+Line graph showing Sorptivity, S (mm/min)^0.5, versus mk/{mk+lp} replacement level (by weight) from 0% to 40%. The y-axis ranges from 0.00 to 0.30. A linear regression line is shown with the equation S = -0.36 mk/{mk+lp} + 0.23 and R^2 = 0.92.
+
+Fig. 7. Sorptivity,  $S$  ( $\text{mm}/\text{min}^{0.5}$ ), versus mk/{mk+lp} replacement level (%).
+
+![Line graph showing Pressure equalisation time, ln T_Patm (T_Patm in s), versus mk/{mk+lp} replacement level (by weight) from 0% to 40%. The y-axis ranges from 5.5 to 8.5. A non-linear regression curve is shown with the equation ln T_Patm = -5.08 mk/{mk+lp} + 7.89 and R^2 = 0.94.](096d7a8a21933900dad68d82ae8a97fb_img.jpg)
+
+| mk/{mk+lp} replacement level (%) | ln T_Patm (T_Patm in s) |
+|----------------------------------|-------------------------|
+| 0                                | 8.0                     |
+| 5                                | 7.7                     |
+| 10                               | 7.3                     |
+| 15                               | 7.0                     |
+| 20                               | 6.9                     |
+| 25                               | 6.5                     |
+| 30                               | 6.5                     |
+| 35                               | 6.0                     |
+| 40                               | 5.8                     |
+
+Line graph showing Pressure equalisation time, ln T\_Patm (T\_Patm in s), versus mk/{mk+lp} replacement level (by weight) from 0% to 40%. The y-axis ranges from 5.5 to 8.5. A non-linear regression curve is shown with the equation ln T\_Patm = -5.08 mk/{mk+lp} + 7.89 and R^2 = 0.94.
+
+Fig. 11. Pressure equalisation time,  $\ln T_{\text{Patm}}$  ( $T_{\text{Patm}}$  in s), versus mk/{mk+lp} replacement level (%).
+
+![Line graph showing Sorptivity, S (mm/min)^0.5, versus compressive strength, f_cc,28 (N/mm^2) at 28 days, from 60 to 95. The y-axis ranges from 0.00 to 0.30. A linear regression line is shown with the equation S = -0.004 f_cc,28 + 0.47 and R^2 = 0.77. Data points are shown for reference mixture (blue squares), mk/b variations (blue diamonds), and mk/{mk+lp} variations (red circles).](6a412ce0ee3ac6bd290d214edd54c1da_img.jpg)
+
+| f <sub>cc,28</sub> (N/mm <sup>2</sup> ) | S (mm/min) <sup>0.5</sup> |
+|-----------------------------------------|---------------------------|
+| 62                                      | 0.24                      |
+| 65                                      | 0.21                      |
+| 68                                      | 0.18                      |
+| 70                                      | 0.16                      |
+| 72                                      | 0.14                      |
+| 75                                      | 0.12                      |
+| 78                                      | 0.10                      |
+| 80                                      | 0.08                      |
+| 82                                      | 0.06                      |
+| 85                                      | 0.04                      |
+
+Line graph showing Sorptivity, S (mm/min)^0.5, versus compressive strength, f\_cc,28 (N/mm^2) at 28 days, from 60 to 95. The y-axis ranges from 0.00 to 0.30. A linear regression line is shown with the equation S = -0.004 f\_cc,28 + 0.47 and R^2 = 0.77. Data points are shown for reference mixture (blue squares), mk/b variations (blue diamonds), and mk/{mk+lp} variations (red circles).
+
+Fig. 8. Sorptivity,  $S$  ( $\text{mm}/\text{min}^{0.5}$ ), versus compressive strength at 28 days,  $f_{\text{cc},28}$  ( $\text{N}/\text{mm}^2$ ).
+
+mechanisms are still under ongoing experimental investigation. On the basis of these assumptions, the expected pozzolanic effect of mk on the smaller pores (less than 100 nm) may not be traceable by the applied method. As another general comment on the proposed method, it could be mentioned that the generally high amounts of superplasticizer that are used for the production of SCC produce additional air bubbles near the surface, a fact that may considerably influence the local durability properties. Future research should focus on further evaluation of the aforementioned aspects.
+
+### 5.4. Gas permeability
+
+SCC incorporating mk generally exhibits lower gas permeability coefficients,  $K_c$  ( $\times 10^{-17} \text{ m}^2$ ), compared to RM (Fig. 12). The measured maximum reduction reached 34% for mixture SCC1 (mk/b = 6.9%). A local maximum was observed for mixtures SCC2 (mk/b = 10.6%) and SCC6 (mk/{mk+lp} = 21.1%). In the aforementioned mixtures the measured gas permeability coefficients were
+
+It is considered that, in contrast to the open porosity and the sorptivity, this method only evaluates the bigger pores of concrete near the surface. The effect of the initially applied pressure is also considered to negatively affect the pore system, however the exact
+
+similar to the corresponding coefficient for RM. Although a similar influence is observed for the two replacement cases, the improvement is slightly but systematically better for the cement replacement by mk. A decreasing linear correlation was observed between the gas permeability coefficients and the increasing replacement levels of either material by mk, as shown in Figs. 13 and 14.
+
+It should be mentioned that the calculated regression coefficients were low ( $R^2 = 0.31$  and 0.37 for mk/b and mk/{mk + lp} replacement levels, respectively) and the exclusion of the RM would lead to a variation of the gas permeability coefficients over an average value, rather than a clear increasing or decreasing trend. However, it can be suggested that  $K_c$  is indeed affected by the replacement level, as a good correlation with the other measured properties (that also correlate well with the replacement levels) has been observed. Specifically, for the first group of mixtures, the  $K_c$  coefficients exhibit linear correlations with both the open porosity ( $R^2 = 0.60$ ) and the sorptivity ( $R^2 = 0.54$ ), whereas for the second group of mixtures the corresponding coefficients
+
+![Figure 12: Bar chart showing gas permeability coefficient, Kc (x10^-17 m^2), versus concrete mix. The mixtures are RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The chart shows a general decrease in Kc as the replacement level increases, with cement replacement generally showing lower Kc values than lp replacement at the same level.](c64e9e9f3b0b828a5f6ac70441877764_img.jpg)
+
+| Concrete Mix | Reference Mix (Kc) | Cement Replacement (Kc) | lp Replacement (Kc) |
+|--------------|--------------------|-------------------------|---------------------|
+| RM           | 5.2                | -                       | -                   |
+| SCC1/SCC5    | -                  | 3.4                     | 4.9                 |
+| SCC2/SCC6    | -                  | 5.0                     | 5.6                 |
+| SCC3/SCC7    | -                  | 3.5                     | 3.6                 |
+| SCC4/SCC8    | -                  | 3.7                     | 4.2                 |
+
+Figure 12: Bar chart showing gas permeability coefficient, Kc (x10^-17 m^2), versus concrete mix. The mixtures are RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The chart shows a general decrease in Kc as the replacement level increases, with cement replacement generally showing lower Kc values than lp replacement at the same level.
+
+Fig. 12. Gas permeability coefficient,  $K_c$  ( $\times 10^{-17} \text{ m}^2$ ).
+
+![Figure 13: Scatter plot showing gas permeability coefficient, Kc (x10^-17 m^2), versus mk/b replacement level (by weight). The data points show a decreasing trend in Kc as the replacement level increases from 0% to 20%.](01da0d212fb571933f10f96556157745_img.jpg)
+
+| mk/b replacement level (%) | Gas Permeability Coefficient $K_c$ ( $\times 10^{-17} \text{ m}^2$ ) |
+|----------------------------|----------------------------------------------------------------------|
+| 0                          | 5.0                                                                  |
+| 5                          | 3.5                                                                  |
+| 10                         | 5.0                                                                  |
+| 15                         | 3.5                                                                  |
+| 20                         | 3.5                                                                  |
+
+Regression equation:  $K_c = -6.3 \text{ mk/b} + 4.8$   
+ $R^2 = 0.31$
+
+Figure 13: Scatter plot showing gas permeability coefficient, Kc (x10^-17 m^2), versus mk/b replacement level (by weight). The data points show a decreasing trend in Kc as the replacement level increases from 0% to 20%.
+
+Fig. 13. Gas permeability coefficient,  $K_c$  ( $\times 10^{-17} \text{ m}^2$ ), versus mk/b replacement level (%).
+
+![Figure 14: Scatter plot showing gas permeability coefficient, Kc (x10^-17 m^2), versus mk/{mk + lp} replacement level (by weight). The data points show a decreasing trend in Kc as the replacement level increases from 0% to 40%.](023b142f90e1253702ac88b18380d3ec_img.jpg)
+
+| mk/{mk + lp} replacement level (%) | Gas Permeability Coefficient $K_c$ ( $\times 10^{-17} \text{ m}^2$ ) |
+|------------------------------------|----------------------------------------------------------------------|
+| 0                                  | 5.0                                                                  |
+| 15                                 | 4.8                                                                  |
+| 20                                 | 5.5                                                                  |
+| 30                                 | 3.5                                                                  |
+| 40                                 | 4.0                                                                  |
+
+Regression equation:  $K_c = -3.2 \text{ mk/(mk+lp)} + 5.3$   
+ $R^2 = 0.37$
+
+Figure 14: Scatter plot showing gas permeability coefficient, Kc (x10^-17 m^2), versus mk/{mk + lp} replacement level (by weight). The data points show a decreasing trend in Kc as the replacement level increases from 0% to 40%.
+
+Fig. 14. Gas permeability coefficient,  $K_c$  ( $\times 10^{-17} \text{ m}^2$ ), versus mk/{mk + lp} replacement level (%).
+
+![Figure 15: Bar chart showing chloride migration coefficient, Dnssm (x10^-12 m^2/s), versus concrete mix. The mixtures are RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The chart shows a significant decrease in Dnssm as the replacement level increases, with cement replacement generally showing lower Dnssm values than lp replacement at the same level. The chart also includes a classification scale for chloride penetration resistance: 'not suitable for aggressive environment' (above 15), 'moderate' (15-5), 'good' (5-1), and 'very good' (below 1).](112f3fc5dde002caf1c91da443844204_img.jpg)
+
+| Concrete Mix | Reference Mix (Dnssm) | Cement Replacement (Dnssm) | lp Replacement (Dnssm) |
+|--------------|-----------------------|----------------------------|------------------------|
+| RM           | 21.7                  | -                          | -                      |
+| SCC1/SCC5    | -                     | 6.6                        | 5.9                    |
+| SCC2/SCC6    | -                     | 4.8                        | 3.6                    |
+| SCC3/SCC7    | -                     | 2.6                        | 2.5                    |
+| SCC4/SCC8    | -                     | 1.4                        | 0.8                    |
+
+Figure 15: Bar chart showing chloride migration coefficient, Dnssm (x10^-12 m^2/s), versus concrete mix. The mixtures are RM, SCC1/SCC5, SCC2/SCC6, SCC3/SCC7, and SCC4/SCC8. The chart shows a significant decrease in Dnssm as the replacement level increases, with cement replacement generally showing lower Dnssm values than lp replacement at the same level. The chart also includes a classification scale for chloride penetration resistance: 'not suitable for aggressive environment' (above 15), 'moderate' (15-5), 'good' (5-1), and 'very good' (below 1).
+
+Fig. 15. Chloride migration coefficient,  $D_{nssm}$  ( $\times 10^{-12} \text{ m}^2/\text{s}$ ).
+
+correlate better with the sorptivity ( $R^2 = 0.54$ ) and the chloride penetration coefficients ( $R^2 = 0.28$ ). The corresponding correlations are not presented here, but can be easily produced through the declared values (Table 8) of the various properties. The fact that, regardless of the replaced material, the  $K_c$  coefficients do not correlate with all other properties reveals that the choice of the replaced material (cement or sand) may have different impact on the types of affected pores (larger or capillary pores or both).
+
+### 5.5. Chloride penetrability
+
+Fig. 15 shows that the replacement of both cement and lp by mk results in a significant decrease on chloride penetrability, as it is expressed by the chloride migration coefficients,  $D_{nssm}$  ( $\times 10^{-12} \text{ m}^2/\text{s}$ ). Specifically, the chloride migration coefficient for RM ( $21.75 \times 10^{-12} \text{ m}^2/\text{s}$ ) was reduced by more than 70%, even reaching a total reduction of 96%, and varied from 6.58 to  $0.77 \times 10^{-12} \text{ m}^2/\text{s}$ . This is translated to a total enhancement of the chloride penetration resistance by two classes, in accordance with Tang's classification (Table 7), even for low replacement levels. A similarly enhancing effect of mk, as a replacement material, was also reported in the study of Dinakar et al. 2013 [28]. The calculated non-steady state chloride migration coefficients appear to be exponentially decreasing for higher mk/b or mk/{mk + lp} replacement levels, as shown in Figs. 16 and 17, respectively. In these Figures, the exponential decrease is expressed as a function of the chloride migration coefficient of RM,  $D_{nssm, RM}$ . Finally, opposite to the findings of Ramezaniapour and Bahrami (2012) [27], it was observed (Fig. 18) that the chloride migration coefficient and the compressive strength correlate well, only when the mixtures incorporating mk are taken into account in the exponential regression. It should be noted that, although in the aforementioned study a different chloride penetration assessment method was used (electric charge measurements, in accordance with ASTM C 1202-09 [51]), the two methods are known [29] to
+
+![Figure 16: Scatter plot showing chloride migration coefficient, Dnssm (x10^-12 m^2/s), versus mk/b replacement level (by weight). The data points show an exponential decrease in Dnssm as the replacement level increases from 0% to 20%. The plot includes a classification scale for chloride penetration resistance: 'not suitable for aggressive environment' (above 15), 'moderate' (15-5), 'good' (5-1), and 'very good' (below 1).](497bdee680ec2986bd4ec23f03fdec7a_img.jpg)
+
+| mk/b replacement level (%) | Chloride Migration Coefficient $D_{nssm}$ ( $\times 10^{-12} \text{ m}^2/\text{s}$ ) |
+|----------------------------|--------------------------------------------------------------------------------------|
+| 0                          | 21.7                                                                                 |
+| 5                          | 14.4                                                                                 |
+| 10                         | 5.0                                                                                  |
+| 15                         | 2.0                                                                                  |
+| 20                         | 0.8                                                                                  |
+
+Regression equation:  $D_{nssm} = D_{nssm, RM} e^{-14.4 \text{ mk/b}}$   
+ $R^2 = 0.98$
+
+Figure 16: Scatter plot showing chloride migration coefficient, Dnssm (x10^-12 m^2/s), versus mk/b replacement level (by weight). The data points show an exponential decrease in Dnssm as the replacement level increases from 0% to 20%. The plot includes a classification scale for chloride penetration resistance: 'not suitable for aggressive environment' (above 15), 'moderate' (15-5), 'good' (5-1), and 'very good' (below 1).
+
+Fig. 16. Chloride migration coefficient,  $D_{nssm}$  ( $\times 10^{-12} \text{ m}^2/\text{s}$ ), versus mk/b replacement level (%).
+
+![Figure 17: A line graph showing the chloride migration coefficient, D_nssm (x10^-12 m^2/s), versus the replacement level of mk/{mk+lp} (%) from 0% to 40%. The y-axis ranges from 0 to 25. The graph is divided into four horizontal zones: 'not suitable for aggressive environment' (red, >15), 'moderate' (orange, 10-15), 'good' (yellow, 5-10), and 'very good' (light green, <5). A curve with data points shows a decreasing trend. The equation D_nssm = D_nssm,RM * e^(-8.3 mk/{mk+lp}) and R^2 = 0.99 are provided.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 17: A line graph showing the chloride migration coefficient, D\_nssm (x10^-12 m^2/s), versus the replacement level of mk/{mk+lp} (%) from 0% to 40%. The y-axis ranges from 0 to 25. The graph is divided into four horizontal zones: 'not suitable for aggressive environment' (red, >15), 'moderate' (orange, 10-15), 'good' (yellow, 5-10), and 'very good' (light green, <5). A curve with data points shows a decreasing trend. The equation D\_nssm = D\_nssm,RM \* e^(-8.3 mk/{mk+lp}) and R^2 = 0.99 are provided.
+
+Fig. 17. Chloride migration coefficient,  $D_{nssm}$  ( $\times 10^{-12} \text{ m}^2/\text{s}$ ), versus  $mk/\{mk+lp\}$  replacement level (%).
+
+![Figure 18: A scatter plot with a trend line showing the chloride migration coefficient, D_nssm (x10^-12 m^2/s), versus compressive strength, f_{cc,28} (N/mm^2), at 28 days. The x-axis ranges from 60 to 95 N/mm^2. The y-axis ranges from 0 to 25. The graph is divided into the same four zones as Figure 17. Data points are categorized as 'reference mix' (black square), 'mk/b variations' (green diamond), and 'mk/{mk+lp} variations' (red circle). The equation D_nssm = 450 e^(-0.068 f_{cc,28}) and R^2 = 0.71 are provided.](ecb25d766719ce041cf4cc390791a098_img.jpg)
+
+Figure 18: A scatter plot with a trend line showing the chloride migration coefficient, D\_nssm (x10^-12 m^2/s), versus compressive strength, f\_{cc,28} (N/mm^2), at 28 days. The x-axis ranges from 60 to 95 N/mm^2. The y-axis ranges from 0 to 25. The graph is divided into the same four zones as Figure 17. Data points are categorized as 'reference mix' (black square), 'mk/b variations' (green diamond), and 'mk/{mk+lp} variations' (red circle). The equation D\_nssm = 450 e^(-0.068 f\_{cc,28}) and R^2 = 0.71 are provided.
+
+Fig. 18. Chloride migration coefficient,  $D_{nssm}$  ( $\times 10^{-12} \text{ m}^2/\text{s}$ ), versus compressive strength at 28 days,  $f_{cc,28}$  ( $\text{N}/\text{mm}^2$ ).
+
+correlate very well for SCC mixtures regardless of the mineral admixture content, and this difference should not be expected.
+
+## 6. Conclusions
+
+This study aimed at investigating the effect of cement and lp replacement by mk, at different levels, on the durability properties of SCC mixtures.
+
+- An enhancing effect on the open porosity is generally observed for both replacement cases, regardless of the level of replacement. Lower porosities were measured for higher  $mk/b$  levels and lower  $mk/\{mk+lp\}$  levels.
+- Regardless of the replaced material, the sorptivity is inversely correlated to the replacement level and to the compressive strength, with linear equations.
+- The effect of mk as a replacement material seems to be more essential for the capillary pore system than for the open pore system.
+- Higher replacement levels by mk are not enhancing near surface water permeability.
+- Metakaolin SCC generally exhibits lower gas permeability compared to the reference concrete mixture. Lower gas permeability coefficients were calculated for higher replacement levels of either cement or lp by mk.
+- The replacement of either cement or lp by gradually higher mk levels results in an exponential decrease of the non-steady state chloride migration coefficient and an enhancement of the chloride penetration resistance by more than two classes. The chloride migration coefficients correlate very well with the compressive strength for all SCC mixtures incorporating mk.
+
+## References
+
+- [1] EN 206-1. Concrete – Part 1: specification, performance, production and conformity. European Committee for Standardization; 2000.
+- [2] EN 206. Concrete – Specification, performance, production and conformity. European Committee for Standardization; 2013.
+- [3] Sellevold EJ, Nilsen T. Condensed silica fume in concrete: a world review. Supplementary cementing materials for concrete, Malhotra VM, editor. Ottawa, Canada: CANMET; 1987. p. 165–243.
+- [4] Brooks JJ, Megat Johari MA. Effect of metakaolin on creep and shrinkage of concrete. Cem Concr Compos 2001;23:495–502. [http://dx.doi.org/10.1016/S0958-9465\(00\)00095-0](http://dx.doi.org/10.1016/S0958-9465(00)00095-0).
+- [5] Badogiannis E, Kakali G, Dimopoulou G, Chaniotakis E, Tsivilis S. Metakaolin as a main cement constituent. Exploitation of poor Greek kaolins. Cem Concr Compos 2005;27:197–203. <http://dx.doi.org/10.1016/j.cemcompp.2004.02.007>.
+- [6] Güneyisi E, Gesoğlu M, Mermerdas M. Improving strength, drying shrinkage, and pore structure of concrete using metakaolin. Mater Struct 2008;41:937–49. <http://dx.doi.org/10.1617/s11527-007-9296-z>.
+- [7] Cassagnabère F, Moutet M, Escadeillas G, Broilliard P, Bertrand A. Metakaolin, a solution for the precast industry to limit the clinker content in concrete: mechanical aspects. Constr Build Mater 2010;24:1109–18. <http://dx.doi.org/10.1016/j.conbuildmat.2009.12.032>.
+- [8] Sfikas IP, Badogiannis EG, Trezos KG. Rheology and mechanical characteristics of self-compacting concrete mixtures containing metakaolin. Constr Build Mater 2014;64:121–9. <http://dx.doi.org/10.1016/j.conbuildmat.2014.04.048>.
+- [9] Badogiannis E, Tsivilis S. Exploitation of poor Greek kaolins: durability of metakaolin concrete. Cem Concr Compos 2009;31:128–33. <http://dx.doi.org/10.1016/j.cemcompp.2008.11.001>.
+- [10] Sfikas I, Badogiannis E, Trezos K. The effect of silica fume and metakaolin on Self-Compacting Concrete durability. Proceedings of the 7th RILEM Conference on Self-Compacting Concrete, Sep 2–4. Paris, France: RILEM Proceedings; 2013.
+- [11] Kanellopoulos A, Petrou MF, Ioannou I. Durability performance of self-compacting concrete. Constr Build Mater 2012;37:320–5. <http://dx.doi.org/10.1016/j.conbuildmat.2012.07.049>.
+- [12] Sideris KK, Anagnostopoulos NS. Durability of normal strength self-compacting concretes and their impact on service life of reinforced concrete structures. Constr Build Mater 2013;41:491–7. <http://dx.doi.org/10.1016/j.conbuildmat.2012.12.042>.
+- [13] Sabir BB, Wild S, Bai J. Metakaolin and calcined clays as pozzolans for concrete: a review. Cem Concr Compos 2001;23:441–54. [http://dx.doi.org/10.1016/S0958-9465\(00\)00092-5](http://dx.doi.org/10.1016/S0958-9465(00)00092-5).
+- [14] Kristóf J, Frost RL, Kloprogge JT, Horváth E, Makó É. Detection of four different OH-groups in kaolinite with controlled-rate thermal analysis. J Therm Anal Calorim 2002;69:77–83. <http://dx.doi.org/10.1023/A:1019981505712>.
+- [15] Siddique R, Klaus J. Influence of metakaolin on the properties of mortar and concrete: a review. Appl Clay Sci 2009;43:392–400. <http://dx.doi.org/10.1016/j.iclasy.2008.11.007>.
+- [16] Güneyisi E, Gesoğlu M, Karaoğlu S, Mermerdas K. Strength, permeability and shrinkage cracking of silica fume and metakaolin concretes. Constr Build Mater 2012;34:120–30. <http://dx.doi.org/10.1016/j.conbuildmat.2012.02.017>.
+- [17] Jones TR. Metakaolin as pozzolanic addition to concrete. In: Barnes P, Bensted J, editors. Structure and performance of cements. England: Spon Press; 2003. p. 372–97.
+- [18] Hubertova M, Hela R. The effect of metakaolin and silica fume on the properties of lightweight self-consolidating concrete. ACI Publication SP-243-3. Detroit: American Concrete Institute; 2007. p. 35–48. <http://dx.doi.org/10.14359/18741>.
+- [19] Hassan AAA, Lachemi M, Hossain KMA. Effect of metakaolin and silica fume on the durability of self-consolidating concrete. Cem Concr Compos 2012;34(6):801–7. <http://dx.doi.org/10.1016/j.cemcompp.2012.02.013>.
+- [20] Boel V, Audenaert K, De Schutter G, Heirman G, Vandewalle G, Desmet L, et al. Transport properties of self-compacting concrete with limestone filler or fly ash. Mater Struct 2007;40(5):507–16. <http://dx.doi.org/10.1617/s11527-006-9159-z>.
+- [21] Vejmělková E, Keppert M, Grzeszczyk S, Skalinský B, Cerný R. Properties of self-compacting concrete mixtures containing metakaolin and blast furnace slag. Constr Build Mater 2010;25:1325–31. <http://dx.doi.org/10.1016/j.conbuildmat.2010.09.012>.
+- [22] Vejmělková E, Pavlíková M, Keppert M, Keršner Z, Rovnaníková P, Ondráček M. High performance concrete with Czech metakaolin: experimental analysis of strength, toughness and durability characteristics. Constr Build Mater 2010;24:1404–11. <http://dx.doi.org/10.1016/j.conbuildmat.2010.01.017>.
+- [23] Khatib JM, Clay RM. Absorption characteristic of metakaolin concrete. Cem Concr Res 2003;34:19–29. [http://dx.doi.org/10.1016/S0008-8846\(03\)00188-1](http://dx.doi.org/10.1016/S0008-8846(03)00188-1).
+- [24] Razak HA, Chai HK, Wong HS. Near surface characteristics of concrete containing supplementary cementing materials. Cem Concr Compos 2004;26:883–9. <http://dx.doi.org/10.1016/j.cemcompp.2003.10.001>.
+- [25] Shekarchi M, Bonakdar A, Bakshi M, Miradadi A, Mobasher B. Transport properties in metakaolin blended concretes. Constr Build Mater 2010;24:2217–23. <http://dx.doi.org/10.1016/j.conbuildmat.2010.04.035>.
+- [26] Hassan AAA, Lachemi M, Hossain KMA. Effect of metakaolin on the rheology of self-consolidating concrete. ACI Mater J 2012;109(6). [http://dx.doi.org/10.1007/978-90-481-9664-7\\_9](http://dx.doi.org/10.1007/978-90-481-9664-7_9).
+
+- [27] Ramezaniapour AA, Bahrami JH. Influence of metakaolin as supplementary cementing material on strength and durability of concretes. Constr Build Mater 2012;30:470–9. <http://dx.doi.org/10.1016/j.conbuildmat.2011.12.050>.
+- [28] Dinakar P, Sahoo KS, Sriram G. Effect of metakaolin content on the properties of high strength concrete. Int J Concr Struct Mater 2013;7(3):215–23. <http://dx.doi.org/10.1007/s40069-013-0045-0>.
+- [29] Sfikas I, Kanellopoulos A, Trezos K, Petrou M. Durability of similar Self-Compacting Concrete batches produced in two different EU Laboratories. Constr Build Mater 2013;40:207–16. <http://dx.doi.org/10.1016/j.conbuildmat.2012.09.100>.
+- [30] Trezos K, Badogiannis E, Sfikas I, Makris K, Smargianaki D. Properties of self-compacting concrete mixtures containing metakaolin. In: Proceedings of the 5th North American Conference on the Design and Use of Self-Consolidating Concrete innovation, application, and production, Chicago, IL, USA: May 12–15, 2013.
+- [31] Sfikas IP. Investigation of Self-Compacting Concrete Properties Doctoral thesis. Greece: National Technical University of Athens, School of Civil Engineering; 2014.
+- [32] EN 197-1. Cement – Part 1: Composition, specifications and conformity criteria for common cements. European Committee for Standardization; 2011.
+- [33] EN 12620. Aggregates for concrete. European Committee for Standardization; 2002.
+- [34] EN 1097-6. Tests for mechanical and physical properties of aggregates – Part 6: Determination of particle density and water absorption. European Committee for Standardization; 2000.
+- [35] EN 934-2. Admixtures for concrete, mortar and grout – Part 2: Concrete admixtures. Definitions, requirements, conformity, marking and labeling. European Committee for Standardization; 2009.
+- [36] EN 12350-8. Testing fresh concrete – Part 8: Self-compacting concrete – Slump-flow test. European Committee for Standardization; 2010.
+- [37] EN 12350-9. Testing fresh concrete Part 9: Self-compacting concrete – V-funnel test. European Committee for Standardization; 2010.
+- [38] EN 12350-10. Testing fresh concrete Part 10: Self-compacting concrete – L-box test. European Committee for Standardization; 2010.
+- [39] ASTM C 642. Standard test method for density, absorption and voids in hardened concrete. ASTM International; 1997.
+- [40] RILEM TC 116-PCD. RILEM Technical Recommendation: Determination of the capillary absorption of water of hardened concrete. Mater Struct 1999;32(4):178–9.
+- [41] Tsvilis S, Chaniotakis E, Batis G, Meletiou C, Kasselouri V, Kakali G. The effect of clinker and limestone quality on the gas permeability, water absorption and pore structure of limestone cement concrete. Cem Concr Compos 1999;21:139–46. [http://dx.doi.org/10.1016/S0958-9465\(98\)00037-7](http://dx.doi.org/10.1016/S0958-9465(98)00037-7).
+- [42] Dhir R, Hewlett P, Chan Y. Near surface characteristics of concrete: intrinsic permeability. Mag Concr Res 1989;41:87–96. <http://dx.doi.org/10.1680/macr.1989.41.147.87>.
+- [43] NordTest Build 492. Chloride migration coefficient from non-steady state migration experiment (NT Build 492). Finland: Nordtest; 1999.
+- [44] Spiesz PR, Brouwers HJH. Study on the chloride migration of concrete obtained following different Rapid Chloride Migration (RCM) test guidelines. In: Uzoegbo HC, Schmidt W, editors. International Conference on Advances in Cement and Concrete Technology (ACCTA). Johannesburg, South Africa: 28–30 January 2013. Berlin: BAM Federal Institute for Materials Research and Testing; 2013. p. 923–30.
+- [45] Neville AM. Properties of concrete. 3rd ed. Essex: Longman Scientific and Technical; 1981.
+- [46] Stanish KD, Hooton RD, Thomas MDA. Testing the Chloride Penetration Resistance of Concrete: A Literature Review. FHWA Contract DTFH61-97-R-00022 Prediction of Chloride Penetration in Concrete. 1997.
+- [47] Kim HS, Lee SH, Moon HY. Strength properties and durability aspects of high strength concrete using Korean metakaolin. Constr Build Mater 2007;21:1229–37. <http://dx.doi.org/10.1016/j.conbuildmat.2006.05.007>.
+- [48] Otsuki N, Nagataki S, Nakashita K. Evaluation of the AgNO<sub>3</sub> solution spray method for measurement of chloride penetration into hardened cementitious matrix materials. Constr Build Mater 1993;7(4). [http://dx.doi.org/10.1016/0950-0618\(93\)90002-T](http://dx.doi.org/10.1016/0950-0618(93)90002-T).
+- [49] Tang L. Chloride Transport in Concrete – Measurement and Prediction, report P-96:6 PhD thesis. Gothenburg: Chalmers University of Technology; 1996.
+- [50] Siddique R, Klaus A. Effect of metakaolin on the near surface characteristics of concrete. Mater Struct 2011;44:77–88. <http://dx.doi.org/10.1016/j.conbuildmat.2011.03.012>.
+- [51] ASTM C 1202. Standard test method for electrical indication of concrete's ability to resist chloride ion penetration. ASTM International; 2009.

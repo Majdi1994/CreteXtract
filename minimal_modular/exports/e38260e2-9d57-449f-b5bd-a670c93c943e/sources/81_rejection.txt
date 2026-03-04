@@ -1,0 +1,6 @@
+REJECTION FOR: 81.pdf
+============================================================
+
+Status: REJECTED (row count gating)
+
+This is a review paper and perspective article. It summarizes existing literature and proposes a methodological framework but does not contain original experimental data or mix designs tested by the authors. All data presented in figures and tables are cited from other sources (e.g., Al-Ayish et al., Marinković et al.).

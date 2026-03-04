@@ -1,0 +1,759 @@
+
+
+# Microstructure, thermal analysis and chloride penetration of self-compacting concrete under different conditions
+
+###### Kianoosh Samimi
+
+Director, Department of Research and Development, ImenRah Consulting Engineering Co., Tehran, Iran (corresponding author: samimi.kianoosh@imenrah.com)
+
+###### Gholam Reza Dehghan Kamaragi
+
+Director, Department of Architecture, ImenRah Consulting Engineering Co., Tehran, Iran
+
+###### Robert Le Roy
+
+Professor, University of Paris-Est, Navier Laboratory (ENPC/IFSTTAR/CNRS), Ecole des Ponts ParisTech, Marne-la-Vallée, France
+
+This paper concerns the characterisation of the raw materials used in four formulations of self-compacting concrete (SCC) and the study of their fresh state, compressive strength, thermal analysis, transport properties and chloride penetration under immersion and tidal conditions. The control concrete corresponds to a concrete with class 40 MPa based on Portland cement and limestone filler. A second formulation involves the complete substitution of limestone filler by sand filler. In the two other formulations, 10% and 15% of metakaolin are substituted for cement. The results show that SCC with metakaolin exhibits higher resistance to chloride penetration at different states. A higher strength development is obtained when using sand filler. This is true up to 90 d of maturation; beyond this, the compressive strength increases for the control SCC. However, mixtures with metakaolin present compressive strength values close to or higher than the ones of the control mix at both early- and long-term ages. This research shows that the substitution of Portland cement by 15% metakaolin in SCC is affordable in all aspects.
+
+## Notation
+
+|                |                                                                                                |
+|----------------|------------------------------------------------------------------------------------------------|
+| $C_{Ag}$       | concentration of silver nitrate                                                                |
+| $D_{nSSm}$     | migration coefficient ( $\times 10^{-12}$ m <sup>2</sup> /s)                                   |
+| $D_{ns}$ (dif) | apparent diffusion coefficient of chloride ions in the saturated condition (m <sup>2</sup> /s) |
+| $h1$           | height after reinforcing bar                                                                   |
+| $h2$           | height behind reinforcing bar                                                                  |
+| $L$            | thickness of the sample (mm)                                                                   |
+| $M_{pe}$       | weight of powder product                                                                       |
+| $S$            | sorptivity                                                                                     |
+| $T$            | anolyte solution temperature (°C)                                                              |
+| $t$            | duration of the test (h)                                                                       |
+| $U$            | applied voltage (V)                                                                            |
+| $V_e$          | volume of silver nitrate                                                                       |
+| $V_{fiol}$     | volume of the filtrate solution                                                                |
+| $V_p$          | volume of the solution                                                                         |
+| $W$            | water content                                                                                  |
+| $W_e$          | evaporable water content                                                                       |
+| $W_{nc}$       | non-evaporable water content                                                                   |
+| $X_d$          | depth of penetration of chloride ions (mm)                                                     |
+
+## Introduction
+
+Globally, concrete is one of the most commonly used materials worldwide after water. In structures made of concrete, in order to obtain the necessary strength and reduce the porosity as well as the air inside the concrete and then ensure reliability, the concrete is vibrated in different ways. Most of the time, the vibration effect is not accurate and the mechanical properties of the concrete are not satisfactory. With the development of
+
+concrete structures and the prefabricated industry in general, coinciding with the lack of skilled workers, the notion of producing self-compacting concrete (SCC) was presented for the first time by Okamura and Ouchi (2003) in Japan. SCC can move under its own weight. In addition, its consolidation does not require vibration during concreting. SCC with its specific characteristics can increase durability and stability in a reinforced concrete structure. A durable concrete must retain its original form, quality and facility of realisation under environmental working conditions. Since the movement of aggressive media fluids from the environment in concrete is the main cause for most deterioration in concrete, the lifetime of reinforced concrete elements and permeability are the two most influential factors in sustainability. To better understand the lifetime of the mechanical and environmental stresses of materials, it is necessary to have sufficient knowledge of the properties of materials, in particular their transport properties. In this respect, the various transport processes of harmful substances through concrete have been distinguished as diffusion, absorption and penetration as a function of the driving force of the process and the nature of the material being transported. The contribution of mineral additions to the activity of the cement binder essentially results from two effects: physico-chemical, microstructural and chemical (Anissa Bessa, 2004).
+
+According to Anissa Bessa (2004), the chemical effect allows an improvement in the quality of the bonds in the cementitious matrix with decreasing hydrate volume. In general, the compressive strength increases by the use of pozzolanic additions
+
+### PROOFS
+
+(Ahmadi *et al.*, 2014; Najimi *et al.*, 2012; Sadrmomtazi *et al.*, 2017), because pozzolan reacts with portlandite from the cement hydration reaction and creates a new hydrated product that could be very useful in increasing the compressive strength. Thereby, the presence of a large number of submicron particles in the cement matrix around the cement grains multiplies the possibilities of germination of the hydrated products and develops the microstructural complexity and the efficiency of the bonds (Anissa Bessa, 2004). The binding contribution of the mineral additions thus has a structural role in the connections of the cementitious matrix from the mechanical point of view, which suggests a quantitative role in the reduction of the porosity. In terms of durability, this structural contribution translates to better resistance in the face of severe chemical aggression. The use of fillers in a concrete formulation generates an acceleration of its mechanical resistance at young ages (De Larrard, 1999; Pera *et al.*, 1999). The fine particles of the filler, when well deflocculated by a superplasticiser, promote the hydration of the cement, mainly by a physical effect, and lead to a denser cementitious matrix. These effects have a significant influence on mechanical strength up to 28 d but subsequently become less significant (Assié, 2004). In addition, the fillers may be inert, active or even pozzolanic.
+
+Pozzolans enhance concrete performance by reacting with carbon (C) and hydrogen (H) to form the secondary calcium–silicate–hydrate (C–S–H) gel. Alongside other cementitious materials, such as silica fume, ground-granulated blast-furnace slag and pulverised fly ash, which are frequently used for concrete production, metakaolin is a material that is being used more frequently in the concrete industry. Pure metakaolin has been used successfully as a cementitious additive in concrete since 1990 (Hassan *et al.*, 2012). When the kaolin is heated to 700–900°C, it is calcined and loses up to 14% of hydroxyl water, changing to metakaolin (Caldarone *et al.*, 1994). Metakaolin reacts with the calcium hydroxide formed during the hydration of Portland cement and creates additional cementitious products, modifying the concrete structure via improved mechanical performance as well as overall durability (Hubertova and Hela, 2007).
+
+Indeed, metakaolin improves the behaviour of concrete via two effects:
+
+- A filler effect: the fine particles of metakaolin will be inserted into the empty interstitial spaces between the grains of cement. This modifies the properties in the fresh state and makes it possible to obtain a more compact composition.
+- Acceleration of hydration: for the same duration of hydration, a greater quantity of hydrates is formed. Then the pores are gradually filled.
+
+It is well known that metakaolin improves concrete properties, such as compressive strength and resistance to chloride
+
+penetration. The application of metakaolin is known to considerably refine the pore structures of concrete and decrease the calcium hydroxide (Dubey and Bantia, 1998). Kim *et al.* (2007) show that the resistance to chloride ion penetration reduces significantly as the proportion of silica fume and metakaolin binders is increased. The results of Kannan and Ganesan (2014) show replacement with 30% metakaolin leads to a 26% improvement in compressive strength, a 98–10% decrement in total charge passed in an RCPT test and a 38–76% decrement in water permeability.
+
+Currently, very little information is available on the properties of SCC containing metakaolin and sand filler, and there is no extensive sustainability data regarding the use of metakaolin and sand filler in SCC. Therefore, the use of SCC containing metakaolin and sand filler requires further study. The studied transport properties are mainly obtained using chloride migration, water penetration, capillary absorption and electrical resistivity tests. However, one can observe a lack in the literature regarding the influence of sand filler on transport properties in SCC and also on the characterisation of the microstructure and the thermal analysis of metakaolin, as well as on their performance in non-saturated conditions such as in the tidal zone in marine environments. This paper investigates and compares the effect of a 10% and 15% metakaolin substitution of Portland cement, and of the total replacement of limestone filler by sand filler, on the rheological behaviour, compressive strength and transport properties of SCC at early ages and up to 180 d. The impact on the resistance to chloride penetration both in immersion and tidal conditions is also investigated. For this purpose, first the chemical and mineralogical composition as well as the microstructure of the cementitious material was studied. Then different tests were performed to study the fresh phase of SCC, and mechanical testing was subsequently done on hardened states to evaluate the compressive strength of the different prepared mixtures. The tests concerning the transport phenomena were also performed at different ages in order to evaluate the durability properties over time. Finally, the resistance to chloride penetration of the different mixtures was evaluated in immersion and tidal conditions.
+
+## Experimental programme
+
+### Materials and mix proportion
+
+A constant Portland cement type II content (350 kg/m<sup>3</sup>), a constant  $W/C_m$  ratio of 0.4 and constant gravel to sand ratio of  $G/S=1$  were used for the preparation of four concrete mixtures. One of the concrete mixtures contained sand filler (SCCS); one contained limestone filler (SCCL); the remaining two mixtures were also formulated with limestone filler, but metakaolin was used as an additive by substituting two different percentages of Portland cement with metakaolin at 10% (SCCM10) and 15% (SCCM15). Portland cement with Q13 a specific gravity of 3.15 g/cm<sup>3</sup> and a Blaine fineness of
+
+#### PROOFS
+
+Table 1. Chemical analysis of Portland cement type II, limestone filler, sand filler and metakaolin
+
+| Chemical analysis: % by mass                         | Cement (type II) | Limestone filler | Sand filler | Metakaolin |
+|------------------------------------------------------|------------------|------------------|-------------|------------|
+| Loss on ignition                                     | 1.60             | 44.50            | 7.11        | 0.78       |
+| SiO <sub>2</sub>                                     | 18.9             | 1.93             | 55.85       | 65.93      |
+| Al <sub>2</sub> O <sub>3</sub>                       | 4.60             | 0.67             | 14.42       | 13.71      |
+| Fe <sub>2</sub> O <sub>3</sub>                       | 3.19             | 0.32             | 7.01        | 0.23       |
+| CaO                                                  | 62.71            | 49.91            | 9.50        | 5.46       |
+| MgO                                                  | 2.80             | 1.72             | 2.83        | 3.84       |
+| SO <sub>3</sub>                                      | 2.37             | —                | 0.08        | —          |
+| CO <sub>2</sub>                                      | —                | —                | 5.70        | —          |
+| CaSO <sub>4</sub>                                    | —                | —                | 0.14        | —          |
+| Cl                                                   | —                | —                | —           | —          |
+| Insoluble residue                                    | 0.62             | —                | —           | —          |
+| Alkalis (Na <sub>2</sub> O%+0.658K <sub>2</sub> O %) | 1                | —                | —           | —          |
+| Na <sub>2</sub> O+K <sub>2</sub> O                   | —                | 4.33             | —           | 8.93       |
+| Free CaO                                             | 1.42             | —                | —           | —          |
+| Humidity                                             | —                | 0.10             | —           | 0.10       |
+| C <sub>3</sub> S                                     | 56.20            | —                | —           | —          |
+| C <sub>2</sub> S                                     | 16.23            | —                | —           | —          |
+| C <sub>3</sub> A                                     | 6.30             | —                | —           | —          |
+| C <sub>4</sub> AF                                    | 12.40            | —                | —           | —          |
+
+![Figure 1: Particle size distribution of fine materials. The graph shows the percentage of material passing through different sieve sizes (0.1 to 1000 µm) for four materials: Metakaolin (pink line), Limestone filler (green line), Cement type II (blue line), and Sand filler (brown line). Metakaolin and Limestone filler have very fine particles, with Metakaolin being the finest. Cement type II has a broader distribution, and Sand filler has the coarsest particles.](af191c691aa1282801a350dbb14c7925_img.jpg)
+
+| Sieve (µm) | Metakaolin | Limestone filler | Cement type II | Sand filler |
+|------------|------------|------------------|----------------|-------------|
+| 0.1        | 0          | 0                | 0              | 0           |
+| 0.2        | 0          | 0                | 0              | 0           |
+| 0.5        | 0          | 0                | 0              | 0           |
+| 1          | 5          | 2                | 2              | 0           |
+| 2          | 15         | 5                | 5              | 0           |
+| 5          | 35         | 15               | 20             | 5           |
+| 10         | 55         | 25               | 40             | 10          |
+| 20         | 80         | 50               | 70             | 15          |
+| 31.5       | 95         | 75               | 85             | 25          |
+| 50         | 98         | 95               | 95             | 35          |
+| 100        | 100        | 100              | 100            | 40          |
+| 200        | 100        | 100              | 100            | 80          |
+| 315        | 100        | 100              | 100            | 95          |
+| 500        | 100        | 100              | 100            | 100         |
+| 1000       | 100        | 100              | 100            | 100         |
+
+Figure 1: Particle size distribution of fine materials. The graph shows the percentage of material passing through different sieve sizes (0.1 to 1000 µm) for four materials: Metakaolin (pink line), Limestone filler (green line), Cement type II (blue line), and Sand filler (brown line). Metakaolin and Limestone filler have very fine particles, with Metakaolin being the finest. Cement type II has a broader distribution, and Sand filler has the coarsest particles.
+
+Figure 1. Particle size distribution of fine materials
+
+Q14 Q15 2900 cm<sup>2</sup>/g, in compliance with ASTM C 150 2009, was used. The metakaolin used in this study has a specific surface area of 3920 cm<sup>2</sup>/g and a specific gravity of 2.49 g/cm<sup>3</sup>. The chemical analysis and particle size distribution of cementitious materials are shown in Table 1 and Figure 1, respectively.
+
+obtain a slump flow diameter of  $710 \pm 20$  mm for all SCCs. Table 2 shows the mix proportions of the mixtures. To enhance the stability of SCC mixes, 160 kg/m<sup>3</sup> filler was used in the four mixtures.
+
+For all mix designs, crushed angular material of 6–12 mm nominal size was used as a coarse aggregate (gravel), and natural sand with a maximum size of 4 mm was used as a fine aggregate. A high-range water-reducing admixture, with a specific gravity of 1.11 g/cm<sup>3</sup> based on chains of modified polycarboxylate ether (PCE 200), was used in all mixtures to produce SCC. Potable water was also used to prepare concrete mixes. The dosage of superplasticiser (SP) was experimentally determined from tests on fresh concrete to
+
+### Mix design
+
+All concrete mixtures were prepared in a 150-l mixer. The batching sequence consisted of a decant total of the fine and coarse aggregate being placed into the mixer and mixed for 3 min. During this period, two-thirds of the water required was added. Next, cementitious materials were added and mixing was continued for one more minute. After this, the superplasticiser and the remaining water were introduced and the blend
+
+#### PROOFS
+
+Table 2. Mix design of SCC mixtures ( $\text{kg}/\text{m}^3$ )
+
+| Mix name | Water | Cement | $W/C_m$ | Gravel | Sand | Limestone powder | SP   | Metakaolin | SP: % $C_m$ | Q70 |
+|----------|-------|--------|---------|--------|------|------------------|------|------------|-------------|-----|
+| SCCL     | 140   | 350    | 0.4     | 800    | 800  | 160              | 5.10 | —          | 1.46        |     |
+| SCCS     | 140   | 350    | 0.4     | 800    | 800  | —                | 5.62 | —          | 1.61        |     |
+| SCCM10   | 140   | 315    | 0.4     | 800    | 800  | 160              | 4.90 | 35.0       | 1.40        |     |
+| SCCM15   | 140   | 297.5  | 0.4     | 800    | 800  | 160              | 6.87 | 52.5       | 1.96        |     |
+
+![Figure 2(a): Two crucibles containing concrete samples are placed inside a furnace. The furnace interior is illuminated with a red light, and the crucibles are positioned on a metal rack.](451417078c55730b2f3f9ea924407f78_img.jpg)
+
+Figure 2(a): Two crucibles containing concrete samples are placed inside a furnace. The furnace interior is illuminated with a red light, and the crucibles are positioned on a metal rack.
+
+(a)
+
+![Figure 2(b): A line graph showing the temperature profile over time for the mass measurement process. The x-axis is 'Temps: h' (0 to 27.5) and the y-axis is 'Temperature: °C' (20 to 1000). The temperature starts at 20°C, rises to 1000°C at 22.25h, remains constant until 24.25h, and then drops back to 20°C by 27.5h.](846242b2850d88b17a6d47cd9dd0ccbf_img.jpg)
+
+| Time (h) | Temperature (°C) |
+|----------|------------------|
+| 0        | 20               |
+| 0.5      | 100              |
+| 20.5     | 100              |
+| 20.75    | 20               |
+| 22.25    | 1000             |
+| 24.25    | 1000             |
+| 27.25    | 510              |
+| 27.5     | 20               |
+
+Figure 2(b): A line graph showing the temperature profile over time for the mass measurement process. The x-axis is 'Temps: h' (0 to 27.5) and the y-axis is 'Temperature: °C' (20 to 1000). The temperature starts at 20°C, rises to 1000°C at 22.25h, remains constant until 24.25h, and then drops back to 20°C by 27.5h.
+
+(b)
+
+Figure 2. (a) Placement of the crucibles in the furnace; (b) Loading and unloading of the temperature for the measurement of mass charges
+
+was mixed for 2 min. The mixer was covered with a plastic cover to minimise the evaporation of the mixing water.
+
+### Casting and curing
+
+Cubic and cylindrical samples were cast in accordance with ASTM C 31 (2012) and ASTM C 511 (2013). After casting, samples were covered with two layers of plastic sheets and placed in a temperature-controlled room at  $22 \pm 2^\circ\text{C}$  for 24 h. All samples were demoulded after 24 h and cured up to the age of testing in saturated lime solution to prevent possible leaching of calcium hydroxide ( $\text{Ca}(\text{OH})_2$ ) from these specimens. The hardened concretes were tested for compressive strength and durability test as well as water absorption and permeable voids, capillary absorption, water penetration, chloride diffusion in non-permanent and permanent state, electrical resistivity and determination of the chloride penetration in
+
+marine environments.
+
+### Test method
+
+### Compressive strength
+
+Cubic specimens ( $15 \times 15 \times 15 \text{ cm}^3$ ) were used to determine the mechanical resistance during compression of the various concretes studied. After demoulding, the concrete samples were stored in the lime-saturated water until the date of the test. The compression test was carried out for several ages as young age and long-term conservation (1, 3, 7, 14, 28, 90 and 180 d). This test was performed in accordance with
+
+### Analysis by scanning electron microscopy (SEM) and X-ray diffraction (XRD)
+
+SEM observations were performed on pozzolans using a JSM 7100F SEM. Before analysis, the samples were metallised with gold–palladium in order to make their surface conductive. XRD analysis was performed on metakaolin using a Bruker D8 X-ray diffractometer with a monochromatic copper (Cu) source and a fast linear detector, the Lynx Eye.
+
+### Evaporable and non-evaporable water content measurement
+
+The thermal measurement of the evaporable and non-evaporable water content was carried out by measurements of mass loss as a result of different thermal loadings. The evaporable water content corresponds to the mass loss of water between  $105^\circ\text{C}$  and  $20^\circ\text{C}$  (Equation 1). Also, the non-evaporable water content corresponds to the mass loss of water between  $1000^\circ\text{C}$  and  $105^\circ\text{C}$  (Equation 2). The measurements were carried out on binder pastes at 1, 3, 7, 14, 28, 90 and 180 d of ageing. The binder pastes have the same composition as the binder used in concretes but without limestone, and use a lesser amount of superplasticiser. The measurements were carried out on hardened and crushed binder pastes (about 3 g). The powders obtained were put in crucibles and placed in a furnace (see Figure 2(a)). The samples are carried in the ambient temperature to  $1000^\circ\text{C}$  with a rate of  $10^\circ\text{C}/\text{min}$  and bearing 20 h at  $105^\circ\text{C}$  and 2 h at  $1000^\circ\text{C}$  (see Figure 2(b)). The evaporable water content ( $W_e$ ) and non-evaporable water content at  $105^\circ\text{C}$
+
+#### PROOFS
+
+( $W_{ne}$ ) are calculated by the following equations
+
+$$1. \quad W_e = \frac{W_{20^\circ\text{C}} - W_{105^\circ\text{C}}}{W_{20^\circ\text{C}}}$$
+
+$$2. \quad W_{ne} \text{ at } 105^\circ\text{C} = \frac{W_{105^\circ\text{C}} - W_{1000^\circ\text{C}}}{W_{105^\circ\text{C}}}$$
+
+### Water absorption and permeable voids
+
+Q20 Absorption and permeable pore volume measurement was performed according to ASTM C 642-97. This is determined by weighing: (a) mass of a specimen concrete, (b) mass in the air (while still soaked in liquid), (c) mass in water and (d) dry mass. The test was carried out after 7, 14, 28, 90 and 180 d of curing in limewater on slices from cast cylinders with dimensions of  $100 \times 50$  mm. Three samples by concrete formulation were tested.
+
+### Capillary absorption (sorptivity)
+
+Q21 This test was carried out according to AFPC-AFREM 1997 recommendations on slices from cast cylinders with dimensions of  $100 \times 50$  mm (three samples per formulation). The coefficient of sorptivity ( $S$ ) after 24 h is measured for each formulation at different curing times (7, 14, 28, 90 and 180 d).
+
+### Water penetration
+
+Q22 This test was measured on three  $150 \times 150 \times 150$  mm<sup>3</sup> cube specimens after 7, 14, 28, 90 and 180 d of cure in limewater by applying water under a pressure of 0.5 MPa for 72 h in accordance with BS EN 12390-8. Afterwards, the samples are split and the depth of penetration of the water in concrete measured.
+
+### Resistance to chloride penetration
+
+Figure 3 provides a summary of measurement methods and diffusion coefficients obtained. In this study, diffusion in
+
+![Figure 3: Chart method of chloride diffusion (Deby, 2010). The diagram shows a flowchart for measurement methods. At the top, a box labeled 'Measurement in saturated conditions' branches into two main categories: 'Diffusion test' (Natural diffusion) and 'Migration test' (Accelerated test under an electric field). Both categories lead to a central point where two arrows cross. The left arrow points down to 'Steady state' and is labeled with the diffusion coefficient D_e. The right arrow points down to 'No steady state' and is labeled with the apparent diffusion coefficient D_app.](8aeef954d0c39404560f5f3968756f82_img.jpg)
+
+Figure 3: Chart method of chloride diffusion (Deby, 2010). The diagram shows a flowchart for measurement methods. At the top, a box labeled 'Measurement in saturated conditions' branches into two main categories: 'Diffusion test' (Natural diffusion) and 'Migration test' (Accelerated test under an electric field). Both categories lead to a central point where two arrows cross. The left arrow points down to 'Steady state' and is labeled with the diffusion coefficient D\_e. The right arrow points down to 'No steady state' and is labeled with the apparent diffusion coefficient D\_app.
+
+Figure 3. Chart method of chloride diffusion (Deby, 2010)
+
+non-steady-state conditions according to the ASTM C 1543-02 standard and migration in non-steady-state conditions under Q23 electric fields by the NT BUILD 492 method is investigated. Q24
+
+### Non-steady-state diffusion test
+
+This test makes it possible to characterise the material with respect to its resistance to the simple diffusion of chloride ions in the non-steady state. To carry out this test, ASTM C 1543-02 was used on three concrete specimens ( $\varnothing 100 \times 50$  mm) per mix design with ageing of 28 d. They are sealed by an epoxy resin on all the surfaces except on one of the two bases by which the diffusion of the chlorides will intervene. This sealing is necessary to ensure a one-dimensional penetration of the chlorides (Deby, 2010). The accessible surface is exposed to a saline solution for a specified period of time. The concrete specimens are maintained for 90 and 180 d in the saline solution containing 165 g/l of sodium chloride (NaCl).
+
+At the end of the exposure period, the depth of penetration of chloride ions was measured using silver nitrate (AgNO<sub>3</sub>) solution. The diffusion coefficient is then deduced using the formula proposed by Baroghel-Bouny *et al.* (2007)
+
+$$3. \quad D_{ns}(\text{dif}) = \frac{x^2}{4t}$$
+
+where  $D_{ns}$  (dif) is the apparent diffusion coefficient of chloride ions in the saturated condition (m<sup>2</sup>/s),  $x$  is the depth of penetration of chloride ions (m) and  $t$  is the immersion duration Q25 of the specimens in the saline solution (s).
+
+In order to measure the free-chloride concentration profile in the tested specimen, 3-mm slices of concrete (with the precision of 0.2 mm) were cut from the unsealed surface using a fully automatic device manufactured for this study (Figure 4). It should be noted that this apparatus used in previous work carried out by the first author.
+
+The dissolution and measurement of the free chlorides obtained by filtration of a solution due to a taking of powder product (almost 5 g) and distilled water. Figure 5 illustrates Q26 the apparatus for filtering the solution in order to measure the concentration of free chlorides by silver nitrate solution. The chloride ion concentration is determined by adding the solution of silver nitrate (with concentration of 0.01 M) until the solution turned red. This test was performed according to the standard AFREM, 1997. The content of free chlorides Q27 expressed in grams per 100 g of sample is given by the following relation
+
+$$4. \quad C_l = \frac{(35.5 \times C_{Ag} \times V_e \times V_p)}{(10 \times M_{pe} \times V_{fio})}$$
+
+#### PROOFS
+
+![Figure 4: Two photographs showing the device used to obtain concrete powder samples at different depths from the exposure surface. The left image shows a vertical coring device with a motorized drill and a collection tray. The right image shows a close-up of a concrete sample being drilled by the device.](38b977dc8ba47e36367f97933421e3ae_img.jpg)
+
+Figure 4: Two photographs showing the device used to obtain concrete powder samples at different depths from the exposure surface. The left image shows a vertical coring device with a motorized drill and a collection tray. The right image shows a close-up of a concrete sample being drilled by the device.
+
+Figure 4. The device used to obtain concrete powder samples at different depths from the exposure surface (Samimi et al., 2017)
+
+![Figure 5: A photograph of the filtration apparatus. It includes a digital scale, a magnetic stirrer, a volumetric flask, and various glassware and containers for holding solutions.](5549f7bbf28f047575f40f7da371a217_img.jpg)
+
+Figure 5: A photograph of the filtration apparatus. It includes a digital scale, a magnetic stirrer, a volumetric flask, and various glassware and containers for holding solutions.
+
+Figure 5. The filtration apparatus
+
+where  $C_{Ag}$  is the concentration of silver nitrate ( $\approx 0.01$  M),  $V_e$  is the volume of silver nitrate,  $M_{pe}$  is the sampled 5 g of powder product,  $V_{fil}$  is the volume of the filtrate solution up to 250 ml in a volumetric flask and  $V_p$  is the volume of the solution taken ( $\approx 50$  ml) to mix with 2 ml concentrated nitric acid in order to acidify the medium and stabilise the chlorides in solution.
+
+### Migration test in non-steady-state conditions under electric fields
+
+For the qualification of the compositions, the natural diffusion in concrete is generally too slow. Many procedures are proposed to accelerate it, in particular by imposing an electric field where migration is discussed. Depending on the mechanisms involved, which must be made from the magnitude obtained, and according to the usage, it is important to choose the appropriate procedure (Rozière, 2007). Obtaining easily measurable quantities by avoiding tedious procedures in fairly short time frames is a solution frequently researched. In this study, migration in non-steady-state conditions under electric
+
+fields by NT BUILD 492 method is investigated. The electric field migration test involves applying a potential difference on either side of the concrete sample through electrodes. Under the influence of the electric field created, the movement of the chlorides, as well as that of the other ionic species, is accelerated towards the electrode with opposite sign. This test was appointed for different ages for 3, 7, 14, 28, 90 and 180 d of curing in lime-saturated water on slices of  $100 \times 50$  mm from cast cylinders. According to method NT BUILD 492, the chloride migration coefficient can be calculated from Equation 5.
+
+$$5. \quad D_{nSSm} = \frac{0.0239(273 + T)L}{(U - 2)t} \times \left( X_d - 0.0238\sqrt{\frac{(273 + T)LX_d}{U - 2}} \right)$$
+
+where  $D_{nSSm}$  is the migration coefficient ( $\times 10^{-12}$  m<sup>2</sup>/s),  $U$  is the applied voltage (V),  $T$  is the anolyte solution temperature (°C),  $L$  is the thickness of the sample (mm),  $X_d$  is the penetration chlorides depth (mm) and  $t$  is the duration of the test (hours).
+
+### Test for the determination of chloride penetration in marine environments
+
+To evaluate the resistance to chloride penetration of the studied SCCs in marine environment, two different exposure zones are considered and experimentally simulated: tidal zone and immersion zone. Immersion conditions were simulated by a total immersion of SCC samples in saline solution. Tidal conditions were simulated by imposing wetting and drying cycles. In one chamber, saline water was pumped and drained from another chamber every 6 h to simulate immersion and tidal conditions by using a water pump and electric valve. The test was carried out on slices of cylinders at 90 d of ageing with dimensions of  $100 \times 50$  mm (three samples per formulation). All surfaces of samples are sealed except one, the
+
+#### PROOFS
+
+upper surface, by which chloride diffusion will ingress in order to ensure a one-dimensional penetration of chlorides (Deby, 2010). The samples sealed by resin are saturated in limewater for almost a week (up to arrival at the constant mass). The concentration of the saline solution prepared for tidal and immersion medium is identical and equal to 40 g/l. The duration of this test for both immersion and tidal conditions is fixed to 90 d in this study. At the end of the test, the depth of penetration of chloride ions was determined by spraying 0.1 M silver nitrate solution on split surfaces.
+
+### Electrical resistivity
+
+In this study, the measurement of the electrical resistivity of Q29 SCC was carried out according to the FM 5-578 method using a surface resistivity measuring device with a four-probe Wenner linear array, with a range of 0–100 K  $\Omega$ -cm, with a resolution of 0.1 K $\Omega$ -cm and an accuracy of  $\pm 2\%$  of reading. This test was carried out on cylindrical specimens with diameter 100 mm and 200 mm in height (three specimens per formulation) at various ages of concrete: 3, 7, 14, 28, 90 and 180 d.
+
+## Result and discussion
+
+### Microstructure investigation
+
+### SEM and XRD analysis
+
+Observations by SEM were performed on the studied cementitious material using a JSM 7100F SEM. Figures 6 and 7 present SEM images of limestone filler and sand filler. As indicated, limestone filler is composed of small particles in comparison to sand filler. SEM images of metakaolin powder are illustrated by Figure 8. Metakaolin appears to be composed of dense particles that resemble crystal material. XRD results are shown in Figure 9. XRD analysis of metakaolin showed that it is composed of anorthite and quartz minerals, which are siliceous natural metakaolin.
+
+#### Fresh state
+
+In order to evaluate the effects of pozzolan on the fresh properties of SCC, slump flow, V-funnel and L-box tests were performed according to the procedure recommended by the EFNARC Committee; sieve, J-ring and U-tube tests were also Q30
+
+![Figure 6: Two SEM images of limestone filler. The left image shows a cluster of large, irregular, light-colored particles. The right image shows a higher magnification view of smaller, more angular particles.](dc5460bda0c59ba9317dd5ba9b416b0b_img.jpg)
+
+Figure 6: Two SEM images of limestone filler. The left image shows a cluster of large, irregular, light-colored particles. The right image shows a higher magnification view of smaller, more angular particles.
+
+Figure 6. SEM images and chemical analysis of limestone filler
+
+![Figure 7: Two SEM images of sand filler. The left image shows a few large, rounded, dark particles. The right image shows a higher magnification view of many small, angular, dark particles.](e40ba44ba095240702ed2099e01d23ce_img.jpg)
+
+Figure 7: Two SEM images of sand filler. The left image shows a few large, rounded, dark particles. The right image shows a higher magnification view of many small, angular, dark particles.
+
+Figure 7. SEM images and chemical analysis of sand filler
+
+#### PROOFS
+
+![Figure 8: SEM images and chemical analysis of metakaolin powder. The figure consists of two side-by-side SEM images showing the microstructure of metakaolin powder. The left image shows a broader view of the particles, while the right image is a higher magnification view, revealing the fine, irregular, and somewhat fibrous nature of the individual metakaolin particles.](efca2dce0095c9dc2a68e9af6b2bfd40_img.jpg)
+
+Figure 8: SEM images and chemical analysis of metakaolin powder. The figure consists of two side-by-side SEM images showing the microstructure of metakaolin powder. The left image shows a broader view of the particles, while the right image is a higher magnification view, revealing the fine, irregular, and somewhat fibrous nature of the individual metakaolin particles.
+
+Figure 8. SEM images and chemical analysis of metakaolin powder
+
+![Figure 9: XRD analysis of metakaolin pozzolan. The figure is a line graph showing Intensity (Y-axis, 0 to 1200) versus 2θ (X-axis, 5 to 60). The graph shows a broad amorphous halo centered around 25° 2θ. Two sharp crystalline peaks are identified: Anorthite (red diamonds) at approximately 22.5° 2θ and Quartz (green circles) at approximately 26.5° 2θ.](7ff005f9556dc6518981bb92091d36ab_img.jpg)
+
+Figure 9: XRD analysis of metakaolin pozzolan. The figure is a line graph showing Intensity (Y-axis, 0 to 1200) versus 2θ (X-axis, 5 to 60). The graph shows a broad amorphous halo centered around 25° 2θ. Two sharp crystalline peaks are identified: Anorthite (red diamonds) at approximately 22.5° 2θ and Quartz (green circles) at approximately 26.5° 2θ.
+
+Figure 9. XRD analysis of metakaolin pozzolan. A full-colour version of this figure can be found on the ICE Virtual Library ([www.icevirtuallibrary.com](http://www.icevirtuallibrary.com))
+
+Table 3. Test results of fresh SCCs
+
+| Mix name | Slump flow |              | L-box     |              | V-funnel $t$ : s |       | Sieve test<br>Segregation: % | J-ring |                 | U-tube<br>$h_2-h_1$ : mm | Q71 |
+|----------|------------|--------------|-----------|--------------|------------------|-------|------------------------------|--------|-----------------|--------------------------|-----|
+|          | Dia: mm    | $T_{50}$ : s | $h_2/h_1$ | $T_{20}$ : s | $T_{40}$ : s     | 1 min |                              | 5 min  | $\Delta H$ : mm |                          |     |
+| SCCL     | 730        | 2            | 0.9       | 1.3          | 2                | 9     | 8                            | 5      | 13              | 704.6                    | 9   |
+| SCCS     | 719        | 2.7          | 0.73      | 2.2          | 5.7              | 6.6   | 8.4                          | 5.5    | 5               | 700                      | 26  |
+| SCCM10   | 690        | 4.8          | 0.71      | 2            | 5.7              | 10.63 | 12.4                         | 4.24   | 15              | 650                      | 6   |
+| SCCM15   | 725        | 2.5          | 0.8       | 1.9          | 5.2              | 12.37 | 17.15                        | 7      | 15              | 630                      | 14  |
+
+Q31 performed according to the procedures recommended by
+
+Q32 Q33 AFGC 2000, ASTM C 1621 and BS EN206-1, respectively.
+
+The slump flow of all SCC mixes was near to  $700 \pm 30$  mm and no segregation was observed in the mixes (Table 3). The spreading rate of the concrete is also an indication often taken into account ( $T_{50}$  – e.g. time to reach a 500-mm spreading diameter; if it takes more than 5 s a large plastic viscosity is concluded, and if the measured time is less than 1 s, lower
+
+viscosity is indicated – in these cases, the risk of segregation and bleeding will increase and an aureole may be created). The ability of concrete to flow through a restricted area without blockage and segregation was evaluated using a V-funnel test. The time of flow from the opening of the outlet to the seizure of flow was recorded and the results presented in Table 3. The V-funnel flow time also depends on the type of application, but it is grouped into two classes by EFNARC 2002: the VF1 Q34
+
+#### PROOFS
+
+class has a flow time of less than 10 s and the VF2 class has a flow time of between 7 and 27 s. Although there are other test methods for assessing passing ability, for example the L-box test, the most common test method is the J-ring test. The experimental flows of a J-ring for concrete mixes based on ASTM C 1621 are indicated in Table 5. An L-box ratio test was carried out on concrete mixes to measure the cohesiveness and ability of SCC to pass through reinforcements without segregation. The L-box ratio is reported to be between 0.7 and 0.9 for normal SCC; however, a range of 0.8 to 1.0 is also proposed by EFNARC guidelines. Results of  $h_2/h_1$  ratios relative to this study are presented in Table 5. It can be seen that the values range from 0.71 to 0.9, which are within the specified limits for SCC. The U-box test allows the mobility of confined concrete to be characterised and verifies that the installation of the concrete will not be opposed by phenomena such as unacceptable blockages; the value limit is equal  $h_2 - h_1 = 10$  mm. This test was performed for all mixes and the results are presented in Table 3. It can be seen that the range of values is within the specified limits, approximately. The implementation of SCC, under only the effect of gravity, requires a very high fluidity of the material but it is also essential that the concrete maintains a satisfactory stable and perfect homogeneity. Various tests can be used to characterise the resistance to static segregation of SCC to remain homogeneous after its placement until it begins to harden. One such test is the so-called 'stability sieve' developed by GTM [Grands Travaux de Marseille] (AFGC, 2002) to assess the weight percentage milt (the Pmilt noted later). The acceptable limit-ations are as follow: (a)  $0\% < \text{Pmilt} < 15\%$ : Satisfactory stability, (b)  $15\% < \text{Pmilt} < 30\%$ : Critical stability (segregation test necessary on site) and (c)  $\text{Pmilt} > 30\%$ : Very poor stability (systematic segregation, unusable concrete).
+
+### Compressive strength
+
+The results of the compressive strength of the mixes at the age of 1, 3, 7, 14, 28, 90 and 180 d are plotted as a function of time in Figure 10. From the results shown in Figure 10, the compressive strength of all formulations at all maturities is
+
+between 6.3 and 67.5 MPa. According to these results, a higher resistance development is noted when using sand filler. This is true up to 90 d of maturation; beyond, the resistance stabilises for the concrete with sand filler but continues to increase for the SCC with limestone filler. This may be explained by the adhesion between the matrix and the calcareous grains which becomes better with time. The greatest resistance of 1 to 3 d and 7 to 180 d was obtained for SCCS and SCCM15, respectively. Concrete of 15% metakaolin had a very positive effect on the compressive strength from 7 d of the cure. This result is quite consistent with the results given by Siddique and Klaus (2009). On the other hand, the increase in the compressive strength of the concrete containing 10% metakaolin compared to the control concrete occurred from the age of 90 d. This increase for SCCM10 is more visible at the age of 180 d. The compressive strength in concrete containing 10% metakaolin is 1.02 and 1.1 times higher than that of the control concrete at 90 and 180 d of curing, respectively. In this study, the showing the increase of compressive strength in SCC containing metakaolin are in a good agreement with the experimental results of previous studies performed on SCC, normal concrete and geopolymer concrete whose cement has been replaced by metakaolin at various percentages (Alanazi *et al.*, 2017; Badogiannis and Tsivilis, 2009; Dinakar *et al.*, 2013; Güneyisi *et al.*, 2012; Hassan *et al.*, 2012; Khatib and Q38 Clay, 2004; Siddique and Klaus, 2009). Q39
+
+The major difference between the metakaolin found in Iran and that found in Europe is the silicon dioxide ( $\text{SiO}_2$ ) and aluminium oxide ( $\text{Al}_2\text{O}_3$ ) content. As a matter of fact, silicon dioxide is greater in metakaolin found in Iran. Also, the compressive strength of concrete with metakaolin from Europe, during early age, is less than that of concrete mixtures without additives. On the other hand, the Iranian metakaolin increases the compressive strength from an earlier age. This behavioural difference is well documented in research work conducted by the present authors and Gilan *et al.* (2012) in Iran, as well as in research conducted by San Nicolas *et al.* (2014) in France.
+
+![Figure 10: A line graph showing the compressive strength (MPa) of four different concrete formulations (SCCL, SCCS, SCCM10, and SCCM15) over time (days). The x-axis represents the age of concrete from 0 to 200 days, and the y-axis represents the compressive strength from 0 to 70 MPa. All formulations show rapid strength gain in the first 28 days, followed by a slower increase. SCCM15 consistently shows the highest strength, reaching approximately 62 MPa at 180 days. SCCS reaches about 55 MPa, SCCM10 reaches about 52 MPa, and SCCL reaches about 48 MPa at 180 days.](4495fbec19aac6861f1a0b35c4dc38bc_img.jpg)
+
+| Age (days) | SCCL (MPa) | SCCS (MPa) | SCCM10 (MPa) | SCCM15 (MPa) |
+|------------|------------|------------|--------------|--------------|
+| 1          | 5          | 10         | 10           | 10           |
+| 3          | 15         | 25         | 25           | 25           |
+| 7          | 25         | 35         | 35           | 35           |
+| 14         | 35         | 45         | 45           | 45           |
+| 28         | 40         | 45         | 45           | 45           |
+| 90         | 45         | 48         | 48           | 50           |
+| 180        | 48         | 52         | 52           | 62           |
+
+Figure 10: A line graph showing the compressive strength (MPa) of four different concrete formulations (SCCL, SCCS, SCCM10, and SCCM15) over time (days). The x-axis represents the age of concrete from 0 to 200 days, and the y-axis represents the compressive strength from 0 to 70 MPa. All formulations show rapid strength gain in the first 28 days, followed by a slower increase. SCCM15 consistently shows the highest strength, reaching approximately 62 MPa at 180 days. SCCS reaches about 55 MPa, SCCM10 reaches about 52 MPa, and SCCL reaches about 48 MPa at 180 days.
+
+Figure 10. Compressive strength of the different formulations studied
+
+### Evolution of evaporable water and non-evaporable water content
+
+The main purpose of conducting thermal analysis is to measure the content of evaporable and non-evaporable water at  $105^\circ\text{C}$  of binder pastes. The amount of evaporable water can be linked to the porosity. The non-evaporable water is considered to be an important and reliable indicator of the hydration progress in the modification of microstructure. In this way, thermal measurement of evaporable and non-evaporable water content can be useful to justify the mechanical behaviour and durability properties of the studied SCCs. The results relating to the evaporable and non-evaporable water at 1, 3, 7, 14, 28, 90 and 180 d of ageing are shown in Figures 11 and 12, respectively. An increase over time of maturation of non-evaporable water content was found, accompanied by a decrease in evaporable water for all
+
+#### PROOFS
+
+![Figure 11: A line graph showing Evaporable water content (%) versus Time (log scale) for Control, SCCM10, and SCCM15 mixtures. All three series show a decreasing trend over time, with Control having the highest content and SCCM15 the lowest.](8ee3b76dd49f31624d287885bc2c81ee_img.jpg)
+
+| Time (d) | Control (%) | SCCM10 (%) | SCCM15 (%) |
+|----------|-------------|------------|------------|
+| 1        | 21.5        | 21.5       | 21.5       |
+| 3        | 16.5        | 17.5       | 15.5       |
+| 10       | 14.5        | 13.5       | 12.5       |
+| 30       | 12.5        | 12.5       | 11.5       |
+| 100      | 11.5        | 11.5       | 10.5       |
+
+Figure 11: A line graph showing Evaporable water content (%) versus Time (log scale) for Control, SCCM10, and SCCM15 mixtures. All three series show a decreasing trend over time, with Control having the highest content and SCCM15 the lowest.
+
+Figure 11. Evaporable water content in the studied mixtures at different ages
+
+![Figure 12: A line graph showing Non-evaporable water content at 105°C (%) versus Time (log scale) for Control, SCCM10, and SCCM15 mixtures. All three series show an increasing trend over time, with Control having the highest content and SCCM15 the lowest.](7c2f0efb2c5d10a52ce19ba33d9d3cec_img.jpg)
+
+| Time (d) | Control (%) | SCCM10 (%) | SCCM15 (%) |
+|----------|-------------|------------|------------|
+| 1        | 4.5         | 4.5        | 4.5        |
+| 3        | 5.5         | 5.5        | 5.5        |
+| 10       | 8.5         | 8.5        | 8.5        |
+| 30       | 10.5        | 10.5       | 10.5       |
+| 100      | 12.5        | 12.5       | 12.5       |
+
+Figure 12: A line graph showing Non-evaporable water content at 105°C (%) versus Time (log scale) for Control, SCCM10, and SCCM15 mixtures. All three series show an increasing trend over time, with Control having the highest content and SCCM15 the lowest.
+
+Figure 12. Non-evaporable water content at 105°C in the studied mixtures at different ages
+
+![Figure 13: A bar chart showing Water absorption (%) for SCC, SCCM10, and SCCM15 at ages 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest water absorption across all ages.](64bacf564ff025df294b6d30341c76df_img.jpg)
+
+| Age (d) | SCCL (%) | SCCS (%) | SCCM10 (%) | SCCM15 (%) |
+|---------|----------|----------|------------|------------|
+| 7       | 7.9      | 7.5      | 7.1        | 7.0        |
+| 14      | 7.8      | 7.35     | 7.1        | 6.73       |
+| 28      | 7.65     | 7.27     | 6.8        | 6.6        |
+| 90      | 7.26     | 6.9      | 6.73       | 6.27       |
+| 180     | 6.7      | 6.6      | 6.2        | 5.8        |
+
+Figure 13: A bar chart showing Water absorption (%) for SCC, SCCM10, and SCCM15 at ages 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest water absorption across all ages.
+
+Figure 13. Water absorption (%) of studied SCCs
+
+![Figure 14: A bar chart showing the Volume of permeable pore (voids) (%) for SCC, SCCM10, and SCCM15 at ages 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest volume of permeable pores across all ages.](71d82d389da5fe06a4aefb661ea17af9_img.jpg)
+
+| Age (d) | SCCL (%) | SCCS (%) | SCCM10 (%) | SCCM15 (%) |
+|---------|----------|----------|------------|------------|
+| 7       | 15.6     | 15.0     | 14.06      | 13.61      |
+| 14      | 15.3     | 14.6     | 13.95      | 13.29      |
+| 28      | 14.86    | 14.2     | 13.74      | 13.13      |
+| 90      | 13.91    | 13.5     | 13.13      | 12.36      |
+| 180     | 12.9     | 12.8     | 12.12      | 11.3       |
+
+Figure 14: A bar chart showing the Volume of permeable pore (voids) (%) for SCC, SCCM10, and SCCM15 at ages 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest volume of permeable pores across all ages.
+
+Figure 14. Volume of permeable pore (voids) (%) of studied SCCs Q72
+
+formulations. This first observation is predictable due to the continued hydration of the binders. Moreover, a paste with metakaolin, even if it contains less cement and therefore less clinker, has been able to develop a non-evaporable water content close to that of the control, which is seen to be greater in the case of binders with 15%, and this from 7 d of maturation. These results indicate the presence of additional hydration, which may be related to the pozzolanic activity and the formation of hydrates.
+
+### Water absorption and permeable voids
+
+The test results for water absorption and void permeability are presented respectively in Figures 13 and 14.
+
+The results indicated that using metakaolin in place of cement and sand filler instead of limestone filler in SCC can reduce water absorption and the number of permeable pores in comparison to control concrete in all conservation durations. According to the results illustrated in Figure 13, the water absorption rate in SCCM15 is lower than in all other formulations. The water absorption in SCCM15 is 1.14, 1.15, 1.16, 1.15 and 1.16 times lower than that of the control concrete at 7, 14, 28, 90 and 180 d of ageing, respectively. The number of permeable pores of the studied SCCs is presented in Figure 14. According to the results illustrated in this figure, the SCC containing metakaolin shows good behaviour in the reduction of
+
+the number of permeable pores compared to the control concrete. This fact is highlighted by the increase in the additive level of metakaolin from 10 to 15% cement replacement. The reason can be found in the conversion of continuous pores to more discontinuous pores due to the pozzolanic reaction of metakaolin. Its pozzolanic reaction can contribute to the formation of additional hydration, which can lead to lower connected porosity. Indeed, the decreased void content increases the load-carrying capacity of concrete, and therefore the compressive strength of SCCM10 and SCCM15 is increased. Moreover, the amount of non-evaporable water in paste with metakaolin and the compressive strength of SCCM10 and SCCM15 are completely consistent with the results with regard to water absorption and permeable pores. This fact is more visible with long curing times. The different properties studied here can be related to compressive strength, as shown in Figures 15 and 16. A liner equation seems to describe correctly the evolution of water absorption and permeable pore with compressive strength. Compressive strength increases with the decrease of these properties.
+
+### Water penetration
+
+The rate of water penetration into the concrete is a parameter which allows the performance of the concretes to be compared
+
+#### PROOFS
+
+![Figure 15: Scatter plot showing the relationship between water absorption (%) and compressive strength (MPa). The data points show a negative correlation, with a regression line y = -0.048x + 8.99 and R² = 0.71.](eb903413d070b64f45cd763804ba443f_img.jpg)
+
+Figure 15: Scatter plot showing the relationship between water absorption (%) and compressive strength (MPa). The data points show a negative correlation, with a regression line y = -0.048x + 8.99 and R² = 0.71.
+
+Figure 15. Relationship between water absorption and compressive strength
+
+![Figure 16: Scatter plot showing the relationship between the volume of permeable pore (%) and compressive strength (MPa). The data points show a negative correlation, with a regression line y = -0.01x + 17.85 and R² = 0.73.](72d357d406618f3f884c3876fc3058ee_img.jpg)
+
+Figure 16: Scatter plot showing the relationship between the volume of permeable pore (%) and compressive strength (MPa). The data points show a negative correlation, with a regression line y = -0.01x + 17.85 and R² = 0.73.
+
+Q73  
+Figure 16. Relationship between the volume of permeable pore and compressive strength
+
+![Figure 17: Bar chart showing water penetration (mm) in different SCCs (SCCL, SCCS, SCCM10, SCCM15) at curing ages of 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest penetration depth.](1640ec1dfae8bdfa5af950db7623febc_img.jpg)
+
+| Curing Age (d) | SCCL | SCCS | SCCM10 | SCCM15 |
+|----------------|------|------|--------|--------|
+| 7              | 32   | 29   | 23     | 29     |
+| 14             | 29   | 27   | 20     | 27     |
+| 28             | 25   | 23   | 17     | 23     |
+| 90             | 20   | 17   | 12     | 17     |
+| 180            | 15   | 10   | 6      | 10     |
+
+Figure 17: Bar chart showing water penetration (mm) in different SCCs (SCCL, SCCS, SCCM10, SCCM15) at curing ages of 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest penetration depth.
+
+Figure 17. Water penetration in the studied SCCs after 7, 14, 28, 90 and 180 d of curing
+
+![Figure 18: Bar chart showing sorptivity coefficients (mm/h^0.5) of different SCCs at curing ages of 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest sorptivity.](b51b03092124a58634f30947c8c76ef8_img.jpg)
+
+| Curing Age (d) | SCCL | SCCS | SCCM10 | SCCM15 |
+|----------------|------|------|--------|--------|
+| 7              | 1.28 | 1.29 | 1.19   | 1.05   |
+| 14             | 1.23 | 1.25 | 1.16   | 1.04   |
+| 28             | 1.19 | 1.21 | 1.13   | 1.01   |
+| 90             | 1.16 | 1.17 | 1.08   | 0.97   |
+| 180            | 1.13 | 1.15 | 1.05   | 0.95   |
+
+Figure 18: Bar chart showing sorptivity coefficients (mm/h^0.5) of different SCCs at curing ages of 7, 14, 28, 90, and 180 days. SCCM15 consistently shows the lowest sorptivity.
+
+Figure 18. Sorptivity coefficients of the studied SCCs at different curing ages (mm/h<sup>0.5</sup>)
+
+explained by its higher pozzolanic reactions, which have a strong impact on the decreased permeability in SCC.
+
+### Capillary absorption (sorptivity)
+
+The higher the capillary absorption, the more quickly the material is able to be invaded by the liquid in contact. The sorptivity coefficients ( $S$ ) after 24 h of testing are presented for the various SCCs at different ages (7, 14, 28, 90 and 180 d) in Figure 18. According to this figure, the absorption coefficient of concrete containing sand filler (SCCS) is slightly higher than that of the control SCC at all ages of curing. From Figure 18, the capillary absorption coefficient of SCCL is 1.08 and 1.19 times higher than that of SCCM10 and SCCM15 aged 180 d, respectively. The results show that the incorporation of metakaolin has a very beneficial effect on the reduction of capillary absorption of SCCs. On the other hand, this reduction is greater when the additional content is increased.
+
+### Resistance to chloride penetration
+
+The chloride ions penetrate into concrete and cause, from a certain concentration in the pore solution, at the reinforcements, the local destruction of the passivation film and the initiation of localised corrosion. In general, the chloride in the normal case does not directly effect on all the damage of
+
+with respect to permeability. The penetration of water in concrete can cause physical and chemical damage. Water as a solvent is able to dissolve many cementitious components. Many ions cause damage in concrete by the penetration of water in concrete. For this reason, the penetration of water in concrete can be used as an indicator in the study of concrete durability. The results of the measurement of water penetration are shown in Figure 17. This figure shows that the substitution of 10 and 15% Portland cement with metakaolin leads to a reduction in the penetration depth of the water and thus to the reduction of the water permeability. The maximum and minimum water penetration depth in the SCCs studied after all ages of hardening was obtained for SCCS and SCCM15, respectively. The depth of water penetration of the control SCC was 1.39, 1.45, 1.47, 1.67 and 2.5 times higher compared to that of the SCCM15 at 7, 14, 28, 90 and 180 d, respectively. By contrast, the water penetration depth of the control concrete is 1.56, 1.66, 1.8, 2.05 and 2.47 times lower than that of the SCCs at 7, 14, 28, 90 and 180 d, respectively. According to the results given in Figure 17, the SCC containing 15% metakaolin, SCCM15, exhibits the best performance. This can be
+
+#### PROOFS
+
+**Q40** concrete (Dhir *et al.*, 1990; McCarter *et al.*, 1992). The exposure of concrete to chloride has two main sources: sea water and icing salts. The penetration of chlorides in concrete is established by sophisticated physical and chemical processes
+
+**Q41** from three sources (De Schutter and Audenaert, 2007):
+
+- The location of the structure. In marine environments, the amount of chloride in contact with the concrete depends on the location of the structure, provided that they are completely submerged or placed in the tidal zone or only in contact with the salt fog. However, in situations such as roads, frequent use of icing salts in very cold weather causes difficulties in calculating the amount of pulverised chloride on the structures.
+- The properties of chloride penetration of the different materials used in the mixture and the age of the concrete.
+- The mechanisms of chloride penetration are not isolated (simple diffusion), but are combined with convection (absorption), chemical and physical connections and interaction of other coexisting ions. The change in temperature, rain and sun introduces variations which should also be taken into account.
+
+The exposure conditions of the structure in its environment are a key factor for the modelling of structures subjected to chloride corrosion. Depending on the type of exposure, different transport mechanisms are considered for ion chlorides (see Figure 19).
+
+## NON-STEADY-STATE DIFFUSION
+
+The results for the penetration depth and chlorides diffusion coefficient in non-steady-state conditions for the SCCs
+
+![Figure 19: Marine environment diagram showing chloride exposure zones. The diagram illustrates a cross-section of a structure in a marine environment. From top to bottom, the zones are: Atmospheric zone (with salt fog exposure), Splash zone, Tidal zone (with high and low tide levels), and Submerged zone (down to the sea base). Chloride concentration C1 is indicated in the atmospheric, splash, and tidal zones. A building is shown in the atmospheric zone.](63e0c22852c26699d0bd095a2d796bab_img.jpg)
+
+Figure 19: Marine environment diagram showing chloride exposure zones. The diagram illustrates a cross-section of a structure in a marine environment. From top to bottom, the zones are: Atmospheric zone (with salt fog exposure), Splash zone, Tidal zone (with high and low tide levels), and Submerged zone (down to the sea base). Chloride concentration C1 is indicated in the atmospheric, splash, and tidal zones. A building is shown in the atmospheric zone.
+
+**Figure 19.** Marine environment (De Schutter and Audenaert, 2007)
+
+studied at 28 d of treatment after 90 and 180 d of immersion in the saline solution are illustrated in Figures 20 and 21, respectively.
+
+The results illustrated in Figures 20 and 21 show that the penetration depth of the chlorides and consequently the apparent diffusion coefficient of the chlorides in the SCC based on sand filler and the control SCC are almost identical. On the other hand, for SCCs with metakaolin, the penetration depth of the chlorides and therefore the apparent diffusion coefficient are much lower compared to those of the control concrete. The positive effect of incorporating metakaolin is undeniable. Furthermore, SCCs containing 15% metakaolin are relatively more resistant to chloride penetration than SCC based on 10% metakaolin.
+
+### FREE-CHLORIDE CONCENTRATION PROFILE
+
+Chlorides exist in concrete in two forms: free and bound. The bound chloride is found in the form of a complex salt such as calcium monochloro-aluminate hydrate; it can also be attached to the C-S-H. It is assumed that bound chloride cannot initiate corrosion. However, free chloride ions, which are highly mobile, have a key role in the corrosion of reinforcements. The content of free chlorides is generally determined by measuring the content of water-soluble chlorides. In this study, the content of water-soluble chlorides was measured on concrete powders obtained from the exposed surface using the
+
+![Figure 20: Bar chart showing the depth of chloride ions penetration in the studied SCCs at 28 d of ageing after 90 and 180 d of immersion in saline solution. The Y-axis is 'Depth of penetration: mm' (0 to 30). The X-axis shows four SCC types: SCCCL, SCCS, SCCM10, and SCCM15. For each type, two bars represent 90 d (green) and 180 d (purple) immersion. Data values are labeled above each bar.](ca04e8493d8a27b6af29fd5dc47a8f27_img.jpg)
+
+| SCC Type | 90 d (mm) | 180 d (mm) |
+|----------|-----------|------------|
+| SCCCL    | 19.3      | 25         |
+| SCCS     | 19.5      | 25.5       |
+| SCCM10   | 14.25     | 19.35      |
+| SCCM15   | 13        | 16.6       |
+
+Figure 20: Bar chart showing the depth of chloride ions penetration in the studied SCCs at 28 d of ageing after 90 and 180 d of immersion in saline solution. The Y-axis is 'Depth of penetration: mm' (0 to 30). The X-axis shows four SCC types: SCCCL, SCCS, SCCM10, and SCCM15. For each type, two bars represent 90 d (green) and 180 d (purple) immersion. Data values are labeled above each bar.
+
+**Figure 20.** Depth of chloride ions penetration in the studied SCCs at 28 d of ageing after 90 and 180 d of immersion in saline solution
+
+![Figure 21: Bar chart showing the chloride diffusion coefficient in SCCs at 28 d of ageing after 90 and 180 d of immersion in saline solution. The Y-axis is 'Diffusion coefficient Dns(dif): x10^-12 m^2/s' (0 to 14). The X-axis shows four SCC types: SCCCL, SCCS, SCCM10, and SCCM15. For each type, two bars represent 90 d (blue) and 180 d (red) immersion. Data values are labeled above each bar.](f7efb346f5ed1518aca05bc982329c1b_img.jpg)
+
+| SCC Type | 90 d (x10 <sup>-12</sup> m <sup>2</sup> /s) | 180 d (x10 <sup>-12</sup> m <sup>2</sup> /s) |
+|----------|---------------------------------------------|----------------------------------------------|
+| SCCCL    | 11.72                                       | 7.86                                         |
+| SCCS     | 11.96                                       | 8.18                                         |
+| SCCM10   | 6.39                                        | 4.71                                         |
+| SCCM15   | 5.32                                        | 3.47                                         |
+
+Figure 21: Bar chart showing the chloride diffusion coefficient in SCCs at 28 d of ageing after 90 and 180 d of immersion in saline solution. The Y-axis is 'Diffusion coefficient Dns(dif): x10^-12 m^2/s' (0 to 14). The X-axis shows four SCC types: SCCCL, SCCS, SCCM10, and SCCM15. For each type, two bars represent 90 d (blue) and 180 d (red) immersion. Data values are labeled above each bar.
+
+**Figure 21.** Chloride diffusion coefficient in SCCs at 28 d of ageing after 90 and 180 d of immersion in saline solution
+
+#### PROOFS
+
+device explained in the section ‘Test method’. The profiles of the free chlorides measured in the concrete are plotted in Figure 22.
+
+The results presented in Figure 22 show that the SCCs containing metakaolin have lower penetration depths of the chlorides compared to the control concrete, which is in agreement with the colorimetric measurements. The chloride penetration profiles deduced from water-soluble distance from surface are higher than those measured using a colorimetric method based on silver nitrate solution for diffusion in non-steady state. This can be explained by the lesser sensitivity of the colorimetric method to the low values of chloride content and probably also to the possible ingress of chloride into the sound zone of the sample during the conservation time between the end of the diffusion test and the measurement of water-soluble chloride. These results are in agreement with the results of the capillary absorption measurements, which were found to be higher for the control concrete compared to the mixtures with pozzolan at all ages of curing. The higher capillary absorption indicates a greater connected porosity and consequently a higher free-chloride content in the concrete.
+
+### NON-STEADY-STATE MIGRATION
+
+The aim of this part of the experimental study is to evaluate the effect of sand filler and metakaolin used on the evolution of the chloride migration coefficient in the four treated SCCs. The cure period effect is also taken into account by considering different conservation ages: 3, 7, 14, 28, 90 and 180 d. The evolution of the migration coefficient of the chlorides during the maturation time for the different SCCs is shown in Figure 23.
+
+According to the results illustrated in Figure 23, the SCC with sand filler behaves in a very similar way to the control concrete. On the other hand, the evolution of this coefficient over time is different in the case of SCCs with metakaolin. On very short terms (3 d), SCCs with metakaolin have higher values compared to control concrete. This is due to their greater porosity. However, the migration coefficient of these SCCs will quickly drop and then be lower than that of the control concrete. At the age of 180 d, the migration coefficient of the SCCM10 and SCCM15 is 1.5 and 1.9 times lower, respectively, than that of the control SCC. Moreover, Figure 23 shows the curing effect on the decrease in the chlorides migration coefficient. In this study, the positive influence of metakaolin in reducing the chloride penetration is in agreement with the results obtained by Kim *et al.* (2007) and Ramezaniapour and Bahrami (2012). A very rapid decrease is observed in the mixtures with metakaolin whereas this decrease is slower and less important in the case of the control SCC and the SCC containing sand filler. This result can be explained at least partially by the low porosity, as can be expected from the capillary absorption results. Another explication for the positive effect of metakaolin is related to the reactivity of this pozzolan and consequently the consumption of calcium hydroxide, which most likely results in increasing tortuosity and reduction of hydroxide ions in the interstitial solution. Therefore, the ionic concentration in the interstitial solution decreases. Consequently, the conductivity and penetration of chloride ions will decrease.
+
+The values obtained at 180 d makes it possible to classify the control concrete and the SCC containing metakaolin with good resistance against the penetration of chlorides according
+
+![Figure 22: Water-soluble chloride penetration profile in the different studied SCCs. The graph plots the concentration of water-soluble chloride (in %) on the y-axis (0 to 0.8) against the water soluble distance from the surface (in m) on the x-axis (0 to 0.040). Four data series are shown: SCCL (blue line with square markers), SCCS (brown line with circle markers), SCCM10 (green line with triangle markers), and SCCM15 (pink line with diamond markers). All series show a decreasing trend in chloride concentration as distance from the surface increases. SCCS has the highest concentration at the surface, followed by SCCL, SCCM10, and SCCM15. The penetration depth (where concentration reaches near zero) is greatest for SCCS and smallest for SCCM15.](ae05c5a58b4f9ae5751c216b280b0f72_img.jpg)
+
+| Water soluble distance from surface (m) | SCCL (%) | SCCS (%) | SCCM10 (%) | SCCM15 (%) |
+|-----------------------------------------|----------|----------|------------|------------|
+| 0.003                                   | 0.63     | 0.68     | 0.61       | 0.52       |
+| 0.006                                   | 0.59     | 0.63     | 0.48       | 0.41       |
+| 0.009                                   | 0.55     | 0.58     | 0.37       | 0.33       |
+| 0.012                                   | 0.49     | 0.52     | 0.30       | 0.27       |
+| 0.015                                   | 0.42     | 0.45     | 0.24       | 0.22       |
+| 0.018                                   | 0.35     | 0.38     | 0.18       | 0.17       |
+| 0.021                                   | 0.27     | 0.31     | 0.14       | 0.14       |
+| 0.024                                   | 0.19     | 0.24     | 0.09       | 0.09       |
+| 0.027                                   | 0.13     | 0.17     | 0.05       | 0.04       |
+| 0.030                                   | 0.11     | 0.11     | 0.03       | 0.02       |
+| 0.033                                   | 0.08     | 0.08     | 0.02       | 0.01       |
+| 0.036                                   | 0.06     | 0.06     | 0.01       | 0.005      |
+| 0.040                                   | 0.04     | 0.04     | 0.005      | 0.002      |
+
+Figure 22: Water-soluble chloride penetration profile in the different studied SCCs. The graph plots the concentration of water-soluble chloride (in %) on the y-axis (0 to 0.8) against the water soluble distance from the surface (in m) on the x-axis (0 to 0.040). Four data series are shown: SCCL (blue line with square markers), SCCS (brown line with circle markers), SCCM10 (green line with triangle markers), and SCCM15 (pink line with diamond markers). All series show a decreasing trend in chloride concentration as distance from the surface increases. SCCS has the highest concentration at the surface, followed by SCCL, SCCM10, and SCCM15. The penetration depth (where concentration reaches near zero) is greatest for SCCS and smallest for SCCM15.
+
+Figure 22. Water-soluble chloride penetration profile in the different studied SCCs
+
+#### PROOFS
+
+![Figure 23: Bar chart showing the migration coefficient of different mixes (SCCL, SCCS, SCCM10, SCCM15) at different ages (3, 7, 14, 28, 90, 180 days). The y-axis is the migration coefficient D_mig in units of 10^-12 m^2/s. The values generally decrease with age for all mixes.](0332672e127cd13bb6d2fc8d1e27bfa2_img.jpg)
+
+|        | 3     | 7     | 14    | 28    | 90    | 180  |
+|--------|-------|-------|-------|-------|-------|------|
+| SCCL   | 25.47 | 21.39 | 18.07 | 14.57 | 9.47  | 7.07 |
+| SCCS   | 26.77 | 22.67 | 19.57 | 16.49 | 10.77 | 8.07 |
+| SCCM10 | 27.47 | 22.97 | 16.77 | 13.27 | 7.37  | 4.73 |
+| SCCM15 | 31.07 | 19.77 | 14.37 | 10.47 | 5.56  | 3.77 |
+
+Figure 23: Bar chart showing the migration coefficient of different mixes (SCCL, SCCS, SCCM10, SCCM15) at different ages (3, 7, 14, 28, 90, 180 days). The y-axis is the migration coefficient D\_mig in units of 10^-12 m^2/s. The values generally decrease with age for all mixes.
+
+Figure 23. Migration coefficient of different mixes at different ages
+
+![Figure 24: Bar chart showing the initial current (mA) of different mixes (SCCL, SCCS, SCCM10, SCCM15) at different ages (3, 7, 14, 28, 90, 180 days). The y-axis is the initial current in mA. The values generally decrease with age for all mixes.](bafe3c344aef7f6f79dab49c9eca89a9_img.jpg)
+
+|        | 3      | 7     | 14     | 28 | 90    | 180   |
+|--------|--------|-------|--------|----|-------|-------|
+| SCCL   | 132    | 125.5 | 110    | 86 | 51.33 | 37    |
+| SCCS   | 142.33 | 133   | 118    | 95 | 57.33 | 43    |
+| SCCM10 | 155    | 125   | 100.33 | 74 | 43    | 29    |
+| SCCM15 | 196.5  | 113.5 | 90     | 66 | 34    | 20.67 |
+
+Figure 24: Bar chart showing the initial current (mA) of different mixes (SCCL, SCCS, SCCM10, SCCM15) at different ages (3, 7, 14, 28, 90, 180 days). The y-axis is the initial current in mA. The values generally decrease with age for all mixes.
+
+Figure 24. Initial current of different mixes at different ages due to RCMT apparatus
+
+to the classification given by Tange Jepsen *et al.* (2001) and indicated as follows
+
+- $D < 2 \times 10^{-12} \text{ m}^2/\text{s}$ : very good resistance against the penetration of chlorides
+- $D < 8 \times 10^{-12} \text{ m}^2/\text{s}$ : good resistance against the penetration of chlorides
+- $D < 16 \times 10^{-12} \text{ m}^2/\text{s}$ : moderate resistance against chloride penetration
+- $D > 16 \times 10^{-12} \text{ m}^2/\text{s}$ : not suitable for an aggressive environment.
+
+The SCC with sand filler is also considered to have almost good resistance to chloride penetration at the same maturity of 180 d.
+
+The quality of the concrete can also be assessed by measuring the current that passes when applying 30 V across the sample. This means that the greater the current, the lower the resistance of the concrete to the penetration of chloride ions. The amount of initial current of different mixes at different ages due to RCMT [Rapid Chloride Migration Test] apparatus is presented in Figure 24. According to these results, the amount of initial current in the SCC
+
+#### PROOFS
+
+![Figure 25: Scatter plot showing the evolution of initial current (mA) versus the migration coefficient (Dnssm · 10^-12 m^2/s). The data points show a strong positive linear correlation, with a regression line y = 5.76x and R^2 = 0.99.](0a8d173734e4e46c344178e8d21bcbc3_img.jpg)
+
+Figure 25: Scatter plot showing the evolution of initial current (mA) versus the migration coefficient (Dnssm · 10^-12 m^2/s). The data points show a strong positive linear correlation, with a regression line y = 5.76x and R^2 = 0.99.
+
+**Figure 25.** Evolution of initial current according to migration coefficient of the studied SCCs
+
+![Figure 26: Bar chart showing the depth of chloride ions penetration (mm) in SCCs at age of 90 d after 90 d of immersion and tidal in saline solution. The chart compares four mixtures: SCCL, SCCS, SCCM10, and SCCM15. For each mixture, two bars represent Immersion (green) and Tidal (purple) conditions. The values are: SCCL (15.3, 16.43), SCCS (15.6, 16.8), SCCM10 (12.3, 14.2), and SCCM15 (11.3, 12.5).](1145fc59efdc7dacc8d3c715d7ff3248_img.jpg)
+
+Figure 26: Bar chart showing the depth of chloride ions penetration (mm) in SCCs at age of 90 d after 90 d of immersion and tidal in saline solution. The chart compares four mixtures: SCCL, SCCS, SCCM10, and SCCM15. For each mixture, two bars represent Immersion (green) and Tidal (purple) conditions. The values are: SCCL (15.3, 16.43), SCCS (15.6, 16.8), SCCM10 (12.3, 14.2), and SCCM15 (11.3, 12.5).
+
+**Figure 26.** Depth of chloride ions penetration in SCCs at age of 90 d after 90 d of immersion and tidal in saline solution
+
+containing sand filler is greater than in the other formulations. From 7 d of cure, the initial current passed in SCCM15 is lower than in the other mixtures. It can be justified because the 15% substitution of metakaolin in SCC using pozzolanic reaction can create a denser microstructure by converting continuous pores to discontinuous pores. Figure 25 shows that there is a direct relationship between the migration coefficient and the initial current. The initial current measurement appears to be a good indicator of sustainability, which can be directly related to the migration coefficient.
+
+## RESISTANCE TO CHLORIDE PENETRATION IN IMMERSION AND TIDAL CONDITIONS
+
+Numerous other investigations have been carried out on the penetration of chloride ions in the vicinity of seashores and ports (Bermudez and Alaejos, 2010; Conciatori *et al.*, 2008). It is well known that Kuzel's salt ( $3\text{CaO} \cdot \text{Al}_2\text{O}_3 \cdot 0.5\text{CaSO}_4 \cdot 0.5\text{CaCl}_2 \cdot 10(11)\text{H}_2\text{O}$ ) and Friedel's salt ( $3\text{CaO} \cdot \text{Al}_2\text{O}_3 \cdot \text{CaCl}_2 \cdot 10\text{H}_2\text{O}$ ) can be formed when the chloride ions present during cement hydration continues. When the chloride ions react with C3A, Friedel's salt is formed. Also, the reaction of the chloride ion with C4AF leads to the formation of Kuzel's salt. In order to evaluate the studied SCCs' resistance to chloride penetration in the marine environment, two different conditions of exposure were considered and experimentally simulated: tidal and immersion.
+
+The immersion condition was stimulated by the total immersion of the SCC samples in saline solution. The tidal condition was stimulated by imposing wetting and drying cycles as explained previously. At the end of the tests, after 90 d of ageing, the penetration depth of the chloride ions in all formulations was determined for both immersion and tidal conditions. The results are shown in Figure 26 and illustrated in Figure 27. The penetration depth of the chlorides in all mixtures is higher under tidal conditions than immersion conditions due to the drying of the surface of the concrete. Its value for the SCCL, SCCS, SCCM10 and SCCM15 is
+
+respectively 1.07, 1.08, 1.15 and 1.11 times higher under the wetting-drying conditions compared to the immersion conditions. This increase in chloride penetration should be higher under more severe drying conditions as in the case of the presence of wind and sun. The mixtures with metakaolin show better resistance to chloride penetration, and this under both tidal and immersion conditions, which shows the positive effect of the use of metakaolin. In this study, the results showing the increase in resistance of SCCs containing metakaolin in marine environments are in good agreement with the experimental results of research studies performed on concrete blended with metakaolin in a seawater environment, as presented, for example, by Duan *et al.* (2015).
+
+Q45
+
+In fact, chloride penetration should be greater in tidal conditions than in immersion conditions, based on the following two points:
+
+- The increase of concrete's diffusion speed rate: in this situation, the saline solution penetrates in concrete through capillary suction by means of the drying and wetting of the concrete. As such, the humidity and chloride ions increase inside the concrete, causing the chloride ion diffusion speed to increase.
+- The increase of concrete's demolition rate: in this situation, due to the lack of humidity in tidal zones, saline crystals appear on the surface of concrete samples resulting in increased internal stress and micro-crack. This chloride ion penetration increase can be much greater when the hard drying conditions are magnified by wind and/or sun (Samimi *et al.*, 2017).
+
+### Electrical resistivity
+
+Electrical resistivity is one of the main indicators of the durability of cementitious materials. In general, high electrical resistivity is correlated with a high resistance to chloride penetration and consequently a high resistance to corrosion.
+
+#### PROOFS
+
+![Figure 27: Chloride penetration depth of SCCs samples after 90 d of testing, highlighted using silver nitrate solution. The figure shows eight cross-sections of concrete samples arranged in two rows of four. The top row shows samples in immersion conditions: SCCL, SCC, SCCM 10, and SCCM 15. The bottom row shows samples in tidal conditions: SCCL, SCC, SCCM 10, and SCCM 15. In all cases, a blue line highlights the chloride penetration depth, which is significantly deeper in the tidal conditions compared to immersion conditions, and deeper in the control sample (SCCL) compared to the metakaolin-modified samples (SCCM 10 and SCCM 15).](555df5c0300cb1fca5dc028fec5ec6be_img.jpg)
+
+Figure 27: Chloride penetration depth of SCCs samples after 90 d of testing, highlighted using silver nitrate solution. The figure shows eight cross-sections of concrete samples arranged in two rows of four. The top row shows samples in immersion conditions: SCCL, SCC, SCCM 10, and SCCM 15. The bottom row shows samples in tidal conditions: SCCL, SCC, SCCM 10, and SCCM 15. In all cases, a blue line highlights the chloride penetration depth, which is significantly deeper in the tidal conditions compared to immersion conditions, and deeper in the control sample (SCCL) compared to the metakaolin-modified samples (SCCM 10 and SCCM 15).
+
+**Figure 27.** Chloride penetration depth of SCCs samples after 90 d of testing, highlighted using silver nitrate solution: left: in immersion conditions; right: in tidal conditions
+
+The results of electrical resistivity for the different mixtures are presented in Figure 28. This figure clearly shows the very significant influence of metakaolin on the increase in electrical resistivity at different ages: 3, 7, 14, 28, 90 and 180 d. This increase is more remarkable when the percentage of metakaolin addition is increased. This may be related to the pozzolanic reaction, which leads to a dense structure and a lower concentration of  $\text{OH}^-$  in the interstitial solution. This fact ultimately increases the electrical resistivity and improves the durability of the concrete against the penetration of chlorides. For SCC containing sand filler, the electrical resistivity is always lower than that of the control concrete. According to Figure 28, the age of the concrete has a positive influence on the increase of the electrical resistivity, which is predictable due to the further hydration of the binder. However, this increase is greater when metakaolin is used.
+
+The electrical resistivity in concrete increases when the chloride migration coefficient decreases. This can be clearly observed in Figure 29. According to the relation between electrical resistivity and the chloride migration coefficient, it can be concluded that there is a close relationship between the two last properties. These results are in good agreement with the experimental results of previous studies performed on concrete composites based on various supplementary materials (Ramezaniapour and Bahrami, 2012).
+
+## Conclusion
+
+Based on the obtained results from this experimental study performed on a reference SCC with limestone filler (SCCL), two SCC composites with limestone filler and 10% and 15% metakaolin substitution (SCCM10 and SCCM15, respectively), and one other SCC composite based on sand filler (SCCS) instead of limestone, the following conclusions can be drawn:
+
+- (1) The results of the mineralogical analysis showed that the studied metakaolin is composed of a mixture containing
+
+![Figure 28: Evolution of the electrical resistivity with curing time. This is a log-log plot showing Electrical resistivity (kΩ·cm) on the y-axis (0 to 80) versus Log: d (days) on the x-axis (1 to 1000). Four data series are shown: SCCL (black squares), SCCS (red circles), SCCM10 (green triangles), and SCCM15 (magenta diamonds). All series show an increasing trend in resistivity over time, with SCCM15 showing the highest resistivity and SCCS the lowest.](02ab1c6abcb5a2d487a30d019a5454b6_img.jpg)
+
+Figure 28: Evolution of the electrical resistivity with curing time. This is a log-log plot showing Electrical resistivity (kΩ·cm) on the y-axis (0 to 80) versus Log: d (days) on the x-axis (1 to 1000). Four data series are shown: SCCL (black squares), SCCS (red circles), SCCM10 (green triangles), and SCCM15 (magenta diamonds). All series show an increasing trend in resistivity over time, with SCCM15 showing the highest resistivity and SCCS the lowest.
+
+**Figure 28.** Evolution of the electrical resistivity with curing time
+
+![Figure 29: Evolution of the electrical resistivity according to migration coefficient. This is a scatter plot with a fitted curve. The y-axis is Electrical resistivity: kΩ·cm (0 to 80) and the x-axis is D_nssm: ×10⁻¹² m²/s (0 to 35). The data points (green circles) show a decreasing trend in resistivity as the migration coefficient increases. A fitted exponential decay curve is shown with the equation y = 61.55e⁻⁰.⁰⁷x and R² = 0.91.](a284577b7055c6a4c93ec988330f1e4e_img.jpg)
+
+Figure 29: Evolution of the electrical resistivity according to migration coefficient. This is a scatter plot with a fitted curve. The y-axis is Electrical resistivity: kΩ·cm (0 to 80) and the x-axis is D\_nssm: ×10⁻¹² m²/s (0 to 35). The data points (green circles) show a decreasing trend in resistivity as the migration coefficient increases. A fitted exponential decay curve is shown with the equation y = 61.55e⁻⁰.⁰⁷x and R² = 0.91.
+
+**Figure 29.** Evolution of the electrical resistivity according to migration coefficient
+
+glass phases as well as mineral phases such as quartz and anorthite.
+
+- (2) The results of the fresh characterisation showed that the substitution of 10 and 15% Portland cement with metakaolin as well as the total substitution of the limestone filler by sand filler makes it possible to obtain stable SCCs with good capacities of filling without blocking.
+
+#### PROOFS
+
+- (3) The results of the mechanical characterisation of the four SCCs showed that the total substitution of the limestone filler by sand filler makes it possible to obtain a SCC with better mechanical resistances compared to the control SCC. This is true up to 90 d of maturation; beyond this, the resistance stabilises for the concrete with sand filler but continues to increase for the control SCC based on limestone filler.
+- (4) The results also showed that the substitution of 10% Portland cement by metakaolin reduces the resistance in the very short term (from 1 to 28 d), but from 90 d of maturation the compressive strength is superior to that of the control concrete. On the other hand, the SCC containing 15% of the metakaolin shows a higher compressive strength from 7 d of cure in comparison with the other formulations. This was confirmed by the measurements of evaporable water and non-evaporable water content.
+- (5) The results relating to the compressive strength and porosity are coherent – namely, that the more compact the matrix is, which would be due to the granular skeleton (sand filler) or the pozzolanic reaction (metakaolin), the greater the compressive strength and the more the absorption after immersion or after immersion/boiling and permeable pore decreases.
+- Q46 (6) The results of capillary absorption show that the incorporation of metakaolin has a very beneficial effect on the reduction of capillary absorption. On the other hand, this reduction is greater with the increase in the addition content. The depth of penetration of the water is thus minimal in the case of the presence of metakaolin and maximal in the case of sand filler.
+- (7) The SCC with sand filler behaves in a way very similar to the control concrete with values of migration coefficient that are almost identical to 90 and 180 d. On the other hand, the evolution of this coefficient over time is different in the case of SCCs with metakaolin. At very short terms (3 d), the SCCs with metakaolin exhibit higher values of migration coefficient compared to the control concrete. However, the migration coefficient of these SCCs will quickly drop and then be lower than that of the control concrete.
+- (8) The penetration depth of the chlorides in all mixtures is higher under tidal than immersion conditions due to the drying of the surface of the concrete. Mixtures with metakaolin show much better resistance to chloride penetration than control concrete and SCC with sand filler in both tidal and immersion conditions, which shows the positive effect of the use of metakaolin.
+
+would like to thank Ms Minoo Shahrokhi for her assistance with some laboratory measurements. The authors acknowledge the physique center of Shiraz University for its help Q47 in microstructure observations and the Mana Peysanjesh Consulting Engineering Laboratory for their authorisation to use apparatus.
+
+## REFERENCES
+
+- AFGC (2002). Interim recommendations for use of Self-Compacting Concrete, Association Française de Génie Civil.
+- AFGC 2000, Association Française de Génie Civil, « Bétons autopléants-Recommendations provisoires », Annales du bâtiment et des travaux publics, juin 2000.
+- AFPC-AFREM., « Méthodes recommandées pour la mesure des grandeurs associées à la durabilité », Compte-rendu des journées techniques AFPC-AFREM « Durabilité des bétons », Toulouse, 1997.
+- Ahmadi B, Sobhani J, Shekarchi M and Najimi M (2014) Transport properties of ternary concrete mixtures containing natural zeolite with silica fume or fly ash. *Magazine of Concrete Research*, 66(3): 150-158.
+- Alanazi H, Yang M, Zhang D and Gao Z (2017) Early strength and durability of metakaolin-based geopolymer concrete. *Magazine of Concrete Research*, 69(1), 46-54.
+- Anissa Bessa, J.P.B.L. Evaluation de la contribution liante des additions minérales à la porosité, à la résistance en compression et la durabilité des mortiers. XXIIIème Rencontres Universitaires de Génie Civil- Ville & Génie Civil, 2004.
+- Assié S., «Durabilité des bétons autopléants», Thèse de doctorat, INSA Toulouse, 2004.
+- ASTM C 1543-02, Standard Test Method for Determining the Penetration of Chloride Ion into Concrete by Ponding.
+- ASTM C 1621/C 1621M., Standard Test Method for Passing Ability of Self-Consolidating Concrete by J-Ring.
+- ASTM C 642 – 97, Standard Test Method for Density, Absorption, and Voids in Hardened Concrete.
+- ASTM, C., 2013. 511:Specification for Moist Cabinets, Moist Rooms, and Water Storage Tanks Used in the Testing of Hydraulic Cements and Concretes'. ASTM International, Pennsylvania.
+- Badogiannis E and Tsvilis S (2009) Exploitation of poor Greek kaolins: durability of metakaolin concrete. *Cement and Concrete Composites*, 31(2): 128-133.
+- Baroghel-Bouny V, Belin P, Mautzsch M, Henry D (2007) AgNO<sub>3</sub> spray tests: advantages, weaknesses, and various applications to quantify chloride ingress into concrete. Part 2: Non-steady-state migration tests and chloride diffusion coefficients. *Materials and structures* 40(8):783–799.
+- Bermudez M.A, Alaejos P (2010) Models for chloride diffusion coefficients of concrete in tidal zone. *ACI Mater J*, 107, 3–11.
+- Bermudez, M.A. and Alaejos, P., 2010. Models for Chloride Diffusion Coefficients of Concretes in Tidal Zone. *ACI Materials Journal*, 107(1).
+- Bessa-Badreddine, A., 2004. Etude de la contribution des additions minérales aux propriétés physiques, mécaniques et de durabilité des mortiers (Doctoral dissertation, Thèse de doctorat de l'université de Cergy Pontoise).
+
+## Acknowledgements
+
+The authors would like to specifically thank Mr Rahmatolah Hakimi, President of the Imen Rah Consulting Engineers Company for financial support of this research. The authors
+
+### PROOFS
+
+- BS 8110: part1: 1997, building and civil engineering structures, to subcommittee B/525/2, structural use of concrete.
+- BS EN206-1, European standards for concrete.
+- BSI (2009) BS EN 12390-8: 2012: Testing hardened concrete. Depth of penetration of water under pressure. BSI, London, UK.
+- Build, N., 1999. 492. Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments.
+- Caldarone, M. A, Gruber K. A and Burg R. G (1994) High reactivity metakaolin (HRM): a new generation mineral admixture for high performance concrete. *Concrete International* 16(11): 37-41.
+- Conciatori D, Sadouki H and Brühwiler E (2008) Capillary suction and diffusion model for chloride ingress into concrete. *Cement and Concrete Research* 38(12): 1401-1408.
+- De Larrard F (1999) Concrete mixture proportioning: a scientific approach. CRC Press.
+- De Schutter G and Audeaert K (2007). Durability of self-compacting concrete, State-of-the-art report of RILEM Technical Committee 205-DSC, RILEM Report 38.
+- Deby F (2010) Rapport de synthèse sur les mesures de migration des chlorures. LMDC/INSA-Univ. Toulouse, 2010.
+- Dhir, R.K., Jones, M.R., Ahmed, H.E.H. and Seneviratne, A.M.G., 1990. Rapid estimation of chloride diffusion coefficient in concrete. *Magazine of Concrete Research*, 42(152), pp.177-185. <https://doi.org/10.1680/macr.1990.42.152.177>
+- Dinakar P, Sahoo P.K and Sriram G (2013) Effect of metakaolin content on the properties of high strength concrete. *International Journal of Concrete Structures and Materials* 7(3): 215-223.
+- Duan P, Zhou W and Yan C (2015) Investigation of pore structure and ITZ of concrete blended with mineral admixtures in a seawater environment. *Magazine of Concrete Research* 67(15): 812-820
+- Dubey A and Bantia N (1998) Influence of high-reactivity metakaolin and silica fume on the flexural toughness of high-performance steel fiber reinforced concrete. *Materials Journal* 95(3): 284-292.
+- EFNARC, S., 2002. Guidelines for self-compacting concrete. London, UK: Association House, 32, p.34.
+- Florida Method of Test for Concrete Resistivity as an Electrical Indicator of its Permeability, FM 5-578.
+- Gilan, S.S., Jovein, H.B. and Ramezaniapour, A.A., 2012. Hybrid support vector regression-particle swarm optimization for prediction of compressive strength and RCPT of concretes containing metakaolin. *Construction and Building Materials*, 34, pp.321-329. <https://doi.org/10.1016/j.conbuildmat.2012.02.038>
+- Güneyisi, E., Gesoğlu, M., Karaoğlu, S. and Mermerdaş, K., 2012. Strength, permeability and shrinkage cracking of silica fume and metakaolin concretes. *Construction and Building Materials*, 34, pp.120-130. <https://doi.org/10.1016/j.conbuildmat.2012.02.017>
+- Hassan A. A, Lachemi M and Hossain K. M (2012) Effect of metakaolin and silica fume on the durability of self-consolidating concrete. *Cement and concrete composites*. 34(6): 801-807.
+- Hubertova, M. and Hela, R., 2007. The effect of metakaolin and silica fume on the properties of lightweight self consolidating concrete. *Special Publication*, 243, pp.35-48.
+- Kannan, V. and Ganesan, K., 2014. Synergic Effect of Pozzolanic Materials on the Structural Properties of Self-Compacting Concrete. *Arabian Journal for Science and Engineering*, 39(4), pp.2601-2609.
+- Khatib J.M and Clay R.M (2004) Absorption characteristics of metakaolin concrete. *Cement and Concrete Research*. 34(1); 19-29.
+- Kim H.S, Lee S.H, Moon H.Y (2007) Strength properties and durability aspects of high strength concrete using Korean metakaolin. *Construction and Building Materials* 21(6); 1229-37.
+- MCarter, W.J., Ezirim, H. and Emerson, M., 1992. Absorption of water and chloride into concrete. *Magazine of Concrete Research*, 44(158), pp.31-37.
+- Najimi, M., Sobhani, J., Ahmadi, B. and Shekarchi, M., 2012. An experimental study on durability properties of concrete containing zeolite as a highly reactive natural pozzolan. *Construction and Building Materials*, 35, pp.1023-1033. <https://doi.org/10.1016/j.conbuildmat.2012.04.038>
+- Okamura H and Ouchi M (2003) Self-compacting concrete. *Journal of advanced concrete technology*. 1(1); 5-15. Pera, J., Husson, S. and Guilhot, B., 1999. Influence of finely ground limestone on cement hydration. *Cement and Concrete Composites*, 21(2), pp.99-105. [https://doi.org/10.1016/S0958-9465\(98\)00020-1](https://doi.org/10.1016/S0958-9465(98)00020-1)
+- Ramezaniapour, A.A. and Jovein, H.B., 2012. Influence of metakaolin as supplementary cementing material on strength and durability of concretes. *Construction and Building materials*, 30, pp.470-479. <https://doi.org/10.1016/j.conbuildmat.2011.12.050>
+- Rozière, E., 2007. Etude de la durabilité des bétons par une approche performantielle (Doctoral dissertation, Nantes).
+- Sadrmostazi, A., Tahmouresi, B. and Kohani Khoshkbijari, R., 2017. Effect of fly ash and silica fume on transition zone, pore structure and permeability of concrete. *Magazine of Concrete Research*, pp.1-14. <https://doi.org/10.1680/jmacr.16.00537>
+- Samimi, K., Kamali-Bernard, S., Maghsoudi, A.A., Maghsoudi, M. and Siad, H., 2017. Influence of pumice and zeolite on compressive strength, transport properties and resistance to chloride penetration of high strength self-compacting concretes. *Construction and Building Materials*, 151, pp.292-311. <https://doi.org/10.1016/j.conbuildmat.2017.06.071>
+- San Nicolas, R., Cyr, M. and Escadeillas, G., 2014. Performance-based approach to durability of concrete containing flash-calcined metakaolin as cement replacement. *Construction and Building Materials*, 55, pp.313-322. <https://doi.org/10.1016/j.conbuildmat.2014.01.063>
+- Siddique R, Klaus J (2009) Influence of metakaolin on the properties of mortar and concrete: a review. *Appl Clay Science* 43(3); 392-400. Standard Practice for Making and Curing Concrete Test Specimens in the Field.
+- Tange Jepsen, M., Mathiesen, D., Munch-Petersen, C. and Bager, D., 2001, October. Durability of resource saving "green" types of concrete. In *Proceedings of the FIB-symposium "concrete and environment"*, Berlin.

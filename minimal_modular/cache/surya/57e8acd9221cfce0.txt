@@ -1,0 +1,473 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+# Combined effects of recycled aggregate and fly ash towards concrete sustainability
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Kyuhun Kim<sup>a</sup>, Myoungsu Shin<sup>a,\*</sup>, Soowon Cha<sup>b</sup>
+
+<sup>a</sup>School of Urban and Environmental Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan, Republic of Korea
+
+<sup>b</sup>Department of Civil and Environmental Engineering, University of Ulsan, Ulsan, Republic of Korea
+
+## HIGHLIGHTS
+
+- The higher ratio of recycled aggregate resulted in the better flowability of concrete.
+- Recycled aggregate concrete with fly ash presented slightly lower yield stress, but much lower plastic viscosity.
+- Fly ash caused only a minor reduction in the strength of recycled aggregate concrete.
+- Recycled aggregate concrete with fly ash showed much higher chloride resistance than that without fly ash.
+
+## ARTICLE INFO
+
+*Article history:*  
+Received 7 March 2013  
+Received in revised form 6 June 2013  
+Accepted 15 July 2013  
+Available online 9 August 2013
+
+*Keywords:*  
+Recycled aggregate  
+Fly ash  
+Rheology  
+Strength  
+Chloride diffusion coefficient  
+ICAR Rheometer
+
+## ABSTRACT
+
+The recycling of demolished concrete has been emerging as a sustainable solution to warrant the reduction of construction wastes, as well as to prevent the depletion of natural resources from growing construction demand. Nevertheless, some key factors that would affect the properties of recycled aggregate concrete have not been thoroughly investigated, such as the proportion of recycled aggregates, the moisture state of recycled aggregates, and the design compressive strength of concrete. In particular, little research was done on the combined effects of recycled aggregates and fly ash, popularly used as a partial substitution of cement. Given the concerns, this study investigates the effects of such factors on the mechanical and durability properties of recycled aggregate concrete. Eleven cases of concrete mixtures were tested for the rheological properties of fresh concrete, compressive strength, tensile strength, and chloride diffusion coefficient. In general, the higher ratio of recycled aggregates resulted in the better flowability of concrete. Also, the use of fly ash improved the flowability of recycled aggregate concrete. The strength test results showed that the higher ratio of recycled aggregates generally caused the lower compressive and tensile strengths of concrete. However, the cases with 30% recycled aggregates showed only slight compressive strength reductions. Similarly, the use of fly ash caused only small reductions in the compressive strength of recycled aggregate concrete. In contrast, the negative effects of recycled aggregates and fly ash were greater in the tensile strength than in the compressive strength. Lastly, the cases containing fly ash exhibited much higher resistance to chloride penetration, even in the cases with recycled aggregates.
+
+© 2013 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction and background
+
+Climate change, which is often signified by global warming, is one of the most critical global issues that have potential to jeopardize the sustainability of human society. Among many causes, the construction industry is responsible for a major portion of greenhouse gas emission. For example, the production process of cement itself yields approximately 7% of the total CO<sub>2</sub> emission worldwide [1].
+
+Also, construction wastes take nearly 50% of the total solid waste in the US [2], most of which are deposited into landfills that may cause serious environmental pollution problems in both local and global scales. On the other hand, the consumption of aggregates as a construction material has continually increased with universal industrialization and urbanization (e.g., expansion and upgrade of civil infrastructure). Moreover, enhanced legal constraints for the conservation of natural resources have resulted in an imbalance between the demand and supply of aggregates in many countries [3].
+
+To meet the global consensus of sustainable development, technical strategies for ensuring the sustainability of concrete construction have been discussed among the professionals [4–6],
+
+\* Corresponding author. Address: School of Urban and Environmental Engineering, Ulsan National Institute of Science and Technology (UNIST), 100 Banyeon-ri, Eonyang-eup, Ulju-gun, Ulsan 689-798, Republic of Korea. Tel.: +82 52 217 2814.  
+E-mail address: [msshin@unist.ac.kr](mailto:msshin@unist.ac.kr) (M. Shin).
+
+### Nomenclature
+
+|                |                                                    |
+|----------------|----------------------------------------------------|
+| $f'_c$         | design compressive strength of concrete (MPa)      |
+| $\tau$         | shear stress (Pa)                                  |
+| $\tau_0$       | yield stress (Pa)                                  |
+| $\mu$          | plastic viscosity (Pa s)                           |
+| $\dot{\gamma}$ | shear strain rate (1/s)                            |
+| $D$            | non-steady-state migration coefficient ( $m^2/s$ ) |
+| $z$            | absolute value of ion valence (=1 for chloride)    |
+| $F$            | Faraday constant ( $=9.648 \times 10^4$ J/V mol)   |
+| $R$            | gas constant (=8.314 J/K mol)                      |
+
+|                   |                                                                       |
+|-------------------|-----------------------------------------------------------------------|
+| $T$               | average of initial and final temperatures in the anolyte solution (K) |
+| $x_d$             | average chloride penetration depth (m)                                |
+| $t$               | test duration (s)                                                     |
+| $U$               | absolute value of the applied voltage (V)                             |
+| $L$               | thickness of specimen (m)                                             |
+| $\text{erf}^{-1}$ | inverse of error function                                             |
+| $c_d$             | chloride concentration at which the color changes (N)                 |
+| $c_0$             | chloride concentration in the catholyte solution (N)                  |
+
+which suggest saving materials in design, maximizing concrete durability, use of waste or supplementary cementitious materials (e.g., fly ash, and slag), and recycling of concrete. In this study, the last two approaches are investigated: the main objective is to investigate the combined effects of recycled aggregates and fly ash on the mechanical and durability properties of concrete.
+
+The recycling of demolished concrete, which comprises roughly 50% of the total construction waste in South Korea, has been emerging as a sustainable solution to warrant the reduction of construction wastes, as well as to prevent the depletion of natural resources (i.e., stones) from growing construction demand [7,8]. Demolished concrete can be processed into recycled aggregates that may be used as a partial or complete replacement of natural aggregates in concrete production. However, the application of recycled aggregates in concrete products is very limited, because of their inferior qualities to natural aggregates. As shown in Fig. 1 [9], almost 95% of recycled aggregates are used for road embankment, base, pavement, backfill, and such, while applications to concrete products are less than approximately 5% in Korea. Korean Concrete Standard Specifications [10] state that, if the properties and the particle size distribution are satisfied with suggested conditions in Table 3 and Fig. 2, the use of recycled aggregates is allowed within 30% of the total amount of aggregates for concrete products that have the compressive strength of 21–27 MPa.
+
+Recycled aggregate concrete generally shows a lower strength and durability than natural aggregate concrete due to the higher porosity and lower density of recycled aggregates. The Interfacial Transition Zone (ITZ) existing between an aggregate and mortar in concrete is known as a critical factor affecting the overall quality of concrete. Concrete made with recycled aggregates includes old ITZs (between the original virgin aggregates and residual mortar
+
+attached to them) as well as new ITZs. This is presumed to be the primary cause of its inferior properties [11].
+
+Nevertheless, some key factors that would affect the qualities of recycled aggregate concrete have not been thoroughly investigated, such as the proportion of recycled aggregates, the moisture state of recycled aggregates, and the design compressive strength of concrete. In particular, little research was done on the combined effects of recycled aggregates and fly ash that is popularly used as a partial substitution of cement. Given the concerns, this study investigates the effects of such factors on the mechanical and durability properties of recycled aggregate concrete: the rheological properties in the plastic state, compressive and tensile strengths, and chloride penetration resistance of concrete. The main objective of this study is to investigate the combined effects of recycled aggregates and fly ash.
+
+Several studies found that the higher ratio of recycled aggregates had a tendency to increase the slump of fresh concrete [12–14]. Also, Siddique [15] tested with changing the substitution ratio of cement by fly ash up to 50%, and reported that the flowability of concrete enhanced with an increased amount of fly ash. During a slump test, the flow of fresh concrete will stop when the shear stress generated by gravity in the concrete is smaller than the yield stress of the concrete. Based on this theory, there has been much research to find out the correlation between slump and yield stress. According to Wallevik [16], several equations were proposed to elucidate the relationship of the two. However, the rheological properties (e.g., yield stress, and plastic viscosity) of recycled aggregate concrete have not been studied much until now, and may not be measured with the conventional slump tests.
+
+Numerous studies investigated the effect of recycled aggregates on the strength of concrete [17–20], and the results generally agreed that the strength decreased when the ratio of recycled
+
+![Figure 1: A 3D pie chart showing the usage of recycled aggregates in Korea. The largest portion is 'Road embankment and cover' at 68.4%. Other categories include 'Road sub-base' (14.6%), 'Back fill' (8.8%), 'Concrete products' (3.8%), 'Road base' (2.2%), 'Concrete' (1.3%), 'Road pavement' (0.7%), and 'Road bed' (0.2%).](3426682134add2661594007354827650_img.jpg)
+
+| Application               | Percentage |
+|---------------------------|------------|
+| Road embankment and cover | 68.4%      |
+| Road sub-base             | 14.6%      |
+| Back fill                 | 8.8%       |
+| Concrete products         | 3.8%       |
+| Road base                 | 2.2%       |
+| Concrete                  | 1.3%       |
+| Road pavement             | 0.7%       |
+| Road bed                  | 0.2%       |
+
+Figure 1: A 3D pie chart showing the usage of recycled aggregates in Korea. The largest portion is 'Road embankment and cover' at 68.4%. Other categories include 'Road sub-base' (14.6%), 'Back fill' (8.8%), 'Concrete products' (3.8%), 'Road base' (2.2%), 'Concrete' (1.3%), 'Road pavement' (0.7%), and 'Road bed' (0.2%).
+
+Fig. 1. Usage of recycled aggregates in Korea [9].
+
+![Figure 2: A particle size distribution graph showing the percentage of material passing through different sieve sizes (log scale from 0.1 to 10 mm). The graph compares 'Natural coarse aggregate' (solid line with squares), 'Recycled coarse aggregate' (dashed line with circles), and 'Fine aggregate' (dotted line with triangles). A shaded blue area indicates the 'Required range of particle size distribution for recycled coarse aggregate per Korean Concrete Standard Specifications (2009)'.](ff574e13f425f22e763f210fa455aca6_img.jpg)
+
+| Sieve opening (mm) | Natural coarse aggregate (%) | Recycled coarse aggregate (%) | Fine aggregate (%) |
+|--------------------|------------------------------|-------------------------------|--------------------|
+| 10                 | 100                          | 100                           | 100                |
+| 5                  | 95                           | 95                            | 95                 |
+| 2.5                | 85                           | 85                            | 85                 |
+| 1.25               | 70                           | 70                            | 70                 |
+| 0.63               | 50                           | 50                            | 50                 |
+| 0.315              | 30                           | 30                            | 30                 |
+| 0.16               | 10                           | 10                            | 10                 |
+| 0.08               | 5                            | 5                             | 5                  |
+
+Figure 2: A particle size distribution graph showing the percentage of material passing through different sieve sizes (log scale from 0.1 to 10 mm). The graph compares 'Natural coarse aggregate' (solid line with squares), 'Recycled coarse aggregate' (dashed line with circles), and 'Fine aggregate' (dotted line with triangles). A shaded blue area indicates the 'Required range of particle size distribution for recycled coarse aggregate per Korean Concrete Standard Specifications (2009)'.
+
+Fig. 2. Particle size distributions of coarse and fine aggregates used in the tests.
+
+aggregates increased. According to Sim and Park [22], the strength of concrete made with fly ash was smaller than that of concrete without fly ash. Berndt [21] also examined the effect of a partial replacement of cement with fly ash and/or blast furnace slag on the properties of concrete. It was noted that natural aggregate concrete with 50% of cement substituted by blast furnace slag achieved the best performance, while concrete containing fly ash showed a lower strength and durability. Although separate effects of recycled aggregates or fly ash were extensively investigated, little research has assessed their combined effects on the strength of concrete to date.
+
+Berndt [21] examined the effect of recycled aggregates on the chloride diffusion coefficient of concrete. He reported that recycled aggregate concrete was more vulnerable to chloride attack than natural aggregate concrete. Kong et al. [11] also found that the use of recycled aggregates caused a lower resistance to chloride penetration. In addition, Berndt [21] showed that the chloride resistance of concrete was weakened with the use of fly ash. However, the tests were conducted at the age of 28 days only, and no consideration was given to the delayed development of concrete with fly ash.
+
+## 2. Experimental procedures
+
+### 2.1. Test variables
+
+In this study, various properties of recycled aggregate concrete are investigated such as the rheological properties of fresh concrete, compressive strength, tensile strength, and chloride ion diffusion coefficient. The test variables are the ratio of recycled aggregates in the total amount of coarse aggregates, the presence of fly ash as a partial substitution (30%) of cement, the design compressive strength of concrete, and the moisture state of recycled coarse aggregates. A total of eleven cases of concrete mixtures are tested, as summarized in Table 1.
+
+As for the designation of the mixture cases in Table 1, the first letters "N" and "H" indicate that the design compressive strength of concrete is equal to 24 and 40 MPa respectively, which represent normal and high strength concretes in turn. The additional letter "F" means that 30% of the total cement is substituted by fly ash; in the cases without "F", fly ash is not included. Also, "OD" and "SSD" stand for two different moisture states of recycled coarse aggregates: oven-dried and saturated-surface-dried states, respectively. Lastly, the ending number "0", "30", or "100" says the percentage of recycled aggregates in the total amount of coarse aggregates.
+
+### 2.2. Materials
+
+Type I Portland cement is used that has the specific gravity of 3.15 and the fineness of 3312  $\text{cm}^2/\text{g}$ . Fly ash has the specific gravity of 2.14 and the fineness of 3360  $\text{cm}^2/\text{g}$ , and several other properties of fly ash are shown in Table 2. The
+
+**Table 1**  
+Test variables of the eleven mixture cases.
+
+| Mixture case <sup>a,b</sup> | Design compressive strength ( $f_c'$ ) | Moisture state of coarse aggregate <sup>c</sup> | Replacement ratio of recycled aggregate (%) <sup>d</sup> | Use of fly ash (30% of cement) |
+|-----------------------------|----------------------------------------|-------------------------------------------------|----------------------------------------------------------|--------------------------------|
+| N-SSD-0                     | 24 MPa                                 | SSD                                             | 0                                                        | X                              |
+| NF-SSD-0                    |                                        |                                                 | 0                                                        | O                              |
+| NF-SSD-30                   |                                        |                                                 | 30                                                       | X                              |
+| NF-SSD-100                  |                                        |                                                 | 100                                                      | O                              |
+| NF-SSD-100                  |                                        |                                                 | 100                                                      | X                              |
+| N-OD-100                    |                                        | OD                                              | 100                                                      | X                              |
+| H-SSD-0                     | 40 MPa                                 | SSD                                             | 0                                                        | X                              |
+| H-SSD-30                    |                                        |                                                 | 30                                                       | X                              |
+| H-SSD-100                   |                                        |                                                 | 100                                                      | X                              |
+| HF-SSD-100                  |                                        |                                                 | 100                                                      | O                              |
+
+<sup>a</sup> N, H: design compressive strength ( $f_c'$ ) equal to 24, 40 MPa.
+
+<sup>b</sup> F: presence of fly ash as a partial substitution (30%) of cement.
+
+<sup>c</sup> SSD, OD: moisture state of coarse aggregate, Saturated-Surface-Dried, Oven-Dried.
+
+<sup>d</sup> 0, 30, 100: percentage of recycled coarse aggregate in the total amount of coarse aggregate.
+
+properties of coarse and fine aggregates are presented in Table 3. The recycled coarse aggregates used have a lower density and a higher water absorption ratio (equal to approximately 6%) than the natural coarse aggregates. This is likely because of residual mortar existing at the surfaces of recycled aggregates [23], as shown in Fig. 3. The recycled aggregates have a lower density and a higher water absorption ratio than those recommended in Korean Concrete Standard Specifications [10], but they satisfy related requirements specified by RILEM [24] (see Table 3). (Note that the manufacturing process used to convert demolished concrete to recycled aggregates did not deliberately remove attached mortar.)
+
+The particle size distributions of the used aggregates are presented in Fig. 2. The natural coarse aggregates are crushed aggregates (Fig. 3) that have the maximum size of 25 mm. The maximum size of recycled coarse aggregates is also 25 mm, and the particle size distribution satisfies the recommendations in Korean Concrete Standard Specifications [10]. The maximum size of fine aggregates is 10 mm.
+
+### 2.3. Mix proportions
+
+Table 4 summarizes mix proportions for the eleven concrete cases. The water/cement ratio of the mix design was 43% and 32% in the cases of the design compressive strength equal to 24 and 40 MPa, respectively. The percentage of fine aggregate was 42% in all eleven cases. For the cases using fly ash, 30% of the cement was substituted by fly ash. A PC-type super-plasticizer was used to be 0.3% and 1% of the amount of binder in the cases of the design compressive strength of 24 and 40 MPa, respectively.
+
+## 3. Test methods
+
+In this study, various tests for recycled aggregate concrete were performed such as flow curve test, compressive and tensile strength tests, and chloride ion penetration test. Each test method is briefly described in the following.
+
+### 3.1. Flow curve test
+
+In order to investigate effects of the test variables on the rheological properties of concrete, the flow curve test was conducted using the ICAR Rheometer system (Fig. 4). Also, the slump test, followed by ASTM C413, was carried out at the same time. The results from the two tests are compared.
+
+The ICAR Rheometer is a testing system [25] capable of measuring the yield stress and plastic viscosity defined by the Bingham's model [26]. A brief description of the test procedures is in the following. Fresh concrete was added to a 286 mm-diameter container up to a height of 300 mm. Then, a vane with four blades was located at the center of the concrete container (see Fig. 4). Both the diameter and the height of the vane are 127 mm. The vane was rotated at a constant speed of 0.5 rev/s for the breakdown time (about 20 s) in order to maintain the viscosity of the concrete. After the breakdown time, the rheometer measured the rotation speed of the vane and the torque applied to the vane, as the rotation speed was reduced from 0.5 to 0.05 rev/s over 30 s. A total of seven measurements, each at every 5 s for a set of the rotation speed and the torque, were recorded. Using the test results, the linear relationship between the rotation speed and the torque of the vane may be obtained by regression analysis. At last, the yield stress and plastic viscosity of the fresh concrete is estimated according to the Bingham's model represented by:
+
+$$\tau = \tau_0 + \mu \dot{\gamma} \quad (1)$$
+
+Here  $\tau$  is shear stress (Pa),  $\tau_0$  is yield stress (Pa),  $\mu$  is plastic viscosity (Pa s), and  $\dot{\gamma}$  is shear strain rate (1/s).
+
+### 3.2. Compressive and splitting tensile strength tests
+
+Cylindrical specimens for compressive and splitting tensile strength tests were 100 mm in diameter and 200 mm in height, fabricated according to ASTM C943-10. The compressive strength tests were conducted following ASTM C39 at the age of 7, 28, and 91 days. The splitting tensile strength tests followed ASTM C496 at the age of 28 and 91 days.
+
+**Table 2**  
+Properties of fly ash.
+
+| SiO <sub>2</sub> (%) | Water (%) | Loss on ignition (%) | Density (g/cm <sup>3</sup> ) | Blaine fineness (cm <sup>2</sup> /g) | Flow value ratio (%) | Activity index (%) |
+|----------------------|-----------|----------------------|------------------------------|--------------------------------------|----------------------|--------------------|
+| 48.8                 | 0.1       | 3.5                  | 2.14                         | 3360                                 | 101                  | 81                 |
+
+### 3.3. Chloride ion penetration test
+
+The chloride ion penetration resistance is often used as an important indicator to measure the long-term durability of concrete. The tests followed the NT BUILD 492 method [27] to evaluate effects of the test variables on the chloride diffusion coefficient of concrete. This test method is well known as an efficient way of measuring the diffusion coefficient within a short time of about 24 h.
+
+Disk-shaped specimens that are 100 mm in diameter and 50 mm in thickness were installed on a device shown in Fig. 5, and chloride ions were forced to penetrate into the concrete specimens using an electric field for 24 h. After this process, the concrete specimens were split into half, and a silver nitrate solution was sprayed on the split surfaces. The change of color on the sprayed surfaces was observed, and the average chloride penetration depth was estimated. The chloride diffusion coefficient was calculated using the equations below:
+
+$$D = \frac{RT}{zFE} \cdot \frac{x_d - \alpha\sqrt{x_d}}{t} \quad (2)$$
+
+$$E = \frac{U - 2}{L} \quad (3)$$
+
+$$\alpha = 2\sqrt{\frac{RT}{zFE}} \cdot \text{erf}^{-1}\left(1 - \frac{2c_d}{c_0}\right) \quad (4)$$
+
+Here  $D$  is the non-steady-state migration coefficient (m<sup>2</sup>/s),  $z$  is the absolute value of ion valence (=1 for chloride),  $F$  is the Faraday constant (=9.648 × 10<sup>4</sup> J/V mol),  $R$  is the gas constant (=8.314 J/K mol),  $T$  is the average of initial and final temperatures in the anolyte solution (K),  $x_d$  is the average chloride penetration depth (m), and  $t$  is the test duration (s). Also,  $U$  is the absolute value of the applied voltage (V),  $L$  is the thickness of specimen (m),  $\text{erf}^{-1}$  is the inverse of error function,  $c_d$  is chloride concentration at which the color changes (N), and  $c_0$  is chloride concentration in the catholyte solution (N).
+
+## 4. Test results
+
+### 4.1. Rheological properties
+
+The results obtained from the flow curve tests of normal strength concrete ( $f'_c = 24$  MPa) are presented in Figs. 6 and 7. Fig. 6 shows the flow curves of the three concrete mixtures not containing fly ash (N-SSD-0, N-SSD-30, and N-SSD-100), while Fig. 7 shows those of the three concrete mixtures using fly ash (NF-SSD-0, NF-SSD-30, and NF-SSD-100) as a partial substitution (i.e., 30%) of cement. In each figure, the only test variable is the ratio of recycled coarse aggregates. For each mixture case, a variation in the applied torque to rotate the vane at different speeds is illustrated. In general, the lower torque value at a certain rotation speed means the greater flowability.
+
+As shown in Figs. 6 and 7, the use of recycled coarse aggregates appeared to increase the flowability of concrete; that is, it generally resulted in lower torque values. This trend was more evident in the cases containing fly ash (Fig. 7). In the cases not using fly ash (Fig. 6), however, the concrete with 30% recycled coarse aggregates (N-SSD-30) required higher torque values than the concrete with natural aggregates only (N-SSD-0), when the vane rotation speed was faster than about 0.2 rev/s.
+
+In the cases not including fly ash (Fig. 6), the torque values ranged from 3.5 to 7.1 N-m for the considered range of the vane rotation speed. In contrast, for the cases with fly ash (Fig. 7), the torque values ranged from 2.6 to 5.5 N-m, smaller than those without fly ash. This indicates that the use of fly ash generally improved the flowability of fresh concrete.
+
+The measured values of slump are presented in Table 5. The slump of concrete increased when the higher ratio of recycled aggregates was used, and the rate of increase of slump was similar regardless of the presence of fly ash. For example, the concrete with 100% recycled coarse aggregates showed 65–70% higher slump values than the concrete with natural coarse aggregates only (compare N-SSD-100 vs. N-SSD-0, NF-SSD-100 vs. NF-SSD-0). With regard to the effect of fly ash, the cases using fly ash as a 30% substitution of cement showed 45–100% higher slump values than the cases with no fly ash. Therefore, it was concluded that both recycled coarse aggregates and fly ash are helpful in improving the flowability of fresh concrete, as found from the flow curve tests (Figs. 6 and 7).
+
+There are a couple of possible reasons why the use of recycled aggregates improved the flowability of fresh concrete. First, the higher volume of absorbed water in the pores of mortars attached
+
+**Table 3**  
+Properties of aggregates.
+
+| Property of aggregate                     | Quality standard for recycled coarse aggregate (KCI [9]) | Used aggregates                                  |                                                  |                | Test regulation                          |
+|-------------------------------------------|----------------------------------------------------------|--------------------------------------------------|--------------------------------------------------|----------------|------------------------------------------|
+|                                           |                                                          | Recycled coarse aggregate                        | Natural coarse aggregate                         | Fine Aggregate |                                          |
+| Absolute dry density (g/mm <sup>3</sup> ) | More than 2.5 (more than 2.0) <sup>a</sup>               | 2.14                                             | 2.62                                             | 2.56           | KS F 2503 (ISO 6783 & 7033) <sup>a</sup> |
+| Absorption (%)                            | Less than 3.0 (less than 10) <sup>a</sup>                | 6.28                                             | 0.84                                             | 1.41           | KS F 2503 (ISO 6783 & 7033) <sup>a</sup> |
+| Abraision (%)                             | Less than 40                                             | 21.1                                             | 14.6                                             | –              | KS F 2508                                |
+| Absolute volume (%)                       | More than 55                                             | 57                                               | 59                                               | 58             | KS F 2527                                |
+| 0.08 mm Sieve passing (%)                 | Less than 1.0                                            | 0.6                                              | 0.2                                              | 1.6            | KS F 2511                                |
+| Alkali aggregate reaction                 | Harmless                                                 | Harmless                                         |                                                  |                | KS F 2545                                |
+| Amount of clay mass (%)                   | Less than 0.2                                            | 0.15                                             | 0.08                                             | 0.4            | KS F 2512                                |
+| Stability (%)                             | Less than 12                                             | 4.9                                              | 2.4                                              | 3.5            | KS F 2507                                |
+| Contents of<br>impurity (%)               | Organic impurity<br>Inorganic impurity                   | Less than 1.0 (volume)<br>Less than 1.0 (weight) | Less than 1.0 (volume)<br>Less than 1.0 (weight) | –<br>–         | KS F 2576                                |
+
+<sup>a</sup> Recommendations by RILEM [24].
+
+![Figure 3: Coarse aggregates used in the tests. (a) recycled, and (b) natural. The image shows two side-by-side photographs of aggregate samples. (a) shows a pile of irregular, rounded, light-colored stones. (b) shows a pile of more angular, flatter, and darker stones.](edd10d3006553f0a7a5a7f844ed8cd01_img.jpg)
+
+Figure 3: Coarse aggregates used in the tests. (a) recycled, and (b) natural. The image shows two side-by-side photographs of aggregate samples. (a) shows a pile of irregular, rounded, light-colored stones. (b) shows a pile of more angular, flatter, and darker stones.
+
+Fig. 3. Coarse aggregates used in the tests: (a) recycled, and (b) natural.
+
+Table 4
+
+Mix proportion for each mixture case ( $\text{kg}/\text{m}^3$ ).
+
+| Mixture case | Water | Cement | Natural coarse aggregate | Fine aggregate | Recycled coarse aggregate | Fly ash | AE <sup>a</sup> |
+|--------------|-------|--------|--------------------------|----------------|---------------------------|---------|-----------------|
+| N-SSD-0      | 159   | 369    | 1060                     | 691            | –                         | –       | 1.11            |
+| NF-SSD-0     | 159   | 258    | 1060                     | 691            | –                         | 75      | 1.11            |
+| N-SSD-30     | 159   | 369    | 742                      | 691            | 273                       | –       | 1.11            |
+| NF-SSD-30    | 159   | 258    | 742                      | 691            | 273                       | 75      | 1.11            |
+| N-SSD-100    | 159   | 369    | –                        | 691            | 911                       | –       | 1.11            |
+| NF-SSD-100   | 159   | 258    | –                        | 691            | 911                       | 75      | 1.11            |
+| N-OD-100     | 159   | 369    | –                        | 691            | 911                       | –       | 1.11            |
+| H-SSD-0      | 159   | 495    | 1034                     | 614            | –                         | –       | 4.95            |
+| H-SSD-30     | 159   | 495    | 724                      | 614            | 266                       | –       | 4.95            |
+| H-SSD-100    | 159   | 495    | –                        | 614            | 888                       | –       | 4.95            |
+| HF-SSD-100   | 159   | 347    | –                        | 614            | 888                       | 101     | 4.95            |
+
+<sup>a</sup> AE = air-entraining admixture.
+
+![Figure 4: ICAR Rheometer system [25]. The image shows a laboratory setup. A laptop is connected to a rheometer frame. A vane is submerged into a container of material. Labels point to the Laptop, Frame, Vane, and Container.](bc2361eef342a10050f6f31a54ff3b92_img.jpg)
+
+Figure 4: ICAR Rheometer system [25]. The image shows a laboratory setup. A laptop is connected to a rheometer frame. A vane is submerged into a container of material. Labels point to the Laptop, Frame, Vane, and Container.
+
+Fig. 4. ICAR Rheometer system [25].
+
+to the recycled aggregates increased the total amount of water in the concrete. Second, the relatively round shape and low density of the recycled aggregates likely reduced frictional resistance, compared to the angular shape of the crushed natural aggregates (see Fig. 3). The two characteristics of the recycled aggregates possibly affected the flowability of concrete.
+
+From the flow curve tests, the yield stress and plastic viscosity of each mixture are determined as shown in Table 5. When the ratio of recycled aggregates increased, the yield stress decreased
+
+![Figure 5: Test device for measurement of chloride ion penetration (NT Build 492 [27]). The image shows a power supply unit with a digital display reading 5.0. Below it, three cylindrical test cells are shown, each with a silicone rubber sleeve and electrodes labeled Anode and Cathode.](c77403039b2f646be3509139acc05f6f_img.jpg)
+
+Figure 5: Test device for measurement of chloride ion penetration (NT Build 492 [27]). The image shows a power supply unit with a digital display reading 5.0. Below it, three cylindrical test cells are shown, each with a silicone rubber sleeve and electrodes labeled Anode and Cathode.
+
+Fig. 5. Test device for measurement of chloride ion penetration (NT Build 492 [27]).
+
+while the slump increased. Fig. 8 illustrates the relationship between slump and yield stress for the six normal strength cases ( $f'_c = 24 \text{ MPa}$ ). A roughly negative logarithmic relationship was found between the slump and yield stress of the three cases without fly ash (N-SSD series), and between those with fly ash (NF-SSD series); in each series, the ratio of recycled aggregates varied only.
+
+(Two equations proposed by Wallevik [16] and Murata and Kukawa [28] are also plotted in Fig. 8. The equations are not directly comparable with the test results, because they were determined for the mixtures with natural aggregates only and with other variables such as water/cement ratio and curing time. It is likely that many factors should be taken into account in quantifying the relationship between slump and yield stress.) On the other hand, the use of fly ash only slightly reduced the yield stress of recycled aggregate concrete; no significant change of yield stress occurred, while slump greatly increased (i.e., 45–100%) with fly ash (compare N-SSD-30 vs. NF-SSD-30, and N-SSD-100 vs. NF-SSD-100). This difference may be because the lower plastic viscosity, presented in the following, caused by fly ash contributed to the increase of slump.
+
+As for the plastic viscosity of recycled aggregate concrete, no consistent tendency is observed in the effect of recycled aggregates on the plastic viscosity of fresh concrete (compare N-SSD-30 vs. N-SSD-100, NF-SSD-30 vs. NF-SSD-100). On the other hand, the recycled aggregate concretes containing fly ash present significantly lower plastic viscosity values than those with no fly ash. However, no apparent segregation was noticed during the tests. In summary, fly ash increased the slump of recycled aggregate concrete, seemingly by reducing the plastic viscosity without segregation.
+
+### 4.2. Compressive strength
+
+The results of compressive strength tests for all eleven mixture cases (Table 6) are plotted in Fig. 9 (cases without fly ash) and Fig. 10 (with fly ash). In general, the compressive strength of concrete decreased when the higher ratio of recycled aggregates was used. For the normal strength cases ( $f'_c = 24$  MPa) without fly ash (Fig. 9), the use of 30% and 100% recycled aggregates (i.e., N-SSD-30 and N-SSD-100) caused approximately 3% and 13% reductions in the compressive strength respectively, compared to the specimen with natural aggregates only (N-SSD-0) at 28 days of curing. Similarly, for the normal strength cases with fly ash (Fig. 10), NF-SSD-100 showed an approximately 19% decrease in the strength at 28 days of curing, compared with NF-SSD-0. The strength reduction caused by recycled aggregates was more apparent in the high strength cases ( $f'_c = 40$  MPa). The specimens with 30% and 100% recycled aggregates (H-SSD-30 and H-SSD-100) had 8% and 34% lower compressive strengths respectively, than H-SSD-0 at 28 days of curing. However, it is noted that all cases with 30% recycled aggregates showed only slightly smaller compressive strengths.
+
+The use of fly ash as a 30% substitution of cement generally caused a reduction in the compressive strength of recycled aggregate concrete, but the reduction appears not critical on a long-term perspective. The specimens NF-SSD-0, NF-SSD-30, and NF-SSD-100 (Fig. 10) showed 3%, 7%, and 11% lower compressive strengths than N-SSD-0, N-SSD-30, and N-SSD-100 (Fig. 9) respectively, at 91 days of curing. On the other hand, the strength difference was much larger at 7 days of curing: 47%, 43%, and 30% lower strengths in the same order, respectively. This reflects that the inclusion of fly ash typically slowed down the hydration process of concrete, leading to the slower development of early strength over time. However, the use of fly ash did not affect the strength of concrete designed for  $f'_c = 40$  MPa with 100% recycled aggregates (compare H-SSD-100 vs. HF-SSD-100).
+
+All the specimens with less than 30% recycled aggregates, even with fly ash, satisfied their respective design compressive strengths (24 or 40 MPa) at 28 days of curing. RILEM [24] suggests that the minimum ratio of natural aggregate should be at least 80%, if coarse aggregate is a blend of recycled and natural aggregates. However, the test results show that using recycled aggregate up
+
+![Fig. 6. Flow curves of the concrete mixtures not containing fly ash. The graph plots Torque (N·m) on the y-axis (0 to 7) against Rotation speed (rev/s) on the x-axis (0.0 to 0.5). Three data series are shown: N-SSD-0 (solid circles), N-SSD-30 (solid diamonds), and N-SSD-100 (solid squares). All three series show a linear increase in torque with rotation speed, with N-SSD-0 having the highest torque and N-SSD-100 having the lowest.](80530169c7b6298ce012a85b906caeb3_img.jpg)
+
+Fig. 6. Flow curves of the concrete mixtures not containing fly ash. The graph plots Torque (N·m) on the y-axis (0 to 7) against Rotation speed (rev/s) on the x-axis (0.0 to 0.5). Three data series are shown: N-SSD-0 (solid circles), N-SSD-30 (solid diamonds), and N-SSD-100 (solid squares). All three series show a linear increase in torque with rotation speed, with N-SSD-0 having the highest torque and N-SSD-100 having the lowest.
+
+Fig. 6. Flow curves of the concrete mixtures not containing fly ash.
+
+![Fig. 7. Flow curves of the concrete mixtures containing fly ash. The graph plots Torque (N·m) on the y-axis (0 to 7) against Rotation speed (rev/s) on the x-axis (0.0 to 0.5). Four data series are shown: NF-SSD-0 (solid triangles), NF-SSD-30 (solid diamonds), NF-SSD-30 (crosses), and NF-SSD-100 (open diamonds). The curves for NF-SSD-0 and NF-SSD-30 are higher than those for NF-SSD-30 and NF-SSD-100.](29ac39bfd74e57a92045649f83cad949_img.jpg)
+
+Fig. 7. Flow curves of the concrete mixtures containing fly ash. The graph plots Torque (N·m) on the y-axis (0 to 7) against Rotation speed (rev/s) on the x-axis (0.0 to 0.5). Four data series are shown: NF-SSD-0 (solid triangles), NF-SSD-30 (solid diamonds), NF-SSD-30 (crosses), and NF-SSD-100 (open diamonds). The curves for NF-SSD-0 and NF-SSD-30 are higher than those for NF-SSD-30 and NF-SSD-100.
+
+Fig. 7. Flow curves of the concrete mixtures containing fly ash.
+
+Table 5  
+Results of slump and flow curve tests.
+
+| Mixture case             | N-SSD-0 | N-SSD-30 | N-SSD-100 | NF-SSD-0 | NF-SSD-30 | NF-SSD-100 |
+|--------------------------|---------|----------|-----------|----------|-----------|------------|
+| Slump (mm)               | 77      | 88       | 131       | 116      | 182       | 190        |
+| Yield stress (Pa)        | 1180    | 833      | 619       | 1016     | 780       | 590        |
+| Plastic viscosity (Pa s) | 21.4    | 86.3     | 75.5      | 27.8     | 10.0      | 32.2       |
+
+![Fig. 8. Relationship between slump (x) and yield stress (y). The graph plots Yield stress (Pa) on the y-axis (0 to 1400) against Slump (mm) on the x-axis (0 to 200). Several data series are plotted: N-SSD series (solid circles), NF-SSD series (open diamonds), and three theoretical curves: Wallevik (2006) (dashed line), Murata and Kukawa (1992) (solid line), and a third theoretical curve (dashed line). The N-SSD series and NF-SSD series generally show higher yield stress for a given slump compared to the theoretical curves.](6a412ce0ee3ac6bd290d214edd54c1da_img.jpg)
+
+Fig. 8. Relationship between slump (x) and yield stress (y). The graph plots Yield stress (Pa) on the y-axis (0 to 1400) against Slump (mm) on the x-axis (0 to 200). Several data series are plotted: N-SSD series (solid circles), NF-SSD series (open diamonds), and three theoretical curves: Wallevik (2006) (dashed line), Murata and Kukawa (1992) (solid line), and a third theoretical curve (dashed line). The N-SSD series and NF-SSD series generally show higher yield stress for a given slump compared to the theoretical curves.
+
+Fig. 8. Relationship between slump (x) and yield stress (y).
+
+**Table 6**  
+Results of compressive and splitting tensile strength tests.
+
+| Mixture case | Compressive strength (MPa) |    |    | Splitting tensile strength (MPa) |     |
+|--------------|----------------------------|----|----|----------------------------------|-----|
+|              | Days of curing             |    |    | Days of curing                   |     |
+|              | 7                          | 28 | 91 | 28                               | 91  |
+| N-SSD-0      | 30                         | 31 | 35 | 3.5                              | 3.6 |
+| N-SSD-30     | 30                         | 30 | 30 | 2.9                              | 3.2 |
+| N-SSD-100    | 27                         | 27 | 28 | 2.3                              | 2.6 |
+| NF-SSD-0     | 16                         | 27 | 34 | 2.5                              | 2.7 |
+| NF-SSD-30    | 17                         | 27 | 28 | 2.2                              | 2.8 |
+| NF-SSD-100   | 19                         | 22 | 25 | 2.2                              | 2.4 |
+| N-OD-100     | 15                         | 18 | 18 | 1.2                              | 1.3 |
+| H-SSD-0      | 40                         | 50 | 55 | 4.2                              | 4.3 |
+| H-SSD-30     | 37                         | 46 | 47 | 3.2                              | 3.5 |
+| H-SSD-100    | 27                         | 33 | 34 | 2.6                              | 2.9 |
+| HF-SSD-100   | 28                         | 29 | 34 | 2.8                              | 3.0 |
+
+![Figure 9: A line graph showing Compressive strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases not containing fly ash. The y-axis ranges from 0 to 60 MPa, and the x-axis ranges from 0 to 90%. Data series include H-SSD (91 days), H-SSD (28 days), H-SSD (7 days), N-SSD (91 days), N-SSD (28 days), N-SSD (7 days), N-OD (28 and 91 days), and N-OD (7 days). All series show a downward trend as the replacement ratio increases.](c64e9e9f3b0b828a5f6ac70441877764_img.jpg)
+
+Figure 9: A line graph showing Compressive strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases not containing fly ash. The y-axis ranges from 0 to 60 MPa, and the x-axis ranges from 0 to 90%. Data series include H-SSD (91 days), H-SSD (28 days), H-SSD (7 days), N-SSD (91 days), N-SSD (28 days), N-SSD (7 days), N-OD (28 and 91 days), and N-OD (7 days). All series show a downward trend as the replacement ratio increases.
+
+**Fig. 9.** Compressive strengths of the cases not containing fly ash (curing time in parenthesis: 7, 28, or 91 days).
+
+![Figure 10: A line graph showing Compressive strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases containing fly ash. The y-axis ranges from 0 to 60 MPa, and the x-axis ranges from 0 to 90%. Data series include HF-SSD (91 days), HF-SSD (28 days), HF-SSD (7 days), NF-SSD (91 days), NF-SSD (28 days), and NF-SSD (7 days). All series show a downward trend as the replacement ratio increases.](01da0d212fb571933f10f96556157745_img.jpg)
+
+Figure 10: A line graph showing Compressive strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases containing fly ash. The y-axis ranges from 0 to 60 MPa, and the x-axis ranges from 0 to 90%. Data series include HF-SSD (91 days), HF-SSD (28 days), HF-SSD (7 days), NF-SSD (91 days), NF-SSD (28 days), and NF-SSD (7 days). All series show a downward trend as the replacement ratio increases.
+
+**Fig. 10.** Compressive strengths of the cases containing fly ash (curing time in parenthesis: 7, 28, or 91 days).
+
+to 30% was acceptable to achieve the design compressive strength of concrete. In contrast, the specimens with 100% recycled coarse aggregates achieved lower strengths than the design values, except for the normal strength case with no fly ash (N-SSD-100).
+
+The effect of moisture state of coarse aggregates on the compressive strength was investigated for the cases designed for  $f'_c = 24$  MPa with 100% recycled aggregates (see Fig. 9). The concrete with oven-dried recycled aggregates (N-OD-100) had 44%
+
+![Figure 11: A line graph showing Splitting tensile strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases not containing fly ash. The y-axis ranges from 0 to 5 MPa, and the x-axis ranges from 0 to 90%. Data series include H-SSD (91 days), H-SSD (28 days), N-SSD (91 days), N-SSD (28 days), N-OD (91 days), and N-OD (28 days). All series show a downward trend as the replacement ratio increases.](112f3fc5dde002caf1c91da443844204_img.jpg)
+
+Figure 11: A line graph showing Splitting tensile strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases not containing fly ash. The y-axis ranges from 0 to 5 MPa, and the x-axis ranges from 0 to 90%. Data series include H-SSD (91 days), H-SSD (28 days), N-SSD (91 days), N-SSD (28 days), N-OD (91 days), and N-OD (28 days). All series show a downward trend as the replacement ratio increases.
+
+**Fig. 11.** Splitting tensile strengths of the cases not containing fly ash (curing time in parenthesis: 28 or 91 days).
+
+![Figure 12: A line graph showing Splitting tensile strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases containing fly ash. The y-axis ranges from 0 to 5 MPa, and the x-axis ranges from 0 to 90%. Data series include HF-SSD (91 days), HF-SSD (28 days), NF-SSD (91 days), and NF-SSD (28 days). All series show a downward trend as the replacement ratio increases.](f6c63daa87b1f2bde4b871f3d540e85b_img.jpg)
+
+Figure 12: A line graph showing Splitting tensile strength (MPa) versus Replacement ratio of recycled aggregate (%) for cases containing fly ash. The y-axis ranges from 0 to 5 MPa, and the x-axis ranges from 0 to 90%. Data series include HF-SSD (91 days), HF-SSD (28 days), NF-SSD (91 days), and NF-SSD (28 days). All series show a downward trend as the replacement ratio increases.
+
+**Fig. 12.** Splitting tensile strengths of the cases containing fly ash (curing time in parenthesis: 28 or 91 days).
+
+and 36% lower strengths than the concrete with saturated-surface-dried recycled aggregates (N-SSD-100) at 7 and 91 days of curing, respectively. A possible reason for the significant strength drop is that the mixing water immigrated into the oven-dried recycled aggregates with a high absorption capacity. The lack of mixing water likely affected the hydration process of concrete in a negative manner.
+
+### 4.3. Splitting tensile strength
+
+The results of splitting tensile strength tests for all eleven mixture cases (Table 6) are shown in Fig. 11 (cases without fly ash) and Fig. 12 (with fly ash). The tensile strength of concrete generally decreased when the ratio of recycled aggregates increased, as observed in the compressive strength. However, the degree of reduction in the tensile strength was greater than in the compressive strength. For example, in the normal strength cases ( $f'_c = 24$  MPa) that did not include fly ash (Fig. 11), the use of 30% and 100% recycled aggregates (N-SSD-30 and N-SSD-100) caused approximately 17% and 34% reductions in the tensile strength respectively, compared to the case with natural aggregates only (N-SSD-0) at 28 days of curing. Furthermore, the high strength cases ( $f'_c = 40$  MPa) with 30% and 100% recycled aggregates (H-SSD-30 and H-SSD-100) had 24% and 38% lower tensile strengths respectively, than H-SSD-0 at 28 days of curing. The greater strength reduction in tension than in compression is well illustrated in Fig. 13; all data points for recycled aggregate concrete are plotted
+
+![Fig. 13. Relationship between compressive and tensile strengths. The graph plots Tensile strength (MPa) on the y-axis (0 to 5) against Compressive strength (MPa) on the x-axis (0 to 60). Three data series are shown: 0% recycled aggregate (diamonds), 30% recycled aggregate (squares), and 100% recycled aggregate (triangles). A dashed line represents the linear regression for each series. The equation f_ctm = 1.4 * (f_ck / 10)^(2/3) is also shown.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Fig. 13. Relationship between compressive and tensile strengths. The graph plots Tensile strength (MPa) on the y-axis (0 to 5) against Compressive strength (MPa) on the x-axis (0 to 60). Three data series are shown: 0% recycled aggregate (diamonds), 30% recycled aggregate (squares), and 100% recycled aggregate (triangles). A dashed line represents the linear regression for each series. The equation f\_ctm = 1.4 \* (f\_ck / 10)^(2/3) is also shown.
+
+**Fig. 13.** Relationship between compressive and tensile strengths (Note: a linear regression line is drawn for each series;  $f_{ctm}$  = mean tensile strength, and  $f_{ck}$  = specified characteristic compressive strength, defined in *fib MC2010* [29]).
+
+![Fig. 14. Chloride diffusion coefficients. The bar chart shows Chloride diffusion coefficient (x 10^-12 m^2/s) on the y-axis (0 to 30) for seven cases on the x-axis: N-SSD-0, N-SSD-30, N-SSD-100, NF-SSD-0, NF-SSD-30, NF-SSD-100, and N-OD-100. For each case, two bars represent 28 days (lighter) and 91 days (darker) curing ages.](ecb25d766719ce041cf4cc390791a098_img.jpg)
+
+| Case       | 28 days (lighter bar) | 91 days (darker bar) |
+|------------|-----------------------|----------------------|
+| N-SSD-0    | ~24                   | ~12                  |
+| N-SSD-30   | ~24                   | ~15                  |
+| N-SSD-100  | ~20                   | ~18                  |
+| NF-SSD-0   | ~14                   | ~4                   |
+| NF-SSD-30  | ~24                   | ~7                   |
+| NF-SSD-100 | ~26                   | ~4                   |
+| N-OD-100   | ~23                   | ~17                  |
+
+Fig. 14. Chloride diffusion coefficients. The bar chart shows Chloride diffusion coefficient (x 10^-12 m^2/s) on the y-axis (0 to 30) for seven cases on the x-axis: N-SSD-0, N-SSD-30, N-SSD-100, NF-SSD-0, NF-SSD-30, NF-SSD-100, and N-OD-100. For each case, two bars represent 28 days (lighter) and 91 days (darker) curing ages.
+
+**Fig. 14.** Chloride diffusion coefficients.
+
+below the curve specified in *fib MC2010* [29], while those for natural aggregate concrete are mostly above the curve. This trend might be possibly because existing defects (e.g., micro-cracks) in the recycled aggregates affected more on the tensile strength than on the compressive strength [30].
+
+The use of fly ash as a 30% substitution of cement generally caused a reduction in the tensile strength of the normal strength specimens ( $f'_c = 24$  MPa); the smaller reduction occurred in the case with the higher ratio of recycled aggregates. For example, NF-SSD-0, NF-SSD-30, and NF-SSD-100 (Fig. 12) showed 29%, 24%, and 4% lower tensile strengths than N-SSD-0, N-SSD-30, and N-SSD-100 (Fig. 11) respectively at 28 days of curing, and 25%, 13%, and 8% lower strengths at 91 days of curing. However, the high strength specimen ( $f'_c = 40$  MPa) having fly ash (HF-SSD-100) showed a higher tensile strength than the specimen with no fly ash (H-SSD-100).
+
+As for the effect of moisture state of coarse aggregates, the normal strength concrete with oven-dried recycled aggregates (N-OD-100) had 48% and 50% lower tensile strengths than the concrete with saturated-surface-dried recycled aggregates (N-SSD-100) at 28 and 91 days of curing, respectively (see Fig. 11); the percentages were slightly higher than those in the compressive strength.
+
+### 4.4. Chlorine ion diffusion coefficient
+
+Fig. 14 plots chloride diffusion coefficients of the seven normal strength cases ( $f'_c = 24$  MPa) in Table 1. In all the cases, the
+
+chloride diffusion coefficient decreased (i.e., the chloride resistance increased) as the curing age of concrete progressed from 28 to 91 days. In the three cases with no fly ash (N-SSD-0, N-SSD-30, and N-SSD-100), the higher ratio of recycled aggregates downgraded the resistance to chloride ion penetration at the age of 91 days, but this effect was not found at the age of 28 days.
+
+As for the effect of fly ash, the three cases containing fly ash (NF-SSD series) exhibited much higher chloride resistance than those not containing fly ash (N-SSD series) at the age of 91 days; the average chloride diffusion coefficient of the N-SSD series was approximately  $15.0 \times 10^{-12}$  m<sup>2</sup>/s, while that of the NF-SSD series was approximately  $5.1 \times 10^{-12}$  m<sup>2</sup>/s. At the age of 28 days, however, the average chloride diffusion coefficient of the N-SSD series was  $22.5 \times 10^{-12}$  m<sup>2</sup>/s, and that of the NF-SSD series was  $21.4 \times 10^{-12}$  m<sup>2</sup>/s. This indicates that the chloride diffusion coefficient of NF-SSD series reduced by about 76% from 28 to 91 days of curing, while that of N-SSD series reduced by about 33% only. This was likely because fly ash was finer than cement, so that fly ash not only improved the particle size distribution, but also filled micro pores in the ITZs around aggregates. The beneficial role of fly ash was not effective at the age of 28 days, possible because the presence of fly ash typically delayed the hydration process of concrete.
+
+## 5. Conclusions
+
+This study investigated the mechanical and durability properties of recycled aggregate concrete, such as the rheological properties of fresh concrete, compressive strength, tensile strength, and chloride diffusion coefficient. The main test variables included the ratio (0%, 30%, and 100%) of recycled aggregates in the total amount of coarse aggregates, the presence of fly ash as a partial substitution (30%) of cement, the design compressive strength (24 or 40 MPa) of concrete, and the moisture state (SSD or OD) of recycled coarse aggregates. In particular, the combined effects of recycled aggregates and fly ash were explored, which should be considered during the mix design. The findings and conclusions may be summarized as follows:
+
+- The higher ratio of recycled coarse aggregates generally resulted in the better flowability of fresh concrete, which was found from the results of both flow curve and slump tests. A roughly negative logarithmic relationship was found between the slump and yield stress of the cases with different ratios of recycled aggregates.
+- The use of fly ash improved the flowability of concrete. The slump of concrete greatly increased due to fly ash, while the yield stress only slightly decreased. The recycled aggregate concretes containing fly ash presented significantly lower plastic viscosity values than those not containing fly ash.
+- The strength test results showed that the higher ratio of recycled aggregates generally caused the lower compressive and tensile strengths of concrete. However, the cases using 30% recycled aggregates showed only small reductions in the compressive strength; all the specimens with less than 30% recycled aggregates (even with fly ash) satisfied their respective design compressive strengths. In contrast, the negative effect of recycled aggregates was greater in the tensile strength than in the compressive strength.
+- The presence of fly ash caused a reduction in the compressive strength of recycled aggregate concrete, but the reductions were not critical on a long-term perspective (less than 12% at the curing age of 91 days). As for the tensile strength of concrete, higher strength reductions up to roughly 20% occurred due to fly ash at the age of 91 days.
+
+- The effect of recycled aggregates on the chloride penetration resistance of concrete was not clearly identified. In contrast, the cases with fly ash exhibited much higher chloride resistance than those without fly ash at the age of 91 days. This happened even in the cases with recycled aggregates.
+
+## Acknowledgments
+
+This research was supported by the Ministry of Knowledge Economy, Korea, under the RIS (Regional Innovation System) Support Program, supervised by the Korea Institute for Advancement of Technology. Also, support by Basic Science Research Program through the National Research Foundation of Korea (NRF) funded by the Ministry of Education, Science and Technology (Grant No. 2010-0022955) is gratefully acknowledged.
+
+## References
+
+- [1] Metz B, Davidson O, Coninck HCD, Loos M, Meyer LA, editors. IPCC special report on carbon dioxide capture and storage. Cambridge, United Kingdom: Cambridge University Press; 2005. p. 442.
+- [2] United States Environmental Protection Agency. <<http://www.epa.gov/region1/solidwaste/cnd>>.
+- [3] Korean Ministry of Construction and Transportation. In: Report for current status of natural aggregate in Korea. Korean Ministry of Construction and Transportation, Sejong Special Governing City, Korea; 2001.
+- [4] Mehta PK. Concrete technology for sustainable development. *Concr Int* 1999;21:47–53.
+- [5] Schokker AJ. The sustainable concrete guide – strategies and examples. Farmington Hills, Michigan, USA: US Green Concrete Council; 2010.
+- [6] Task Group 3.8 within Commission 3. Guidelines for green concrete structures (fib Bulletin No. 67). Lausanne, Switzerland: International Federation for Structural Concrete; 2012.
+- [7] Korea Environment Corporation. <<http://www.cwms.or.kr/>>.
+- [8] Northeast Waste Management Officials' Association. Construction and demolition waste management in the northeast in 2006, Boston, Massachusetts, USA; 2009.
+- [9] Korean Ministry of Environment. Report for statistics of recycling in Korea. Sejong Special Governing City, Korea: Korean Ministry of Environment; 2005.
+- [10] Korean Concrete Institute (KCI). Korean Concrete Standard Specifications. Seoul, Korea: Korean Concrete Institute; 2009.
+- [11] Kong D, Lei T, Zheng J, Ma C, Jiang J, Jiang J. Effect and mechanism of surface-coating pozzolanic materials around aggregate on properties and ITZ microstructure of recycled aggregate concrete. *Constr Build Mater* 2010;24:701–8.
+- [12] Kou SC, Poon CS. Properties of self-compacting concrete prepared with coarse and fine recycled concrete aggregates. *Cem Concr Compos* 2009;31:622–7.
+- [13] Poon CS, Kou SC. Properties of concrete prepared with PVA-impregnated recycled concrete aggregate. *Cem Concr Compos* 2010;32:649–54.
+- [14] Nassar PUD, Soroushian P. Strength and durability of recycled aggregate concrete containing milled glass as partial replacement for cement. *Constr Build Mater* 2012;29:377–86.
+- [15] Siddique R. Performance characteristics of high-volume class F fly ash concrete. *Cem Concr Res* 2004;34:487–93.
+- [16] Wallevik JE. Relationship between the Bingham parameters and slump. *Cem Concr Compos* 2006;36:1214–21.
+- [17] Xiao J, Li J, Zhang C. Mechanical properties of recycled aggregate concrete under uniaxial loading. *Cem Concr Compos* 2005;35:1187–94.
+- [18] Kwan WH, Ramli M, Kam KJ, Sulieiman MZ. Influence of the amount of recycled coarse aggregate in concrete design and durability properties. *Constr Build Mater* 2012;26:565–73.
+- [19] Sriravindrarajah R, Wang NDH, Ervin LJW. Mix design for pervious recycled aggregate concrete. *Int J Concr Struct Mater* 2012;6(4):239–46.
+- [20] McNeil K, Kang THK. Recycled concrete aggregates: a review. *Int J Concr Struct Mater* 2013;7(1):61–9.
+- [21] Berndt ML. Properties of sustainable concrete containing fly ash, slag and recycled concrete aggregate. *Constr Build Mater* 2009;23:2606–13.
+- [22] Sim J, Park C. Compressive strength and resistance to chloride ion penetration and carbonation of recycled aggregate concrete with varying amount of fly ash and fine recycled aggregate. *Waste Manage* 2011;31:2352–60.
+- [23] A.C.I. Committee 555. Removal and reuse of hardened concrete. Farmington Hill, Michigan, USA: American Concrete Institute; 2001.
+- [24] RILEM TC 121-DRG. Specification for concrete with recycled aggregate. *Mater Struct* 1994;27:557–9.
+- [25] Germann Instruments Inc. ICAR Rheometer Manual. Evanston, Illinois, USA; 2007.
+- [26] Robertson RE, Stiff Jr HA. An improved mathematical model for relating shear stress to shear rate in drilling fluids and cement slurries. *SPE J* 1976;16:31–6.
+- [27] Nordic Council of Ministers. Chloride migration coefficient from non-steady-state migration experiments (NT Build 492). Espoo, Finland: Nordtest; 1999.
+- [28] Murata J, Kukawa H. Viscosity equation for fresh concrete. *ACI Mater J* 1992;89(3):230–7.
+- [29] Fédération Internationale du Béton. *Fib Model Code 2010 (MC2010)*. Lausanne, Switzerland: International Federation for Structural Concrete; 2012.
+- [30] Casuccio M, Torrijos MC, Giaccio G, Zerbino R. Failure mechanism of recycled aggregate concrete. *Constr Build Mater* 2008;22:1500–6.

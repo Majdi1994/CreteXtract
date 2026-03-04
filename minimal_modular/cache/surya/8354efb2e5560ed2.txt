@@ -1,0 +1,405 @@
+
+
+# Permeability of high-performance concrete incorporating presoaked lightweight aggregates for internal curing
+
+X. Liu and M.-H. Zhang
+
+National University of Singapore
+
+*This paper presents an experimental study on the effect of presoaked lightweight aggregates (LWAs) for internal curing on water permeability, water absorption and resistance of concrete to chloride-ion penetration in comparison with those of a control concrete and a concrete with shrinkage reducing admixture (SRA) of similar water/cement ratios (w/c). In general, the concretes with LWA particles had initial water absorption, sorptivity and water permeability similar to or lower than those of the control concrete and the concrete with SRA. The charges passed, chloride migration coefficient and chloride diffusion coefficient of such concretes were in the same order as those of the control concrete and the concrete with SRA. However, the incorporation of the LWAs for internal curing reduced unit weight, compressive strength and elastic modulus of the concrete. Comparing the LWAs of different sizes for internal curing, finer particles were more efficient in reducing the shrinkage and generally resulted in less reduction in the unit weight, compressive strength, and elastic modulus. However, the increase in the more porous crushed LW particles in concrete seems to increase the penetration of chloride ions in the concrete. The concrete with SRA had initial water absorption, sorptivity, water permeability and resistance to chloride ion penetration comparable with those of the control concrete. The use of SRA in concrete does not affect the elastic modulus of the concrete, except for a minor influence on the compressive strength of the concrete.*
+
+## Introduction
+
+There is an increased use of high-performance concrete (HPC) in structures exposed to severe environments for durability considerations. Such concrete typically has lower water-to-cement (w/c) ratios and higher autogenous shrinkage at early age compared with ordinary concrete. The high autogenous shrinkage of such low w/c concrete is generated mainly as a result of rapid reduction of internal relative humidity and self-desiccation caused by cement hydration where the volume of hydration products is less than the combined volume of cement and water. Since concrete is relatively weak at early age, the high autogenous shrinkage may lead to cracking if concrete members are restrained (Lee *et al.*, 2003; Neville and Aitcin,
+
+1998; Persson, 1997). Various approaches have been proposed to reduce the autogenous shrinkage and cracking of such concrete, for example incorporating presoaked or saturated lightweight aggregate (LWA) or incorporating shrinkage reducing admixture (SRA) in concrete.
+
+Philleo (1991) suggested incorporating presoaked LWA in concrete to provide an internal source of water necessary to accommodate that consumed by cement hydration and to reduce autogenous shrinkage and cracking. Since then, a lot of research has been carried out in this area and a comprehensive review was published by Hoff (2003). It has been found that with sufficient amounts of saturated LWAs incorporated in concrete the autogenous shrinkage and its associated stresses can be eliminated from the concrete. The efficiency of the internal curing and reduction in the autogenous shrinkage were affected by the size of LWA incorporated. Smaller-size LWAs are more efficient in reducing autogenous shrinkage as the distances between the smaller particles are shorter so
+
+Department of Civil Engineering, National University of Singapore, Singapore 117576
+
+(MACR 800131) Paper received 22 July 2009; accepted 3 September 2009
+
+that the water inside the LWA does not have to travel far to contribute to the internal curing. It has also been found (Bentz *et al.*, 2002) that the incorporation of presoaked fine LWAs in the concrete does not appear to have adverse effects on the mechanical properties of the concrete and, in many instances, small improvements have been noted.
+
+Most of the published research focuses on the use of LWAs to improve cement hydration and to reduce the autogenous shrinkage and cracking. Only limited information is available on how the use of such porous LWAs affects the chloride penetrability in concrete. Results by Lam and Hooton (2005) show that the use of fine LWAs for internal curing of concrete with a w/c of 0.35 reduced the total charge passed in comparison with the control concrete according to ASTM C 1202-05 (ASTM, 2006a) test. The fine LWA used had a 24 h water absorption of about 17% and a bulk specific gravity of 1590 kg/m<sup>3</sup> and the concrete was moist cured. However, no information is available on how the use of such porous LWA affects water permeability, water absorption and chloride diffusion in concrete. Nor is information available on how the fine LWAs influence the concrete permeability compared with coarse ones, although fine LWAs are known to be more efficient to reduce autogenous shrinkage. Such information is essential to ensure the resistance of concrete to the penetration of harmful substances and thus durability of structures.
+
+This research was carried out to evaluate the effect of presoaked LWAs of different sizes in concrete on water permeability, water absorption and resistance of the concrete to chloride-ion penetration as permeation, absorption and diffusion are the main mechanisms for the penetration of harmful substances in concrete. The amount of the LWA incorporated was determined according to the equation proposed by Bentz *et al.* (2005) for internal curing. Mechanical properties and autogenous shrinkage of the concrete were also determined and presented. The results were compared with those of the control concrete and concrete with a SRA at similar w/c ratio of about 0.39.
+
+## Experimental details
+
+### Concrete mixtures
+
+Five concretes with w/c ratios of  $0.39 \pm 0.01$  were included in this study, and their mixture proportions are summarised in Table 1. Mixture NC was a control concrete. Mixtures RS1 to RS3 incorporated LWA of different sizes for internal curing. Mixture RS4 incorporated SRA for comparison. For mixtures RS1 to RS3, the amount of LWA required to provide sufficient water for internal curing was determined based on the following equation proposed by Bentz *et al.* (2005)
+
+$$M_{LWA} = \frac{C_f \times CS \times \alpha_{max}}{S \times \phi_{LWA}} \quad (1)$$
+
+where  $M_{LWA}$  is mass of (dry) LWA needed per unit volume of concrete (kg/m<sup>3</sup>);  $C_f$  is cement factor (content) for concrete mixture (kg/m<sup>3</sup>); CS represents chemical shrinkage of cement (g of water/g of solid cement);  $\alpha_{max}$  is maximum expected degree of hydration of cement;  $S$  is degree of saturation of aggregate (0 to 1);  $\phi_{LWA}$  denotes absorption of LWA (kg water/kg).
+
+The cement factor ( $C_f$ ) was obtained from the mixture proportions. The chemical shrinkage (CS) of cement was calculated based on the cement composition to be 0.066 g water/g of solid cement. The expected degree of hydration of cement was conservatively taken as 1 for a w/c ratio of 0.38 according to Bentz *et al.* (2005). The 24 h water absorption was used for  $\phi_{LWA}$ . About 94% to 98% of the water absorbed in 24 h (Table 2) could be desorbed from the LWAs when exposed to a relative humidity (RH) of about 85% (over saturated potassium chloride solution). The desorbed water would be useful for internal curing, hence the degree of saturation of aggregate ( $S$ ) was roughly taken as the percentage of water which can be desorbed as listed in Table 2.
+
+In these three concrete mixtures, the LWAs replaced the corresponding fractions of normal weight aggregates (NWAs) so that the volumes of aggregates in various size fractions were kept the same for all the
+
+Table 1. Mixture proportion of the concretes
+
+| Mix ID | w/c  | Mixture proportions: kg/m <sup>3</sup> |              |           |              |             |             |           |              |             |             |                      |                       | LWA% of aggregate volume |
+|--------|------|----------------------------------------|--------------|-----------|--------------|-------------|-------------|-----------|--------------|-------------|-------------|----------------------|-----------------------|--------------------------|
+|        |      | Cement                                 | Mixing water | Dry NWA*  |              |             |             | Dry LWA   |              |             |             | SP: l/m <sup>3</sup> | SRA: l/m <sup>3</sup> |                          |
+|        |      |                                        |              | 0-1.18 mm | 1.18-2.36 mm | 2.36-4.7 mm | 4.75-9.5 mm | < 1.18 mm | 1.18-2.36 mm | 2.36-4.7 mm | 4.75-9.5 mm |                      |                       |                          |
+| NC     | 0.38 | 500                                    | 191          | 514       | 171          | 76          | 850         | —         | —            | —           | —           | 2.5                  | —                     | 0                        |
+| RS1    | 0.38 | 500                                    | 194          | 514       | 171          | 76          | 271         | —         | —            | —           | 269         | 1.4                  | —                     | 35                       |
+| RS2    | 0.39 | 500                                    | 195          | 411       | —            | —           | 850         | 64        | 83           | 40          | —           | 1.6                  | —                     | 21                       |
+| RS3    | 0.40 | 500                                    | 200          | 327       | 171          | 76          | 850         | 117       | —            | —           | —           | 1.9                  | —                     | 11                       |
+| RS4    | 0.39 | 500                                    | 188          | 514       | 171          | 76          | 850         | —         | —            | —           | —           | 1.7                  | 8.0                   | 0                        |
+
+\* The absorption capacity of the dry sand (<4.75 mm) was 0.6%.
+
+Table 2. Properties of lightweight aggregates
+
+| Aggregate type | Particle size: mm | Dry particle density: kg/m <sup>3</sup> | 24 h water absorption: % by mass of the LWA | Desorption (85% RH): % of water absorbed in 24 h |
+|----------------|-------------------|-----------------------------------------|---------------------------------------------|--------------------------------------------------|
+| F6-5           | 4.75–9.50         | 1100                                    | 13.0                                        | 94                                               |
+| F6-5           | 2.36–4.75         | 1300                                    | 11.6                                        | 94                                               |
+| F4-5           | 1.18–2.36         | 1000                                    | 12.8                                        | 98                                               |
+| LW sand        | <1.18             | 1600                                    | ~25.0                                       | 95                                               |
+
+concrete mixtures. In the concrete with SRA (RS4), water was reduced owing to the incorporation of SRA.
+
+### Materials used
+
+ASTM type I normal Portland cement with a specific gravity of 3150 kg/m<sup>3</sup> and fineness of 347 m<sup>2</sup>/kg was used for the concretes. A naphthalene-based superplasticiser with 40% solids was used for workability purpose. A commercially available SRA (glycol derivative) with a specific gravity of approximately 930 kg/m<sup>3</sup> was used for mixture RS4.
+
+Granite aggregate with a maximum size of 9.5 mm and natural sand were used for all the concretes. Specific gravities of the coarse and fine aggregates were 2610 and 2560 kg/m<sup>3</sup> respectively. Water absorption capacity of the dry normal weight fine aggregate was approximately 0.6%. The aggregates were separated into four fractions of <1.18 mm, 1.18–2.36 mm, 2.36–4.75 mm and 4.75–9.5 mm, and then recombined to satisfy ASTM C 33-03 (ASTM, 2006c) grading requirements.
+
+Lightweight aggregates used in mixtures RS1 to RS3 were expanded clay with four size fractions corresponding to those of the aforementioned NWAs. The properties of the LWAs are summarised in Table 2. The LWAs with sizes > 1.18 mm had a round shape, a smooth surface texture and similar 24 h water absorption of about 11.6 to 13.0%. Whereas the lightweight sand with sizes < 1.18 mm consisted of crushed particles, and thus had more open pores and much higher water absorption than the others. Because of the nature of the
+
+crushed particles and more open pores, it is difficult accurately to determine the absorption of the aggregate and to obtain saturated surface dry aggregate. The absorption value for the LWA fraction < 1.18 mm given in Table 2 was, therefore, an approximation. The desorption of the LWAs presoaked for 24 h ranged from 94% to 98% by mass of water absorbed under relative humidity of about 85% (over saturated potassium chloride salt solution at 25°C).
+
+### Concrete preparation and curing
+
+The concretes were mixed in a pan mixer at an ambient temperature of about 30°C. Before concrete mixing, the LWA was pre-soaked in water for 24 h. Water in excess of the amount required for the aggregate absorption and concrete mixing was used in order to ensure that all the aggregate particles were fully submerged during soaking. After 24 h the excess water was removed and the mass added into the mixer included that of oven-dried aggregate, water absorbed by the aggregate in 24 h (Table 2) and mixing water based on concrete mixture design (Table 1). Prior to soaking, the LWA was oven dried and cooled down to room temperature.
+
+For each concrete mixture, specimens listed in Table 3 were cast for determining the unit weight, compressive strength, modulus of elasticity, water permeability, water absorption, resistance to chloride-ion penetration and autogenous shrinkage of the concrete.
+
+The moulded specimens were covered with wet linen and plastic sheet and left in the laboratory during the
+
+Table 3. Specimens used for various tests and curing conditions
+
+| Properties to be determined          | Curing age: days                    | Curing conditions                               | Size of specimen                                                                          | Number of specimens |
+|--------------------------------------|-------------------------------------|-------------------------------------------------|-------------------------------------------------------------------------------------------|---------------------|
+| Density and compressive strength     | 7, 28, 91                           | 7-day moist curing, lab air afterwards          | 100 × 100 × 100 mm cubes                                                                  | 9                   |
+| Elastic modulus                      | 28                                  |                                                 | ø100 × 200 mm cylinders                                                                   | 3                   |
+| Water permeability                   | 7                                   | 7-day moist curing                              | ø75 × 150 mm cylinders                                                                    | 3                   |
+| Water absorption                     | 28                                  | 7-day moist curing + 21-day exposure in lab air | ø100 × 50 mm discs cut from ø100 × 200 mm cylinders with the top and bottom parts removed | 3                   |
+| Chloride penetrability (ASTM C 1202) | 28                                  |                                                 |                                                                                           | 3                   |
+| Migration coefficient (NT Build 492) | 28                                  |                                                 |                                                                                           | 3                   |
+| Diffusion coefficient (AASHTO T259)  | 28                                  |                                                 | 300 × 300 × 90 mm slabs                                                                   | 3                   |
+| Autogenous shrinkage                 | Refer to the section on test method |                                                 | 75 × 75 × 300 mm prism                                                                    | 1                   |
+
+first 24 h, except for the specimens for autogenous shrinkage measurement. After demoulding at 24 h, the specimens were transferred to a fog room and cured at about 28°C until 7 days. The specimens were then exposed to laboratory air (relative humidity about 80–85 %) at a similar temperature until the time of testing except for those used for the water permeability test (Table 3).
+
+### Test methods
+
+### *Unit weight, compressive strength, and modulus of elasticity*
+
+The unit weight, compressive strength and elastic modulus of the concretes were determined according to British Standard BS EN 12390: Part 7 and Part 3 and BS 1881-121 (BSI, 2000b, 2000a, 1983).
+
+### *Water absorption*
+
+The initial water absorption and the sorptivity of the concrete were tested according to ASTM C 1585-04 (ASTM, 2006b) by measuring the increase in the mass of the specimens resulting from the absorption of water as a function of time when one surface of the specimen was exposed to water.
+
+Three concrete specimens with a thickness of 50 mm and a diameter of 100 mm were used for the test. The specimens were cured in the fog room for 7 days followed by exposure in laboratory air for 21 days. After that, the specimens were placed in an environmental chamber at a temperature of 50°C and relative humidity of 80% for 3 days. The specimens were then stored in a sealable plastic bag and placed at 23 ± 2°C for 15 days. The specimens were coated with epoxy on the side surface before the absorption test to ensure one-dimensional absorption. The top surface was covered to prevent evaporation during the test. The increase in the mass of the specimens with time was monitored.
+
+After the test, the following two parameters were calculated according to Buyle-Bodin and Hadjieva-Zaharieva (2002)
+
+- (a) the initial water absorption (kg/m<sup>2</sup>) – is the quantity of water absorbed by a unit surface area during the first hour of the test
+- (b) the sorptivity (kg/m<sup>2</sup> h<sup>0.5</sup>) – is the slope of the regression curve of the quantity of water absorbed by a unit surface area against square root of the elapsed time from 1 to 24 h.
+
+According to Balayssac (1992), the initial water absorption is affected by the volume of large capillary pores with a medium size of 1.25 µm and the sorptivity is affected by the water absorption of fine capillary pores with a medium size of 0.04 µm.
+
+### *Water permeability*
+
+Depth of water penetration in the concrete under a pressure of 0.75 MPa was determined at 7 days according to BS EN 12390-8 (BSI, 2000c) with some modifications. The reason for a 7-day test was attributable to the relatively low pressure of the equipment, thus making it difficult to achieve water penetration if the concrete was cured for longer.
+
+For each concrete mixture, three cylinder specimens with a diameter of 75 mm and a height of 150 mm were used for this test. The specimens were roughened on the circumference surface immediately after demoulding, and cured in a fog room until 7 days. The circumference surface of the specimens was coated with epoxy mortar after surface drying to ensure one-dimensional flow of water. The two flat faces of the cylinders were then ground to prevent water leakage under pressure. The weight of the concrete cylinders coated with hardened epoxy mortar was determined before and after the permeability test.
+
+During the test, a water pressure of about 0.75 MPa was applied to the concrete specimen for about 14 days. After that, the face of the specimen exposed to the water pressure was wiped dry and the weight of the specimen was recorded. The specimen was then split into two halves for determining the depth of water penetration. The water permeability coefficient can be calculated according to the Valenta's equation (Valenta, 1970)
+
+$$K_p = \frac{d^2 v}{2ht} \quad (2)$$
+
+where  $K_p$  is coefficient of water permeability (m/s);  $d$  represents depth of water penetration in concrete (m);  $v$  is the porosity of the concrete;  $h$  denotes hydraulic head of water (m); and  $t$  is time under pressure (s).
+
+The value of  $v$  can be calculated from Equation 3
+
+$$v = \frac{m}{Ad\rho} \quad (3)$$
+
+where  $m$  represents the gain in mass (g);  $A$  is cross-sectional area of the specimen (mm<sup>2</sup>), and  $\rho$  is density of the water (~1000 kg/m<sup>3</sup>).
+
+### *Resistance to chloride-ion penetration*
+
+Three methods were used to evaluate the concrete resistance to chloride-ion penetration.
+
+*Chloride penetrability test.* The chloride penetrability test was carried out at 28 days according to ASTM C 1202-05 (ASTM, 2006a). The total charge passed through the concrete after 6 hours was obtained from integration of current over the time duration.
+
+*Rapid migration test.* Migration coefficient (also referred to as apparent diffusion coefficient) was de-
+
+terminated according to NT BUILD 492 (NT BUILD, 1999) test method using three specimens with a diameter of 100 mm and a depth of 50 mm.
+
+The concrete specimen was exposed to a 10% sodium chloride (NaCl) solution on one side and a 0.3M sodium hydroxide (NaOH) solution on the other as shown in Figure 1. The external potential of 30V was applied across the specimen for 24 h. After that the specimen was split into two halves across its circular cross section. The split open surfaces were sprayed with 0.1 M silver nitrate (AgNO<sub>3</sub>) solution to determine the chloride penetration depth, which was then used to calculate the migration coefficient according to Equation 4
+
+$$D_{\text{ns}} = \frac{RT}{zFE} \cdot \frac{x_d - \alpha\sqrt{x_d}}{t} \quad (4)$$
+
+where
+
+$$E = \frac{U - 2}{L} \quad (5)$$
+
+$$\alpha = 2\sqrt{\frac{RT}{zFE}} \cdot \text{erf}^{-1}\left(1 - \frac{2c_d}{c_0}\right) \quad (6)$$
+
+where  $D_{\text{ns}}$  is non-steady-state migration coefficient (m<sup>2</sup>/s);  $z$  denotes absolute value of ion valence, for chloride  $z = 1$ ;  $F$  is Faraday constant ( $9.648 \times 10^4$  J/(V mol));  $U$  represents absolute value of the applied voltage (V);  $R$  is gas constant (8.314 J/(V mol));  $T$  is average value of the initial and final temperatures in the anolyte solution (K);  $L$  is thickness of the specimen (m);  $x_d$  represents average value of the penetration depths (m);  $t$  is test duration (s);  $\text{erf}^{-1}$  represents inverse of error function;  $c_d$  is chloride concentration at which the colour changes,  $c_d \approx 0.07$  N for ordinary Portland OPC (OPC);  $c_0$  is chloride concentration in the catholyte solution, and  $c_0 \approx 2$  N (NT BUILD, 1999).
+
+**Salt ponding test.** The resistance of concrete to chloride-ion penetration was also determined according to AASHTO T259 (AASHTO, 2002) method with
+
+![Figure 1: Test set-up for determining the migration coefficient. The diagram shows a cross-section of a test cell. A concrete specimen (d) is placed between an anodic stainless steel plate (c) and a cathodic stainless steel plate (e). The anodic plate is connected to a 30V DC source (+), and the cathodic plate is connected to the negative terminal (-). The specimen is submerged in a 10% NaCl solution (f) contained within a glass container (g). A plastic tube (a) is connected to the anodic plate. Labels b, c, d, e, f, and g point to the respective components.](04519be9bd73b202914a1bb3da732edd_img.jpg)
+
+Figure 1: Test set-up for determining the migration coefficient. The diagram shows a cross-section of a test cell. A concrete specimen (d) is placed between an anodic stainless steel plate (c) and a cathodic stainless steel plate (e). The anodic plate is connected to a 30V DC source (+), and the cathodic plate is connected to the negative terminal (-). The specimen is submerged in a 10% NaCl solution (f) contained within a glass container (g). A plastic tube (a) is connected to the anodic plate. Labels b, c, d, e, f, and g point to the respective components.
+
+Figure 1. Test set-up for determining the migration coefficient (based on NT Build 492). (a. plastic tube; b. 0.3 M sodium hydroxide; c. anodic stainless steel plate; d. concrete specimen; e. cathodic stainless steel plate; f. 10% NaCl; g. glass container)
+
+some modifications. One of the modifications was 3 day lime water ponding of the specimens prior to the salt ponding. The purpose was to create a condition to simulate a diffusion process for chloride ions rather than a combination of diffusion and capillary suction as the original American Association of State Highway and Transportation Officials (AASHTO) test. The other modification was the curing age. AASHTO T259 specifies 14 days moist curing followed by 28 days drying before the test. In this research, the slabs were moist cured for 7 days followed by exposure in laboratory air for 21 days. In addition, concrete was sampled about every 5 mm in depth after the ponding test.
+
+At 28 days, the sides and bottom of the slabs were sealed by epoxy, and a dam was built around the top edges of each specimen using foam plates. The epoxy was allowed to dry overnight. After that, the specimens were ponded with lime water for 3 days before the ponding with a 3% sodium chloride solution for 90 days. The top of the ponding dams was covered with a plastic sheet to minimise evaporation, and additional solution was added periodically to keep the 13 mm depth of solution specified by the AASHTO method.
+
+After 90 days of the exposure, the ponding solution was removed and the specimens were allowed to dry. The surfaces were brushed to remove salt crystal build-up. Concrete samples were taken at various depths of the slabs with about 5 mm intervals by drilling at four locations of each slab and then combined. The samples were dried at 105°C and ground to pass a 150 µm sieve. Acid soluble chloride content of the concrete was determined according to BS 1881-124 (BSI, 2000c). The chloride content expressed as percentage of the mass of dry concrete samples was plotted against the depth which was the mid-point of each interval. Based on the chloride profile after the ponding test and application of Fick's second law, the surface chloride content and chloride diffusion coefficient of the concretes were obtained by curve fitting. The first point in the chloride profile near the surface was not included in the regression analysis according to Frederiksen (1996).
+
+### Autogenous shrinkage
+
+The autogenous shrinkage of the concrete was measured by a pair of laser sensors during the first 24 h and by a digital Demec gauge after that.
+
+Figure 2 illustrates the set-up of the measurement with laser sensors. Voltage changes as the specimens shrank were detected by the sensors and the data captured were used to calculate the length change and the shrinkage of the specimens. The laser sensors were fixed on a steel plate, and the distance between the two sensors was about 400 mm. The size of the concrete prisms used was 75×75×300 mm. The position of the sensors was approximately 50 mm from one end of the concrete prism. The measuring range of a laser sensor was ±10 mm, and its resolution was about 5 µm. The
+
+![Figure 2: Set-up for measuring the autogenous shrinkage within the first 24 h after initial setting. The diagram shows a cross-section of a concrete specimen in a steel mould. Two laser sensors are positioned at the ends of the specimen, each mounted on a base. The distance between the laser sensor tips is labeled as 'Gauge length' and '75 mm'. The specimen is surrounded by Perspex plates, which are covered with an 'Aluminium sheet'. The mould is lined with a 'Teflon' sheet. A 'Screw' is embedded in the specimen at each end, and a 'Hole' is drilled in the end plate for the laser beam. A 'Data logger' is connected to the laser sensors.](191a4a245a7d36d03be9a990d0f758f5_img.jpg)
+
+Figure 2: Set-up for measuring the autogenous shrinkage within the first 24 h after initial setting. The diagram shows a cross-section of a concrete specimen in a steel mould. Two laser sensors are positioned at the ends of the specimen, each mounted on a base. The distance between the laser sensor tips is labeled as 'Gauge length' and '75 mm'. The specimen is surrounded by Perspex plates, which are covered with an 'Aluminium sheet'. The mould is lined with a 'Teflon' sheet. A 'Screw' is embedded in the specimen at each end, and a 'Hole' is drilled in the end plate for the laser beam. A 'Data logger' is connected to the laser sensors.
+
+Figure 2. Set-up for measuring the autogenous shrinkage within the first 24 h after initial setting
+
+resolution of the shrinkage measurement for the concrete prism was therefore about  $10 \mu\text{m}$  (two sensors), which was approximately 0.003% of the length of the prisms. Screws with a length of approximately 55 mm and a diameter of 3 mm were embedded in the specimen at each end (Figure 2), and the clear distance between the tips of the two screws was about 180 mm. This distance was used in the calculation of the shrinkage. A 3 mm thick Perspex plate was cast at each end of the specimen as a target surface to reduce measurement error due to the possibly uneven surface at the micro-scale level. The Perspex plates were covered with aluminium foil on the surface for reflection of the laser. An 8 mm diameter hole was drilled at the centre of each end plate of the mould so that the laser beam could directly hit the target surface. To reduce friction between the concrete specimen and the walls of the mould, internal surfaces of the mould were lined with 1 mm thick Teflon sheet except for the two end surfaces. Two layers of plastic sheets were fitted well inside the mould leaving two small holes for the screws. After casting the concrete was wrapped with the plastic sheets to prevent moisture loss.
+
+The concrete was demoulded after one day and the specimen was wrapped with two layers of aluminium sheets to prevent moisture loss. Two Demec pins, 200 mm apart were glued using epoxy along the centre line of each side-surface of the specimen. A digital Demec gauge was used to measure the length change between the two pins once a day for a week. The initial length was measured at about 8 h after the pins were glued and dried as a reference.
+
+The initial setting time of the control concrete was determined according to ASTM C 403/C 403 M - 05 (ASTM, 2006d). It was used as the starting point of the autogenous shrinkage measurement.
+
+During the first day, thermal expansion due to the heat of cement hydration may be generated simultaneously with the autogenous shrinkage. In this study, temperature change of the concrete specimen with time was monitored by a thermocouple embedded in the centre of the concrete specimen. The temperature of the concrete measured with a thermometer right after the concrete mixing was used as a reference. Signals
+
+from the laser sensors and thermocouple were recorded by a data logger, thus the autogenous shrinkage and the temperature change of each concrete specimen can be determined at the same time. The autogenous shrinkage was calculated by subtracting the thermal expansion strain from the measured shrinkage strain. The thermal expansion strain was calculated by multiplying the temperature rise of concrete by a thermal expansion coefficient of  $10 \times 10^{-6}/^{\circ}\text{C}$  (Neville, 1995).
+
+It should be noted that the thermal expansion coefficient used was an average value, and it may vary during the hydration process. Kada *et al.* (2002) reported that the thermal expansion coefficient of concrete was higher at early age. This indicates that the thermal expansion strain might be higher than the values used in this research. On the other hand, the temperature monitored was at the centre of the specimen, which was the hottest part. As a result, the actual expansion caused by the temperature rise in the concrete might be less than the computed values.
+
+## Results and discussion
+
+### Unit weight, compressive strength and elastic modulus of the concrete
+
+The slump of the fresh concrete, unit weight after demoulded at 1 day, compressive strength at 7, 28 and 91 days, and elastic modulus of the concretes at 28 days are summarised in Table 4.
+
+The concretes had slumps of  $85 \pm 20$  mm. The concrete mixtures RS1 to RS3 had lower unit weight, compressive strength and elastic modulus compared with those of the control concrete (NC) as expected owing to the incorporation of the LWAs in the former mixtures. The reductions of these properties are more significant for the concrete with larger size LWA (RS1).
+
+The addition of SRA did not affect the unit weight and elastic modulus, but reduced the compressive strength of the concrete somewhat. The observation of the slightly reduced strength was consistent with the findings by other researchers (Pease, 2005; Shah *et al.*, 1992).
+
+Table 4. Unit weight, compressive strength and elastic modulus of the concretes
+
+| Mix ID | Slump: mm | Unit weight: kg/m <sup>3</sup><br>1 day | Compressive strength: MPa |         |         | Elastic modulus: GPa 28 days |
+|--------|-----------|-----------------------------------------|---------------------------|---------|---------|------------------------------|
+|        |           |                                         | 7 days                    | 28 days | 91 days |                              |
+| NC     | 105       | 2360                                    | 54 ± 2                    | 71 ± 1  | 75 ± 3  | 33.5 ± 0.5                   |
+| RS1    | 75        | 2030                                    | 46 ± 1                    | 53 ± 2  | 57 ± 3  | 25.5 ± 0.5                   |
+| RS2    | 70        | 2160                                    | 50 ± 2                    | 57 ± 4  | 63 ± 4  | 27.6 ± 0.5                   |
+| RS3    | 65        | 2275                                    | 51 ± 3                    | 56 ± 3  | 69 ± 4  | 30.3 ± 0.4                   |
+| RS4    | 75        | 2350                                    | 51 ± 2                    | 63 ± 3  | 70 ± 2  | 31.9 ± 0.6                   |
+
+### Water absorption
+
+The average initial water absorption within 1 h and the average weight gain from 1 to 24 hours are presented in Figure 3 and Figure 4, respectively. The error bars in Figure 3 represent the standard deviation of the initial water absorption for each concrete. The sorptivity of the concrete was obtained from the slope of the curves in Figure 4 by regression. The regression coefficient for the sorptivity was > 0.99 for all the concrete specimens. The initial water absorption, sorptivity and average weight gain from the three specimens after 8-day test for each concrete are presented in Table 5.
+
+The concrete with LWAs for internal curing had initial water absorption and sorptivity comparable to those of the control concrete except for mixture RS2,
+
+Table 5. Water absorption results of the concretes
+
+| Mix ID | Initial water absorption: kg/m <sup>2</sup> | Sorptivity: kg/m <sup>2</sup> ·h <sup>0.5</sup> | Mass increase in 8 days: g |
+|--------|---------------------------------------------|-------------------------------------------------|----------------------------|
+| NC     | 0.090 ± 0.005                               | 0.048 ± 0.005                                   | 4.62 ± 0.14                |
+| RS1    | 0.104 ± 0.021                               | 0.043 ± 0.007                                   | 4.05 ± 0.65                |
+| RS2    | 0.060 ± 0.001                               | 0.026 ± 0.006                                   | 2.22 ± 0.34                |
+| RS3    | 0.084 ± 0.009                               | 0.047 ± 0.003                                   | 3.86 ± 0.22                |
+| RS4    | 0.082 ± 0.013                               | 0.044 ± 0.004                                   | 4.59 ± 0.82                |
+
+which had lower initial water absorption and sorptivity. The difference may be related to the pore structure of the LWA and the degree of cement hydration in concrete.
+
+Comparing the concretes with LWA particles and the control concrete, they had similar w/c for the cement paste, and the differences were mainly the aggregate and degree of cement hydration. Although LWA particles are porous compared with the granite aggregate, many pores in LWAs are discrete and therefore are not accessible by water. Another factor that affects the sorptivity of the concrete is the size of the pores. In principle, water absorption is caused by capillary effect in the pores. The greater the pore sizes, the smaller the capillary stresses. Large pores may contribute little to water absorption even if they are continuous. In the concrete with LWA particles (RS1 to RS3), water inside the LWAs contributed to internal curing, thus the degree of cement hydration in these concretes would be higher compared with that in the control concrete (NC). The increased cement hydration would reduce capillary porosity in the cement paste, which may explain the reduced initial water absorption, sorptivity and mass increase in 8 days in some cases. In addition, the improved interfacial transition zone between the LWA and cement paste may also contribute to the reduced water absorption of the concrete.
+
+No clear correlation was observed between the particle size of the LWA incorporated and the sorptivity of the concrete. This might be due to the different porosities and surface textures of the LWAs used. In mixture RS1, the LWA particles of 4.75 to 9.5 mm were spherical with smooth surface texture, whereas in mixture RS3, the LWA particles < 1.18 mm were crushed with higher porosity and open pores. Mixture RS2 contained
+
+![Figure 3: Bar chart showing Initial water absorption: kg/m² for five mixtures: NC, RS1, RS2, RS3, and RS4. NC has the highest absorption at approximately 0.09 kg/m², followed by RS1 at approximately 0.10 kg/m². RS2 has the lowest absorption at approximately 0.06 kg/m². RS3 and RS4 have absorption values around 0.08 kg/m². Error bars are shown for each bar.](ab9eb65dcbc2696ec77b66f70f9e0e91_img.jpg)
+
+| Mix ID | Initial water absorption: kg/m <sup>2</sup> |
+|--------|---------------------------------------------|
+| NC     | 0.090 ± 0.005                               |
+| RS1    | 0.104 ± 0.021                               |
+| RS2    | 0.060 ± 0.001                               |
+| RS3    | 0.084 ± 0.009                               |
+| RS4    | 0.082 ± 0.013                               |
+
+Figure 3: Bar chart showing Initial water absorption: kg/m² for five mixtures: NC, RS1, RS2, RS3, and RS4. NC has the highest absorption at approximately 0.09 kg/m², followed by RS1 at approximately 0.10 kg/m². RS2 has the lowest absorption at approximately 0.06 kg/m². RS3 and RS4 have absorption values around 0.08 kg/m². Error bars are shown for each bar.
+
+Figure 3. Initial water absorption of the concretes
+
+![Figure 4: Line graph showing Weight increase: kg/m² versus √time: h⁰·⁵ for five mixtures: NC, RS1, RS2, RS3, and RS4. All mixtures show a linear increase in weight over time. NC has the steepest slope, followed by RS1, RS3, RS4, and RS2 has the lowest slope. Data points are plotted at regular intervals of √time.](4ae1b32e57b3072ef112b19e647dfead_img.jpg)
+
+| √time: h <sup>0.5</sup> | NC (+) | RS1 (□) | RS2 (Δ) | RS3 (▲) | RS4 (◇) |
+|-------------------------|--------|---------|---------|---------|---------|
+| 1.0                     | 0.08   | 0.10    | 0.05    | 0.07    | 0.06    |
+| 1.5                     | 0.12   | 0.13    | 0.07    | 0.09    | 0.08    |
+| 2.0                     | 0.16   | 0.16    | 0.09    | 0.11    | 0.10    |
+| 2.5                     | 0.20   | 0.19    | 0.11    | 0.13    | 0.12    |
+| 3.0                     | 0.24   | 0.22    | 0.13    | 0.15    | 0.14    |
+| 3.5                     | 0.28   | 0.26    | 0.15    | 0.17    | 0.16    |
+| 4.0                     | 0.32   | 0.30    | 0.17    | 0.19    | 0.18    |
+| 4.5                     | 0.36   | 0.34    | 0.19    | 0.21    | 0.20    |
+| 5.0                     | 0.40   | 0.38    | 0.21    | 0.23    | 0.22    |
+
+Figure 4: Line graph showing Weight increase: kg/m² versus √time: h⁰·⁵ for five mixtures: NC, RS1, RS2, RS3, and RS4. All mixtures show a linear increase in weight over time. NC has the steepest slope, followed by RS1, RS3, RS4, and RS2 has the lowest slope. Data points are plotted at regular intervals of √time.
+
+Figure 4. Weight increase of the concretes owing to water absorption against √time
+
+LWA with particle sizes  $\le 4.75$  mm, and some of them were spherical with lower porosities than that of particles  $> 4.75$  mm whereas a small amount of the particles  $< 1.18$  mm were crushed. The sorptivities of these concretes were in the order of  $RS2 < RS1 < RS3$ .
+
+The concrete with the SRA had initial water absorption, sorptivity, and mass increase in 8 days comparable to those of the control concrete. In principle, the sorptivity of a porous material is proportional to the square root of surface tension and inversely proportional to the square root of viscosity of pore solution in the porous material (Hall, 1989). The SRA decreased surface tension and increased viscosity (Bentz, 2006), both of which would reduce the sorptivity. However, the data indicate that the effect of these due to the use of SRA was not significant on the water absorption of the concrete.
+
+### Water permeability
+
+The water permeability coefficients of the concretes are summarised in Table 6. The test results show that all the concretes had relatively low water permeability ( $10^{-13}$  m/s). The water permeability of the concrete with LWAs for internal curing and that with SRA had similar water permeability compared to the control concrete.
+
+Although there is generally improved cement hydration and reduced capillary pores in concrete when LWAs are used for internal curing, the LWAs are por-
+
+ous and water can penetrate into the LWAs under high pressures. This means that under the high pressure the increase in mass  $m$  of the concretes with the LWAs (RS1 to RS3) can be higher than that of the control concrete (NC). Some discrete pores in the LWAs could also become continuous under the pressure. The higher  $m$  reflected greater porosity  $\nu$  of the concretes with LWAs. However, the water penetration depth of the concrete (RS1 and RS2) was lower than that of the control concrete under the pressure for the same duration. The water penetration depth of the mixture RS3 would also be lower compared with that of the control concrete if it is assumed that the penetration depth was proportional to the duration under pressure. This is important from the durability point of view. For example, the initiation of corrosion of steel reinforcement embedded in concrete is affected by the concentration of chloride ions in the vicinity of the steel bars where the chloride ions can be brought into the concrete by hydraulic pressure.
+
+### Resistance to chloride-ion penetration
+
+Table 7 summarises the resistance of the concretes to chloride-ion penetration determined by the methods described. Each result was the average from three specimens. The concrete with LWAs (RS1 to RS3) showed higher charges passed compared with the control concrete (NC), whereas the concrete with SRA (RS4) had lower charges passed compared with the control concrete. The charges passed through the concretes, how-
+
+Table 6. Water permeability of the concretes
+
+| Mix ID | Duration: days | Penetration depth: mm | Porosity: $\nu$ | Permeability coefficient: $\times 10^{-13}$ m/s |
+|--------|----------------|-----------------------|-----------------|-------------------------------------------------|
+| NC     | 14             | $20.6 \pm 2.6$        | 0.04            | $0.9 \pm 0.2$                                   |
+| RS1    | 14             | $12.2 \pm 0.7$        | 0.13            | $1.0 \pm 0.2$                                   |
+| RS2    | 14             | $15.4 \pm 1.8$        | 0.08            | $1.1 \pm 0.1$                                   |
+| RS3    | 17             | $21.5 \pm 1.6$        | 0.07            | $1.4 \pm 0.5$                                   |
+| RS4    | 14             | $19.5 \pm 1.0$        | 0.06            | $1.2 \pm 0.1$                                   |
+
+Table 7. Resistance of the concretes to chloride-ion penetration
+
+| Mix ID | Total charges passed (ASTMC1202): Coulombs | Rapid migration test  |                                                            | Salt ponding test (AASHTO-T259)              |                                                            |
+|--------|--------------------------------------------|-----------------------|------------------------------------------------------------|----------------------------------------------|------------------------------------------------------------|
+|        |                                            | Penetration depth: mm | Migration coefficient: $\times 10^{-12}$ m <sup>2</sup> /s | Surface chloride content, % of concrete mass | Diffusion coefficient, $\times 10^{-12}$ m <sup>2</sup> /s |
+| NC     | $2528 \pm 210$                             | $18.4 \pm 1.1$        | $8.8 \pm 0.6$                                              | $0.46 \pm 0.16^*$                            | $6.0 \pm 0.7^*$                                            |
+| RS1    | $2977 \pm 257$                             | $17.6 \pm 0.6$        | $8.2 \pm 0.2$                                              | $1.48 \pm 0.03$                              | $6.5 \pm 0.2$                                              |
+| RS2    | $3112 \pm 335$                             | $17.8 \pm 2.0$        | $9.2 \pm 1.5$                                              | $1.84 \pm 0.64$                              | $5.8 \pm 1.7$                                              |
+| RS3    | $2987 \pm 616$                             | $20.3 \pm 1.2$        | $10.1 \pm 0.6$                                             | $2.50 \pm 0.30$                              | $8.2 \pm 0.5$                                              |
+| RS4    | $2012 \pm 119$                             | $19.1 \pm 2.0$        | $9.7 \pm 1.3$                                              | $0.50 \pm 0.07$                              | $5.0 \pm 0.5$                                              |
+
+\* The results were from a concrete with the same w/c and mix proportion but a slightly higher SP dosage of  $2.9$  L/m<sup>3</sup>. The initial 3-day ponding for the concrete NC was by water instead of lime water. Because of this, some hydroxide ( $\text{OH}^-$ ) ion in the concrete might have leached out. However, owing to the low w/c of the concrete and small volume of water on top of the concrete slabs for the ponding, the effect of leaching of hydroxide ions on results was probably not significant.
+
+ever, were all within the range from 2000 to 4000 coulombs, which was classified as 'moderate' chloride penetrability according to ASTM C 1202 (ASTM, 2006a). This method is affected by the pore structure and the chemistry of pore solution of the concrete specimens. The LWAs in the concrete RS1 to RS3 affected the pore structure of the concrete and SRA affected the pore solution which in turn affected the charges passed in the concrete. It should be mentioned that ASTM C 1202 may give a false estimate of the concrete diffusion when some supplementary cementing materials, chemical admixtures, or steel fibres are used (Riding *et al.*, 2008).
+
+The chloride penetration depths and migration coefficients of the concretes with the LWA particles and with SRA determined by the NT Build 492 method were in the same order as those of the control concrete. In this test, the chloride penetration depth was determined by the whitish colour owing to the precipitation of silver chloride. According to the method, chloride concentration at which the colour changes was approximately 0.07N for ordinary Portland cement concrete. According to Otsuki *et al.* (1992), this whitish colour will only be visible when the chloride content is  $> 0.15\%$  by weight of cement with the spray of the silver nitrate solution. This means that the actual chloride penetration depth in the specimens for the migration test might be greater than the values given in Table 7.
+
+Figure 5 shows the profiles of chlorides in the concretes after the 90-day ponding test. The surface chloride content and chloride diffusion coefficient of the concretes obtained from curve fitting of the chloride profiles according to Fick's second law are summarised in Table 7.
+
+The diffusion of chloride ions in the normal weight concrete is primarily dependent on the cement paste and the interfacial zone between the aggregate and cement paste matrix as the diffusion in the normal weight aggregate is negligibly small (Lu *et al.*, 2002). For the concrete with LWA particles, however, the chloride ions may diffuse in the porous LWA.
+
+![Figure 5: Chloride profiles of the concretes after 90 days salt ponding test. The graph plots Cl- content (% by mass of dry concrete) on the y-axis (0 to 2.5) against Distance from surface (mm) on the x-axis (0 to 35). Five data series are shown: NC (Control concrete), RS1, RS2, RS3, and RS4. All series show a decreasing chloride content with distance from the surface, with NC having the highest surface chloride content and RS4 having the lowest.](925f55ce69802b9d3b00546382663ee2_img.jpg)
+
+Figure 5: Chloride profiles of the concretes after 90 days salt ponding test. The graph plots Cl- content (% by mass of dry concrete) on the y-axis (0 to 2.5) against Distance from surface (mm) on the x-axis (0 to 35). Five data series are shown: NC (Control concrete), RS1, RS2, RS3, and RS4. All series show a decreasing chloride content with distance from the surface, with NC having the highest surface chloride content and RS4 having the lowest.
+
+Figure 5. Chloride profiles of the concretes after 90 days salt ponding test
+
+From the results, although the surface chloride content ( $C_s$ ) for the concrete with LWA particles (RS1 to RS3) was higher than that of the control concrete, the incorporation of presoaked LWAs for internal curing generally did not affect the chloride diffusion coefficient of the concrete significantly as their diffusion coefficients were in the same order as that of the control concrete and the concrete with SRA. The increase in the more porous crushed LWA particles in concrete seems to increase the chloride ion diffusion, and mixture RS3 with crushed LWA particles of sizes  $< 1.18$  mm appears to have somewhat higher chloride diffusion coefficient. However, it is noted that the w/c of the concrete RS3 was 0.40, which was slightly higher than that of the others.
+
+Diffusion of chloride ions in the concrete is affected by the concentration difference of the ions in the concrete pore solution and external sources. The smaller the difference, the lower the driving force for the chloride ion diffusion in the concrete. It is also reported that the diffusion coefficient of chloride ions in concrete decreases with time (Hooton and McGrath, 1995). Further research is needed to determine the long-term diffusion of chloride ions in concrete with porous crushed LWA particles for internal curing.
+
+The incorporation of the SRA in concrete did not affect the surface chloride content and the diffusion coefficient significantly compared with the control concrete.
+
+It should be mentioned that in the salt ponding test the chloride contents were based on the weight of the dried concrete samples from the testing slabs. Owing to the small samples (5 g) used for the determination of the chloride content in the concrete, relative proportion of cement paste and aggregate might vary from sample to sample. This may lead to some errors in the results.
+
+In summary, the charges passed, chloride migration coefficient and chloride diffusion coefficient of the concretes with LWA particles for internal curing were in the same order as those of the control concrete and the concrete with SRA.
+
+### Autogenous shrinkage of the concrete
+
+The autogenous deformation of the concrete mixtures is presented in Figure 6. The 'zero' point of the time
+
+![Figure 6: Autogenous deformation of concrete with different sizes of LWAs or SRA. The graph plots Expansion (µε) and Shrinkage (µε) on the y-axis (from -600 to 400) against Time (h) on the x-axis (0 to 200). The graph shows two phases: expansion (positive values) and shrinkage (negative values). The legend identifies five series: Control concrete (NC), RS1 (4.75-9.5 mm LWA), RS2 (1.18-4.75 mm LWA), RS3 (<1.18 mm LWA), and RS4 (with SRA).](f09dce76b09a6f332810e5193cc39d56_img.jpg)
+
+Figure 6: Autogenous deformation of concrete with different sizes of LWAs or SRA. The graph plots Expansion (µε) and Shrinkage (µε) on the y-axis (from -600 to 400) against Time (h) on the x-axis (0 to 200). The graph shows two phases: expansion (positive values) and shrinkage (negative values). The legend identifies five series: Control concrete (NC), RS1 (4.75-9.5 mm LWA), RS2 (1.18-4.75 mm LWA), RS3 (<1.18 mm LWA), and RS4 (with SRA).
+
+Figure 6. Autogenous deformation of concrete with different sizes of LWAs or SRA
+
+was from the initial setting time of the control concrete (4 h 15 min) determined by penetration resistance method according to ASTM C 403/C 403M-05. The benefit of internal curing by using presoaked LWAs in the concrete RS1 to RS3 for shrinkage reduction is clearly demonstrated in the figure. Furthermore, the smaller size of presoaked LWAs appears to be more effective in reducing the autogenous shrinkage. The results are consistent with other research (Hoff, 2003; Lura, 2003).
+
+As shown in Figure 6, the use of SRA or presoaked LWA was efficient in reducing the autogenous shrinkage. The principal of the former was attributable to the reduction in the surface tension of pore solution, and thus reduction of the capillary stress and shrinkage (Berke *et al.*, 2003), whereas the latter was due to the provision of water from internal sources which reduces the shrinkage of the cement paste.
+
+## Summary and conclusions
+
+To produce high-quality durable concrete, the early-age cracking caused by the autogenous shrinkage can be reduced by the incorporation of presoaked LWAs or SRA. When the presoaked LWAs or SRA are used in concrete for such a purpose, their effects on the water absorption, water permeability, and resistance to the chloride ion penetration of the concrete and the ease of use have significant impact on the applications. Based on the results presented and discussed, the following conclusions can be made.
+
+- (a) In general, the concretes with LWA particles had initial water absorption, sorptivity and water permeability similar to or lower than those of the control concrete and the concrete with SRA. The charges passed, chloride migration coefficient, and chloride diffusion coefficient of such concretes were in the same order as those of the control concrete and the concrete with SRA. However, the incorporation of the LWAs for internal curing reduced unit weight, compressive strength and elastic modulus of the concrete.
+- (b) Comparing the LWAs of different sizes for internal curing, finer particles were more efficient in reducing the shrinkage and generally resulted in less reduction in the unit weight, compressive strength and elastic modulus. However, the increase in the more porous crushed LW particles in concrete seems to increase the penetration of chloride ions in the concrete. Further research is needed to determine the long-term diffusion of chloride ions in concrete with porous crushed LWA particles for internal curing.
+- (c) The concrete with SRA had initial water absorption, sorptivity, water permeability and resistance to chloride ion penetration comparable to those of
+
+the control concrete. The use of SRA in concrete does not affect the elastic modulus of the concrete, except for a minor influence on the compressive strength of the concrete.
+
+It should be mentioned that the results were obtained from laboratory tests where the specimens were not subjected to restraints. In practice where the concrete is restrained, the reduced shrinkage would reduce potential cracking, thus reducing the penetration of chloride ions through the cracks.
+
+## Acknowledgements
+
+Grateful acknowledgement is made to National University of Singapore for providing scholarship for the first author. Thanks also go to undergraduate student Dang Yang who contributed to the experimental work. Acknowledgement is also made to Dr Chia Kok Seng for reviewing the manuscript and valuable discussion.
+
+## References
+
+- AASHTO (American Association of State Highway and Transportation Officials) (2002) AASHTO T259, Standard Method of Test for Resistance of Concrete to Chloride Ion Penetration. AASHTO, Washington.
+- ASTM (2006a) C 1202-05: *Standard Test Method for Electrical Indication of Chloride's Ability to Resist Chloride*. ASTM International, West Conshohocken, PA.
+- ASTM (2006b) C 1585-04 *Standard Test Method for Measurement of Rate of Absorption of Water by Hydraulic-cement Concretes*. ASTM International, West Conshohocken, PA.
+- ASTM (2006c) C 33-03 *Standard Specification for Concrete Aggregates*. ASTM International, West Conshohocken, PA.
+- ASTM (2006d) C 403 M-05 *Standard Test Method for Time of Setting of Concrete Mixtures by Penetration Resistance*. ASTM International, West Conshohocken, PA.
+- Balayssac JP (1992) *Relations entre performances mécaniques, micro-structure et durabilité des bétons*. PhD thesis, INSA, Toulouse.
+- Bentz DP (2006) Influence of shrinkage-reducing admixtures on early-age properties of cement pastes. *Journal of Advanced Concrete Technology*, **4**(3): 423–429.
+- Bentz DP, Geiker M and Jensen OM (2002) On the mitigation of early age cracking. *International Seminar on Self-Desiccation III, Lund* pp. 195–203.
+- Bentz DP, Lura P and Roberts JW (2005) Mixture proportioning for internal curing. *Concrete International* **27**(2): 35–40.
+- Berke NS, Li L, Hicks MC and Bal J (2003) Improving concrete performance with shrinkage-reducing admixtures. *Proceedings of the Seventh CANMET/ACI International Conference on Superplasticizers and Other Chemical Admixtures in Concrete, SP-217* (Malhotra VM (ed.)). American Concrete Institute, Farmington Hills, MI.
+- BSI (1983) *BS EN 1881: Methods of Testing Concrete, Part 121: Methods for Determination of Static Modulus of Elasticity in Compression*. British Standards Institution, London.
+- BSI (1988) *BS EN 1881-124: Methods of Testing Concrete, Part 124: Methods for Analysis of Hardened Concrete*. British Standards Institution, London.
+- BSI (2000a) *BS EN 12390: Test Hardened Concrete, Part 3: Compressive Strength of Test Specimens*. British Standards Institution, London.
+
+- BSI (2000b) *BS EN 12390: Test Hardened Concrete, Part 7: Density of Hardened Concrete*. British Standards Institution, London.
+- BSI (2000c) *BS EN 12390: Test Hardened Concrete, Part 8: Depth of Penetration of Water Under Pressure*. British Standards Institution, London.
+- Buyyle-Bodin F and Hadjieva-Zaharieva R (2002) Influence of industrially produced recycled aggregates on flow properties of concrete. *Materials and Structures/Materiaux et Constructions* **35**(252): 504–509.
+- Frederiksen JM (1996) HETEK-Chloride penetration into concrete. In *State of the Art. Transport Processes Corrosion Initiation, Test Methods and Prediction Models*. The Road Directorate, Copenhagen, Report No.53.
+- Hall C (1989) Water sorptivity of mortars and concretes – a review. *Magazine of Concrete Research* **41**(147): 51–61.
+- Hoff GC (2003) Internal curing of concrete using lightweight aggregates. *Theodore Bremner Symposium, Sixth CANMET/ACI, International Conference on Durability of Concrete, Thessaloniki*.
+- Hooton RD and McGrath PF (1995) Issues related to recent developments in service life specifications for concrete structures. *Proceedings of the International RILEM Workshop: Chloride Penetration into Concrete*, Paris, pp. 388–397.
+- Kada H, Lachemi M, Petrov N, Bonneau O and Aitcin PC (2002) Determination of the coefficient of thermal expansion of high performance concrete from initial setting. *Materials and Structures* **35**(245): 35–41.
+- Lam H and Hooton RD (2005) Effects of internal curing methods on restrained shrinkage and permeability. *Proceedings of the Fourth International Research Seminar, Self-Desiccation and Its Importance in Concrete Technology, Lund*, pp. 210–288.
+- Lee HK, Lee KM and Kim BG (2003) Autogenous shrinkage of high-performance concrete containing fly ash. *Magazine of Concrete Research* **55**(6): 507–515.
+- Lu XY, Li CL and Zhang HX (2002) Relationship between the free and total chloride diffusivity in concrete. *Cement and Concrete Research* **32**(2): 323–326.
+- Lura P (2003) *Autogenous Deformation and Internal Curing of Concrete*. PhD thesis, Delft, Netherlands, Delft University of Technology.
+- Neville A and Aitcin PC (1998) High performance concrete: an overview. *Materials and Structures* **31**(206): 111–117.
+- Neville AM (1995) *Properties of Concrete*. Longman, Harlow, UK.
+- NT BUILD (1999) NT BUILD 492. Concrete, Mortar and Cement-Based Repair Materials: Chloride Migration Coefficient from Non-Steady-State Migration Experiments. NT BUILD Espoo, Finland.
+- Otsuki N, Nagataki S and Nakashita K (1992) Evaluation of AgNO<sub>3</sub> solution spray method for measurement of chloride penetration into hardened cementitious matrix materials. *ACI Materials Journal* **89**(6): 587–592.
+- Pease BJ (2005) *The Role of Shrinkage Reducing Admixtures on Shrinkage, Stress Development, and Cracking*. Purdue University, USA.
+- Persson B (1997) Self-desiccation and its importance in concrete technology. *Materials and Structures* **30**(199): 293–305.
+- Philleo R (1991) Concrete science and reality. In *Materials Science of Concrete II* (Skalny J and Mindess S (eds)). American Ceramic Society, Westerville, OH.
+- Riding KA, Poole JL, Schindler AK, Juenger MCG and Folliard KJ (2008) Simplified concrete resistivity and rapid chloride permeability test method. *ACI Materials Journal* **105**(4): 390–394.
+- Shah SP, Karaguler ME and Sarigaphuti M. (1992) Effects of shrinkage reducing admixture on restrained shrinkage cracking of concrete. *ACI Materials Journal* **89**(3): 289–295.
+- Valenta O (1970) The permeability and durability of concrete in aggressive conditions. *Proceedings of 10th International Congress on Large Dams, Montreal*.
+
+**Discussion contributions on this paper should reach the editor by 1 August 2010**

@@ -1,0 +1,328 @@
+
+
+# Relationship between average pore diameter and chloride diffusivity in various concretes
+
+Han Young Moon<sup>a</sup>, Hong Sam Kim<sup>b</sup>, Doo Sun Choi<sup>a,\*</sup>
+
+<sup>a</sup> Department of Civil Engineering, Hanyang University, 17 Haengdang-Dong, Seongdong-Gu, Seoul 133-791, Korea
+
+<sup>b</sup> Department of Civil Engineering, Daejin University, 11-1 Sondan-Dong, Pochon, Kyonggi-Do 487-711, Korea
+
+Received 8 January 2005; received in revised form 25 January 2005; accepted 3 February 2005
+
+Available online 8 April 2005
+
+## Abstract
+
+Since concrete is a heterogeneous composite material which is composed of cement, aggregate, mineral admixture, and so on, the microstructure of concrete is very important to predict transport property associated with the durability of concrete. In this paper, 12 concrete specimens composed of six types of Portland and blended cements with water–binder ratios of 40% and 50% were manufactured to investigate the characteristics of capillary pores using mercury intrusion porosimetry technique and examine measurements of chloride diffusivity in concrete regard to electric potential. The average pore diameter of concretes decreased in the following order: (1) low heat cement, (2) ordinary Portland cement and sulfate resistant cement, (3) blended cement with 40% of slag, (4) blended cement with 60% of slag and, (5) ternary based cement. On the other hand, chloride diffusivity decreased in the following order: (1) low heat cement, (2) ordinary Portland cement and sulfate resistant cement, (4) blended cement with 40% of slag, (3) blended cement with 60% of slag and ternary based cement, indifferently from water–binder ratio. From the result of regression analysis, the chloride diffusivity increased with the average pore diameter presenting a very satisfactory correlation factor exceeding 0.91.
+
+© 2005 Elsevier Ltd. All rights reserved.
+
+**Keywords:** Capillary pore; Mercury intrusion porosimetry; Average pore diameter; Accelerated chloride diffusivity
+
+## 1. Introduction
+
+Concrete, as a quasi-permanent construction material, has been extensively used for structures. If concrete is properly designed and produced for the environment to which it will be exposed, the concrete is capable of maintenance-free performance for decades without any need for protective management. However, problems related to the durability of concrete structures, which exposed to severe environment for long periods, begin to appear. Researches are thus actively performed in Korea as well as in foreign countries to improve the durability of reinforced concrete structures [1–5].
+
+The major factors inducing the degradation of concrete durability are the repetition of freezing–thawing cycles, the alkali-aggregate reaction, the carbonation of concrete, the chemical erosion due to various kinds of deleterious ions and the corrosion of rebar induced by the penetration/diffusion of chloride [6,7]. In other words, degradation of the concrete durability progresses from the pores inside concrete which transfer all kinds of noxious substances like carbon dioxide and chloride as well as water. This phenomenon alters directly and indirectly the performances of concrete and, subsequently, has adverse effect on its durability [8,9].
+
+Pores present in cement solid matrix or in concrete can be distinguished into air voids due to entrained air and air mixed with materials and imprisoned during the mixing and, pores due to mixed water. Pores due
+
+\* Corresponding author. Tel.: +82 2 2290 0418; fax: +82 2 2293 9977.  
+E-mail address: [quarks@ihanyang.ac.kr](mailto:quarks@ihanyang.ac.kr) (D.S. Choi).
+
+to mixed water can be divided into gel pores and capillary pores, which, respectively, increase and decrease according to the hydration process of cement, resulting finally in a reduction of the total volume of pore at the end of the process.
+
+Especially, since the structure of the pores in cement matrix depends significantly on the types of cement and admixtures, the maturity that is the degree of hydration of concrete and, the composition of concrete, producing dense cement matrix will contribute effectively on improving the strength as well as the durability of concrete [10].
+
+In the past, the evaluation of micro-porosity in cement matrix has been performed mainly regard to cement paste or mortar. However, the micro-porosity of concrete may differ from cement paste. In other words, concrete being produced by the introduction of fine or coarse aggregates in the cement paste, interfacial zone will definitely be generated between cement paste and aggregates.
+
+In this study, 12 different concrete specimens composed of three types of both Portland and blended cements with various water–binder ratios were manufactured to investigate the quantity and size distribution of pores using mercury intrusion porosimetry technique. In addition, concrete strength and
+
+chloride diffusivity in concrete with regard to electric potential were measured, and a correlation between these measurements was examined using regression analysis.
+
+## 2. Experiments procedure
+
+### 2.1. Materials and mix proportions of concrete
+
+Ordinary Portland cement (OPC), low-heat Portland cement (LHC), sulfate resisting Portland cement (SRC), OPC with 40% and 60% of ground granulated blast furnace slag (GGBF, converted into G4C and G6C, respectively) and ternary based cement (TBC) blended with GGBF and fly ash (FA) were used in the experiments. Table 1 lists the chemical composition and mineralogical components of the cements and mineral admixtures. Physical properties of cements and concretes in this investigation are shown in Table 2.
+
+River sand, which is immune to most chemical agents and has little organic compounds, was used as fine aggregate and crushed stone with maximum size of 25 mm was used as coarse aggregate for production of all concretes. The specific gravities of fine and coarse aggregates are 2.59 and 2.62, respectively. Physical properties
+
+Table 1  
+Chemical and mineralogical composition of cements and mineral admixtures
+
+|                              |                                | Cements |       |       |       |       |       | Mineral admixtures |       |
+|------------------------------|--------------------------------|---------|-------|-------|-------|-------|-------|--------------------|-------|
+|                              |                                | OPC     | LHC   | SRC   | G4C   | G6C   | TBC   | FA                 | GGBF  |
+| Chemical composition: %      |                                |         |       |       |       |       |       |                    |       |
+|                              | SiO <sub>2</sub>               | 19.88   | 24.52 | 22.60 | 24.68 | 27.08 | 36.00 | 57.60              | 31.88 |
+|                              | Al <sub>2</sub> O <sub>3</sub> | 4.81    | 2.85  | 3.81  | 7.94  | 9.51  | 14.05 | 25.5               | 12.64 |
+|                              | Fe <sub>2</sub> O <sub>3</sub> | 3.11    | 3.52  | 4.32  | 2.02  | 1.48  | 2.92  | 6.10               | 0.39  |
+|                              | CaO                            | 61.56   | 61.80 | 62.83 | 53.92 | 50.1  | 36.47 | 3.40               | 42.46 |
+|                              | MgO                            | 2.95    | 2.94  | 2.54  | 4.32  | 5.01  | 3.71  | 0.90               | 6.38  |
+|                              | SO <sub>3</sub>                | 2.82    | 2.00  | 2.03  | 3.14  | 3.31  | 2.30  | –                  | 3.63  |
+|                              | LOI                            | 2.93    | 1.01  | 1.68  | 2.02  | 1.56  | 2.43  | 4.30               | 0.65  |
+| Mineralogical composition: % |                                |         |       |       |       |       |       |                    |       |
+|                              | C <sub>3</sub> S               | 54.76   | 35.39 | 46.50 | –     | –     | –     | –                  | –     |
+|                              | C <sub>2</sub> S               | 15.68   | 43.59 | 29.71 | –     | –     | –     | –                  | –     |
+|                              | C <sub>3</sub> A               | 7.48    | 1.60  | 2.79  | –     | –     | –     | –                  | –     |
+|                              | C <sub>4</sub> AF              | 9.46    | 10.71 | 13.15 | –     | –     | –     | –                  | –     |
+
+Table 2  
+Physical properties of cements and concretes
+
+|                                           | OPC  | LHC  | SRC  | G4C  | G6C  | TBC  |
+|-------------------------------------------|------|------|------|------|------|------|
+| Specific gravity                          | 3.15 | 3.20 | 3.18 | 3.06 | 3.01 | 2.83 |
+| Specific surface area: cm <sup>2</sup> /g | 3120 | 3580 | 3280 | 3652 | 3918 | 3793 |
+| Setting time: min                         |      |      |      |      |      |      |
+| Initial                                   | 270  | 375  | 290  | –    | –    | –    |
+| Final                                     | 400  | 580  | 460  | –    | –    | –    |
+| Slump: cm                                 |      |      |      |      |      |      |
+| W/B = 40%                                 | 13   | 15   | 15   | 14   | 15   | 14   |
+| W/B = 50%                                 | 14   | 16   | 16   | 15   | 16   | 15   |
+| Compressive strength: MPa (at 28-day)     |      |      |      |      |      |      |
+| W/B = 40%                                 | 42.2 | 39.0 | 49.4 | 47.7 | 45.3 | 48.6 |
+| W/B = 50%                                 | 34.0 | 27.4 | 38.2 | 39.0 | 34.8 | 36.2 |
+
+Table 3  
+Physical properties of aggregates
+
+|        | $G_{\max}$ (mm) | Specific gravity | Absorption (%) | F.M. |
+|--------|-----------------|------------------|----------------|------|
+| Fine   | –               | 2.58             | 0.80           | 2.65 |
+| Coarse | 25              | 2.62             | 0.78           | 6.83 |
+
+of the aggregate are listed in Table 3. And to secure entrained air and reduce water content, lignin type AE water reducing agent with a specific gravity of 1.09 has been used as air entrained and water reducer.
+
+Mixture proportions of concrete have been determined with 40% and 50% water–binder ratio for six types of cement. Table 4 summarizes the mix proportions of concrete using a quantity of AE water reducing agent corresponding to 0.15% of the cement weight so as to obtain air content of  $4.5 \pm 1.0\%$ .
+
+Table 4  
+Mix proportions of concrete
+
+|     | $G_{\max}$ (mm) | Air (%)       | $W/B$ (%) | $Sla$ (%) | Unit weight ( $\text{kg}/\text{m}^3$ ) |     |     |     |     |      |
+|-----|-----------------|---------------|-----------|-----------|----------------------------------------|-----|-----|-----|-----|------|
+|     |                 |               |           |           | $W$                                    | $C$ | $S$ | $G$ | FA  | GGBF |
+| NPC | 25              | $4.5 \pm 1.0$ | 40        | 41        | 187                                    | 468 | 668 | 965 | –   | –    |
+|     | 25              | $4.5 \pm 1.0$ | 50        | 43        | 187                                    | 374 | 734 | 977 | –   | –    |
+| LHC | 25              | $4.5 \pm 1.0$ | 40        | 41        | 187                                    | 468 | 671 | 969 | –   | –    |
+|     | 25              | $4.5 \pm 1.0$ | 50        | 43        | 187                                    | 374 | 736 | 978 | –   | –    |
+| SRC | 25              | $4.5 \pm 1.0$ | 40        | 41        | 187                                    | 468 | 670 | 967 | –   | –    |
+|     | 25              | $4.5 \pm 1.0$ | 50        | 43        | 187                                    | 374 | 736 | 979 | –   | –    |
+| G4C | 25              | $4.5 \pm 1.0$ | 40        | 41        | 187                                    | 281 | 663 | 958 | –   | 187  |
+|     | 25              | $4.5 \pm 1.0$ | 50        | 43        | 187                                    | 224 | 730 | 971 | –   | 150  |
+| G6C | 25              | $4.5 \pm 1.0$ | 40        | 41        | 187                                    | 187 | 667 | 954 | –   | 281  |
+|     | 25              | $4.5 \pm 1.0$ | 50        | 43        | 187                                    | 150 | 728 | 969 | –   | 224  |
+| TBC | 25              | $4.5 \pm 1.0$ | 40        | 41        | 187                                    | 140 | 656 | 948 | 140 | 187  |
+|     | 25              | $4.5 \pm 1.0$ | 50        | 43        | 187                                    | 112 | 724 | 963 | 112 | 150  |
+
+### 2.2. Test methods
+
+#### 2.2.1. Compressive strength of concrete
+
+Three  $\phi 100 \times 200$  mm cylinders of 10 cm diameter and 20 cm height were tested for each concrete mix by KS F 2504 which is similar to ASTM C 39. The average compressive strength of concrete after 28 days of water curing (denoted  $f_{28}$ ) is shown in Table 2.
+
+#### 2.2.2. Micro-structural analysis
+
+In order to evaluate the microstructure of concrete, this study defines micro-pores to be smaller than  $0.01 \mu\text{m}$ , meso-pores ranges from 0.01 to  $0.05 \mu\text{m}$ , and macro-pores as pores with sizes between 0.05 and  $10 \mu\text{m}$  as shown in Fig. 1. Classification is also made for the pores in the cement matrix as gel pore, inter-gel particle pore, capillary pore and entrained air respectively for diameters smaller than  $0.003 \mu\text{m}$ , between  $0.003$
+
+![Figure 1: Classification of pore size. A log-log plot showing pore diameter (μm) on the x-axis (0.001 to 1,000) and pore size classification on the y-axis. The plot is divided into 'Porous media' (diameter > 10 μm) and 'Cement matrix' (diameter < 10 μm). The 'Porous media' section includes Micro pore (<0.01 μm), Meso pore (0.01–0.05 μm), and Macro pore (0.05–10 μm). The 'Cement matrix' section includes Gel pore (<0.003 μm), Inter-gel particle pore (0.003–0.2 μm), Capillary pore (0.003–10 μm), and Entrained air (>10 μm).](9bce5f32731f4bc988d83174aa34a60e_img.jpg)
+
+Figure 1: Classification of pore size. A log-log plot showing pore diameter (μm) on the x-axis (0.001 to 1,000) and pore size classification on the y-axis. The plot is divided into 'Porous media' (diameter > 10 μm) and 'Cement matrix' (diameter < 10 μm). The 'Porous media' section includes Micro pore (<0.01 μm), Meso pore (0.01–0.05 μm), and Macro pore (0.05–10 μm). The 'Cement matrix' section includes Gel pore (<0.003 μm), Inter-gel particle pore (0.003–0.2 μm), Capillary pore (0.003–10 μm), and Entrained air (>10 μm).
+
+Fig. 1. Classification of pore size.
+
+and  $0.2 \text{ } \mu\text{m}$ , between  $0.003$  and  $10 \text{ } \mu\text{m}$ , and larger than  $10 \text{ } \mu\text{m}$ , respectively.
+
+Among such techniques to evaluate the pore structure of concrete as adsorption BET ( $1\text{--}3 \text{ nm}$ ), mercury intrusion ( $3 \text{ nm}\text{--}30 \text{ } \mu\text{m}$ ), electron microscope ( $30 \text{ } \mu\text{m}\text{--}1 \text{ mm}$ ) and X-ray CT, this study applies the mercury intrusion method (MIP). Capillary pore was confined to  $0.003\text{--}10 \text{ } \mu\text{m}$  as the range of confidence in MIP test. The test pieces were obtained by firstly crushing the concrete specimens that were cured in water for 28 days, and then, excluding coarse aggregates, pieces of about  $1.5 \text{ g}$  have been collected in the mortar and dried at  $105\text{--}110 \text{ } ^\circ\text{C}$ . Assuming that the pores have a cylindrical shape, the diameters of the pores were computed according to Eq. (1) using the pressure and intruded quantity of mercury,
+
+$$d = \frac{-4\gamma \cos \theta}{P}, \quad (1)$$
+
+where  $d$  is the diameter of the pore ( $\text{cm}$ ),  $P$  is the applied pressure ( $\text{MPa}$ ),  $\gamma$  is the surface tension ( $\text{dyne}/\text{cm}$ ) and  $\theta$  is the angle of contact (radian).
+
+Representing the total volume and total surface of the capillary pores respectively by  $V_t$  and  $S_t$ , and assuming that the capillary pores present a cylindrical shape, the average pore diameter of the capillary pores,  $D_a$ , can be expressed by Eq. (2), which relates  $V_t$  and  $S_t$ ,
+
+$$D_a = \frac{4V_t}{S_t}. \quad (2)$$
+
+#### 2.2.3. Diffusion cell and evaluation of diffusivity
+
+In order to obtain the chloride diffusivity in concrete with regard to difference of electric potential, the 28 days concrete specimens have been cut into pieces of  $5 \text{ cm}$  thick. Then, after the constitution of the migration cell as shown in Fig. 2, chloride ions have been accelerated by applying electric potential for  $8 \text{ h}$ . Finally, concrete pieces have been split and  $0.1 \text{ N AgNO}_3$  was
+
+sprayed. Twenty measurement points were installed regularly on the split surface at  $5 \text{ mm}$  interval to give the mean penetration depth of chloride, and using the formula (Eq. (3)) proposed by Tang et al. [11], the accelerated chloride diffusion coefficient ( $D_{\text{acc}}$ ) under non-steady state has been obtained. The electrolytes were constituted by  $0.5 \text{ M NaCl}$  and an aqueous solution of saturated  $\text{Ca}(\text{OH})_2$  for the cathode (Cell I) and an aqueous solution of saturated  $\text{Ca}(\text{OH})_2$  for the anode (Cell II).
+
+Accelerated potential test technique has been applied to compare the pore structure and diffusivity in concrete with the same maturity. Following, the diffusivity estimated in this study may differ from results obtained under steady state or immersion test performed during several months or years,
+
+$$D_{\text{acc}} = \frac{RTL}{zFU} \frac{x_d - \alpha\sqrt{x_d}}{t},$$
+
+$$\alpha = 2\sqrt{\frac{RTL}{zFU}} \text{erf}^{-1} \left[ 1 - 2 \frac{C_d}{C_0} \right], \quad (3)$$
+
+where  $D_{\text{acc}}$  is the accelerated chloride diffusion coefficient ( $\text{m}^2/\text{s}$ ),  $R$  is gas constant ( $8.314 \text{ J/mol K}$ ),  $T$  the absolute temperature ( $\text{K}$ ),  $L$  the thickness of the specimen ( $\text{m}$ ),  $z$  the ion valence,  $F$  the Faraday constant ( $96,500 \text{ J/V mol}$ ),  $U$  the electric potential ( $\text{V}$ ),  $x_d$  the penetration depth obtained by colorimetric method ( $\text{m}$ ),  $t$  the duration of potential application ( $\text{s}$ ),  $C_0$  the concentration of chloride ion in the cathode ( $\text{mol/l}$ ),  $C_d$  the reacting concentration obtained by colorimetric method ( $\text{mol/l}$ ),  $\alpha$  an empirical constant ( $\alpha = 23,600 \text{ m}^1$  when  $T = 295 \text{ K}$ ,  $U = 30 \text{ V}$ ,  $L = 0.05 \text{ m}$ ), and  $\text{erf}^{-1}$  is the inverse of the error function.
+
+## 3. Results and discussion
+
+### 3.1. Distribution of pore size and strength in concrete
+
+#### 3.1.1. Pore size distribution of concretes
+
+Fig. 3 illustrates measurement results of the pore size distribution for the 12 concretes which are presenting different types of binder and water–binder ratio. It is seen that the main peak for OPC and SRC approaches  $0.03 \text{ } \mu\text{m}$ , which corresponds to the meso-pore range, and for LHC, it stands between  $0.06 \text{ } \mu\text{m}$  and  $0.07 \text{ } \mu\text{m}$  that is the range of macro-pore. For blended cements, the main peak remains below a value of  $0.01 \text{ } \mu\text{m}$ , the range of micro-pore. Especially, blended cements showed smaller volume of pore compared to Portland cements.
+
+The cumulative volume of pore showed large values for a water to binder ratio of  $50\%$ , indifferently from the type of cement, with clearly distinctive distributions on both sides of pore diameter of  $0.2 \text{ } \mu\text{m}$ . The cumula-
+
+![Figure 2: Migration cell and experimental devices. The image shows a schematic diagram of the migration cell setup and a photograph of the experimental apparatus. The schematic shows a concrete specimen placed between two cells (Cell I and Cell II) within a PVC pipe, with an epoxy coating on the specimen. Cell I contains 0.5M NaCl and saturated Ca(OH)2, while Cell II contains saturated Ca(OH)2. The photograph shows the physical setup with a power supply, a data logger, and various sensors and wires connected to the migration cell.](9d1f71273043493c42ea390db70867da_img.jpg)
+
+Figure 2: Migration cell and experimental devices. The image shows a schematic diagram of the migration cell setup and a photograph of the experimental apparatus. The schematic shows a concrete specimen placed between two cells (Cell I and Cell II) within a PVC pipe, with an epoxy coating on the specimen. Cell I contains 0.5M NaCl and saturated Ca(OH)2, while Cell II contains saturated Ca(OH)2. The photograph shows the physical setup with a power supply, a data logger, and various sensors and wires connected to the migration cell.
+
+Fig. 2. Migration cell and experimental devices.
+
+![Figure 3: Distribution of capillary pore diameter according to water–binder ratio. (a) Portland cement concrete: Three panels for OPC, LHC, and SRC. (b) Blended cement concrete: Three panels for G4C, G6C, and TBC. Each panel plots Cumulative pore volume (ml/g) and Incremental pore volume (ml/g) against Mean pore diameter (μm) on a log scale from 0.01 to 10. Solid lines represent W/B=40% and dashed lines represent W/B=50%.](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 3: Distribution of capillary pore diameter according to water–binder ratio. (a) Portland cement concrete: Three panels for OPC, LHC, and SRC. (b) Blended cement concrete: Three panels for G4C, G6C, and TBC. Each panel plots Cumulative pore volume (ml/g) and Incremental pore volume (ml/g) against Mean pore diameter (μm) on a log scale from 0.01 to 10. Solid lines represent W/B=40% and dashed lines represent W/B=50%.
+
+Fig. 3. Distribution of capillary pore diameter according to water–binder ratio.
+
+tive volume of pore for Portland cement concretes presented different patterns before and after  $0.2 \mu\text{m}$  corresponding to the limit diameter of inter-gel particle pore. This can be explained by the densification of the matrix due to the reduction of inter-gel particle pore according to the decrease of water–binder ratio.
+
+On the other hand, the cumulative pore distribution related to water–binder ratio for blended cement concretes showed fluctuations between  $0.01$  and  $0.05 \mu\text{m}$  pertaining to the range of meso-pores.
+
+The reason for the differences in the main peak and cumulative pore volume of the three types of Portland cement concretes may be due to the large reduction of  $\text{C}_3\text{S}$  and the increase of  $\text{C}_2\text{S}$  contents for LHC while OPC and SRC were mixed with similar quantities of mineral contents in cement.
+
+In view of the main peak and cumulative pore volume of blended cement concretes, hydration substances resulting from substances generated by the hydration of cement and mineral admixtures were seen to present large distribution of pores with diameters below  $0.03 \mu\text{m}$ , which are smaller than Portland cement concretes. Such distribution may be explained by the refinement
+
+of the porosity following the decrease of the quantities of inter-gel particle pores and macro-pores.
+
+#### 3.1.2. Pore characteristics and compressive strengths of concrete
+
+Table 5 shows the analysis results of capillary pores in concrete according to the types of binder and water–binder ratio. The total pore volume for water to binder ratio of 40% presented a maximum of  $0.0897 \text{ ml/g}$  and a minimum of  $0.0587 \text{ ml/g}$  for LHC and G6C, respectively, and a minimum value for G6C in the case of water–binder ratio of 50%.
+
+The average pore diameter of concretes ranged from  $0.0115$  to  $0.0121 \mu\text{m}$  for OPC,  $0.0159$ – $0.0183 \mu\text{m}$  for LHC and  $0.0072$ – $0.0097 \mu\text{m}$  for blended cements, which correspond to the limits of micro- and meso-pores, the range of meso-pores and the range of micro-pores, respectively.
+
+The average pore diameters according to the type of concrete appear in the following order:  $\text{LHC} > \text{OPC} \cong \text{SRC} > \text{G4C} > \text{G6C} > \text{TBC}$ .
+
+Fig. 4 shows the normalized cumulative distribution curves of the pores in order to compare the distribution
+
+Table 5
+
+Analysis results of capillary pore characteristics in concrete according to the types of cement and water–binder ratio
+
+|                                      | W/B | Portland cement concretes |        |        | Blended cement concretes |        |        |
+|--------------------------------------|-----|---------------------------|--------|--------|--------------------------|--------|--------|
+|                                      |     | OPC                       | LHC    | SRC    | G4C                      | G6C    | TBC    |
+| Total pore volume: ml/g              | 40  | 0.0806                    | 0.0897 | 0.0621 | 0.0655                   | 0.0587 | 0.0759 |
+|                                      | 50  | 0.0877                    | 0.1016 | 0.0990 | 0.0912                   | 0.0783 | 0.1004 |
+| Average pore diameter: $\mu\text{m}$ | 40  | 0.0115                    | 0.0183 | 0.0138 | 0.0097                   | 0.0088 | 0.0083 |
+|                                      | 50  | 0.0121                    | 0.0159 | 0.0103 | 0.0083                   | 0.0075 | 0.0072 |
+
+![Figure 4: Normalized cumulative distribution curves of pores. (a) Water-binder ratio of 40%. (b) Water-binder ratio of 50%. Both plots show Normalized cumulative pore vol. (ml/g) on the y-axis (0.0 to 1.2) versus Mean pore diameter (μm) on a logarithmic x-axis (0.01 to 10). The plots are divided into Micro-, Meso-, and Macro-pore regions. Data series include OPC (blue x), LHC (red triangle), SRC (green square), G4C (blue circle), G6C (red inverted triangle), and TBC (green asterisk).](0ad3f61f997eb05afb341fc46024bf2b_img.jpg)
+
+(a) Water–binder ratio of 40%.
+
+(b) Water–binder ratio of 50%.
+
+Figure 4: Normalized cumulative distribution curves of pores. (a) Water-binder ratio of 40%. (b) Water-binder ratio of 50%. Both plots show Normalized cumulative pore vol. (ml/g) on the y-axis (0.0 to 1.2) versus Mean pore diameter (μm) on a logarithmic x-axis (0.01 to 10). The plots are divided into Micro-, Meso-, and Macro-pore regions. Data series include OPC (blue x), LHC (red triangle), SRC (green square), G4C (blue circle), G6C (red inverted triangle), and TBC (green asterisk).
+
+Fig. 4. Normalized cumulative distribution curves of pores.
+
+of pores per diameter according to the type of binder. For pore diameter of median size corresponding to 50% of the cumulative volume of pore, OPC and SRC are seen to range from 0.02 to 0.03  $\mu\text{m}$  that is the domain of meso-pore, while LHC ranged in the domain of macro-pore. Excluding G4C presenting water–binder ratio of 40%, blended cements remain between the limits of micro to meso-pores.
+
+![Figure 5: Relationship between the average pore diameter, the compressive strength and the total volume of pore. The x-axis is Average pore diameter (x10³, μm) from 4 to 20. The left y-axis is Compressive strength (MPa) from 25 to 55. The right y-axis is Total pore volume (ml/g) from 0.05 to 0.12. Data series: W/B=40% (red circles) and W/B=50% (blue triangles). Correlation coefficients: R²=0.50 for strength vs diameter (W/B=40%), R²=0.66 for strength vs diameter (W/B=50%), R²=0.16 for strength vs total pore volume (W/B=50%), and R²=0.31 for total pore volume vs diameter (W/B=40%).](80530169c7b6298ce012a85b906caeb3_img.jpg)
+
+Figure 5: Relationship between the average pore diameter, the compressive strength and the total volume of pore. The x-axis is Average pore diameter (x10³, μm) from 4 to 20. The left y-axis is Compressive strength (MPa) from 25 to 55. The right y-axis is Total pore volume (ml/g) from 0.05 to 0.12. Data series: W/B=40% (red circles) and W/B=50% (blue triangles). Correlation coefficients: R²=0.50 for strength vs diameter (W/B=40%), R²=0.66 for strength vs diameter (W/B=50%), R²=0.16 for strength vs total pore volume (W/B=50%), and R²=0.31 for total pore volume vs diameter (W/B=40%).
+
+Fig. 5. Relationship between the average pore diameter, the compressive strength and the total volume of pore.
+
+In order to examine the relationship between the characteristics of capillary pores in concrete and the compressive strength, the interrelations between the average pore diameter by type of concrete, the compressive strength and the total volume of pore have been plotted in Fig. 5. Correlation factor below 0.31 has been found between the average pore diameter and total pore volume. That means that the relationship between both parameters is quasi-inexistent. On the other hand, correlation factor ranging from 0.5 to 0.67 between the average pore diameter and compressive strength of concrete could be observed. The compressive strengths tend to decrease as the average diameters of pores increase.
+
+A synthesis of these experimental results makes it possible to conclude that the relationship between the compressive strength of concrete and the characteristics of the pores is significantly more pronounced than the one between the total pore volume and the average pore diameter, which is representative of the size distribution of capillary pores in concrete.
+
+### 3.2. Chloride diffusivity of concretes
+
+#### 3.2.1. Accelerated chloride diffusivity
+
+Fig. 6 illustrates the chloride diffusivity,  $D_{\text{acc}}$ , per type of concrete obtained by means of the penetration depth
+
+![Bar chart showing chloride diffusivity (D_acc) for various concrete types at W/B ratios of 40% and 50%.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+Figure 6 is a bar chart showing the chloride diffusivity ( $D_{acc}$ ) obtained by acceleration test using potential difference for various types of concretes. The y-axis represents  $D_{acc}$  ( $\times 10^{12}$ ,  $m^2/s$ ) ranging from 0 to 50. The x-axis lists the concrete types: OPC, LHC, SRC, G4C, G6C, and TBC. For each type, two bars represent W/B ratios of 40% (lighter shade) and 50% (darker shade). The values are as follows:
+
+| Type of concretes | W/B=40% | W/B=50% |
+|-------------------|---------|---------|
+| OPC               | 18.6    | 30.86   |
+| LHC               | 24.5    | 38.44   |
+| SRC               | 18.3    | 30.27   |
+| G4C               | 8.2     | 10.98   |
+| G6C               | 4.6     | 7.86    |
+| TBC               | 4.1     | 8.43    |
+
+Bar chart showing chloride diffusivity (D\_acc) for various concrete types at W/B ratios of 40% and 50%.
+
+Fig. 6. Chloride diffusivity obtained by acceleration test using potential difference.
+
+of chloride. It can be seen that chloride diffusivity varies according to the type of binder.
+
+In the case of water to binder ratio of 40%, chloride diffusivity approaches  $18.6 \times 10^{12} \text{ m}^2/\text{s}$  for OPC, a maximum of  $24.5 \times 10^{12} \text{ m}^2/\text{s}$  for LHC and, a minimum of  $4.1 \times 10^{12} \text{ m}^2/\text{s}$  for TBC, which represents about 21.8% of OPC. Chloride diffusivity per type of water to binder ratio appears in the following order:  $LHC > OPC \cong SRC > G4C > G6C \cong TBC$ .
+
+Fig. 7 plots the relationship between the chloride diffusivity and compressive strength for both Portland cement and blended cement concretes. It is observed that chloride diffusivity decreases linearly as compressive strength of Portland cement concrete increases with a correlation factor of about 0.93 expressing strong relationship between both parameters. On the other hand,
+
+![Scatter plot showing the relationship between chloride diffusivity and compressive strength for Portland and blended cement concretes.](84e2ac543ffc4145dc85b05a48ec62e3_img.jpg)
+
+Figure 7 is a scatter plot showing the relationship between chloride diffusivity ( $D_{acc}$ ) and compressive strength (MPa). The y-axis represents  $D_{acc}$  ( $\times 10^{12}$ ,  $m^2/s$ ) ranging from 0 to 50. The x-axis represents Compressive strength (MPa) ranging from 25 to 55. The data points are categorized into Portland cement concretes (red circles) and Blended cement concretes (blue triangles). Two regression lines are shown: a steep line for Portland cement concretes with  $R^2=0.93$  and a flatter line for Blended cement concretes with  $R^2=0.36$ .
+
+Scatter plot showing the relationship between chloride diffusivity and compressive strength for Portland and blended cement concretes.
+
+Fig. 7. Relationship between chloride diffusivity and compressive strength.
+
+the same correlation factor for blended cement concrete reaches only 0.36 expressing a poor relationship.
+
+These results may be associated with the differences of the pore characteristics like the distribution of pore diameters between both Portland and blended cements concretes, which affect the compressive strength and chloride diffusivity. Further researches on this feature should be carried out in the future.
+
+### 3.3. Chloride diffusivity and characteristics of capillary pore
+
+In order to investigate the relationship between chloride diffusivity and the characteristics of capillary pores according to the type of concrete, Fig. 8 illustrates the relationships between the chloride diffusivity, the average diameter and the total volume of pore for water–binder ratios of 40% and 50%. It is seen that the average pore diameter increases proportionally with the chloride diffusivity of concrete regardless of the water–binder ratio. Correlation factor exceeding 0.91 expresses the strong relationship between both parameters. On the other hand, poor relationship between the chloride diffusivity and the total volume of pore can be observed.
+
+A close relationship could thus be found between the chloride penetration and the distribution of pore diameter. Especially, when mineral admixtures are introduced, large pores in concrete with diameter exceeding  $0.05 \text{ } \mu\text{m}$  are seen to be reduced. This agrees with the results of Soh et al. [12], which found that mineral admixture inhibits the ingress of chloride.
+
+Shiquan et al. [13] also proposed an explanation concerning the reduction of chloride diffusivity in concrete due to the introduction of mineral admixture. They stated that since the potential hydraulicity and pozzolanic reaction not only fill up large pores but also reduce
+
+![Two-panel scatter plot showing relationships between chloride diffusivity and pore characteristics.](497bdee680ec2986bd4ec23f03fdec7a_img.jpg)
+
+Figure 8 consists of two panels. The left panel shows the relationship between chloride diffusivity ( $D_{acc}$ ) and average pore diameter. The y-axis is Average pore dia. ( $\times 10^3$ ,  $\mu\text{m}$ ) ranging from 8 to 24. The x-axis is  $D_{acc}$  ( $\times 10^{12}$ ,  $m^2/s$ ) ranging from 0 to 40. Two data series are shown: W/B=40% (red circles) with  $R^2=0.91$  and W/B=50% (blue triangles) with  $R^2=0.92$ . The right panel shows the relationship between chloride diffusivity ( $D_{acc}$ ) and total pore volume. The y-axis is Total pore volume (ml/g) ranging from 0.05 to 0.13. The x-axis is  $D_{acc}$  ( $\times 10^{12}$ ,  $m^2/s$ ) ranging from 0 to 40. Two data series are shown: W/B=40% (red circles) with  $R^2=0.33$  and W/B=50% (blue triangles) with  $R^2=0.20$ .
+
+Two-panel scatter plot showing relationships between chloride diffusivity and pore characteristics.
+
+Fig. 8. Relationships between chloride diffusivity and average pore diameter (left) and between chloride diffusivity and total pore volume (right).
+
+the pore connectivity and increase the tortuosity of pore, mineral admixtures lengthen the diffusion path of chloride.
+
+Consequently, it can be concluded that among the characteristics of capillary pores in concrete, the average pore diameter has significant influence on chloride diffusivity. The mixing of mineral admixtures has been proven to be effective in reducing the diameter of the pores.
+
+## 4. Conclusion
+
+Measurement and investigation of accelerated chloride diffusivity and micro-pore structure on concretes presenting different types of binder and water to binder ratios have been performed. According to the results, the following conclusions can be drawn.
+
+- (1) For the cumulative distribution of pore volume in concrete, the pore size remained in the neighborhood of  $0.2 \mu\text{m}$  for the three types of Portland cement, which corresponds to the macro-domain, while ranging in the meso-domain from  $0.02$  to  $0.03 \mu\text{m}$  for the three types of blended cement. However, the cumulative pore volume presented large values as  $W/B$  ratio of concrete increased indifferently from the type of binder.
+- (2) Even if the average pore diameter in concrete appear in the following decrecent order:  $\text{LHC} > \text{OPC} \cong \text{SRC} > \text{G4C} > \text{G6C} > \text{TBC}$ , definite relationship between the total pore volume and average pore diameter could not be found. However, the average pore diameter in Portland cement concretes exceeded  $0.01 \mu\text{m}$  while remaining below  $0.01 \mu\text{m}$  for blended cement concretes.
+- (3) No particular relationship could be established between the total pore volume and average pore diameter of concretes. The compressive strength of concrete tended to decrease as the average pore diameter increased. Clear relationship between the compressive strength and chloride diffusivity appeared for Portland cement concretes while quasi-inexistent for blended cement concretes.
+- (4) Chloride diffusivity in concrete accelerated by means of potential difference appeared in the following decrecent order:  $\text{LHC} > \text{OPC} \cong \text{SRC} > \text{G4C} > \text{G6C} \cong \text{TBC}$ . The small value for the accelerated chloride diffusivity of blended
+
+cement concretes may be explained by the refined porosity produced by the reduction of inter-gel particle pores and macro-pores due to mineral admixtures.
+
+## Acknowledgement
+
+This study has been a part of a research project supported by Korea Ministry of Construction and Transportation (MOCT) via the Infra-Structures Assessment Research Center. The authors wish to express their gratitude for the financial support.
+
+## References
+
+- [1] Dhir RK. PFA concrete: chloride-induced reinforcement corrosion. *Mag Concrete Res* 1994;46(169):269–77.
+- [2] Swamy RN, Suryavanshi AK, Cardew GE. Estimation of diffusion coefficients for chloride ion penetration into structural concrete. *Am Concrete Inst Mater J* 2000;99(5):441–9.
+- [3] Mindess S, Young JF, Darwin D. Concrete. Prentice Hall; 2003. p. 477–504.
+- [4] Moon HY, Kim HS, Choi DS. Pore size distribution and chloride diffusivity of concrete containing ground granulated blast furnace slag. *J Korea Concrete Inst* 2004;16(2):277–82.
+- [5] Moon HY, Lee ST, Kim JP. Experimental approach on sulfate attack mechanism of ordinary Portland cement matrix: Part I. Sodium sulfate attack. *J Korea Concrete Inst* 2004;16(4): 557–64.
+- [6] Haque MN, Kawamura M. Carbonation and chloride-induced corrosion of reinforced in fly ash concrete. *Am Concrete Inst Mater J* 1992;89(1):41–8.
+- [7] Metha PK, Monerio P. Concrete: structure, properties, and materials. Prentice Hall; 1993. p. 167–168.
+- [8] Dullien FAL. Porous media: fluid transport and pore structures. 2nd ed. Academic Press, Inc; 1992.
+- [9] Hilsdorf HK, Kropp J. Performance criteria for durability. RILEM Report 12, London; 1995. p. 166–78.
+- [10] Jones MR, Dhir RK, Magee BJ. Concrete containing ternary blended binders: resistance to chloride ingress and carbonation. *Cement Concrete Res* 1997;27(6):825–31.
+- [11] Tang L, Nilsson LO. Rapid determination of the chloride diffusivity in concrete by applying an electrical field. *ACI Mater J* 1992;89(1):49–53.
+- [12] Soh YS, So HS. Resistance to chloride ion penetration and pore structure of concrete containing pozzolanic admixtures. *J Korea Concrete Inst* 2002;14(1):100–9.
+- [13] Shiquan Li, Roy DM. Investigation of relations between volume of pore, pore structure and Cl-diffusion of fly ash and blended cement paste. *Cement Concrete Res* 1986;16(5):749–59.

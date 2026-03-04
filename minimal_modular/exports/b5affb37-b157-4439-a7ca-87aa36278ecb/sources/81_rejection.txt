@@ -1,0 +1,6 @@
+REJECTION FOR: 81.pdf
+============================================================
+
+Status: REJECTED (row count gating)
+
+This paper is a review article ('Review and perspective') summarizing existing literature and methodologies on durability-based Life Cycle Assessment (LCA). It does not contain original experimental data or specific mix formulations with associated property measurements suitable for extraction.

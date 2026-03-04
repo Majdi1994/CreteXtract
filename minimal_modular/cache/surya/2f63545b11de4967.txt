@@ -1,0 +1,644 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+Contents lists available at [ScienceDirect](#)
+
+## Case Studies in Construction Materials
+
+journal homepage: [www.elsevier.com/locate/cscm](http://www.elsevier.com/locate/cscm)![Cover image of the journal Case Studies in Construction Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Case Studies in Construction Materials
+
+## Case study
+
+# Production of concretes using slag aggregates: Contribution of increasing the durability and sustainability of constructions
+
+![Check for updates button](6ed175c791b5e156d9c98a8dbcc3318c_img.jpg)
+
+Check for updates button
+
+Alexandros Chatzopoulos, Kosmas K. Sideris\*, Christos Tassos
+
+*School of Civil Engineering, Democritus University of Thrace, Xanthi 67100, Greece*
+
+### ARTICLE INFO
+
+### Keywords:
+
+Slag aggregates  
+Electric arc furnace slag  
+Ladle furnace slag  
+Durability  
+Sustainability
+
+## ABSTRACT
+
+The main by-product of the steel industry is slag. This paper investigates the use of slag aggregates of electric arc furnace (EAFS) and ladle furnace slag (LFS) in replacement of fine and coarse conventional limestone aggregates, for the production of concrete mixtures of C25/30 and C30/37 strength classes (compressive strength of 3625 psi and 4350 psi according to ACI). Slag aggregates substitute conventional aggregates at 30% and 50% by volume. All produced concretes were subjected to tests for estimating compressive and tensile strength, water absorption, carbonation resistance, chloride penetration resistance and frost resistance. The results show that slag aggregates can be used to produce conventional concretes with enhanced mechanical and durability characteristics. This results in environmentally friendly and durable mixtures.
+
+## 1. Introduction
+
+The most widely used building material in the world is concrete. It has undergone many improvements during its years of use, but in the last two decades, efforts have been made to become more environmentally friendly [1]. The use of natural aggregates has a significant environmental impact due to the large quantities of concrete used.
+
+Several researchers have tried to use waste materials as aggregates in concrete [2,3]. Due to the mechanical and physical properties of these materials [4], some of these concretes have improved their mechanical behavior [5]. Due to the fact that the high specific gravity of slag aggregates makes the concrete heavier, most of these produced mixtures are classified as special concretes, and used for activities like pavements, road base and earthworks. Furthermore, the majority of previous researchers analyzed the use of only a single type of these materials and did not investigate the effect of using combinations of them with different ratios, focusing on the mechanical performance and some durability characteristics of the created concretes [6]. In this direction, EN 206 standard [7] regulates the use of coarse recycled aggregates as a replacement of normal aggregates, up to 30% for the most common strength and exposure classes.
+
+In the present paper, it was chosen to prepare conventional concretes, in which a part of the sand was replaced either with ladle furnace slag (LFS) and/or with electric arc furnace slag (EAFS) sand and, at the same time, part of the coarse aggregates with EAFS coarse aggregates. Most of the concretes produced, conform to EN 206 [7], but in some of them, coarse aggregates replaced conventional aggregates at percentages up to 50%. Afterwards, mechanical and durability tests were performed, and the results were compared with the findings of the corresponding tests on reference concretes i.e., conventional concretes produced with conventional
+
+\* Correspondence to: Democritus University of Thrace, School of Civil Engineering, Building A, University Campus of Xanthi-Kimmeria, Xanthi 67100, Greece.
+
+E-mail addresses: [achatzop@civil.duth.gr](mailto:achatzop@civil.duth.gr) (A. Chatzopoulos), [kksider@civil.duth.gr](mailto:kksider@civil.duth.gr) (K.K. Sideris), [ctassos@civil.duth.gr](mailto:ctassos@civil.duth.gr) (C. Tassos).
+
+aggregates. These concretes are slightly heavier than conventional concrete and thus can be used in any construction application.
+
+Electric arc furnace slag (EAFS) is a by-product of the steel industry and is formed in electric arc furnaces, where more than 40% of world's steel is being produced. In this process, scrap melts in the oven along with precipitates (calcium, magnesium, etc.) and produces steel and slag at temperatures of about 1600 °C. The slag, formed by the scrap and non-metallic components of scrap metal, is lower in density than steel and floats in the upper part of the molten mass from which it is removed and cooled. This process produces approximately 120 kg of slag per ton of molten iron [8,9]. This type of slag has very good mechanical properties and abrasion resistance. Each production cycle (lasting about 3 h) produces about 300 tons of molten steel. In Europe alone in 2018, over 35 million tons of this slag were deposited into the environment [10]. After the first phase of cooling of the material, which takes place near the steel mill, it is loaded and transported for further processing. At this point, slag ceases to be a by-product and is a raw material.
+
+The production procedure consists of a series of dry mechanical processes, such as sorting to remove large pieces, iron removal, primary breakage, secondary breakage, and finally, production of finished product by successive sieving. The aggregates produced are classified into different sizes and stored in piles.
+
+Ladle slag (LFS) is also a by-product of the same industry, has cementitious properties and comes from the second stage of processing of the raw material [11]. LFS results from the addition of lime (CaO) and dolomitic lime (CaO-MgO) to the furnace. Therefore, the resulting by-product contains high concentrations of calcium oxide, which enables it to be used as a raw material in the cement production process, in place of limestone [12,13]. This application achieves a significant reduction in energy consumption for the conversion of  $\text{CaCO}_3$  to CaO, a reduction in  $\text{CO}_2$  emissions in the clinker production process and a general reduction in the environmental footprint of the activity. The material is grey/white color, depending on the degree of concentration of CaO.
+
+There are many positive environmental impacts from the use of slag aggregates in concrete, such as energy saving, non-morphological change of natural mining [14], neutralizing acidic reaction as opposed to natural aggregates and saving of natural resources by recycling steel by-products [15]. By securing uses for all the slag produced, previously considered to be a by-product of the steel industry, the need to use natural resources is reduced. Therefore, no additional energy consumption is required to produce raw materials extracted from natural rocks. As for the production process for converting raw materials into finished products, it requires the same energy consumption as the corresponding process in the quarries. A characteristic feature of the production process is the fact that no new waste is produced, since all the produced quantity is exploited [16]. Also, the process in all stages is dry and emissions into the air are within the limits set by the European Community.
+
+It is widely accepted that, when conservation of natural resources is needed, recycling becomes environmentally necessary. In addition, the industrialized production process, along with the continuous upgrading of production lines, ensures low energy consumption and zero emissions, thus, contributing to the protection of the environment.
+
+Regarding the use of slag aggregates in actual construction projects, it is very limited, mainly because the European standard for aggregates EN 12620 [17], does not refer to the special tests involved in the use of LFS and EAFS, such as the volume stability test. Therefore, the use of concrete with slag aggregates is limited to structures such as breakwaters, foundations, retaining walls [18], sound barriers, radiation and high energy insulation [19,20], and pavement bases [21]. In Japan, aggregates from steel slag were used to build concrete harbor constructions [22].
+
+EAFS sand and gravel and LFS sand are shown in Fig. 1.
+
+## 2. Experimental program
+
+Fourteen different concretes of C25/30 and C30/37 strength classes were prepared. The cement types used, were CEM II B-M (W-P-LL) 32.5 N and CEM II A-M (P-LL) 42.5 N. Coarse aggregates consisting of crushed granite with a maximum grain of 32 mm and limestone sand were used. LFS and EAFS sand were used as alternative materials to replace the limestone sand, at percentages of 30% and 50% by volume. Likewise, two more mixtures were prepared for each strength class, in which fine and coarse aggregates were replaced simultaneously. Limestone sand was replaced in the first mixture by EAFS sand at 30% by volume and in the second at 30% by EAFS sand and 30% by LFS by volume. In all four concretes, natural gravel aggregates were replaced by EAFS gravel aggregates at 50% by volume.
+
+![Figure 1 shows three photographs of aggregate samples. The left image shows EAFS sand, which is a dark, fine-grained material. The middle image shows EAFS gravel, which consists of many small, dark, angular fragments. The right image shows LFS sand, which is a lighter, greyish, fine-grained material.](669865256db7d33e9cb759eac2e226c8_img.jpg)
+
+Figure 1 shows three photographs of aggregate samples. The left image shows EAFS sand, which is a dark, fine-grained material. The middle image shows EAFS gravel, which consists of many small, dark, angular fragments. The right image shows LFS sand, which is a lighter, greyish, fine-grained material.
+
+Fig. 1. Appearance of EAFS sand (left), EAFS gravel (middle) and LFS sand (right).
+
+These mix designs originated from a large range of mixtures produced in the Building Materials Laboratory of the Department of Civil Engineering in Democritus University of Thrace. Over 60 mixtures were produced in total, in which EAFS sand, LFS sand and EAFS gravel replaced the natural aggregates separately. The most durable combinations were selected to produce the mixtures presented in this paper.
+
+A high range, water reduction polymer with carboxylate ether, admixture was added to achieve the selected workability (slump value over 17 mm), in different dosages. The chemical analysis of the slags and cements used is shown in Table 1.
+
+The coarse aggregates used, gravel (2–16 mm) and pebble (8–32 mm), were of granite origin with a specific gravity of 2.65 kg/m<sup>3</sup>, while the specific gravity of limestone sand is 2.67 kg/m<sup>3</sup>. The grain size distribution of all aggregates is shown in Table 2 and in Fig. 2 presents the granulometric curve, in which it is noticed a negligible difference in granulometry between EAFS and limestone coarse aggregates. There are differences in the gradation of the sands used, especially in the finer part (< 1 mm) of them. The scope of this research was to use all raw materials “as they are”, since any alteration to the production process would change the cost and the CO<sub>2</sub> emissions of the slag aggregates.
+
+The proportions of the mixtures as well as the characteristics of the fresh concrete are presented for all the concretes produced in Tables 3 and 4. For the mixtures of the same strength class, cement dosage, water/cement ratio and pebble dosage remained unchanged. Sand and gravel were replaced, by volume, based on the percentages mentioned above. Superplasticizer added in order to achieve S4 class in slump test.
+
+Several mechanical and durability properties were measured on all concrete mixtures produced. The mechanical properties estimated were the compressive strength at the age of 2, 7, 28, 90 and 180 days as well as the tensile strength at the ages of 28 and 90 days. The durability properties measured were the capillary water absorption, the carbonation and chloride induced corrosion resistance, the resistance against freezing and thawing as well as the resistance against aging.
+
+The specimens produced for the tests were, 150 mm and 100 mm edge cubes and 60 × 100 mm, 100 × 200 mm and 150 × 300 mm (D × H) cylinders. All specimens except the 60 × 100 mm cylinders were maintained in the curing chamber (T = 20 °C, RH > 98%) until the test age.
+
+### 2.1. Compressive strength
+
+Specifically, the 150 mm edge cubes were used to determine the strength class of the mixtures (28 days), but also the compressive strength to the age of 2, 7, 90 and 180 days.
+
+### 2.2. Tensile strength (Brazilian test)
+
+The Brazilian test method [23] was applied to the 150 × 300 mm cylinders to determine tensile strength.
+
+### 2.3. Capillary absorption of the water
+
+Cubes identical to those of compressive strength were used to measure the S-Index factor of capillary water absorption according to RILEM TC 116 [24].
+
+### 2.4. Carbonation depth
+
+The 60 × 100 mm cylindrical specimens were used to measure the resistance to carbonation. These cylinders were preserved for 3 days in the same curing chamber as above. At this age, they were stored in the laboratory (T = 20 ± 2 °C, RH = 50–60%) open air. At 28 days of age, half of them were transferred to the accelerated carbonation chamber (CO<sub>2</sub> = 1%, RH = 55%, T = 20 °C) and the others
+
+**Table 1**
+
+Chemical analysis of cements and slags.
+
+|                                | CEM II (B-M) 32,5 N | CEM II (A-M) 42,5 N | LFS   | EAFS  |
+|--------------------------------|---------------------|---------------------|-------|-------|
+| SiO <sub>2</sub>               | 28.00               | 23.85               | 6.53  | 10.89 |
+| Al <sub>2</sub> O <sub>3</sub> | 9.00                | 5.22                | 2.33  | 7.71  |
+| Fe <sub>2</sub> O <sub>3</sub> | 5.50                | 4.13                | 8.69  | 29.19 |
+| CaO                            | 48.00               | 58.20               | 30.85 | 33.52 |
+| MgO                            | 2.20                | 3.2                 | 4.52  | 4.03  |
+| SO <sub>3</sub>                | 3.20                | 3.3                 | –     | –     |
+| K <sub>2</sub> O               | 1.50                | 0.68                | –     | 0.03  |
+| Na <sub>2</sub> O              | 0.50                | 0.32                | 0.13  | 0.10  |
+| TiO <sub>2</sub>               | –                   | 0.24                | 0.14  | 0.43  |
+| P <sub>2</sub> O <sub>5</sub>  | –                   | 0.06                | –     | –     |
+| SrO                            | –                   | 0.03                | –     | –     |
+| Cr <sub>2</sub> O <sub>3</sub> | –                   | 0.02                | 0.13  | 0.34  |
+| ZnO                            | –                   | 0.01                | 0.17  | –     |
+| MnO                            | –                   | –                   | 1.06  | 4.77  |
+| spec. weight                   | 3.15                | 3.10                | 3.30  | 3.35  |
+
+**Table 2**  
+% Passing from sieves of the crushed limestone aggregates and slag aggregates.
+
+| SIEVES (mm)                      | 0075 | 0125 | 0,25 | 0,5  | 1    | 2    | 4   | 8   | 16  | 31,5 |
+|----------------------------------|------|------|------|------|------|------|-----|-----|-----|------|
+| Crushed sand (%)                 | 8.1  | 15.5 | 21.3 | 30.6 | 49.4 | 80   | 100 | 100 | 100 | 100  |
+| EAFS sand (%)                    | 7.6  | 10.5 | 14.5 | 15.9 | 49.1 | 99.4 | 100 | 100 | 100 | 100  |
+| Coarse aggregates (4–16 mm) (%)  | 0    | 0    | 0    | 0    | 0    | 1    | 19  | 73  | 100 | 100  |
+| EAFS coarse (4–16 mm) (%)        | 0    | 0    | 0    | 0    | 0    | 1    | 22  | 81  | 100 | 100  |
+| Coarse aggregates (16–32 mm) (%) | 0    | 0    | 0    | 0    | 0    | 0    | 0   | 16  | 69  | 100  |
+| LFS sand (%)                     | 15   | 23   | 34.5 | 45   | 54   | 65   | 76  | 88  | 100 | 100  |
+
+![Granulometric curves showing the percentage passing for various aggregates. The x-axis is Sieve Size (mm) from 0.075 to 31.5. The y-axis is Passing % from 0 to 120. Curves include: Crushed sand (blue line with diamonds), EAFS sand (orange line with squares), LFS sand (blue line with asterisks), Coarse aggregates (4-16 mm) (grey line with triangles), EAFS coarse (4-16 mm) (green line with circles), and Coarse aggregates (16-32 mm) (green line with crosses).](b7251436a2a3c0d1c00c3e935df2a8f5_img.jpg)
+
+Granulometric curves showing the percentage passing for various aggregates. The x-axis is Sieve Size (mm) from 0.075 to 31.5. The y-axis is Passing % from 0 to 120. Curves include: Crushed sand (blue line with diamonds), EAFS sand (orange line with squares), LFS sand (blue line with asterisks), Coarse aggregates (4-16 mm) (grey line with triangles), EAFS coarse (4-16 mm) (green line with circles), and Coarse aggregates (16-32 mm) (green line with crosses).
+
+**Fig. 2.** Composition and grain size distribution (Granulometric curve) of the crushed limestone aggregates and slag aggregates.
+
+**Table 3**  
+Mix design and characteristics of C25/30 strength class.
+
+| Mix design                       | C25/30 | C25/30 30% LFS sand | C25/30 50% LFS sand | C25/30 30% EAFS sand | C25/30 50% EAFS sand | C25/30 30%EAFS sand, 50% EAFS coarse | C25/30 30%EAFSs, 30% LFSs, 50% EAFS coarse |
+|----------------------------------|--------|---------------------|---------------------|----------------------|----------------------|--------------------------------------|--------------------------------------------|
+| kg/m <sup>3</sup>                |        |                     |                     |                      |                      |                                      |                                            |
+| C1 <sub>25</sub>                 |        | L3 <sub>25</sub>    | L5 <sub>25</sub>    | E3 <sub>25</sub>     | E5 <sub>25</sub>     | L3–5 <sub>25</sub>                   | L3E3–5 <sub>25</sub>                       |
+| CEM II 32,5                      | 300    | 300                 | 300                 | 300                  | 300                  | 300                                  | 300                                        |
+| CEM II 42,5                      | 50     | 50                  | 50                  | 50                   | 50                   | 50                                   | 50                                         |
+| Coarse aggregates (4–16 mm)      | 270    | 270                 | 270                 | 270                  | 270                  | 135                                  | 135                                        |
+| EAFS Coarse aggregates (4–16 mm) | 0.0    | 0.0                 | 0.0                 | 0.0                  | 0.0                  | 163                                  | 163                                        |
+| Coarse aggregates (16–32 mm)     | 630    | 630                 | 630                 | 630                  | 630                  | 630                                  | 630                                        |
+| Crushed sand                     | 900    | 630                 | 450                 | 630                  | 450                  | 630                                  | 360                                        |
+| LFS sand                         | 0.0    | 323.6               | 539.3               | 0.0                  | 0.0                  | 0.0                                  | 323.6                                      |
+| EAFS sand                        | 0.0    | 0.0                 | 0.0                 | 323.6                | 539.3                | 323.6                                | 323.6                                      |
+| Water                            | 180    | 180                 | 180                 | 180                  | 180                  | 180                                  | 180                                        |
+| Super/zer                        | 1.42   | 3.00                | 4.67                | 1.92                 | 2.00                 | 1.08                                 | 2.77                                       |
+| W/C                              | 0.51   | 0.51                | 0.51                | 0.51                 | 0.51                 | 0.51                                 | 0.51                                       |
+| Slump (mm)                       | 20     | 19                  | 19                  | 17.5                 | 18                   | 19                                   | 19                                         |
+| Air (%)                          | 2.5    | 2.4                 | 2.5                 | 2.4                  | 2.4                  | 2.3                                  | 2.4                                        |
+| Density (g/cm <sup>3</sup> )     | 2.40   | 2.45                | 2.49                | 2.45                 | 2.49                 | 2.44                                 | 2.45                                       |
+
+were placed in the yard of the building materials laboratory, in unsheltered conditions, to simulate natural carbonation. The first set of samples remained in the chamber for 56 days while the second remained exposed in the open air for 2 years.
+
+### 2.5. Chloride migration coefficient
+
+The 100 × 200 cylinders were cut to form smaller cylinders with a diameter of 100 mm and a height of 50 mm. These specimens
+
+**Table 4**  
+Mix design and characteristics of C30/37 strength class.
+
+| Mix design                       | C30/37           | C30/37 30% LFS sand | C30/37 50% LFS sand | C30/37 30% EAFS sand | C30/37 50% EAFS sand | C30/37 30% EAFS sand, 50% EAFS coarse | C30/37 30% EAFSs, 30% LFSs, 50% EAFS coarse |
+|----------------------------------|------------------|---------------------|---------------------|----------------------|----------------------|---------------------------------------|---------------------------------------------|
+| kg/m <sup>3</sup>                | C1 <sub>30</sub> | L3 <sub>30</sub>    | L5 <sub>30</sub>    | E3 <sub>30</sub>     | E5 <sub>30</sub>     | L3–5 <sub>30</sub>                    | L3E3–5 <sub>30</sub>                        |
+| CEM II 32,5                      | 150              | 150                 | 150                 | 150                  | 150                  | 150                                   | 150                                         |
+| CEM II 42,5                      | 200              | 200                 | 200                 | 200                  | 200                  | 200                                   | 200                                         |
+| Coarse aggregates (4–16 mm)      | 270              | 270                 | 270                 | 270                  | 270                  | 135                                   | 135                                         |
+| EAFS Coarse aggregates (4–16 mm) | 0.0              | 0.0                 | 0.0                 | 0.0                  | 0.0                  | 163                                   | 163                                         |
+| Coarse aggregates (16–32 mm)     | 630              | 630                 | 630                 | 630                  | 630                  | 630                                   | 630                                         |
+| Crushed sand                     | 900              | 630                 | 450                 | 630                  | 450                  | 630                                   | 360                                         |
+| LFS sand                         | 0.0              | 323.6               | 539.3               | 0.0                  | 0.0                  | 0.0                                   | 323.6                                       |
+| EAFS sand                        | 0.0              | 0.0                 | 0.0                 | 323.6                | 539.3                | 323.6                                 | 323.6                                       |
+| Water                            | 180              | 180                 | 180                 | 180                  | 180                  | 180                                   | 180                                         |
+| Super/zer                        | 1.67             | 2.83                | 4.33                | 2.08                 | 1.83                 | 1.00                                  | 2.17                                        |
+| W/C                              | 0.51             | 0.51                | 0.51                | 0.51                 | 0.51                 | 0.51                                  | 0.51                                        |
+| Slump (mm)                       | 19               | 19.5                | 17                  | 17.5                 | 18                   | 18                                    | 19.5                                        |
+| Air (%)                          | 2.2              | 2.1                 | 2.0                 | 2.2                  | 2.2                  | 2.0                                   | 2.0                                         |
+| Density (g/cm <sup>3</sup> )     | 2.40             | 2.45                | 2.49                | 2.45                 | 2.49                 | 2.45                                  | 2.45                                        |
+
+were used to measure the concrete resistance against chloride penetration. The maintenance process lasted 28 days as in most tests. Then, according to the procedure defined by the NT Build 492 Standard, the chloride migration coefficient Dnsm was measured [25] (Fig. 3).
+
+### 2.6. Freeze - thaw resistance
+
+The 100 mm edge cubes were used to test the frost resistance. After being cut in half, they were converted into 100 × 100 × 50 mm specimens, placed in a 3% NaCl solution and subjected to 15, forty-eight-hour freeze and thaw cycles (from –14 °C to +20 °C).
+
+### 2.7. Expansion of the volume of slag
+
+In addition, same specimens were used to determine the expansion of the volume of the slags. In this test, aging resistance test as it is called, concretes strength tested according to EN ASTM D4792 [26]. The procedure is described in Section 3.7.
+
+## 3. Experimental results and discussion
+
+### 3.1. Compressive strength
+
+Compressive strength was measured at 5 different ages for all mixtures according to EN 12390-4 [27]. At each of these ages it was determined as the mean value of three 150 mm edge cubes apart from the age of 28 days, which determines the concrete strength class, where the compressive strength was the mean value of six cube specimens. The values of the compressive strength of the mixtures are shown in Tables 5 and 6 for both strength classes.
+
+Except for the first measurement at the age of 2 days, where the values of the compressive strength were still small and close to each other, at all later ages the compressive strengths of the alternative mixtures produced with slag aggregates were higher than the strength of the mixtures produced with conventional aggregates. It is noticeable that at the age of 28 days all concretes produced with LFS (L3<sub>25</sub>, L5<sub>25</sub>, L3–5<sub>25</sub>, L3E3–5<sub>25</sub>, L3<sub>30</sub>, L5<sub>30</sub>, L3–5<sub>30</sub> and L3E3–5<sub>30</sub>) performed significantly higher compressive strength than the reference mixtures, which categorized them in the higher strength class. Concretes produced with combinations of LFS, EAF sand and EAF gravel (L3E3–5<sub>25</sub> and L3E3–5<sub>30</sub>) appeared to perform, at the age of 28 days, the highest compressive strength among all mixtures of their strength class; the increase in strength raised up to 52% and 32% for L3E3–5<sub>25</sub> and L3E3–5<sub>30</sub> concretes, respectively, relative to the reference mixtures. The same pattern was also observed in the age of three and six months. Slag mixtures had up to 43% increased compressive strength in 90 days and up to 24% in 180 days (L3E3–5<sub>25</sub>).
+
+Pellegrino and Gaddo [4] also reported an increase up to 30% on the 28 days compressive strength of concrete mixtures produced with medium or large EAF aggregate diameters. In the same vein, Faleschini and Pellegrino [28] measured the compressive strength at 28 days. Santamaría et al. [29] measured the compressive strength of mixtures produced with EAF aggregates at different ages from 7 to 180 days and observed a rise in the strength of mixtures produced with slag aggregates, that ranged from 5% to 35%. The researchers reported that alternative mixtures produced with less cement [28] and higher W/C [29] exhibited greater strength than the reference mixtures, just as in the present study, where lower strength class mixtures performed greater compressive strength than the C30/37 reference mixture. Etxeberria et al. [30] concluded that concretes produced with 50% coarse steel aggregates were sufficiently strong
+
+![Figure 3: A. Schematic diagram of a testing apparatus for chloride diffusion coefficient measurement. B. Photograph of the NT Build 492 test device in an ongoing experiment.](afe5eb459b7c9cfe880b067777d876d8_img.jpg)
+
+Figure 3 consists of two parts. Part A is a schematic cross-section of a testing apparatus. It shows a vertical rubber sleeve (a) containing an anolyte (b) and an anode (c). A specimen (d) is placed within the sleeve. The sleeve is connected to a catholyte (e) in a plastic box (h) via a plastic support (g). A cathode (f) is immersed in the catholyte. A DC potential is applied between the anode and cathode. Part B is a photograph of the NT Build 492 test device. It shows a large plastic box containing three blue cylindrical specimens. Each specimen is connected to a red electrode. A yellow cable is connected to the specimens, likely for data logging or power supply.
+
+a. Rubber sleeve  
+b. Anolyte  
+c. Anode  
+d. Specimen  
+e. Catholyte  
+f. Cathode  
+g. Plastic support  
+h. Plastic box
+
+Figure 3: A. Schematic diagram of a testing apparatus for chloride diffusion coefficient measurement. B. Photograph of the NT Build 492 test device in an ongoing experiment.
+
+Fig. 3. A. Testing apparatus used to calculate the chloride diffusion coefficient  $D_{nssm}$  [25]. B. NT Build 492 test device in an ongoing experiment.
+
+**Table 5**  
+Compressive strength (MPa) of C25/30 strength class mixtures.
+
+| (MPa)             | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3-5 <sub>25</sub> | L3E3-5 <sub>25</sub> |
+|-------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| fc <sub>2</sub>   | 25.2             | 24.5             | 24.4             | 22.8             | 22.8             | 24.8               | 30.8                 |
+| fc <sub>7</sub>   | 30.1             | 34.5             | 34.4             | 30.9             | 32.5             | 34.7               | 42.3                 |
+| fc <sub>28</sub>  | 39.1             | 52.1             | 51.8             | 45.0             | 43.9             | 47.9               | 59.5                 |
+| fc <sub>90</sub>  | 44.6             | 57.2             | 57.5             | 51.3             | 50.5             | 54.0               | 63.9                 |
+| fc <sub>180</sub> | 54.1             | 63.6             | 64.4             | 57.3             | 55.6             | 56.5               | 66.7                 |
+
+**Table 6**  
+Compressive strength (MPa) of C30/37 strength class mixtures.
+
+| (MPa)             | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|-------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| fc <sub>2</sub>   | 28.7             | 31.9             | 32.5             | 25.5             | 24.4             | 32.0               | 37.5                 |
+| fc <sub>7</sub>   | 30.2             | 40.3             | 41.8             | 39.7             | 34.8             | 40.1               | 45.2                 |
+| fc <sub>28</sub>  | 46.4             | 56.8             | 59.5             | 51.8             | 46.8             | 52.2               | 61.3                 |
+| fc <sub>90</sub>  | 50.3             | 60.3             | 63.3             | 58.5             | 52.1             | 58.9               | 66.4                 |
+| fc <sub>180</sub> | 57.9             | 67.6             | 68.1             | 62.4             | 59.1             | 60.3               | 68.4                 |
+
+up to the age of one year. Faleschini et al. [31] noticed a significant increase in the strength of 28 days of concretes produced with coarse slag aggregates, although the study was related to high strength mixtures only.
+
+The increased compressive strength mainly of mixtures with LFS is due to its increased fineness, the reduced iron oxides it contains but also to its latent hydraulic and pozzolanic properties [32].
+
+### 3.2. Tensile strength (Brazilian test)
+
+For the tensile strength measurement, three cylinders, 150 mm x 300 mm (D x H), were used at two different ages, 28 and 90 days. This property was measured in accordance with EN 12390-6 [23] for both strength classes. The values measured are shown in [Tables 7 and 8](#).
+
+It is known that the concrete's tensile strength is about ten to twelve times lower than its compressive strength [33]. This is confirmed in this research. Differences between mixtures are so small that they can be considered negligible. Similarly, tensile strength of mixtures L3E3-5<sub>30</sub> and E3<sub>25</sub> is slightly enhanced compared to the one in C30/37 and C25/30 strength classes, respectively.
+
+Findings of this research are in line with the conclusions reported by other researchers: Faleschini et al. [31] and Santamaria et al. [29] also reported that concrete mixtures produced with steel slag aggregates showed slightly increased tensile strength at the ages of 28 days and one year respectively, while Pellegrino and Gaddo [4] did not notice any significant difference at the age of 28 days.
+
+### 3.3. Capillary absorption of the water
+
+Three cubes of 150 mm edge were used to measure the capillary water absorption. After their curing for 28 days in the curing chamber, specimens were dried, according to the procedure described in RILEM TC 116 [24], at 65 °C until their weight was stabilized. Then, they were insulated, apart from the bottom surface, and placed in contact with water.
+
+The weight measurements of the samples were performed at 10, 30, 60, 90, 120, 180, 240 and 480 min and at 24 h. To calculate the water absorption per unit area (g/m<sup>2</sup>), these weights were divided by the area of the exposed surface of the sample in water (0.0225 m<sup>2</sup>). The results were used to calculate the S index factor, which is presented in [Tables 9 and 10](#).
+
+The use of slag aggregates as replacement of normal aggregates at the rates presented in the present work did not substantially affect the resistance of the mixtures against water absorption. However, concretes in which LFS and EAF sand and gravel replaced normal aggregates at the same time (L3-5<sub>25</sub>, L3E3-5<sub>25</sub>, L3-5<sub>30</sub> and L3E3-5<sub>30</sub>), performed improved durability (by 8% and 12%) as compared with the one measured in reference concretes. Mixtures where conventional sand replaced by EAF sand only, had slightly increased sorptivity values, while mixtures produced with LFS only - L3<sub>25</sub>, L5<sub>25</sub>, L3<sub>30</sub> and L5<sub>30</sub>- performed better.
+
+Similar results were obtained by other researchers who studied this property. Santamaría et al. [29] noticed little or no improvement in self compacting and pumpable concretes produced with LFS sand and EAF sand and coarse aggregates. Etxeberria et al. [30], also, discovered almost the same suction coefficient of alternative concretes produced with coarse steel slag aggregates. In both previous cases, conventional aggregates were replaced by recycled aggregates in large percentages up to 100%.
+
+**Table 7**  
+Tensile strength of C25/30 (MPa) strength class mixtures.
+
+| (MPa)            | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3-5 <sub>25</sub> | L3E3-5 <sub>25</sub> |
+|------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| fc <sub>28</sub> | 3.2              | 3.5              | 3.6              | 4.2              | 3.2              | 3.5                | 3.6                  |
+| fc <sub>90</sub> | 3.3              | 3.7              | 3.7              | 4.3              | 3.3              | 3.6                | 3.9                  |
+
+**Table 8**  
+Tensile strength of C30/37 (MPa) strength class mixtures.
+
+| (MPa)                         | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|-------------------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| f <sub>ct</sub> <sub>28</sub> | 3.5              | 3.6              | 3.6              | 3.3              | 3.8              | 3.6                | 3.8                  |
+| f <sub>ct</sub> <sub>90</sub> | 3.6              | 3.7              | 3.8              | 3.6              | 3.8              | 3.8                | 4.0                  |
+
+**Table 9**  
+Capillary water absorption test for C25/30 mixtures.
+
+|         | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3-5 <sub>25</sub> | L3E3-5 <sub>25</sub> |
+|---------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| S index | 0.126            | 0.119            | 0.123            | 0.117            | 0.141            | 0.116              | 0.111                |
+
+**Table 10**  
+Capillary water absorption test for C30/37 mixtures.
+
+|         | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|---------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| S index | 0.100            | 0.098            | 0.091            | 0.102            | 0.108            | 0.089              | 0.088                |
+
+It is well reported in the literature that LFS performs hydraulic as well as pozzolanic properties [12,34–39]. It is also well documented that the Interfacial Transition Zone (ITZ) is enforced in concretes produced with EAF steel aggregates mainly because of their high density and rough surface [34,40,41]. The combination of the activity of LFS and the denser ITZ of EAF coarse aggregates is probably the reason of the enhanced sorptivity observed on mixtures L3–5<sub>25</sub>, L3E3–5<sub>25</sub>, L3–5<sub>30</sub> and L3E3–5<sub>30</sub> produced with both steel slag fine and coarse aggregates.
+
+### 3.4. Carbonation depth
+
+The carbonation depth was measured on 60 × 100 mm (D × H) cylindrical specimens according to the procedure described in EN 14630 Standard [42]. As described in the experimental program, the first series of specimens were used to calculate accelerated carbonation depth, while the second series simulated the XC4 exposure class in Northern Greece. The carbonation depth was measured using a phenolphthalein indicator (Fig. 4) according to the procedure described by RILEM TC 56 [43]. Tests were performed after 56 days for the specimens in the accelerating carbonation chamber and after 12, 18 and 24 months for the specimens exposed to the
+
+![Two side-by-side photographs of concrete cross-sections. The left image shows a C25/30 reference mixture with a pink phenolphthalein stain indicating carbonation depth. The right image shows an E325 mixture with a much deeper and more extensive pink stain, indicating higher carbonation depth. Both images show the internal structure of the concrete with aggregates and the transition zone.](bfeb269e87832e1443c8d017e685dbc8_img.jpg)
+
+Two side-by-side photographs of concrete cross-sections. The left image shows a C25/30 reference mixture with a pink phenolphthalein stain indicating carbonation depth. The right image shows an E325 mixture with a much deeper and more extensive pink stain, indicating higher carbonation depth. Both images show the internal structure of the concrete with aggregates and the transition zone.
+
+Fig. 4. C25/30 reference mixture (left) and E3<sub>25</sub> mixture (right) after sprayed with phenolphthalein.
+
+unsheltered open air environment -natural carbonation. The carbonation depth was calculated at each age as the mean value of the carbonation depth of three specimens. The resulting estimated carbonation depth values of all mixtures are shown in Table 11 and 12 and represented graphically in Fig. 5.
+
+The above figure shows the positive effect of the use of slag aggregates on concrete in the carbonation resistance. All mixtures in both strength classes have lower values than the reference mixtures. This reduction is greater in mixtures with EAFS and LFS sand combined with EAF gravel (L3E3–5<sub>25</sub> and L3E3–5<sub>30</sub>) and reaches up to 40%. It is worth mentioning that E3<sub>25</sub> and L3E3–5<sub>25</sub> mixtures have a lower carbonation depth than the reference C1<sub>30</sub> concrete which belongs to the higher strength class.
+
+According to Mo et al. [44], formation of carbonation products resulted in the densification of the microstructure of alternative concrete mixtures produced with slag aggregates. CO<sub>2</sub> from the environment reacted with carbonation components in the steel slag aggregates and formed calcite in the interface zone, thus improving the binding performance of these mixtures [45,46]. This densified ITZ was probably responsible for the improved performance of alternative concretes against carbonation induced corrosion.
+
+To the best of our knowledge the research of the durability against natural carbonation of concrete mixtures produced with slag aggregates is very limited. However, concrete structures that come in contact with atmospheric air are always subjected to carbonation, therefore this category of durability is particularly important for the sustainability of construction projects in areas such as Greece and the Mediterranean, where the phenomenon of carbonation is more intense due to local climatic conditions [47].
+
+The equation proposed by Tuutti [48] was used to calculate the service life against carbonation induced of reinforced structures cast with the concretes produced in this study:
+
+$$t_L = t_i + t_p \quad (1)$$
+
+In this equation  $t_L$  is the total service life of the structure in years,  $t_i$  is the time in years when the carbonation depth reaches the reinforcement (initiation of corrosion, this was calculated using the following Eq. (2)),
+
+$$t_i = \left(\frac{x}{k}\right)^2 \quad (2)$$
+
+and  $t_p$  is the propagation period.
+
+By performing linear regression on the three different carbonation depth values measured up to the age of 2 years, the carbonation coefficient  $k$  was calculated. In addition, the following assumptions were made:
+
+According to EN 206 Standard [7], the exposure class selected was XC4.
+
+Clear reinforcement cover: 35 mm.
+
+Propagation period  $t_p$ : 6 years.
+
+The so calculated service life values of all concrete mixtures produced are presented in Tables 13 and 14:
+
+Similarly, the service life, against carbonation penetration, of mixtures produced with slag aggregates is significantly greater than the one measured in reference concretes to that extent that some of the C25/30 strength class slag concretes have the same or improved service life than C30/37 traditional-aggregate mixture. All mixtures, except C25/30 reference concrete (C1<sub>25</sub>), had longer lifespan than the 50-year limit. In addition, all C30/37 mixtures produced with slag aggregates, had a lifespan of more than 100 years while in the most durable of these, L3E3–5<sub>30</sub> approached the age of 300 years.
+
+### 3.5. Chloride migration coefficient
+
+The values of Dnssm chloride migration coefficient, for all the mixtures, were measured according to NT Build 492 Standard [25]. As described above, the cylinders were cut and placed in the apparatus. All concretes tested at the age of 30 days, because of the preparation specified by the Standard.
+
+After completion of the test concrete specimens were axially broken into 2 pieces and a 0.1 M solution of AgNO<sub>3</sub> was sprayed on them. After 24 h, when the silver-white penetration of the chlorides was visible, the penetration depth was measured [49].
+
+The chloride migration coefficient was estimated in each mixture as the mean value of three tested specimens. The so measured values are shown for all mixtures in Tables 15 and 16.
+
+The use of steel slag aggregates seems to have beneficial effect in improving the chloride penetration resistance of alternative concretes. Among all tested concretes, mixtures produced with EAF coarse aggregates performed the greatest reduction of Dnssm especially when EAF and LFS slag used simultaneously for replacing part of the limestone sand (Mixtures L3E3–5<sub>25</sub> and L3E3–5<sub>30</sub>). In this case, chloride migration coefficient reduced more than 55% as compared to the reference mixtures. Alternative concretes where LFS sand replaced part of limestone sand also performed significantly lower values of Dnssm. The chloride migration coefficient measured on mixtures L3<sub>25</sub>, L5<sub>25</sub>, L3<sub>30</sub> and L5<sub>30</sub> was reduced by at least 20% as compared with the values measured on the corresponding reference concretes. Finally, it is worth mentioning that all C25/30 strength class mixtures produced with any combination of steel slag aggregates had similar or lower value than the C30/37 strength class reference mixture C1<sub>30</sub>.
+
+**Table 11**
+
+Carbonation depth of C25/30 strength class mixtures.
+
+| (mm)              | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3–5 <sub>25</sub> | L3E3–5 <sub>25</sub> |
+|-------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| Accelerated       | 8.3              | 6.3              | 5.6              | 5.2              | 7.8              | 5.6                | 5.0                  |
+| Natural (2 years) | 4.2              | 2.2              | 1.9              | 2.9              | 2.8              | 2.3                | 2.0                  |
+
+**Table 12**  
+Carbonation depth of C30/37 strength class mixtures.
+
+| (mm)              | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|-------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| Accelerated       | 5.3              | 4.3              | 3.6              | 3.9              | 5.1              | 4.2                | 3.9                  |
+| Natural (2 years) | 2.7              | 1.6              | 1.4              | 1.8              | 1.8              | 1.6                | 1.4                  |
+
+![Bar chart showing the accelerating carbonation depth (mm) for various tested mixtures. The mixtures are C125, L325, L525, E325, E525, L3-525, L3E3-525, C130, L330, L530, E330, E530, L3-530, and L3E3-530. The carbonation depths are 8.3, 6.3, 5.6, 5.2, 7.8, 5.6, 5.0, 5.3, 4.3, 3.6, 3.9, 5.1, 4.2, and 3.9 mm respectively.](6b32b7b928d34eeccb15c29cdf9d2cb3_img.jpg)
+
+| Mixture              | Carbonation depth (mm) |
+|----------------------|------------------------|
+| C1 <sub>25</sub>     | 8.3                    |
+| L3 <sub>25</sub>     | 6.3                    |
+| L5 <sub>25</sub>     | 5.6                    |
+| E3 <sub>25</sub>     | 5.2                    |
+| E5 <sub>25</sub>     | 7.8                    |
+| L3-5 <sub>25</sub>   | 5.6                    |
+| L3E3-5 <sub>25</sub> | 5.0                    |
+| C1 <sub>30</sub>     | 5.3                    |
+| L3 <sub>30</sub>     | 4.3                    |
+| L5 <sub>30</sub>     | 3.6                    |
+| E3 <sub>30</sub>     | 3.9                    |
+| E5 <sub>30</sub>     | 5.1                    |
+| L3-5 <sub>30</sub>   | 4.2                    |
+| L3E3-5 <sub>30</sub> | 3.9                    |
+
+Bar chart showing the accelerating carbonation depth (mm) for various tested mixtures. The mixtures are C125, L325, L525, E325, E525, L3-525, L3E3-525, C130, L330, L530, E330, E530, L3-530, and L3E3-530. The carbonation depths are 8.3, 6.3, 5.6, 5.2, 7.8, 5.6, 5.0, 5.3, 4.3, 3.6, 3.9, 5.1, 4.2, and 3.9 mm respectively.
+
+**Fig. 5.** Accelerating carbonation depth of all tested mixtures.
+
+**Table 13**  
+Service life of C25/30 strength class mixtures due exposed to carbonation.
+
+|         | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3-5 <sub>25</sub> | L3E3-5 <sub>25</sub> |
+|---------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| (years) | 48.9             | 78.4             | 93.7             | 77.7             | 69.6             | 95.7               | 107.7                |
+
+**Table 14**  
+Service life of C30/37 strength class mixtures due exposed to carbonation.
+
+|         | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|---------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| (years) | 83.8             | 132.0            | 183.5            | 108.6            | 122.7            | 200.2              | 270.4                |
+
+**Table 15**  
+Chloride migration coefficient D<sub>nssm</sub> (x10<sup>-12</sup>m<sup>2</sup>/s) of C25/30 strength class mixtures.
+
+|                                           | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3-5 <sub>25</sub> | L3E3-5 <sub>25</sub> |
+|-------------------------------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| De (x10 <sup>-12</sup> m <sup>2</sup> /s) | 14.3             | 10.9             | 11.2             | 11.9             | 12.9             | 8.3                | 7.1                  |
+
+**Table 16**  
+Chloride migration coefficient D<sub>nssm</sub> (x10<sup>-12</sup>m<sup>2</sup>/s) of C30/37 strength class mixtures.
+
+|                                           | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|-------------------------------------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| De (x10 <sup>-12</sup> m <sup>2</sup> /s) | 12.5             | 8.9              | 7.3              | 9.8              | 11.9             | 6.9                | 5.4                  |
+
+The results available in the literature regarding the influence of steel slag aggregates on the chloride resistance of concrete mixtures are in general contradictory. Amaral [50] reported that the chloride infiltration was lower on concrete mixtures produced with EAF aggregates and exposed to seawater while Anastasiou et al. [51] concluded that the substitution of limestone with EAF slag aggregates did not show any significant change in chloride penetration resistance of the produced concretes. In another research, Arribas et al. [52] reported that the chloride resistance of concretes produced with EAF slag aggregates was reduced compared to the one measured on reference concrete. However, in this case researchers used EAF slag aggregates for replacement of normal fine and coarse aggregates
+
+at a percentage level of 100%, while the alternative concrete was produced with higher W/C ratio. Faleschini et al. [31] produced concretes where natural coarse aggregates were replaced at a replacement level of 100% by EAF slag aggregates while the W/C ratio of the mixtures was remained stable. They reported that the chloride diffusion coefficient measured on the alternative concretes was reduced. In more recent research [29] ladle furnace slag fines and EAF slag sand and coarse aggregates were used to produce concretes with 100% replacement of natural fine and coarse aggregates. In this research the presence of EAFS had little effect on the penetration rate of chloride ions in the concrete. In another recent study [53], analysts replaced fine aggregates at 50% and 100% percentages, with iron slag aggregates. While 50% sand replacement showed a small increase in chloride penetration, total replacement showed a significant increase in this penetration. Nevertheless, in this research the mixtures were special high strength concretes with a low W/C ratio (lower than 0,35).
+
+In all mentioned cases steel slag aggregates were used to replace fine and/or coarse natural aggregates at percentage level of 100%. Thus, the so produced concretes were of higher density and categorized as heavyweight concretes targeting to specific applications in the construction sector. In this work the main attempt was to partially replace natural fine and coarse aggregates with steel slag sand and coarse aggregates in order to increase the durability characteristics without compromising the density of the alternative concretes.
+
+As in the carbonation test, the equation presented by Tuuti [48] was used to estimate the service life of reinforced concrete structures against chloride ingress corrosion. The second law of Fick [54] was used to calculate the initiation time  $t_i$ , while the calculations were made using an advanced PC software [55]. The following assumptions were made:
+
+According to EN 206 Standard [7], the exposure class selected was XS2.
+
+Clear reinforcement cover: 50 mm.
+
+Propagation period  $t_p$ : 10 years.
+
+Temperature conditions: Mediterranean zone.
+
+Corrosion propagation time  $t_p$  was considered equal to 10 years for all concretes. Corrosion initiation time  $t_i$  was calculated with the help of an advanced software [55]. Surface concentration  $C_s$  calculated from 0.53% to 0.58% depending on the mixture due to exposure conditions, and the aging factor  $m$ , used to estimate the change of the diffusion coefficient over time, counted from 0.40 to 0.48 depending on the addition of slag to each mixture. These values of aging factor  $m$  calculated using the measured chloride diffusion coefficient values at three different ages (28 days, 1 year, 2 years) according to the procedure suggested in Bartholomew et al. [56]. The effect of temperature was considered according to the procedure described by Marques et al. [57,58]. The estimated service life values are presented for all mixtures in Table 17 and 18.
+
+The two concretes produced with traditional aggregates and the two C25/30 strength class concretes produced with EAFS slag, performed the worst behavior among all tested mixtures. For a 50-year design life time, elements cast with C1<sub>25</sub>, E3<sub>25</sub>, E5<sub>25</sub> and C1<sub>30</sub> concrete mixtures have to be repaired at least one time. On the other hand, elements cast with L5<sub>30</sub>, L3–5<sub>30</sub> and L3E3–5<sub>30</sub> concrete mixtures will not need any repair, since their service life exceeds the design limit of 50 years. This means that maintenance costs will reduce rapidly in concrete structures cast with these mixtures. Furthermore, L3E3–5<sub>25</sub> concrete mixture performs 100% longer service life than C1<sub>25</sub> mixture and L3E3–5<sub>30</sub> 130% longer service life than C1<sub>30</sub> concrete. Thus, it is concluded that using varieties of slag aggregates, both in quality and size, maximizes the service life of structures against this type of exposure.
+
+### 3.6. Freeze - thaw resistance
+
+This method as described in the experimental program is a variation of the CEN/TS 12390–9 test method [59]. The main difference lies in the fact that a full freeze-thaw cycle had a duration of 48 h instead of 24 h. Specimens remained for 24 h in the refrigerator ( $-14\text{ }^{\circ}\text{C}$ ) and 24 h in the laboratory area ( $+20\text{ }^{\circ}\text{C}$ ). Weight loss of specimens after 15 freeze-thaw cycles for all mixtures is shown in Tables 19 and 20.
+
+The use of slags positively affected the resistance of the concretes to freezing - thawing in both strength classes. It is indicative that all slag concrete mixtures suffered lower loss of mass at the end of the test as compared with the reference concretes and thus improved their performance against freezing and thawing attack. Once again, mixtures L3E3–5<sub>25</sub> and L3E3–5<sub>30</sub>, i.e. mixtures where traditional fine and coarse aggregates were replaced by slag simultaneously, performed the best results. Fig. 6 shows the corrosion of samples C1<sub>30</sub> and L3E3–5<sub>30</sub> after 15 cycles of freeze-thaw.
+
+Santamaria et al. [29] also noticed a significant improvement in this test in the mixtures where fine and coarse EAF aggregates and LFS sand used simultaneously, as in the present study. Researchers produced seven concrete mixtures, four normally vibrated concretes and three self-compacting concretes. The best performance against freezing and thawing attack was observed on mixtures produced with fine and coarse slag aggregates, LFS and limestone fines while the higher weight loss was measured on mixtures produced with EAF fine and coarse aggregates only. They attributed this behavior to the additional porosity provided to concrete mixtures by EAFS aggregates.
+
+Pellegrino and Gaddo [4] did not observe any difference between the slag mixtures and the conventional ones in this experiment, but the replacement involved coarse aggregates in high rates. Manso et al. [18] also produced concretes where both coarse and fine conventional aggregates were replaced by slag aggregates in high percentages. They noticed that all slag mixtures performed significant damage after 25 freezing and thawing cycles. The worst behavior was observed on the mixture produced with EAF fine and coarse aggregates only (100% replacement). Researchers attributed the worst behavior of slag concretes to the internal pressure of iced water in the accessible pores of concrete (matrix plus aggregates). In alternate concretes with high replacement level of normal aggregates the additional water permeable porosity caused by the pores of the slag aggregates is very high, resulting to increased water absorption and therefore cracking and spalling after ice is formed. All alternate concretes examined in our study were produced with LFS sand and EAF fine and coarse aggregates as partial replacement of conventional aggregates at different levels. Thus, the sorptivity
+
+**Table 17**  
+Service life of C25/30 mixtures due to chloride induced corrosion.
+
+| Time  | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3-5 <sub>25</sub> | L3E3-5 <sub>25</sub> |
+|-------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| years | 24.7             | 31.7             | 31.1             | 28.4             | 27.1             | 36.6               | 48.3                 |
+
+**Table 18**  
+Service life of C30/37 mixtures due to chloride induced corrosion.
+
+| Time  | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|-------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| years | 29.7             | 45.5             | 53.8             | 37.5             | 32.3             | 50.2               | 70.5                 |
+
+**Table 19**  
+% weight loss of C25/30 strength class mixtures.
+
+| %           | C1 <sub>25</sub> | L3 <sub>25</sub> | L5 <sub>25</sub> | E3 <sub>25</sub> | E5 <sub>25</sub> | L3-5 <sub>25</sub> | L3E3-5 <sub>25</sub> |
+|-------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| Weight loss | 27.2%            | 20.7%            | 18.6%            | 20.0%            | 21.8%            | 10.3%              | 9.1%                 |
+
+**Table 20**  
+% weight loss of C30/37 strength class mixtures.
+
+| %           | C1 <sub>30</sub> | L3 <sub>30</sub> | L5 <sub>30</sub> | E3 <sub>30</sub> | E5 <sub>30</sub> | L3-5 <sub>30</sub> | L3E3-5 <sub>30</sub> |
+|-------------|------------------|------------------|------------------|------------------|------------------|--------------------|----------------------|
+| Weight loss | 18.0%            | 12.2%            | 11.4%            | 10.9%            | 15.7%            | 6.6%               | 5.1%                 |
+
+![Two side-by-side photographs of concrete specimens after 15 freeze-thaw cycles. The left specimen (C130) shows significant surface spalling and loss of aggregate, revealing a lighter interior. The right specimen (L3E3-530) shows much less damage, with only minor surface wear and intact aggregate.](10d19f166f9b7f5961f09f8041896943_img.jpg)
+
+Two side-by-side photographs of concrete specimens after 15 freeze-thaw cycles. The left specimen (C130) shows significant surface spalling and loss of aggregate, revealing a lighter interior. The right specimen (L3E3-530) shows much less damage, with only minor surface wear and intact aggregate.
+
+**Fig. 6.** Weight loss of reference specimen C1<sub>30</sub> (left) and L3E3-5<sub>30</sub> (right) after 15 cycles of freeze-thaw.
+
+of alternate concretes was in all cases reduced, as indicated in [Tables 9 and 10](#) previously.
+
+### 3.7. Expansion of the volume of slag
+
+During the steel production process, steel slag contains free lime (CaO<sub>free</sub>). This free lime reacts with water and produces calcium hydroxide (Ca(OH)<sub>2</sub>). The specific gravity of free lime is 3.34, while Ca(OH)<sub>2</sub> has specific gravity of 2.23. This difference leads to volume increase of the concrete and expansion of the steel slag [60]. The speed of hydration of CaO<sub>free</sub> in slag aggregates is relatively slow as compared with the one of burnt lime [61]. If this phenomenon takes place in the concrete structure, might lead to volume instability and appearance of long-term cracking. This is usually a major problem that inhibits the use of steel slag as aggregates in concrete.
+
+All concretes produced in this research were tested for possible expansion in order to ensure their long-term volume stability. Aging resistance of all concretes was assessed using the procedure described in ASTM D4792 Standard [26].
+
+For this aging test, three cubic 100 mm edge specimens of each concrete mixture were required. After being maintained for 28 days
+
+in the curing chamber, they were dipped in water at 70 °C for 30 days, as shown in Fig. 7, and then their compressive strength was measured.
+
+Furthermore, since the specimens' size in this test was different than those used for estimating the compressive strength, it was more accurate to produce identical specimens for the determination of the 28 days compressive strength. These specimens - called reference samples for aging tests - remain in the curing chamber for 28 days and their compressive strength was measured. This was then compared to that measured at the end of the aging test. The following Fig. 8 presents the influence of the procedure, to the final compressive strength of concrete mixtures produced in the current research.
+
+EAFS concrete mixtures seem to be less affected during the aging resistance tests. All alternative concretes produced with EAFS sand aggregates or with combination of EAFS sand and EAFS gravel performed a slight decrease - less than 5% - in their residual compressive strength. On the other hand, concrete mixtures produced with LFS sand aggregates only, or with combination of LFS and EAFS sand and EAFS gravel suffered greater reduction in their residual compressive strength, ranging between 9% and 12%. However, in both strength classes reference mixture suffered the maximum reduction in their residual compressive strength. It can be concluded therefore that it is on the safe side to use both EAFS and LFS sand and coarse aggregates to produce environmentally friendly concretes, given that the replacement percentages will not exceed those reported in the current study.
+
+Fig. 9 shows the condition of a specimen of the L3E3-5<sub>30</sub> mixture without being tested (left) and a specimen after exposure to the first test (right). The reduction in strength was 10%, while the cracks in the second specimen were obvious.
+
+Many researchers have tested this phenomenon, for the reasons mentioned above, either by performing aging tests or by submitting specimens to wetting and drying cycles. Pellegrino and Gaddo [4] and Anastasiou et al. [51] did not perceive any significant difference between conventional and slag mixtures in terms of aging tests. In the wet and dry cycles, however, mixtures with slag aggregates performed more cracks and a greater decrease in their residual compressive strength. It is worth noting that in the above-mentioned studies researchers studied the replacement of coarse and fine aggregates with slags, in very high ratios. Similarly, Papayianni and Anastasiou [11] did not notice any significant differences between the slag mixtures and the reference mixtures, using EAFS aggregates, as happened in the present study. Santamaría et al. [29] subjected all normal and alternative concrete specimens to wet/dry cycles concluding that, all alternative mixtures with both coarse and fine slag aggregates exhibited similar results to the reference mixtures; the normal aggregates were replaced by slag ones at a very high percentage (up to 100%), even higher than what was used at the current study.
+
+## 4. Conclusions
+
+Partial replacement of conventional aggregates with slags to produce C25/30 and C30/37 strength class concretes, not only does not affect the mechanical and durability characteristics of the mixtures measured in the present study, but, on the contrary, all indexes investigated remained either stable or improved, as compared to the reference concretes. Cement type and dosage, W/C ratios and coarse aggregates remained unchanged, so slag replacement caused the variations in the tested properties of the mixtures. The produced concretes have usual strength, normal weight, improved characteristics and their use is recommended for ordinary reinforced concrete constructions.
+
+In particular:
+
+- Compressive strength showed a significant increase from the age of 7 days up to 50%.
+- The reduction in CO<sub>2</sub> penetration reached 55% in natural carbonation and 40% in accelerated carbonation. All slag mixtures responded much better in carbonation exposure, to such an extent that mixtures of lower strength class had lower carbonation depth than the C30/37 reference mixture.
+- In the chloride penetration test, similar to the carbonation test, all slag mixtures behave superior to the reference concretes, with chloride infiltration being reduced by up to 57%.
+- Frost resistance test was even more revealing, regarding to the contribution of slag to the increase of the durability of the concrete. The edges of the specimens with natural aggregates rounded at the end of the test (Fig. 6). On the other hand, slag specimens kept their square shape, as their weight reduction was up to 3.5 times smaller than that of reference concretes.
+- It appears that the partial replacement of conventional aggregates with slag aggregates, fine and coarse, leads to the production of durable concrete. The most durable were those, in which, sand and gravel were replaced by the two slag sands and the EAFS gravel,
+
+![Diagram illustrating the maintenance and test procedure for the aging resistance test. A horizontal bar represents a specimen, divided into two sections: a left section with diagonal hatching and a right section with a dotted pattern. The bar is placed on a timeline with markers at 0, 28, and 58 days. A legend below the timeline shows the hatched pattern as '28 days in maintenance chamber' and the dotted pattern as '30 days in water in 70°C'.](5a9282ac54ca7bc50f1d2ab6cfb376ba_img.jpg)
+
+Diagram illustrating the maintenance and test procedure for the aging resistance test. A horizontal bar represents a specimen, divided into two sections: a left section with diagonal hatching and a right section with a dotted pattern. The bar is placed on a timeline with markers at 0, 28, and 58 days. A legend below the timeline shows the hatched pattern as '28 days in maintenance chamber' and the dotted pattern as '30 days in water in 70°C'.
+
+Fig. 7. Maintenance and test procedure for the aging resistance test.
+
+![Bar chart showing the percentage strength reduction for various concrete mixtures after an aging resistance test. The y-axis represents 'strength reduction (%)' from 0% to -16%. The x-axis lists mixtures: C125, L325, L525, E325, E525, L3-525, L3E3-525, C130, L330, L530, E330, E530, L3-530, and L3E3-530. The strength reductions are: C125 (-15.2%), L325 (-9.9%), L525 (-10.6%), E325 (-3.7%), E525 (-3.1%), L3-525 (-4.8%), L3E3-525 (-12.1%), C130 (-11.8%), L330 (-9.4%), L530 (-9.0%), E330 (-3.0%), E530 (-1.5%), L3-530 (-2.0%), and L3E3-530 (-9.9%).](c2b98986bdf45e15707f6b2bd7ade2bd_img.jpg)
+
+| Mixture  | Strength Reduction (%) |
+|----------|------------------------|
+| C125     | -15.2%                 |
+| L325     | -9.9%                  |
+| L525     | -10.6%                 |
+| E325     | -3.7%                  |
+| E525     | -3.1%                  |
+| L3-525   | -4.8%                  |
+| L3E3-525 | -12.1%                 |
+| C130     | -11.8%                 |
+| L330     | -9.4%                  |
+| L530     | -9.0%                  |
+| E330     | -3.0%                  |
+| E530     | -1.5%                  |
+| L3-530   | -2.0%                  |
+| L3E3-530 | -9.9%                  |
+
+Bar chart showing the percentage strength reduction for various concrete mixtures after an aging resistance test. The y-axis represents 'strength reduction (%)' from 0% to -16%. The x-axis lists mixtures: C125, L325, L525, E325, E525, L3-525, L3E3-525, C130, L330, L530, E330, E530, L3-530, and L3E3-530. The strength reductions are: C125 (-15.2%), L325 (-9.9%), L525 (-10.6%), E325 (-3.7%), E525 (-3.1%), L3-525 (-4.8%), L3E3-525 (-12.1%), C130 (-11.8%), L330 (-9.4%), L530 (-9.0%), E330 (-3.0%), E530 (-1.5%), L3-530 (-2.0%), and L3E3-530 (-9.9%).
+
+Fig. 8. % strength change because of the aging resistance test for all mixtures.
+
+![Two photographs of concrete cubes. The left image shows a cube of L3E3-530 mixture with no aging resistance test, appearing relatively smooth and light gray. The right image shows the same cube after the aging resistance test, exhibiting significant surface degradation, including dark, flaky patches and a rougher texture, indicating corrosion and material loss.](df6babe297323feb1575ba89f5cf3b09_img.jpg)
+
+Two photographs of concrete cubes. The left image shows a cube of L3E3-530 mixture with no aging resistance test, appearing relatively smooth and light gray. The right image shows the same cube after the aging resistance test, exhibiting significant surface degradation, including dark, flaky patches and a rougher texture, indicating corrosion and material loss.
+
+Fig. 9. L3E3-530 mixture with no aging resistance test (left) and L3E3-530 mixture after the aging resistance test (right).
+
+at the same time, with a significant extension of the service life of these concretes in terms of resistance to carbonation and chloride penetration.
+
+- Finally, the environmental benefit is double, as these materials are industrial by-products and replace natural aggregates, i.e., aggregates collected by disrupting the natural environment. This is also the definition of sustainability of constructions.
+
+The economic and technical analysis based on the durability indicators and the calculation of the maximum service life of the concretes produced by slag aggregates have shown that these mixtures increase the useful lifespan of the structures by up to 130% against the mechanism of corrosion due to chloride penetration. This results in reducing the required number of repairs to the structure for a design life of 50 years. The outcome of the improved durability of these mixtures, in addition to the improved quality of the constructions, is the reduction in the production cost of the projects per year of life, a reduction that reaches 35% of the cost per cubic meter of concrete [55].
+
+The corrosion mechanism of carbonation was less detrimental on the design service life since both reference concretes reached or exceeded the 50 years limit value. However, the service life of constructions cast using slag aggregates is extended even more in this case.
+
+The calcium carbonate presence in slag aggregates, their irregular surface (mainly in EAFS sand) and the properties of this surface (they are more rounded compared to limestone aggregates), strengthen ITZ and, consequently, contribute to the concrete mixtures having an increased compressive strength and enhanced durability [41,62]. Especially for LFS, the finer parts of this sand, improve the
+
+cementitious property of the slag, while its  $\text{SiO}_2$  content indicates pozzolanic activity [32].
+
+It is finally clear that as an industrial by-product, slag aggregates, in the form examined in the present work, are materials that, when embedded in concrete, can lead to the production of economical and resistant mixtures, contributing to the sustainability of constructions. At the same time, the economic benefit is already noticeable from the moment the mixtures are produced.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Acknowledgements
+
+EAF slag aggregates, LFS sand, cement and chemical admixtures used in this study were provided by AEI FOROS S.A., TITAN Cement Industry and Sika Hellas S.A., respectively. Their support is greatly acknowledged.
+
+## References
+
+- [1] J.J. Manso, Gonzalez, J.A. Polanco, Electric arc furnace slag in concrete, *J. Mater. Civ. Eng.* 16 (2004) 639–645, [https://doi.org/10.1061/\(ASCE\)0899-1561\(2004\)16:6\(639\)](https://doi.org/10.1061/(ASCE)0899-1561(2004)16:6(639)).
+- [2] E. Anastasiou, Utilization of steel slags and lignite fly ashes in the production of concrete for special applications, PhD thesis (under the supervision of Prof. I. Papayianni), School of Civil Engineering, AUTH., Thessaloniki (2009).
+- [3] J.R. Correia, J.D. Brito, A.S. Pereira, Effects on concrete durability of using recycled ceramic aggregates, *Mater. Struct.* 39 (2006) 169–177, <https://doi.org/10.1617/s11527-005-9014-7>.
+- [4] C. Pellegrino, V. Gaddo, Mechanical and durability characteristics of concrete containing EAF slag as aggregate, *Cem. Concr. Compos.* 31 (2009) 663–671, <https://doi.org/10.1016/j.cemconcomp.2009.05.006>.
+- [5] J.A. Polanco, J.M. Manso, J. Setien, J.J. Gonzalez, Strength and durability of concrete made with electric steelmaking slag, *ACI Mater. J.* 108 (2011) 196–203, <https://doi.org/10.14359/51682313>.
+- [6] M. Bravo, J.D. Brito, J. Pontes, L. Evangelista, Durability performance of concrete with recycled aggregates from construction and demolition waste plants, *Constr. Build. Mater.* 77 (2015) 357–369, <https://doi.org/10.1016/j.conbuildmat.2014.12.103>.
+- [7] EN-206, Concrete: specification, performance, production and conformity. European Standard, CEN, 2013.
+- [8] S. Esfahani, M. Barati, Current Status of Heat Recovery from Granulated Slag, 3rd International Symposium on High-Temperature Metallurgical Processing. 2012, 337–348, <https://doi.org/10.1002/9781118364987.ch42>.
+- [9] F.J. Agardy, N.L. Nemerow. *Environmental Solutions: Environmental Problems and the All-Inclusive Global, Scientific, Political, Legal, Economic, Medical, and Engineering Bases to Solve Them*, first ed., Academic Press, 2010.
+- [10] Statistics 2014, Euroslag, 2018. <https://www.euroslag.com/products/statistics/statistics-2018/>. (accessed 10 August 2021).
+- [11] I. Papayianni, E. Anastasiou, Concrete Incorporating High Volumes Of Industrial By-Products, Role of Concrete in Sustainable Development, 2003, 595–604. <https://doi.org/10.1680/corisd.32477.0058>.
+- [12] Papayianni, I., Anastasiou, E., 2007. Use of cementitious materials for the production of concrete. In: Rudolph N. Kraus, Tarun R. Naik, Peter Claisse, Sadeghi-Pouya, ed. *Proc. Int. Conf. Sustainable construction materials and technologies*, (11–13 June 2007) Coventry, Special papers proceedings., Pub. UW Milwaukee CBU, 204–208.
+- [13] A. Sáez-de-Guinoa Vilaplana, V.J. Ferreira, A.M. López-Sabirón, A. Aranda-Usón, C. Lausín-González, C. Berganza-Conde, G. Ferreira, Utilization of ladle furnace slag from a steelwork for laboratory scale production of Portland cement, *Constr. Build. Mater.* 94 (2015) 837–843, <https://doi.org/10.1016/j.conbuildmat.2015.07.075>.
+- [14] A. Liapis, Specification of the parameters for life cycle assessment and cost assessment of unreinforced concrete applications, PhD thesis, Aristotle University of Thessaloniki, Polytechnic School, Department of Civil Engineering, 2020.
+- [15] C. Pellegrino, F. Faleschini, Experimental behavior of reinforced concrete beams with electric arc furnace slag as recycled aggregate, *Mater. J.* 110 (2013) 197–206, <https://doi.org/10.14359/51685534>.
+- [16] D. Lewis, Resource conservation by use of iron and steel slags, in: W. Hotaling (Ed.), *Extending Aggregate Resources*, ASTM International, West Conshohocken, PA, 1982, pp. 31–42, <https://doi.org/10.1520/STP324555>.
+- [17] EN 12620:2002+A1:2008, Aggregates for concrete. European Committee for Standardization, Brussels, Belgium, 2008.
+- [18] J.M. Manso, J.A. Polanco, M. Losáez, J.J. González, Durability of concrete made with EAF slag as aggregate, *Cem. Concr. Compos.* 28 (2006) 528–534, <https://doi.org/10.1016/j.cemconcomp.2006.02.008>.
+- [19] I. Papayianni, M. Papachristoforou, Effect of high temperatures on steel fiber reinforced concrete with EAF slag aggregates, in: Joaquim A.O. Barros (Ed.), 8th RILEM Int. Symp. Fibre Reinf. Concr. Challenges Oppor. (BEFIB 2012), RILEM Publications SARL, (2012) 624–634.
+- [20] V. Ducman, A. Mladenović, The potential use of steel slag in refractory concrete, *Mater. Charact.* 62 (2011) 716–723, <https://doi.org/10.1016/j.matchar.2011.04.016>.
+- [21] G. Wang, J. Emery, The International Seminar on Tunnel and Road Technology, World Road Association (PIARC), in: *Technology of Slag Utilization in Highway Construction*, Transportation Association of Canada, Quebec City, 2004.
+- [22] Nakagawa, M. The current state of the use of iron and steel slag products in Japan. Proceedings of the 5th European Slag Conference: Slag Products-Providing Sustainable Solutions for the Built Environment. 19th-21st September 2007, Luxembourg, Euroslag Publication No. 4, 167–179.
+- [23] EN 12390-6, Tensile splitting strength of test specimens, Comité Européen de Normalisation, Brussels, Belgium, 2000.
+- [24] RILEM TC 116-PD, Permeability of Concrete as a Criterion of its Durability, Materials and Structures. 32, 1999, 174–179. <https://doi.org/10.1007/BF02481511>.
+- [25] NT Build 492, Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments, November 1999.
+- [26] ASTM D4792 / D4792M-13, Standard Test Method for Potential Expansion of Aggregates from Hydration Reactions, ASTM International, West Conshohocken, PA, 2019, [www.astm.org](http://www.astm.org).
+- [27] EN 12390-4. Testing Hardened Concrete – Compressive Strength – Specification for Testing Machines 2000 Comité Européen de Normalisation, Brussels, Belgium.
+- [28] F. Faleschini, C. Pellegrino, Experimental behavior of reinforced concrete beams with electric arc furnace slag as recycled aggregate, *ACI Mater. J.* 110 (2013), <https://doi.org/10.14359/51685534>.
+- [29] A. Santamaría, A. Orbe, J.S. José, J. González, A study on the durability of structural concrete incorporating electric steelmaking slags, *Constr. Build. Mater.* 161 (2018) 94–111, <https://doi.org/10.1016/j.conbuildmat.2017.11.121>.
+
+- [30] M. Etxeberria, J.M. Fernandez, J. Limeira, Secondary aggregates and seawater employment for sustainable concrete dyke blocks production: case study, Constr. Build. Mater. 113 (2016) 586–595, <https://doi.org/10.1016/j.conbuildmat.2016.03.097>.
+- [31] F. Faleschini, M.A. Fernández-Ruiz, M.A. Zanini, K. Brunelli, C. Pellegrino, E. Hernández-Montes, High performance concrete with electric arc furnace slag as aggregate: mechanical and durability properties, Constr. Build. Mater. 101 (2015) 113–121, <https://doi.org/10.1016/j.conbuildmat.2015.10.022>.
+- [32] A. Liapis, E.K. Anastasiou, M. Papachristoforou, I. Papayianni, Feasibility study and criteria for eaf slag utilization in concrete products, J. Sustain. Metall. 4 (2017) 68–76, <https://doi.org/10.1007/s40831-017-0152-2>.
+- [33] C. Gaedicke, A. Torres, K.C.T. Huynh, A. Marines, A method to correlate splitting tensile strength and compressive strength of pervious concrete cylinders and cores, Constr. Build. Mater. 125 (2016) 271–278, <https://doi.org/10.1016/j.conbuildmat.2016.08.031>.
+- [34] J.O. Akinmusuru, Potential beneficial uses of steel slag wastes for civil engineering purposes, Resour. Conserv. Recycl. 5 (1991) 73–80, [https://doi.org/10.1016/0921-3449\(91\)90041-L](https://doi.org/10.1016/0921-3449(91)90041-L).
+- [35] L. Muhmood, S. Vitta, D. Venkateswaran, Cementitious and pozzolanic behavior of electric arc furnace steel slags, Cem. Concr. Res. 39 (2009) 102–109, <https://doi.org/10.1016/j.cemconres.2008.11.002>.
+- [36] Á. Rodríguez, J.M. Manso, Á. Aragón, J.J. Gonzalez, Strength and workability of masonry mortars manufactured with ladle furnace slag, Resour. Conserv. Recycl. 53 (2009) 645–651, <https://doi.org/10.1016/j.resconrec.2009.04.015>.
+- [37] J.M. Manso, M. Losańcz, J.A. Polanco, J.J. Gonzalez, Ladle furnace slag in construction, J. Mater. Civil Eng. 17 (2005) 513–518, [https://doi.org/10.1061/\(asce\)0899-1561\(2005\)17:5\(513\)](https://doi.org/10.1061/(asce)0899-1561(2005)17:5(513)).
+- [38] M. Tüfekçi, A. Demirbaş, H. Genç, Evaluation of steel furnace slags as cement additives, Cem. Concr. Res. 27 (1997) 1713–1717, [https://doi.org/10.1016/S0008-8846\(97\)00158-0](https://doi.org/10.1016/S0008-8846(97)00158-0).
+- [39] I. Papayianni, I. Anastasiou, Production of high-strength concrete using high volume of industrial by-products, Constr. Build. Mater. 24 (2010) 1412–1417, <https://doi.org/10.1016/j.conbuildmat.2010.01.016>.
+- [40] K.K. Sideris, C. Tassos, A. Chatzopoulos, P. Manita, Mechanical characteristics and durability of self compacting concretes produced with ladle furnace slag, Constr. Build. Mater. 170 (2018) 660–667, <https://doi.org/10.1016/j.conbuildmat.2018.03.091>.
+- [41] I. Arribas, A. Santamaría, E. Ruiz, V. Ortega-López, J.M. Manso, Electric arc furnace slag and its use in hydraulic concrete, Constr. Build. Mater. 90 (2015) 68–79, <https://doi.org/10.1016/j.conbuildmat.2015.05.003>.
+- [42] EN 14630, Products and systems for the protection and repair of concrete structures – test methods – determination of carbonation depth in hardened concrete by the phenolphthalein method, Committee B/517/8; ISBN 0580496228, Brussels, Belgium, 2006.
+- [43] RILEM TC, CPC-18 Measurement of hardened concrete carbonation depth, Materials and Structures. 21 (1988) 453–455. <https://doi.org/10.1007/BF02472327>.
+- [44] L. Mo, F. Zhang, M. Deng, F. Jin, A. Al-Tabbaa, A. Wang, Accelerated carbonation and performance of concrete made with steel slag as binding materials and aggregates, Cem. Concr. Compos. 83 (2017) 138–145, <https://doi.org/10.1016/j.cemconcomp.2017.07.018>.
+- [45] Z. Ghouleh, R.I.L. Guthrie, Y. Shao, High-strength KOBM steel slag binder activated by carbonation, Constr. Build. Mater. 99 (2015) 175–183, <https://doi.org/10.1016/j.conbuildmat.2015.09.028>.
+- [46] M. Mahoutian, Z. Ghouleh, Y. Shao, Carbon dioxide activated ladle slag binder, Constr. Build. Mater. 66 (2014) 214–221, <https://doi.org/10.1016/j.conbuildmat.2014.05.063>.
+- [47] C. Koutsogianni, Influence of local environmental conditions on the long term carbonation and service life of reinforced concrete structures, MSc thesis, Xanthi, Greece, 2017.
+- [48] Tuuttu Kyösti, Corrosion of steel in concrete, Swedish Cement and Concrete Research Institute, Stockholm, 1982.
+- [49] M.D. Thomas, P.B. Bamforth, Modelling chloride diffusion in concrete, Cem. Concr. Res. 29 (1999) 487–495, [https://doi.org/10.1016/S0008-8846\(98\)00192-6](https://doi.org/10.1016/S0008-8846(98)00192-6).
+- [50] Amaral L., Concrete with electric arc furnace slag as aggregates: properties, durability and environmental behavior. PhD thesis 1999, UPC, Barcelona (1999) [in Spanish].
+- [51] E. Anastasiou, K. Georgiadis Filikas, M. Stefanidou, Utilization of fine recycled aggregates in concrete with fly ash and steel slag, Constr. Build. Mater. 50 (2014) 154–161, <https://doi.org/10.1016/j.conbuildmat.2013.09.037>.
+- [52] I. Arribas, I. Vegas, J.T. San-José, J.M. Manso, Durability studies on steelmaking slag concretes, Mater. Des. 63 (2014) 168–176, <https://doi.org/10.1016/j.matdes.2014.06.002>.
+- [53] A.K. Saha, P.K. Sarker, Durability characteristics of concrete using ferronickel slag fine aggregate and fly ash, Mag. Concr. Res. 70 (2018) 865–874, <https://doi.org/10.1680/jmcar.17.00260>.
+- [54] A. Fick, Ueber diffusion, Annalen Der Physik Und Chemie 170 (1855) 59–86, <https://doi.org/10.1002/andp.18551700105>.
+- [55] Life-365 Service Life Prediction Model™ Version 2, Prediction Model™ and Computer Program for Predicting the Service Life and Life Cycle Cost of Reinforced Concrete Exposed to Chlorides. 2014. <http://www.life-365.org/>.
+- [56] M. Bartholomew, C. Edvardsen, M. Ferreira, S. von Greve-Dierfeld, J. Gulikers, S. Helland, G. Markeset, P. McKenna, F. Papworth, B. Pielstick, A. Rahimi, fib Bulletin 76. Benchmarking of deemed-to- satisfy provisions in standards: durability of reinforced concrete structures exposed to chlorides, Fib Bull. (2015), <https://doi.org/10.35789/fib.bull.0076>.
+- [57] LNEC E465 Concrete, Methodology for estimating the concrete performance properties allowing to comply with the design working life of the reinforced or pre-stressed concrete structures under environmental exposures XC and XS, Lisbon: LNEC, 2007.
+- [58] P.F. Marques, A. Costa, F. Lanata, Service life of RC structures: chloride induced corrosion: prescriptive versus performance-based methodologies, Mater. Struct. 45 (2011) 277–296, <https://doi.org/10.1617/s11527-011-9765-2>.
+- [59] CEN/TS 12390-9:2016, Testing hardened concrete. Freeze-thaw resistance with de-icing salts. Scaling. <https://doi.org/10.3403/30332517>.
+- [60] G. Wang, Y. Wang, Z. Gao, Use of steel slag as a granular material: volume expansion prediction and usability criteria, J. Hazard. Mater. 184 (2010) 555–560, <https://doi.org/10.1016/j.jhazmat.2010.08.071>.
+- [61] M.L. Thomson, International Building Lime Symposium, Why Is Type S Hydrated Lime Special? Orlando, FL, March 9–11, 2005.
+- [62] M. Papachristoforou, E.K. Anastasiou, I. Papayianni, Durability of steel fiber reinforced concrete with coarse steel slag aggregates including performance at elevated temperatures, Constr. Build. Mater. 262 (2020), 120569, <https://doi.org/10.1016/j.conbuildmat.2020.120569>.

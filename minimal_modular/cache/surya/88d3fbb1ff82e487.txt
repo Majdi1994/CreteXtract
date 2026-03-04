@@ -1,0 +1,391 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+# Chloride ion penetration into fly ash modified concrete during wetting–drying cycles
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Tina Simčič<sup>a</sup>, Stane Pejovnik<sup>a</sup>, Geert De Schutter<sup>c,\*</sup>, Violeta Bokan Bosiljkov<sup>b</sup>
+
+<sup>a</sup>University of Ljubljana, Faculty Chemistry and Chemical Technology, Aškerčeva 5, 1000 Ljubljana, Slovenia
+
+<sup>b</sup>University of Ljubljana, Faculty of Civil and Geodetic Engineering, Jamova 2, 1000 Ljubljana, Slovenia
+
+<sup>c</sup>Magnel Laboratory for Concrete Research, Department of Structural Engineering, Ghent University, B9052 Ghent, Belgium
+
+## H I G H L I G H T S
+
+- Chloride penetration in fly ash concrete under wetting–drying cycles was studied.
+- Detailed chloride profiles were recorded, including total and free  $\text{Cl}^-$  content.
+- Higher percentage of ink-bottle porosity means higher chloride resistance.
+- Thicker cover depths are required for fly ash modified concrete over time.
+
+## A R T I C L E I N F O
+
+**Article history:**  
+Received 8 October 2014  
+Received in revised form 10 March 2015  
+Accepted 22 April 2015  
+Available online 16 May 2015
+
+**Keywords:**  
+Chloride penetration  
+Fly ash  
+Concrete  
+Tidal zone
+
+## A B S T R A C T
+
+The subject of this paper is the extent to which, during wetting–drying cycles, chloride ions penetrate into fly ash modified concrete. Detailed chloride profiles were recorded which show how the total and water-soluble chloride contents vary with the depth of penetration of these ions into the concrete. In order to study the effect of exposure time, fly ash content, and fly ash composition on such penetration, two different types of fly ash were used as a partial replacement of Portland cement, their proportions amounting to 0%, 20% and 50% by weight of the binder.
+
+The results of the investigation showed that the chloride penetration depths were smaller in the case of the fly ash modified concretes than in the case of the unmodified concrete (i.e. concrete which did not contain fly ash), so that thinner layers of concrete cover could in this case be used to protect the steel reinforcement from the effects of corrosion. This indicates the potential beneficial effect of the use of fly ash on the service life of reinforced concrete structures. It is not just the porosity of the fly ash which plays a key role in the case of chloride penetration into concrete, but also the composition of the fly ash, and especially its calcium content.
+
+© 2015 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+One of the problems in reinforced concrete structures is their degradation due to the corrosion of steel re-bars, due to which the mechanical properties and service life of such structures is reduced [1]. In the case of concrete structures that are located in a marine environment, wetting–drying cycles can accelerate the deterioration of concrete because two actions are combined, i.e. capillary suction and diffusion [2]. During a wetting period, sea water containing chloride ions penetrates into the concrete by means of capillary suction, up a considerable depth, whereas during the following drying period water evaporates from the
+
+concrete, leaving chloride ions inside the concrete, which diffuse in all directions into the concrete. During the next wetting period further chloride ions will penetrate into the concrete. Since there the quantity of chloride ions in the concrete at any particular penetration depth has a tendency to continuously increase due to capillary suction, a relatively steep chloride concentration gradient is created inside the remaining concrete. As a result of this process a relatively high diffusion velocity can occur [3].
+
+It is generally considered that it is possible, in the case of concrete structures in marine environments, to improve the performance of such concrete by replacing part of the cement with a reactive pozzolan such as fly ash (FA). From the literature it is well-known that the pozzolanic reaction of FA in concrete reduces chloride ingress and improves chloride binding in comparison with unmodified concrete made by using ordinary Portland cement (PC)
+
+\* Corresponding author. Tel.: +32 9 264 55 21; fax: +32 9 264 58 45.
+
+E-mail address: [Geert.DeSchutter@ugent.be](mailto:Geert.DeSchutter@ugent.be) (G. De Schutter).
+
+[1,4,5]. Due to the activation of the non-crystalline silica, which is the main constituent of FA, by the calcium hydroxide produced by the hydrating cement, secondary (pozzolanic) calcium silicate hydrate (C-S-H) is formed, which, to some extent, fills the pore spaces [6]. The diffusion process is also affected by other factors, including ion exchange and chloride binding into the C-S-H and AFm phase(s) [7]. Both of the new hydration products, as well as the chloride binding, decrease the degree of chloride penetration into FA modified concrete. As a consequence, the utilization of FA has proved to be very beneficial from the durability point of view, when concrete structures in marine environments are involved [2,8,9].
+
+In Slovenia, too, extensive deterioration has occurred to concrete structures located along the coast of the Adriatic Sea. In order to prolong the service life of such structures, while at the same time keeping the expenses that could be caused by repair works to a minimum, FA modified concrete seems to be a good solution. In Slovenia, presently two types of FA with proven pozzolanic properties are available in large enough quantities for their application in the production of concrete. The use of these secondary materials, as a mineral addition in concrete, has, however, been introduced to the construction industry only relatively recently, a few years after the standard SIST EN 206-1 [10] was fully adopted. There is still a considerable lack of knowledge about the effects of the use of locally available FA on the properties of the microstructure of the concrete, which governs the latter's durability.
+
+There have been many reports about how concrete is damaged by the effect of wetting-drying cycles [2,3,8,11], although these reports have not been specifically related to the result of experimental work that has been performed concerning chloride profiles during wetting-drying cycles. In this paper, the total and water-soluble chloride profiles in the case of concrete modified by different replacement levels of FA, and immersed in a simulated tidal zone, have been investigated, as well as their effect on the depth of cover needed. A method which can be successfully used to simulate a tidal zone was developed at the Magnel Laboratory for Concrete Research [12]. Although this technique is relatively time-consuming, very accurate results can be obtained when analyzing the total and water-soluble chloride profiles. In order to reduce the duration of such tests, a different type of test was applied to determine the resistance of concrete to chloride penetration, using the non-steady state migration test (NSSM), as described in NT Build 492 [13]. This test method is fairly well established, even though it has certain limitations, which have been reported in the literature [14,15]. For a more in-depth discussion of the different test conditions prevailing in these two different experimental methods, reference is made to [3].
+
+## 2. Materials and methods
+
+### 2.1. Concrete materials and properties
+
+The cementitious materials used were: Portland cement (PC) type CEM I 42.5R (EN 197-1), and two types of fly ash (FA I and FA II) with different chemical compositions (mainly the CaO content). The class of fly ash is determined according to EN 197-1 as siliceous fly ash (FA I) and calcareous fly ash (FA II), respectively. The chemical compositions of these materials are shown in Table 1. In order to achieve optimal particle packing of the aggregate with the maximum aggregate size of 16 mm, four different fractions of crushed limestone aggregate were used: 36% of fraction 8/16 mm, 10% of fraction 4/8 mm, 22% of fraction 0/4 mm, and 32% of fraction 0/2 mm. The grading and physical characteristics of the aggregate fractions are shown in Table 2.
+
+The particle size distribution of FA I, FA II and PC, obtained by a laser scattering technique (MICROTRAC-FRA9200), is shown in Fig. 1. As regards the FA, the particle size distribution was quite wide, the FA I being finer and better graded than the FA II. The Blaine specific surface area of the cement was 3760 cm<sup>2</sup>/g, and its density amounted to 3.09 g/cm<sup>3</sup>.
+
+**Table 1**  
+Chemical composition of PC type I and two FA.
+
+| Chemical composition (%)           | Sample                         |       |       |
+|------------------------------------|--------------------------------|-------|-------|
+|                                    | Cement type CEM I              | FA I  | FA II |
+|                                    | Measured (wt%) <sup>*</sup>    |       |       |
+| SiO <sub>2</sub> , %               | 19.33                          | 47.79 | 41.98 |
+| Al <sub>2</sub> O <sub>3</sub> , % | 5.62                           | 27.11 | 18.51 |
+| Fe <sub>2</sub> O <sub>3</sub> , % | 2.70                           | 9.94  | 9.67  |
+| CaO, %                             | 62.06                          | 5.44  | 15.20 |
+| SO <sub>3</sub> , %                | 3.23                           | 0.81  | 2.38  |
+| MgO, %                             | 2.07                           | 1.82  | 2.62  |
+| Na <sub>2</sub> O, %               | 0.35                           | 1.05  | 1.06  |
+| K <sub>2</sub> O, %                | 0.75                           | 2.15  | 1.91  |
+| Cl <sup>-</sup> , %                | 0.009                          | 0.006 | 0.023 |
+| Loss of ignition, LOI              | 3.7                            | 1.28  | 4.19  |
+| Glass content                      | –                              | 72.0  | 71.0  |
+|                                    | Calculated (wt%) <sup>**</sup> |       |       |
+| C <sub>3</sub> S, %                | 64.07                          | –     | –     |
+| C <sub>2</sub> S, %                | 7.09                           | –     | –     |
+| C <sub>3</sub> A, %                | 10.33                          | –     | –     |
+| C <sub>4</sub> AF, %               | 8.22                           | –     | –     |
+
+<sup>\*</sup> By XRF.
+
+<sup>\*\*</sup> By Bogue equations.
+
+**Table 2**  
+Grading and physical characteristics of aggregate fractions.
+
+|                                       | Cumulative passing of aggregate fractions (%) |      |      |      |
+|---------------------------------------|-----------------------------------------------|------|------|------|
+|                                       | 8/16                                          | 4/8  | 0/4  | 0/2  |
+| 16 mm                                 | 93                                            | 100  | 100  | 100  |
+| 8 mm                                  | 3                                             | 97   | 100  | 100  |
+| 4 mm                                  | –                                             | 5    | 96   | 100  |
+| 2 mm                                  | –                                             | 1    | 71   | 93   |
+| 1 mm                                  | –                                             | 1    | 43   | 59   |
+| 0.5 mm                                | –                                             | 1    | 27   | 37   |
+| 0.25 mm                               | –                                             | 1    | 17   | 23   |
+| 0.125 mm                              | –                                             | –    | 12   | 15   |
+| Relative density (g/cm <sup>3</sup> ) | 2.71                                          | 2.71 | 2.69 | 2.69 |
+| Water absorption (%)                  | 0.4                                           | 0.6  | 0.8  | 0.9  |
+
+### 2.2. Mixture proportions and specimen preparation
+
+The experimental research was performed on five concrete mixtures (M1, M2, M3, M5, and M6) which contained 0%, 20% and 50% of FA I and FA II as a replacement of the PC. For all the concrete mixtures a constant amount of binder (PC + FA) was taken into account: 380 kg/m<sup>3</sup>; as well as a constant water-to-binder ratio of 0.45. The amount of superplasticizer (SP), based on a polycarboxylate, was determined so that the same workability of the concrete mixture (i.e. slump class S4 – SIST EN 206: 2013) was achieved. The compositions of different concrete mixtures used in the study are given in Table 3, together with the measured slump values (SIST EN 12390-2) and compressive strengths at 7, 28, and 90 days (SIST EN 12390-3).
+
+For each of the concrete mixtures 5 cylindrical specimens with a diameter of 230 mm and a thickness of 70 mm were prepared for the cyclic immersion and drying method, whereas 6 cylindrical specimens with a diameter of 100 mm and a thickness of 50 mm were prepared for the NSSM test, and 6 concrete cubes with sides of 150 mm for the compression strength tests.
+
+### 2.3. Test methods
+
+#### 2.3.1. The cyclic immersion and drying tests
+
+Four concrete mixtures (M1, M2, M3, and M5) were tested using the cyclic immersion and drying method. Mixture M6 was not tested due to limitations of the available testing device. The general arrangement of the testing apparatus is shown in Fig. 2. A more detailed description of the test apparatus can be found in the literature [3]. The concrete specimens were exposed cyclically (one rotation per hour) to wetting in a 10% NaCl solution (immersion in the solution during one third of the time) and drying (the surface was exposed to air for two thirds of the time).
+
+For each of the concrete mixtures, 5 cylindrical specimens were made and stored for 28 days in a climatic chamber at 20 °C ± 2 °C and at a RH greater than 90%. Before the specimens were mounted on the testing device, the two side faces were coated in order to obtain one-dimensional penetration of the chloride ions,
+
+![Figure 1: Particle size distribution of FA and PC. The graph shows Cumulative Distribution [%] on the y-axis (0 to 100) versus Particle Diameter [µm] on a logarithmic x-axis (0.1 to 1000). Three curves are plotted: CEM (solid line), FA I (dashed line), and FA II (dotted line). CEM has the coarsest particles, followed by FA II, and then FA I with the finest particles.](3cab54230d8ae3b786ddda81346602cc_img.jpg)
+
+Figure 1: Particle size distribution of FA and PC. The graph shows Cumulative Distribution [%] on the y-axis (0 to 100) versus Particle Diameter [µm] on a logarithmic x-axis (0.1 to 1000). Three curves are plotted: CEM (solid line), FA I (dashed line), and FA II (dotted line). CEM has the coarsest particles, followed by FA II, and then FA I with the finest particles.
+
+Fig. 1. The particle size distribution of FA and PC.
+
+**Table 3**  
+Mixture proportions of the concretes.
+
+| Mix | Mix proportion of concrete ( $\text{kg}/\text{m}^3$ ) |      |       |           |        | W/B  | Slump (mm) | Compressive strength (MPa) |        |         |         |
+|-----|-------------------------------------------------------|------|-------|-----------|--------|------|------------|----------------------------|--------|---------|---------|
+|     | Cement                                                | FA I | FA II | Aggregate | Water  |      |            | SP                         | 7 days | 28 days | 90 days |
+| M1  | 380                                                   | –    | –     | 1878      | 168.95 | 2.05 | 0.45       | 175                        | 55.05  | 61.16   | 68.16   |
+| M2  | 304                                                   | 76   | –     | 1878      | 168.43 | 2.57 | 0.45       | 190                        | 50.20  | 62.07   | 71.90   |
+| M3  | 190                                                   | 190  | –     | 1878      | 168.43 | 2.66 | 0.45       | 190                        | 35.74  | 59.01   | 68.64   |
+| M5  | 304                                                   | –    | 76    | 1878      | 168.34 | 2.66 | 0.45       | 210                        | 51.16  | 58.83   | 69.36   |
+| M6  | 190                                                   | –    | 190   | 1878      | 168.84 | 2.86 | 0.45       | 210                        | 33.20  | 52.24   | 62.40   |
+
+![Figure 2: The test set-up for the cyclic immersion and drying tests. The image shows a laboratory setup with several large cylindrical concrete specimens arranged on a metal frame. The specimens are connected to a mechanical system, likely for cyclic immersion and drying. The background shows a typical laboratory environment with equipment and storage cabinets.](373e2ccc5c19a052a1b8cb6de3eebc94_img.jpg)
+
+Figure 2: The test set-up for the cyclic immersion and drying tests. The image shows a laboratory setup with several large cylindrical concrete specimens arranged on a metal frame. The specimens are connected to a mechanical system, likely for cyclic immersion and drying. The background shows a typical laboratory environment with equipment and storage cabinets.
+
+Fig. 2. The test set-up for the cyclic immersion and drying tests.
+
+from the outside of the cylinders. The concrete specimens were then exposed to the wetting–drying cycles. After 21, 42, 84, 105 and 126 days of exposure to these wetting–drying cycles, the water-soluble and total-soluble chloride contents, and the chloride penetration depths, were determined. At the same time the porosity of each concrete was determined after 84 and 126 days.
+
+The total and water-soluble chloride profiles were determined experimentally by means of potentiometric titration at the freshly split section. For this reason powder samples first have to be obtained by grinding the material in layers. The thickness of each layer was 2 mm, and 10 successive layers were considered, in
+
+order to obtain an accurate chloride profile. The dust, coming from each layer, was collected separately and sieved through a  $160\ \mu\text{m}$  sieve. Subsequently, a sample of about 6 g was dried at a temperature of  $80\ ^\circ\text{C}$  for 24 h. In order to determine the total-soluble chlorides, 2 g of the sample was dissolved in diluted nitric acid and heated until it boiled. In order to determine the water-soluble chlorides, 2.5 g of the sample was dissolved in distilled water and stored for 24 h. The solution was then filtered, and diluted nitric acid was added to the extracted liquid before determining the total and water-soluble chlorides by potentiometric titration. The applied procedure was based on the work described in [16].
+
+#### 2.3.2. The NSSM tests
+
+Five of the concrete mixtures (M1, M2, M3, M5, and M6) were tested. For each of the concrete mixtures, 6 cylindrical specimens with a diameter of 100 mm and a thickness of 50 mm were prepared. Half of cylindrical specimens were stored for 21 days, and the second half for 56 days in a climate chamber at  $20^{\circ}\text{C} \pm 2^{\circ}\text{C}$  and a R.H. greater than 90%. The concrete specimens were then vacuum saturated in a  $\text{Ca}(\text{OH})_2$  solution (4 g/l) for 18 h. Following this, an external electrical potential was applied axially across the specimen, forcing the chloride ions to migrate from the solution into the specimen. The catholyte solution was a 10% NaCl solution, whereas the anolyte solution was a 0.3 N NaOH solution. Finally, the test specimens were split and a 0.1 M silver nitrate solution was sprayed on one half. The penetration depth could be measured visually by checking the color change boundary induced by the precipitation of visible white silver chloride.
+
+#### 2.3.3. The parallel compressive strength and porosity tests
+
+The compressive strengths of the investigated concretes were determined on standard concrete cubes with a side of 150 mm (SIST EN 12390-3) at 7, 28 and 90 days.
+
+In order to characterize the porosity of the concrete, small-cored samples, 25 mm in diameter and with lengths of 15–25 mm, were removed from the concrete cylinders at a depth of 20 mm. These small cores were dried in an oven at  $105\text{--}110^{\circ}\text{C}$  for 24 h until testing, which was performed on an automatic mercury porosimeter (Autopore IV 9500 series – Micromeritics) within the pressure range from (0.003 to 414) N/mm<sup>2</sup>.
+
+### 2.4. Analysis of the test results
+
+#### 2.4.1. The cyclic immersion and drying tests
+
+The total-soluble (acid) chloride content ( $c_{\text{as}}$ ) and the water-soluble chloride concentration ( $c_{\text{ws}}$ ) ( $\% \text{Cl}^-$  relative to the concrete mass) can be calculated according to the formula (2.1) [13]:
+
+$$c_{\text{as}(\text{ws})} = \frac{f_d \cdot M(\text{Cl}^-) \cdot c(\text{AgNO}_3) \cdot V(\text{AgNO}_3)}{m(\text{sample})} \cdot 100 \quad (2.1)$$
+
+where  $c_{\text{as}}$  is the total-soluble (acid) chloride content divided by the mass of the sample (%),  $f_d$  is the dilution factor (=10),  $M$  is the atomic mass of the chlorides (=35.45 g/mol),  $c(\text{AgNO}_3)$  is the concentration of the titration liquid (=0.01 mol/l
+
+$\text{AgNO}_3$  or the exact value obtained by calibration),  $m(\text{sample})$  is the mass of the concrete powder in the extraction liquid (=2 g and 2.5 g, respectively, for the determination of the total-soluble and water-soluble chloride content), and  $V(\text{AgNO}_3)$  is the titrated volume of  $\text{AgNO}_3$  (l).
+
+#### 2.4.2. The NSSM tests
+
+The chloride migration coefficient was calculated according to the formula (2.2) [13]:
+
+$$D_{\text{nssm}} = \frac{RT}{zFE} \left( \frac{x_d - \alpha \sqrt{x_d}}{t} \right) \text{ where} \quad (2.2)$$
+
+$$E = \frac{U - 2}{L} \text{ and } \alpha = 2 \sqrt{\frac{RT}{zFE}} \text{ erf}^{-1} \left( 1 - \frac{2c_d}{c_0} \right)$$
+
+In the above expressions  $D_{\text{nssm}}$  is the non-steady-state migration coefficient ( $\text{m}^2/\text{s}$ ),  $z$  is the absolute value of ion valence,  $F$  is the Faraday constant ( $9.648 \times 10^4 \text{ J}/(\text{V mol})$ ),  $U$  is the absolute value of the applied voltage (V),  $R$  is the gas constant ( $8.314 \text{ J}/(\text{K mol})$ ),  $T$  is the average value of the initial and final temperatures in the anolyte solution ( $K$ ),  $L$  is the thickness of the specimen ( $m$ ),  $x_d$  is the average value of the penetration depths ( $m$ ),  $t$  is the time of duration of the test ( $s$ ),  $c_d$  is the chloride concentration at which the color changes, and  $c_0$  is the chloride concentration in the catholyte solution ( $\sim 2 \text{ N}$ ).
+
+## 3. Results and discussion
+
+### 3.1. The cyclic immersion and drying tests
+
+The results of the cyclic immersion and drying tests were used to investigate the effect of the exposure time, the FA content, and the composition of the FA.
+
+#### 3.1.1. Exposure time
+
+In order to study the time-dependent change in the chloride profiles, four concrete mixtures were exposed to the chloride
+
+![Figure 3: Total and water-soluble chloride penetration profiles for two concrete mixtures (M1 and M2) over time (21, 42, 84, 105, and 126 days). The figure consists of four subplots (A, B, C, D). Subplots A and B show total chloride content, while C and D show water-soluble chloride content. The x-axis for all plots is 'Distance from surface [mm]' (0 to 28). The y-axis is 'Total chloride content [% concrete]' or 'Water soluble chloride content [% concrete]' (0.0 to 0.7). Each plot contains five data series representing exposure times: 21 days (solid line with triangles), 42 days (dashed line with squares), 84 days (dotted line with circles), 105 days (dash-dot line with diamonds), and 126 days (solid line with crosses). In all cases, chloride content decreases with distance from the surface and increases with exposure time.](d7828a7aa5d00067efb560e8b0e033fa_img.jpg)
+
+Figure 3: Total and water-soluble chloride penetration profiles for two concrete mixtures (M1 and M2) over time (21, 42, 84, 105, and 126 days). The figure consists of four subplots (A, B, C, D). Subplots A and B show total chloride content, while C and D show water-soluble chloride content. The x-axis for all plots is 'Distance from surface [mm]' (0 to 28). The y-axis is 'Total chloride content [% concrete]' or 'Water soluble chloride content [% concrete]' (0.0 to 0.7). Each plot contains five data series representing exposure times: 21 days (solid line with triangles), 42 days (dashed line with squares), 84 days (dotted line with circles), 105 days (dash-dot line with diamonds), and 126 days (solid line with crosses). In all cases, chloride content decreases with distance from the surface and increases with exposure time.
+
+**Fig. 3.** Total and water-soluble chloride penetration profiles for the two concrete mixtures M1 (A and B) and M2 (A and B) to wetting–drying cycles on days 21, 42, 84, 105 and 126.
+
+solution under wetting–drying cycles for 21, 42, 84, 105 and 126 days. Care was taken to study the total and water-soluble chloride penetration profiles. Since chlorides that can bind in the form of a complex salt such as calcium monochloroaluminate hydrate cannot initiate corrosion, the water-soluble chloride contents were measured in order to determine the free chloride contents.
+
+Fig. 3 shows the total and water-soluble chloride penetration profiles for the two concrete mixtures M1 and M2. The chloride penetration depth was greater over time in the case of both mixtures, due to capillary suction and diffusion of the chloride ions. A relatively large penetration depth was observed in the case of the unmodified concrete mixture M1 when compared to mixture M2 already on day 84, which further increased by day 126.
+
+The chloride content when compared to the mass of the sample was lower when the water-soluble chlorides were measured compared to the total-soluble chlorides. It seems that the binding capacity of concrete with 20% of cement replacement by FA I in mixture M2 was quite similar to that of the unmodified mixture M1.
+
+#### 3.1.2. Replacement level
+
+The influence of material characteristics, concerning concrete composition, on chloride profiles in a tidal zone was studied. Four concrete mixtures were made where FA was used as a partial replacement of Portland cement at 0%, 20% and 50% by weight of the binder. The total and water-soluble chloride penetration
+
+profiles for concrete mixtures M1, M2, M3 and M5 are presented in Fig. 4. They correspond to day 21 of the exposure of the mixtures to chlorides in the wetting–drying cycles. From the chloride profiles presented in Fig. 4 it can be seen that at early ages (21 days) the chloride penetration for concrete containing 20% and 50% FA has a similar chloride ion diffusivity to that of the unmodified concrete mixture M1.
+
+For comparison purposes, the total-soluble chlorides as well as the water-soluble chlorides are plotted in Fig. 5. The concrete with 50% of cement replacement in mixture M3 has the lowest binding capacity (Fig. 5B). However, the effect of cement replacement by FA on the chloride binding capacity is not particularly pronounced. For this reason only the influence of the total-soluble chloride over time will be analyzed.
+
+On day 84 the difference in the chloride penetration depth becomes evident for the FA modified concrete mixtures compared to the unmodified concrete mixture M1 (Fig. 6). All the FA modified mixtures show a higher resistance compared to the unmodified concrete mixture M1 (Fig. 6). This in turn means that the pozzolanic reaction of the FA in the concrete leads to a lower permeability, thus leading to lower chloride ingress compared to the unmodified concrete, which was also experimentally observed in previous studies [1,17,18]. It is clear that the transport properties of ions in the concrete are related to porosity. For this reason mercury porosimetry (MIP) was carried out on samples taken from the concrete after 84 and 126 days of exposure in order to gain information about pore-size distribution. Table 4 presents the
+
+![Figure 4: Total (A) and water-soluble (B) chloride penetration profiles of the FA modified concretes on day 21 of exposure to wetting–drying cycles. Graph A shows total chloride content for mixtures M1, M2, M3, and M5. Graph B shows water-soluble chloride content for the same mixtures. Both graphs plot chloride content [% concrete] against distance from surface [mm].](1a6d75c94d3fd49936527eadd25e9278_img.jpg)
+
+Figure 4 consists of two line graphs, A and B, showing chloride penetration profiles for four concrete mixtures (M1, M2, M3, M5) on day 21 of exposure. Graph A (Total chloride content) and Graph B (Water soluble chloride content) both plot chloride content [% concrete] on the y-axis (0.0 to 0.7) against distance from surface [mm] on the x-axis (2 to 20). The legend for both graphs is as follows:
+
+- M1-21 days: solid line with open triangles
+- M2-21 days: dashed line with open diamonds
+- M3-21 days: dash-dot line with solid squares
+- M5-21 days: dotted line with open circles
+
+In both graphs, the chloride content decreases as the distance from the surface increases. M1 shows the highest chloride content at the surface, followed by M2, M3, and M5. The profiles for M2, M3, and M5 are very similar to each other, indicating similar chloride penetration depths.
+
+Figure 4: Total (A) and water-soluble (B) chloride penetration profiles of the FA modified concretes on day 21 of exposure to wetting–drying cycles. Graph A shows total chloride content for mixtures M1, M2, M3, and M5. Graph B shows water-soluble chloride content for the same mixtures. Both graphs plot chloride content [% concrete] against distance from surface [mm].
+
+Fig. 4. Total (A) and water-soluble (B) chloride penetration profiles of the FA modified concretes on day 21 of exposure to wetting–drying cycles.
+
+![Figure 5: Comparison between the total and water-soluble chloride penetration profiles of the FA modified concretes on days 21 and 84 of exposure to wetting–drying cycles for mixture M2 (A) and mixture M3 (B). Graph A shows profiles for M2, and Graph B shows profiles for M3. Both graphs plot chloride content [% concrete] against distance from surface [mm].](867fce43c58fda6178b06e454b4ed73a_img.jpg)
+
+Figure 5 consists of two line graphs, A and B, comparing chloride penetration profiles for mixtures M2 and M3 on days 21 and 84 of exposure. Graph A (Mixture M2) and Graph B (Mixture M3) both plot chloride content [% concrete] on the y-axis (0.0 to 0.7) against distance from surface [mm] on the x-axis (2 to 20). The legend for both graphs is as follows:
+
+- M2-21 days-total soluble chloride: dashed line with open circles
+- M2-21 days-water soluble chloride: solid line with open triangles
+- M2-84 days-total soluble chloride: dash-dot line with solid squares
+- M2-84 days-water soluble chloride: dotted line with open diamonds
+
+For Graph B (M3), the legend is:
+
+- M3-21 days-total soluble chloride: dashed line with open circles
+- M3-21 days-water soluble chloride: solid line with open triangles
+- M3-84 days-total soluble chloride: dash-dot line with solid squares
+- M3-84 days-water soluble chloride: dotted line with open diamonds
+
+In both graphs, the total soluble chloride content is higher than the water-soluble chloride content at the surface. The profiles for day 84 show a significant decrease in chloride content compared to day 21, indicating improved chloride binding over time. The profiles for M3 show a more pronounced decrease in chloride content compared to M2.
+
+Figure 5: Comparison between the total and water-soluble chloride penetration profiles of the FA modified concretes on days 21 and 84 of exposure to wetting–drying cycles for mixture M2 (A) and mixture M3 (B). Graph A shows profiles for M2, and Graph B shows profiles for M3. Both graphs plot chloride content [% concrete] against distance from surface [mm].
+
+Fig. 5. Comparison between the total and water-soluble chloride penetration profiles of the FA modified concretes on days 21 and 84 of exposure to wetting–drying cycles for mixture M2 (A) and mixture M3 (B).
+
+![Figure 6: Total-soluble chloride penetration profiles of all the concrete mixtures on day 84 of exposure to wetting-drying cycles. The graph plots Total chloride content [% concrete] on the y-axis (0.0 to 0.7) against Distance from surface [mm] on the x-axis (2 to 28). Four mixtures are shown: M1-84 days (solid line with open triangles), M2-84 days (dashed line with open diamonds), M3-84 days (dash-dot line with open squares), and M5-84 days (solid line with open circles). All profiles show a decreasing trend in chloride content as distance from the surface increases, with M5 showing the lowest chloride penetration.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 6: Total-soluble chloride penetration profiles of all the concrete mixtures on day 84 of exposure to wetting-drying cycles. The graph plots Total chloride content [% concrete] on the y-axis (0.0 to 0.7) against Distance from surface [mm] on the x-axis (2 to 28). Four mixtures are shown: M1-84 days (solid line with open triangles), M2-84 days (dashed line with open diamonds), M3-84 days (dash-dot line with open squares), and M5-84 days (solid line with open circles). All profiles show a decreasing trend in chloride content as distance from the surface increases, with M5 showing the lowest chloride penetration.
+
+**Fig. 6.** Total-soluble chloride penetration profiles of all the concrete mixtures on day 84 of exposure to wetting-drying cycles.
+
+**Table 4**
+
+Experimental data for total porosity measured by mercury porosimeter for concrete mixtures M1, M2, M3, and M5 on day 126.
+
+| Mixture | Total porosity (%) |
+|---------|--------------------|
+| M1      | 6.800              |
+| M2      | 10.010             |
+| M3      | 9.540              |
+| M5      | 6.420              |
+
+![Figure 7: (A) Effective and ink-bottle porosity for all the mixtures on day 84 of exposure to wetting-drying cycles. (B) The relationship between the cumulative intrusion of mercury and pressure for mixture M3. Part A is a bar chart showing effective and ink-bottle porosity for MIX 1, MIX 2, MIX 3, and MIX 5. Part B is a graph of Cumulative Intrusion (ml/g) vs Pressure (psia) on a log-log scale for MIX 3, showing intrusion and extrusion cycles.](ed2fa033a401564314cdc32fe9732935_img.jpg)
+
+Figure 7: (A) Effective and ink-bottle porosity for all the mixtures on day 84 of exposure to wetting-drying cycles. (B) The relationship between the cumulative intrusion of mercury and pressure for mixture M3. Part A is a bar chart showing effective and ink-bottle porosity for MIX 1, MIX 2, MIX 3, and MIX 5. Part B is a graph of Cumulative Intrusion (ml/g) vs Pressure (psia) on a log-log scale for MIX 3, showing intrusion and extrusion cycles.
+
+**Fig. 7.** Effective and ink-bottle porosity for all the mixtures on day 84 of exposure to wetting-drying cycles (A). The relationship between the cumulative intrusion of mercury and pressure for mixture M3 (B).
+
+![Figure 8: (A) Pore-size distribution curves for all mixtures on day 126 of exposure under the effect of wetting-drying cycles. (B) Effective and ink-bottle porosity for all mixtures on day 126 of exposure to wetting-drying cycles. Part A is a log-log plot of Log Differential Intrusion (ml/g) vs Pore size Diameter (μm) for mixtures M1, M2, M3, and M5. Part B is a bar chart showing effective and ink-bottle porosity for MIX 1, MIX 2, MIX 3, and MIX 5.](92c6488dfdf125bc1b7bb6a235394652_img.jpg)
+
+Figure 8: (A) Pore-size distribution curves for all mixtures on day 126 of exposure under the effect of wetting-drying cycles. (B) Effective and ink-bottle porosity for all mixtures on day 126 of exposure to wetting-drying cycles. Part A is a log-log plot of Log Differential Intrusion (ml/g) vs Pore size Diameter (μm) for mixtures M1, M2, M3, and M5. Part B is a bar chart showing effective and ink-bottle porosity for MIX 1, MIX 2, MIX 3, and MIX 5.
+
+**Fig. 8.** (A) Pore-size distribution curves for all mixtures on day 126 of exposure under the effect of wetting-drying cycles. (B) Effective and ink-bottle porosity for all mixtures on day 126 of exposure to wetting-drying cycles.
+
+experimental data for total porosity measured by MIP for the concrete mixtures M1, M2, M3 and M5 on day 126. It was observed that the total porosity increases slightly in the case of the FA modified concretes, but in the same (FA) mixtures the effective porosity is reduced because of ink-bottle porosity (Fig. 7). Ink-bottle porosity defines the ratio between the volume of mercury which remains in the specimen after an intrusion and extrusion cycle, and the bulk density of the test specimen. Ink-bottle pores have a narrow neck and a wide body. Chloride ions are entrapped in these pores and cannot penetrate further. As pointed out previously, FA particles change the shape of pores, which results in increased ink-bottle porosity and reduced effective porosity. This phenomenon manifests itself in increased resistance of the concrete to chloride penetration, because the changed shape of the pores blocks ion penetration. To illustrate the effect of the porosity characteristics of the concrete, mercury porosimetry was also carried out after 126 days of exposure to the chloride solution. Fig. 8A shows the pore-size distribution curves for four different concrete mixtures, plotting the differential volume of the intruded mercury as a function of the pore diameter. On day 126 the lowest porosity was achieved in the case of mixture M5, which is in agreement with the results obtained for the chloride profile where the mixture M5 was the most resistant of the FA modified concretes. The same effect of increased ink-bottle porosity for the FA modified concrete was detected also after 126 days of exposure. The results are shown in Fig. 8B. A higher percentage of ink-bottle porosity of the concrete mixture means a higher resistance of the concrete to chloride penetration.
+
+In order to present the difference in chloride penetration for concrete modified by different replacement levels of FA over time, the concrete cover depth was determined. The cover depth of concrete required to protect steel reinforcement from the initiation of corrosion was defined by the penetration depth of the threshold value for the chlorides in concrete [19]. The threshold value for chlorides was determined from the FIB model code for service life design [20], where  $C_{\text{crit}}$  is defined by a beta-distribution with a
+
+lower boundary of 0.6% by weight of cement. The parameter  $C_{\text{crit}}$  was expressed as the chloride content which is related to the weight of the concrete and then transferred to the weight of the binder. Table 5 lists the experimental data for penetration depths at the threshold values. The FA modified concretes achieved smaller penetration depths, and thus require smaller cover depths, which indicates the beneficial effect of FA on the service life of reinforced concrete structures. The incorporation of FA may have only a minor impact on the ion transport properties determined at early ages, but it can lead to improvements of the order of one magnitude in the long term, this range being in agreement with the limits observed in previous studies [21].
+
+**Table 5**  
+Experimental data for penetration depths at threshold values on days 21, 84 and 126 of exposure to a chloride solution in cyclic wetting and drying of concrete.
+
+|                                                        | Mix 1 | Mix 2 | Mix 3 | Mix 5 |
+|--------------------------------------------------------|-------|-------|-------|-------|
+| FA replacement (%)                                     | 0     | 20    | 50    | 20    |
+| Density of fresh concrete ( $\text{kg}/\text{m}^3$ )   | 2450  | 2406  | 2344  | 2394  |
+| Binder ( $\text{kg}/\text{m}^3$ )                      | 380   | 380   | 380   | 380   |
+| Factor (concrete/binder)                               | 6.447 | 6.332 | 6.168 | 6.300 |
+| Threshold ( $C_{\text{crit}}$ by weight of binder [%]) | 0.093 | 0.095 | 0.097 | 0.095 |
+| <i>Penetration depth (mm)</i>                          |       |       |       |       |
+| 21-day exposure                                        | 15.7  | 13.7  | 14.0  | 14.3  |
+| 84-day exposure                                        | 24.5  | 19.0  | 16.6  | 21.0  |
+| 126-day exposure                                       | 27.0  | 20.0  | 20.0  | 19.0  |
+
+![Figure 9: Total-soluble chloride penetration profiles of all the concrete mixtures on day 126 of exposure to wetting-drying cycles. The graph shows four lines representing different mixtures: M1-126 days (solid line with open triangles), M2-126 days (dashed line with open diamonds), M3-126 days (dashed line with solid circles), and M5-126 days (solid line with open circles). The y-axis is 'Total chloride content [% concrete]' ranging from 0.0 to 0.7. The x-axis is 'Distance from surface [mm]' ranging from 2 to 28. All mixtures show a decreasing chloride content as distance from the surface increases, with M5 showing the lowest chloride content at the surface and the slowest rate of decrease.](01da0d212fb571933f10f96556157745_img.jpg)
+
+Figure 9: Total-soluble chloride penetration profiles of all the concrete mixtures on day 126 of exposure to wetting-drying cycles. The graph shows four lines representing different mixtures: M1-126 days (solid line with open triangles), M2-126 days (dashed line with open diamonds), M3-126 days (dashed line with solid circles), and M5-126 days (solid line with open circles). The y-axis is 'Total chloride content [% concrete]' ranging from 0.0 to 0.7. The x-axis is 'Distance from surface [mm]' ranging from 2 to 28. All mixtures show a decreasing chloride content as distance from the surface increases, with M5 showing the lowest chloride content at the surface and the slowest rate of decrease.
+
+**Fig. 9.** Total-soluble chloride penetration profiles of all the concrete mixtures on day 126 of exposure to wetting-drying cycles.
+
+#### 3.1.3. Composition of the fly ash
+
+The difference between the unmodified concrete and the FA modified concrete with regard to chloride penetration depth becomes even more apparent on day 126, which is shown in Fig. 9. By day 126 the resistance of mixture M5 had increased and was even better than that of mixture M2, which has the same FA replacement level as mixture M5. The only difference between these two mixtures is the type of FA. Based on these results, it was assumed that the hydration of the cement with FA II was slower than that of the cement with FA I up to a period of 90 days. The same effect was observed in the case of the measurements of compressive strength (Table 3). The mixtures with FA I rapidly gained compressive strength up to 28 days compared to the concrete mixtures with FA II. Between 28 and 90 days in the case of the mixture with FA II (M5) a slight increase was observed in the speed of the reaction relative to the mixture with FA I (M2). Analysing the chemical composition of FA, it was observed that in FA I the content of calcium was lower than in FA II. In the literature review which is described in [22] it was observed that, with a higher content of calcium in the FA, the pozzolanic reaction in the concrete was slower up to 90 days of hydration. This means that the reactivity of FA II is slower up to 84 days compared to FA I, and that it increased after 90 days.
+
+### 3.2. The NSSM tests
+
+The resistance to chloride penetration was also determined by the non-steady state migration test as described in NT Build 492 [10]. The chloride migration coefficient ( $D_{\text{nssm}}$ ) was calculated
+
+![Figure 10: The non-steady-state migration coefficient for concrete mixtures M1, M2, M3, M5, and M6, on days 21 and 56 respectively. The graph is a bar chart with two bars per mixture: a solid grey bar for 'After 21 days' and a patterned grey bar for 'After 56 days'. The y-axis is 'Non-steady-state migration coefficient [*10^-12 m^2/s]' ranging from 0 to 18. The x-axis lists the mixtures: MIX1, MIX2, MIX3, MIX5, and MIX6. The values for the 21-day test are: MIX1 (15.74), MIX2 (5.38), MIX3 (4.23), MIX5 (11.91), and MIX6 (7.02). The values for the 56-day test are: MIX1 (12.68), MIX2 (5.29), MIX3 (2.13), MIX5 (9.28), and MIX6 (2.45).](f6c63daa87b1f2bde4b871f3d540e85b_img.jpg)
+
+| Mixture | After 21 days | After 56 days |
+|---------|---------------|---------------|
+| MIX1    | 15.74         | 12.68         |
+| MIX2    | 5.38          | 5.29          |
+| MIX3    | 4.23          | 2.13          |
+| MIX5    | 11.91         | 9.28          |
+| MIX6    | 7.02          | 2.45          |
+
+Figure 10: The non-steady-state migration coefficient for concrete mixtures M1, M2, M3, M5, and M6, on days 21 and 56 respectively. The graph is a bar chart with two bars per mixture: a solid grey bar for 'After 21 days' and a patterned grey bar for 'After 56 days'. The y-axis is 'Non-steady-state migration coefficient [\*10^-12 m^2/s]' ranging from 0 to 18. The x-axis lists the mixtures: MIX1, MIX2, MIX3, MIX5, and MIX6. The values for the 21-day test are: MIX1 (15.74), MIX2 (5.38), MIX3 (4.23), MIX5 (11.91), and MIX6 (7.02). The values for the 56-day test are: MIX1 (12.68), MIX2 (5.29), MIX3 (2.13), MIX5 (9.28), and MIX6 (2.45).
+
+**Fig. 10.** The non-steady-state migration coefficient for concrete mixtures M1, M2, M3, M5, and M6, on days 21 and 56 respectively.
+
+according to formula (2.2). The number of specimens for each concrete mixture was six. The coefficient  $D_{nssm}$  is the most dependent on the average temperature in the anolyte solution, on the absolute value of applied voltage, and on the average value of penetration depths.
+
+Fig. 10 shows the values of the non-steady-state migration coefficient for the different concrete mixtures after 21 and 56 days of curing of the specimens. Although the cyclic immersion and drying tests and the non-steady state migration tests are not directly comparable, it is clear that the trend of decreasing chloride diffusion for all concrete mixtures is the same. The FA modified concrete has a lower migration coefficient than the unmodified concrete. This can be attributed to the slower migration of chloride ions through FA modified concrete. Additionally, the mixtures with FA II (M5 and M6) show a significant decrease in the migration coefficient after 56 days compared to mixtures with FA I (M2 and M3). Moreover, the value of the migration coefficient for concrete was, in the case of FA II (M6), reduced by more than half from 21 to 56 days. That could be attributed to the different reactivity of the FA. This agrees well with the experimental observations made when using the previous method.
+
+## 4. Conclusion
+
+This paper assesses the long-term process of chloride penetration for fly ash modified concrete, where two types of fly ash were used as a partial replacement of Portland cement at 0%, 20% and 50% by weight of the binder. Furthermore, the total and water-soluble chloride penetration profiles and concrete cover depths under wetting–drying cycles were investigated.
+
+From the performed experimental work, the following major conclusions can be drawn:
+
+1. The FA modified concretes exhibited lower chloride penetration depths when compared to the unmodified concrete. Over time this difference becomes even more apparent. It could be attributed to the lower effective porosity in the case of FA modified concretes, which was defined by means of mercury porosimetry. A higher percentage of the ink-bottle porosity of a concrete mixture means a higher resistance of the concrete to chloride penetration.
+2. By taking into account the chloride content for total-soluble chlorides, the required concrete cover depth was determined. The FA modified concretes achieved smaller penetration depths, and thus require smaller cover depths, which indicates the beneficial effect of FA on the service life of reinforced concrete structures.
+3. For the concrete with FA I, as well as for concrete with FA II, the chloride resistance was higher compared to that of the unmodified concrete. Not only the porosity but also the chemical composition of the FA plays a key role in chloride diffusion in concrete. The concrete with FA I, which had a lower content of calcium, showed better resistance to chloride penetration up to 90 days than the concrete with FA II. On the other hand, after 126 days the concrete with FA II showed better chloride resistance characteristics than the concrete with FA I. This phenomenon was confirmed also by the results of the compressive strength tests. A higher content of calcium in the investigated FA means a lower reactivity of FA in the early ages up to 90 days.
+
+4. Good agreement was observed between the results of the cyclic immersion and drying tests and those of the NSSM tests. Both methods showed the same trend for all of the concrete mixtures.
+
+## Acknowledgements
+
+This work was financially supported by the European Union, European Social Fund, and the Ministry of Education, Science and Sport of the Republic of Slovenia under Contract No. 314-5-3-36/2009/4. This support is gratefully acknowledged.
+
+## References
+
+- [1] Andrade C, Bercke N. Reinforcement durability. Proceedings of the 13th International Congress on the Chemistry of Cement, Madrid; 2011.
+- [2] Gao J, Yu Z, Song L, Wang T, Wei S. Durability of concrete exposed to sulfate attack under flexural loading and drying–wetting cycles. *Constr Build Mater* 2013;39:33–8.
+- [3] Audenaert K, De Schutter G. Study of chloride penetration in self-compacting concrete by simulation of tidal zone. In: Alexander et al., editors. *Concr Repair, Rehabilitation and Retrofitting II*. London; 2009.
+- [4] Chalee W, Jaturapitakkul C. Effects of W/B ratios and fly ash finenesses on chloride diffusion coefficient of concrete in marine environment. *Mater Struct* 2009;42(4):505–14.
+- [5] Yuan Q, Shi CJ, De Schutter G, Audenaert K, Deng DH. Chloride binding of cement-based materials subjected to external chloride environment – a review. *Constr Build Mater* 2009;23(1):1–13.
+- [6] Hewlett PC. *Lea's chemistry of cement and concrete*. 4th ed. London: Arnold; 1998. p. 1057.
+- [7] Balonis M, Lothenbach B, Le Saout G, Glasser FP. Impact of chloride on the mineralogy of hydrated Portland cement systems. *Cem Concr Res* 2010;40(7):1009–22.
+- [8] Polder RB, Peelen WHA. Characterisation of chloride transport and reinforcement corrosion in concrete under cyclic wetting and drying by electrical resistivity. *Cem Concr Compos* 2002;24(5):427–35.
+- [9] Cheewaket T, Jaturapitakkul C, Chalee W. Long term performance of chloride binding capacity in fly ash concrete in a marine environment. *Constr Build Mater* 2010;24(8):1352–7.
+- [10] SIST EN 206-1, Concrete – Part 1: specification, performance, production and conformity. 2003.
+- [11] Ye H, Jin N, Jin X, Fu C. Model of chloride penetration into cracked concrete subject to drying–wetting cycles. *Constr Build Mater* 2012;36:259–69.
+- [12] De Belie N, Monteny J, Taerwe L. Apparatus for accelerated degradation testing of concrete specimens. *Mater Struct* 2002;35(251):427–33.
+- [13] NT Build 492: Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments. Nordtest; 1999. p. 8.
+- [14] Baroghel-Bouny V, Belin P, Mautzsch M, Henry D.  $\text{AgNO}_3$  spray tests: advantages, weaknesses, and various applications to quantify chloride ingress into concrete. Part 1: non-steady-state diffusion tests and exposure to natural conditions. *Mater Struct* 2007;40(8):759–81.
+- [15] Baroghel-Bouny V, Belin P, Mautzsch M, Henry D.  $\text{AgNO}_3$  spray tests: advantages, weaknesses, and various applications to quantify chloride ingress into concrete. Part 2: non-steady-state migration tests and chloride diffusion coefficients. *Mater Struct* 2007;40(8):783–99.
+- [16] Yuan Q. Fundamental studies on test methods for the transport of chloride ions in cementitious materials [Ph.D. thesis]. University of Ghent and Central South University; 2008.
+- [17] Chalee W, Ausapanit P, Jaturapitakkul C. Utilization of fly ash concrete in marine environment for long term design life analysis. *Mater Design* 2010;31(3):1242–9.
+- [18] Jain JA, Neithalath N. Chloride transport in fly ash and glass powder modified concretes – influence of test methods on microstructure. *Cem Concr Compos* 2010;32(2):148–56.
+- [19] Angst U, Elsener B, Larsen CK, Vennesland O. Critical chloride content in reinforced concrete – a review. *Cem Concr Res* 2009;39(12):1122–38.
+- [20] Model code for service life design, fib Bulletin No. 34. 2006.
+- [21] Thomas MDA, Bamforth PB. Modelling chloride diffusion in concrete – effect of fly ash and slag. *Cem Concr Res* 1999;29(4):487–95.
+- [22] Schulze SE, Rickert J. Influence of the chemical composition of fly ashes on their reactivity. Proceedings of the 13th International Congress on the Chemistry of Cement, Madrid; 2011.

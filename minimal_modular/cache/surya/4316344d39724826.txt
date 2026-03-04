@@ -1,0 +1,708 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cement & Concrete Composites journal cover](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cement & Concrete Composites journal cover
+
+# Mechanical properties, durability, and life-cycle assessment of self-consolidating concrete mixtures made with blended portland cements containing fly ash and limestone powder
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Kemal Celik<sup>a</sup>, Cagla Meral<sup>a,b</sup>, A. Petek Gursel<sup>a</sup>, P. Kumar Mehta<sup>a</sup>, Arpad Horvath<sup>a</sup>, Paulo J.M. Monteiro<sup>a,\*</sup>
+
+<sup>a</sup> Department of Civil and Environmental Engineering, University of California, Berkeley, CA 94720, USA
+
+<sup>b</sup> Department of Civil Engineering, Middle East Technical University, 06800 Ankara, Turkey
+
+## ARTICLE INFO
+
+### Article history:
+
+Received 28 January 2014
+
+Received in revised form 5 October 2014
+
+Accepted 6 November 2014
+
+Available online 15 November 2014
+
+### Keywords:
+
+Self-consolidating concrete (SCC)
+
+Fly ash
+
+Emissions
+
+Life-cycle assessment (LCA)
+
+Limestone powder
+
+Global warming potential (GWP)
+
+Sustainability
+
+## ABSTRACT
+
+This paper reports the composition and properties of highly flowable self-consolidating concrete (SCC) mixtures made of high proportions of cement replacement materials such as fly ash and pulverized limestone instead of high dosage of a plasticizing agent or viscosity-modifying chemical admixtures. Self-consolidating concrete mixtures are being increasingly used for the construction of highly reinforced complex concrete elements and for massive concrete structures such as dams and thick foundation. In this study, by varying the proportion of portland cement (OPC), Class F-fly ash (F), and limestone powder (L), SCC mixtures with different strength values were produced, and the properties of both fresh and hardened concrete were determined. For a comprehensive analysis and quantification of emissions and global warming potential (GWP) from concrete production, life-cycle assessment (LCA) was employed. We find that high volume, up to 55% by weight replacement of OPC with F, or F and L produces highly workable concrete that has high 28-day and 365-day strength, and extremely high to very high resistance to chloride penetration along with low GWP for concrete production.
+
+© 2014 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+According to data compiled by the U.S. Geological Survey (USGS) in 2011 [1], the yearly global production of portland cement was about 3.3 billion metric tons (mt). Considering typical concrete mixture proportions for ordinary concrete [2], this amount of cement is incorporated into approximately 27 billion mt of concrete, which requires 22 billion mt of aggregates and 2.2 billion mt of fresh water, leading to an annual global average consumption rate of about 4 mt of concrete per person. The massive production and consumption cycle of concrete has substantial environmental impact.
+
+Carbon dioxide (CO<sub>2</sub>) emissions from portland cement manufacturing is one of the major sustainability issues facing the concrete industry. Although considerable gains in energy efficiency during cement production manufacturing have been realized over the last two decades, according to industry data [3], about 866 kg of CO<sub>2</sub> are being generated for every 1000 kg of clinker made.
+
+Roughly 60% of these emissions come from the calcination of limestone, which is the main raw material for making portland-cement clinker. For every tonne of calcium carbonate calcined in the kiln to form calcium oxide, 440 kg of CO<sub>2</sub> are released into the atmosphere as the chemical reaction progresses. The combustion of fuel required to generate the heat necessary for the reactions forming the clinker minerals accounts for the remaining CO<sub>2</sub> emissions.
+
+As a result, considering an average clinker factor (kg of clinker per kg of cement) of 0.78 [4], annual worldwide CO<sub>2</sub> emissions from cement manufacturing add up to almost 2.3 billion mt, which is nearly 7% of the global emissions from fossil fuel combustion [2]. For an average of 918 kg of CO<sub>2</sub> per mt of cement [5], the U.S. cement industry generated about 56 million mt of CO<sub>2</sub> based on the 2010 portland cement production rate of 61 million mt [1]. These numbers correspond to direct emissions only, i.e., those generated in the cement factory. Based on economic input–output analysis-based life-cycle assessment (EIO-LCA) using U.S. data [6], supply-chain inclusive, life-cycle greenhouse gas emissions associated with cement manufacturing are expected to be 13% higher than direct emissions.
+
+While the current environmental impact of the concrete industry is indeed considerable, the increased use of supplementary cementitious materials (SCMs) offers a possible reduction in global
+
+\* Corresponding author at: Department of Civil and Environmental Engineering, 725 Davis Hall, University of California, Berkeley, CA 94720, USA. Tel.: +1 (510) 643 8251; fax: +1 (510) 643 8928.
+
+E-mail address: [monteiro@ce.berkeley.edu](mailto:monteiro@ce.berkeley.edu) (P.J.M. Monteiro).
+
+CO<sub>2</sub> emissions. A study involving business leaders and academics [7] singled out construction materials as one of the seven most promising technologies for investment (together with wind, biofuels, photovoltaics, and concentrating solar power, nuclear, and building efficiency). The report concluded that within the construction materials sector, “the biggest single opportunity for CO<sub>2</sub> reduction is a low-carbon cement,” and that annual savings of 1 billion mt of CO<sub>2</sub> could be reached through the concrete sector if 50% of portland cement were replaced by a low-carbon alternative.
+
+In order to achieve such a level of CO<sub>2</sub> reductions, the industry must embrace a comprehensive, integrated approach that necessarily involves the use of less concrete for new structures, consumption of less cement in concrete mixtures, and use of less clinker for making cements [8].
+
+Replacing half of portland cement would require about 1.7 billion mt of alternative materials, according to USGS data [1]. High-volume fly ash (HVFA) concrete has been used successfully for many years in numerous applications with technical and environmental advantages as compared to conventional portland cement concrete, and its use is expected to keep increasing over time [8–10]. Yet already the global availability of fly ash is roughly 800 million mt [11], which is less than half of the overall amount of materials needed. Thus, other materials, such as limestone powder, must be increasingly brought into the mixture.
+
+Limestone powder (L) as calcite (or crystalline CaCO<sub>3</sub>) is a widely available resource that has been added to cement and concrete in small volumes for many years, particularly in Europe. Recent research has shown that larger amounts can be successfully used in low water-cementitious materials ratio ( $w/cm$ ) mixtures to conserve portland cement [12,13]. The added limestone has two main functions. It acts as a limited participant in the hydration process at early ages and/or as a relatively inert calcareous filler depending on levels of calcite and replacement ratio [14]. As the portland cement hydrates, the ground CaCO<sub>3</sub> reacts with various calcium aluminate hydrates to form high and low forms of carboaluminates [15]. Calcium hemicarboaluminate forms an early hydration product in calcite containing ordinary portland cement (OPC) blends. After about 28 days, it converts nearly completely to calcium monocarboaluminate, a stable AFm phase [16]. Thermodynamic calculations and experimental observations showed that monocarboaluminate formation is favored instead of monosulfocaluminate [17]. The available sulfate reacts with water and calcium hydroxide, crystallizing as ettringite [17,18]. Due to additional ettringite formation, the total volume of the hydrated phase increases, and the overall porosity decreases [18].
+
+This paper presents a study on the development of lower-cost, environmental less burdensome, self-consolidating concrete mixtures with high-volume fly ash (HVFA) and limestone powder (L).
+
+Self-consolidating concrete (SCC) has been used increasingly in the field due to several advantages when compared to conventional concrete, including shortened placement time, labor savings, improved compaction, and better encapsulation of rebar. However, typical SCC mixtures usually have an excessively high cement content, high heat of hydration, and utilize a high dosage of high-performance superplasticizers and viscosity-modifying agents [19–23]. Developed herein are self-consolidating concrete mixtures with low cement content (less than 250 kg/m<sup>3</sup>), and a limited amount of a low range superplasticizer, and without any viscosity modifying agents, with ternary blends of cementing material containing portland cement, limestone powder and fly ash. The mechanical properties and durability performance of these “greener concrete mixes” are presented. The properties determined include the slump flow, normal consistency, and setting time. Those of the hardened concrete include the compressive strength, chloride-ion penetration, water absorption, and gas permeability.
+
+Emissions from the concrete mixtures were compared using the “GreenConcrete LCA” tool developed by some of the co-authors of this paper [24]. This cradle-to-gate life-cycle assessment (LCA) tool estimates direct and supply-chain global warming potential (GWP) in units of CO<sub>2</sub>-equivalent (CO<sub>2</sub>-eq) emissions and some criteria air pollutants (CO, NO<sub>x</sub>, PM<sub>10</sub>, and SO<sub>2</sub>) associated with the use of electricity, fuel, transportation, and production processes taking place within the boundary of concrete production system. In LCA applications, drawing the system boundaries, i.e., decisions on inclusion or exclusion of processes in an analysis, is an essential step [25]. This study incorporates the following parameters in the system boundary: extraction of cement raw materials, manufacturing of cement, extraction and processing of aggregates, manufacturing of superplasticizers, preparation and treatment of fly ash prior to mixing into concrete, extraction and processing of limestone, and concrete batching, and transportation of raw materials and products within the system.
+
+## 2. Materials
+
+For all the HVFA-L SCC trial mixtures, the common goal was to reduce the cement content in order to lower the environmental footprint while maintaining the required flowability specifications.
+
+The powder materials used in the mixes are ASTM Type I/II portland cement (C), Class F-fly Ash (F), and ground limestone powder (L). The Class F-fly ash is obtained from the Jim Bridger Power Plant, Wyoming, United States. Fig. 1 shows volume-based particle size distributions of the powder materials obtained by laser light scattering. Table 1 summarizes the particle size distribution data. The measured mean particle diameters were 10.4 µm, 22.2 µm, and 48.1 µm, respectively, for C, F and L. The D10, D50, and D90 values correspond to diameters at which the cumulative sample was under 10%, 50%, and 90%, respectively. In general, C and F had much finer particle sizes when compared to L; however, F had some coarser particles of 25 µm and larger. The chemical compositions of powder materials are presented in Table 2.
+
+X-ray powder diffraction (XRD) measurements on L and F were performed using a PANalytical X'Pert PRO Materials Research Diffractometer. Finely ground samples were loaded into metal sample holders and placed into the diffractometer. Data were collected using a cobalt target that produces X-rays with a wavelength of 1.789 Å. XRD patterns taken at ambient conditions are presented in Fig. 2 together with schematic diagrams for relevant phases. The F measurement and the L measurement are plotted with the same intensity scales. Although the F is mainly composed highly
+
+![Figure 1: Particle size distributions of portland cement (C), limestone powder (L) and Class F-fly ash (F). The graph shows cumulative passing percentage versus particle diameter in micrometers on a logarithmic scale. Portland cement (C) is represented by a solid line, limestone powder (L) by a dashed line, and fly ash (F) by a dotted line. C and F have very similar distributions, peaking around 10-20 µm, while L has a much broader distribution peaking around 100 µm.](8db03356d84c95f836c430290bf1a0da_img.jpg)
+
+Figure 1: Particle size distributions of portland cement (C), limestone powder (L) and Class F-fly ash (F). The graph shows cumulative passing percentage versus particle diameter in micrometers on a logarithmic scale. Portland cement (C) is represented by a solid line, limestone powder (L) by a dashed line, and fly ash (F) by a dotted line. C and F have very similar distributions, peaking around 10-20 µm, while L has a much broader distribution peaking around 100 µm.
+
+Fig. 1. Particle size distributions of portland cement (C), limestone powder (L) and Class F-fly ash (F).
+
+**Table 1**  
+Particle size distribution of portland cement (C), limestone powder (L) and Class F-fly ash (F).
+
+|   | Mean (µm) | Median (µm) | Mode (µm) | Standard deviation (µm) | D10 (µm) | D50 (µm) | D90 (µm) |
+|---|-----------|-------------|-----------|-------------------------|----------|----------|----------|
+| C | 10.4      | 11.7        | 18.5      | 10.2                    | 0.3      | 10.4     | 25.7     |
+| F | 22.2      | 12.5        | 24.4      | 30.5                    | 0.4      | 12.5     | 55.1     |
+| L | 48.1      | 38.7        | 72.0      | 41.9                    | 7.0      | 15.6     | 38.7     |
+
+**Table 2**  
+Chemical composition of powder materials (oxides, % by weight).
+
+|                                | C     | F     | L     |
+|--------------------------------|-------|-------|-------|
+| SiO <sub>2</sub>               | 20.44 | 62.0  | 0.70  |
+| Al <sub>2</sub> O <sub>3</sub> | 3.97  | 18.90 | 0.50  |
+| Fe <sub>2</sub> O <sub>3</sub> | 4.07  | 4.90  | 0.12  |
+| CaO                            | 62.90 | 5.98  | 47.40 |
+| MgO                            | 2.42  | 1.99  | 6.80  |
+| Na <sub>2</sub> O              | 0.37  | 2.41  | –     |
+| K <sub>2</sub> O               | 0.43  | 1.14  | –     |
+| P <sub>2</sub> O <sub>5</sub>  | 0.16  | 0.26  | –     |
+| TiO <sub>2</sub>               | 0.23  | 1.09  | –     |
+| MnO                            | 0.32  | 0.04  | –     |
+| L.O.I.                         | 4.69  | 1.30  | 44.48 |
+
+amorphous aluminosilicate glass [26], the XRD analysis reveals that it also has several crystalline phases, including mainly quartz (SiO<sub>2</sub>), but also hematite (Fe<sub>2</sub>O<sub>3</sub>), magnetite (Fe<sub>3</sub>O<sub>4</sub>), mullite (3Al<sub>2</sub>O<sub>3</sub>·SiO<sub>2</sub>), and anhydrite. The XRD analysis of L showed that it was composed mainly of calcite (CaCO<sub>3</sub>) and dolomite [CaMg(CO<sub>3</sub>)<sub>2</sub>], but also quartz, and muscovite. Similar phases were observed in fly ash [27] and limestone [27–29] samples by other researchers.
+
+The fine aggregate used was a quartzitic sand (with fineness modulus 3.1); the coarse aggregate consisted of pea gravel (maximum size 12.7 mm) and basalt (maximum size 19.0 mm).
+
+The only chemical admixture used was a carboxylated polyether-based high-range water reducer (ADVA 140) with a specific gravity of 1.010–1.120 in order to maintain the required workability. The chosen superplasticizer meets the requirements of ASTM C494 as Type A and Type F, and ASTM C1017 as Type I. Typical addition proportions were provided by the manufacturer as
+
+0.65–1.14% by weight of cementitious materials as a high-range water reducer and 0.36–0.65% as a medium-range water reducer. The maximum suggested dosage was 1.43%. The dosage used for the trial mixes prepared in this study ranges from 1.00% to 1.43%. No viscosity-modifying admixture was used.
+
+## 3. Experimental and analytical methods
+
+### 3.1. Concrete mixture proportions
+
+The concrete mixture proportions are shown in Table 3. The differences considered for mixture selection were aggregate fractions, proportion of powder materials, and workability of concrete. The *w/cm* ratio was held constant at 0.35. For SCC mixtures, typical aggregate-to-cementing materials ratio varies between 2:1 and 4:1 by weight [30]. To reduce overall cement content compared to typical SCCs, the total aggregate-to-cementing materials ratio was experimentally set at 4:1. The ratio of portland cement replacement (CR) to F and L was varied between 45% and 75% by weight. For the ternary blends (C–F–L), L content was fixed either at 15% by weight or 25% by weight. The amount of fly ash varied between 20% and 60% by weight in order to match the desired total replacement ratio for each mixture. The ratio between coarse and fine aggregates was fixed at 50:50% by weight, and the coarse aggregate consisted of pea gravel 30% by weight and basalt 70% by weight.
+
+The workability factor that satisfied SCC requirements was targeted and water-reducing admixture was added until the slump flow diameter was between 56 and 69 cm, and the flow time to achieve a diameter of 50 cm (*T*<sub>50</sub>) was between 2 and 5 s.
+
+### 3.2. Sample preparation
+
+A total volume of 22 liters of concrete was prepared in a pan planetary-type mixer for each mixture. First, coarse aggregates and a small amount of water were mixed for 30 s. Then cement, fly ash, and more water were added and mixed for 1 min. Limestone powder and the rest of the water were added and mixed for 1 min before the water reducer was added and mixed again for 1 min. Fine aggregate was added and mixed for 3 min. During that time, the mixer was stopped if necessary, and the bottom of the mixer was scraped to remove fine particles.
+
+![Figure 2: X-ray diffraction (XRD) patterns of limestone powder (L) and Class F-fly ash (F). The figure is divided into two main sections. The left section shows the XRD patterns for Fly ash, Quartz, Mullite, Magnetite, Hematite, and Anhydrite, with the 2θ axis ranging from 10 to 60. The right section shows the XRD patterns for Limestone, Quartz, Calcite, Dolomite, and Muscovite, also with the 2θ axis ranging from 10 to 60. Each pattern is represented by a distinct colored line showing intensity peaks.](de10b5831c09191aadec04dfe0f9e7c3_img.jpg)
+
+Figure 2: X-ray diffraction (XRD) patterns of limestone powder (L) and Class F-fly ash (F). The figure is divided into two main sections. The left section shows the XRD patterns for Fly ash, Quartz, Mullite, Magnetite, Hematite, and Anhydrite, with the 2θ axis ranging from 10 to 60. The right section shows the XRD patterns for Limestone, Quartz, Calcite, Dolomite, and Muscovite, also with the 2θ axis ranging from 10 to 60. Each pattern is represented by a distinct colored line showing intensity peaks.
+
+**Fig. 2.** X-ray diffraction (XRD) patterns of the limestone powder (L) and the Class F-fly ash (F).
+
+**Table 3**  
+Concrete mixture proportions<sup>a</sup>.
+
+|                       | (w/cm = 0.35) | Proportions (by weight) |      |      |            |        | kg/m <sup>3</sup> of concrete |     |     |     |
+|-----------------------|---------------|-------------------------|------|------|------------|--------|-------------------------------|-----|-----|-----|
+|                       |               | C                       | F    | L    | Aggregates |        | SP (%)                        | CM  | C   | CR  |
+|                       | C-F-L         |                         |      |      | Fine       | Coarse |                               |     |     |     |
+| Control mixtures      | 100-0-0       | 1.00                    | –    | –    | 2.00       | 2.00   | 1.43                          | 461 | 461 | 0   |
+|                       | 85-0-15       | 0.85                    | –    | 0.15 | 2.00       | 2.00   | 1.43                          | 458 | 389 | 69  |
+|                       | 75-0-25       | 0.75                    | –    | 0.25 | 2.00       | 2.00   | 1.32                          | 456 | 342 | 114 |
+| Binary HVFA blends    | 70-30-0       | 0.70                    | 0.30 | 0.00 | 2.00       | 2.00   | 1.39                          | 453 | 317 | 136 |
+|                       | 50-50-0       | 0.50                    | 0.50 | 0.00 | 2.00       | 2.00   | 1.14                          | 449 | 224 | 225 |
+| Ternary HVFA-L blends | 55-30-15      | 0.55                    | 0.30 | 0.15 | 2.00       | 2.00   | 1.14                          | 451 | 248 | 203 |
+|                       | 45-40-15      | 0.45                    | 0.40 | 0.15 | 2.00       | 2.00   | 1.03                          | 448 | 202 | 246 |
+|                       | 35-50-15      | 0.35                    | 0.50 | 0.15 | 2.00       | 2.00   | 1.00                          | 446 | 156 | 290 |
+|                       | 25-60-15      | 0.25                    | 0.60 | 0.15 | 2.00       | 2.00   | 1.00                          | 444 | 111 | 333 |
+|                       | 55-20-25      | 0.55                    | 0.2  | 0.25 | 2.00       | 2.00   | 1.34                          | 451 | 248 | 203 |
+|                       | 45-30-25      | 0.45                    | 0.3  | 0.25 | 2.00       | 2.00   | 1.14                          | 449 | 202 | 247 |
+|                       | 35-40-25      | 0.35                    | 0.4  | 0.25 | 2.00       | 2.00   | 1.14                          | 447 | 156 | 291 |
+|                       | 25-50-25      | 0.25                    | 0.5  | 0.25 | 2.00       | 2.00   | 1.14                          | 445 | 111 | 334 |
+
+<sup>a</sup> Keys: w/cm = water/cementitious materials ratio; C = ordinary portland cement; F = Class F-fly ash; L = limestone powder; SP = superplasticizer; CM = cementitious materials; CR = cement replacement.
+
+The slump flow test was performed on the prepared mixture (Section 3.3.2). When the concrete mixture performed satisfactorily with regard to slump flow diameter and  $T_{50}$ , it was returned to the mixer and mixed for an additional minute before casting. If the slump flow time was too low or too high, the concrete was returned to the mixer, mixed for an additional minute and the water reducing admixture was adjusted until workability looked to be sufficient. Then the slump flow test was performed once more. If the concrete was then satisfactory in terms of consistency and workability, it was remixed for an additional minute before casting. Otherwise, it was discarded and a new trial mixture was prepared with a proper amount of water-reducer admixture.
+
+Once the concrete mixture was ready, it was cast into eighteen  $75 \times 150$  mm cylinders and three  $100 \times 200$  mm cylinders in two lifts without mechanical vibration. Light shaking was allowed as the only method of consolidation. Cylinders were immediately covered with plastic wrap and left undisturbed for 24 h at the ambient laboratory conditions. The cylinders were then demolded and placed in an environmental chamber at 100% relative humidity and room temperature ( $23 \pm 2$  °C) until testing in accordance with ASTM C 192 [31].
+
+### 3.3. Experimental procedures
+
+Each mixture was evaluated for normal consistency and setting time by testing the cement pastes, and slump flow, compressive strength, chloride penetration coefficient, water absorption, and gas permeability by testing concretes. The test results were used as basic indicators of workability, mechanical strength, and durability properties.
+
+#### 3.3.1. Normal consistency and setting time
+
+The binary and ternary cement blends and control mixtures were tested for normal consistency in accordance with ASTM C187 [32]. The cement pastes were proportioned and mixed to normal consistency, and thereafter the Vicat needle penetration test was conducted to obtain the initial and the final time of setting according to ASTM C191 [33].
+
+#### 3.3.2. Slump flow test
+
+To assess the properties of the fresh concrete, the slump flow test was carried out according to ASTM C1611 [34]; and the flow diameter and  $T_{50}$  time was recorded. To evaluate for SCC characteristics, the flow diameter and  $T_{50}$  were checked at 550–700 mm and 2–5 s, respectively [35–37]. In addition, segregation and bleeding
+
+were checked qualitatively by observing aggregate density and excess liquid near the slump flow perimeter.
+
+#### 3.3.3. Compressive strength test
+
+Compressive strength of concrete was determined at 7, 28, and 91 days, and one year on  $75 \times 150$  mm cylinders according to ASTM C39 [38]. The results reported present the mean values of three samples for each mixture and curing period. Rubber pads were used to cap all 7-day samples and 14-day samples (ASTM C1231 [39]), while all others were capped with sulfur mortar (ASTM C617 [40]). The compressive strength of cylinders was measured under a stress rate control machine until significant softening was observed. The maximum load value was taken as the compressive strength. To keep the coefficient of variation at less than 10% for each mixture and curing period, the outliers were determined and removed from the data. The cylinder size was preferred for convenience and economy, yet testing  $75 \times 150$  mm concrete cylinders with 19.0 mm maximum size aggregate under-value compressive strength by 2.94%, compared to the standard  $100 \times 150$  mm concrete cylinders due to the “wall effect” [41,42]. For that reason, the correction factor of 102.94% was used in compressive strength calculations.
+
+#### 3.3.4. Non-steady state chloride migration test
+
+To determine the resistance of one-year-old concrete samples to chloride penetration, a non-steady state chloride migration test was performed in accordance with Nordtest Method, NT BUILD [43]. The  $100 \times 200$  mm cylinder samples were sawed into  $50 \pm 2$  mm-thick sections and cured in the fog room until the testing date.
+
+Three specimens were tested for each mixture. They were pre-conditioned by vacuuming in the saturated  $\text{Ca}(\text{OH})_2$  solution and then settled between a catholyte solution (10% NaCl) and an anolyte solution (0.3 N NaOH). The specimens were tested under a 30 V electrical potential for 24 h. Each specimen was then split axially into two pieces, and a 0.1 M  $\text{AgNO}_3$  solution was sprayed on the freshly split surfaces where the areas containing chloride ions colored white. The chloride penetration depth was measured on photographic images of the specimens enlarged with image-processing software at seven points over 70 mm distance from the white silver chloride precipitation. From the mean penetration depth, the non-steady state chloride migration coefficient  $D_{\text{nssm}}$  (2) was calculated, as described in NT BUILD 492 [43], using:
+
+$$D_{\text{nssm}} = \frac{RT}{zFE} \cdot \frac{x_d - \alpha\sqrt{x_d}}{t} \quad (1)$$
+
+where
+
+$$E = \frac{U - 2}{L}$$
+
+and
+
+$$\alpha = 2 \sqrt{\frac{RT}{zFE}} \cdot \text{erf}^{-1} \left( 1 - \frac{2c_d}{c_0} \right)$$
+
+where  $D_{nssm}$  is the non-steady-state migration coefficient,  $\text{m}^2/\text{s}$ ;  $z$  is the absolute value of ion valence for chloride,  $z = 1$ ;  $F$  is the Faraday constant,  $F = 9.648 \times 10^4 \text{ J}/(\text{V} \cdot \text{mol})$ ;  $U$  is the absolute value of the applied voltage,  $\text{V}$ ;  $R$  is the gas constant,  $R = 8.314 \text{ J}/(\text{K} \cdot \text{mol})$ ;  $T$  is the average value of the initial and final temperatures in the anolyte solution,  $\text{K}$ ;  $L$  is the thickness of the specimen;  $x_d$  is the average value of the penetration depths,  $\text{m}$ ;  $t$  is the test duration in seconds;  $\text{erf}^{-1}$  is the inverse of the error function;  $c_d$  is the chloride concentration at which the color of the concrete changes, and  $c_d$  generally equals  $0.07 \text{ N}$  ( $\text{N}$  is the molar concentration divided by an equivalence factor) for OPC concrete; and  $c_0$  is the chloride concentration in the catholyte solution, about  $2 \text{ N}$ . Three specimens were tested for each mixture, and the average result was calculated.
+
+#### 3.3.5. Water absorption test
+
+A water absorption test was carried out on the one-year-old concrete specimens,  $100 \text{ mm}$  in diameter and  $50 \text{ mm}$  in thickness, in accordance with the ASTM C948 [44]. The specimens were immersed in  $21^\circ \text{C}$  water and weighed every  $24 \text{ h}$  until obtaining SSD weight stabilization, which requires less than  $0.5\%$  weight difference between two successive measurements. The last weight obtained of specimens was designated as  $B$ . Then, the specimens were dried at  $100\text{--}110^\circ \text{C}$  in oven, and weighed every  $24 \text{ h}$ . Once a weight loss of less than  $0.5\%$  of previously measured weight was obtained, the specimen was cooled in a vacuum desiccator to room temperature. The weight of the specimen in room temperature was assigned as  $C$ . The water absorption is determined as follows:
+
+$$\text{Water absorption (\%)} = \frac{B - C}{C} \times 100 \quad (2)$$
+
+#### 3.3.6. Gas permeability test
+
+The gas permeability was performed on the one-year-old oven-dried specimens according to the CEMBUREAU method [45] to determine the gas permeability coefficient. Nitrogen gas was applied to the specimens at five particular gas pressures in the range from  $0.5 \text{ bar}$  ( $0.05 \text{ MPa}$ ) to  $2.5 \text{ bar}$  ( $0.25 \text{ MPa}$ ), in  $0.5 \text{ bar}$  ( $0.05 \text{ MPa}$ ) increments. Flow times of nitrogen gas were recorded until a steady-state flow was obtained. The steady-state condition was reached once the difference between two successive flow times was less than  $3\%$  within  $5 \text{ min}$ . For each gas pressure stage, the gas permeability coefficient,  $K_g$ , was calculated using the Hagen-Poiseuille relationship for laminar flow of a compressible fluid through a porous medium under steady-state conditions [46], so that:
+
+$$K_g = \frac{2P_0QL\mu}{A(P^2 - P_a^2)} \quad (3)$$
+
+where  $K_g$  is the gas permeability coefficient ( $\text{m}^2$ );  $Q$  is the volume flow rate of the fluid ( $\text{m}^3 \text{ s}^{-1}$ );  $A$  is the cross-sectional area of the specimen ( $\text{m}^2$ );  $L$  is the thickness of the specimen in the direction of flow ( $\text{m}$ );  $\mu$  is the dynamic viscosity of the nitrogen at test temperature ( $\text{N s m}^{-2}$ );  $P$  is the inlet (applied) pressure (absolute) ( $\text{N m}^{-2}$ );  $P_a$  is the outlet pressure assumed in this test to be equal to atmospheric pressure ( $\text{N m}^{-2}$ ); and  $P_0$  is the pressure at which
+
+the volume flow rate is determined, assumed in this test to be atmospheric pressure ( $\text{N m}^{-2}$ ).
+
+### 3.4. Analytical procedures
+
+A life-cycle approach systematically studies the environmental impact of concrete, quantifies resource inputs and environmental outputs (life-cycle inventory), estimates the impact of these inputs and burdens on humans and nature (impact analysis), and reveals areas with improvement potential [47,48]. LCA is particularly crucial for a methodical analysis of the cradle-to-gate environmental impact of concrete production given the high volumes of concrete use, the growing importance of environmentally sustainable infrastructure decisions, and the fact that once concrete is put in a structure certain environmental factors are locked in for many years [49].
+
+#### 3.4.1. LCA methodology
+
+The LCA approach assesses the environmental impact and resources (including raw materials, energy, and water) used throughout a product's life-cycle from raw material acquisition through production, use, maintenance, recycling, and ultimate disposal. The ISO 14040 series provide a consensus framework, terminology, and some methodological choices for performing a LCA [47,48]. The LCA consists of four major stages, as illustrated in Fig. 3.
+
+The goal and scope describe the product system, the system boundary, and the functional unit. The functional unit, measured in cubic meter of ready-mixed concrete, is the basis for comparison throughout the study [47,48,50]. In the GreenConcrete LCA tool, the system boundary includes the extraction of raw materials for cement and concrete, major material production and preparation processes (e.g., cement, aggregates, admixtures, fly ash, and limestone), transportation of materials, mixing of concrete materials at the batching plant, and ends at the gate of the concrete plant with the final product being the concrete mixture ready to be used at the construction site.
+
+In the life-cycle inventory (LCI), we estimate GWP (in  $\text{CO}_2\text{-eq}$ ) as well as some criteria air pollutants for which we had data,  $\text{CO}$ ,  $\text{NO}_x$ ,  $\text{PM}_{10}$ , and  $\text{SO}_2$ .
+
+The life-cycle impact assessment (LCIA) stage estimates the potential human and ecological impact. This stage involves classification, characterization, and normalization of impact categories. We only assess concrete production's GWP, relative to  $1 \text{ kg}$  of the reference gas  $\text{CO}_2$  (in  $\text{CO}_2\text{-eq}$ ), calculated based on IPPC guidelines [51,52]:
+
+$$\text{GWP}_{100\text{YEAR}} = 1 \times \text{CO}_2 + 21 \times \text{CH}_4 + 310 \times \text{N}_2\text{O}$$
+
+![Diagram illustrating the Life Cycle Assessment (LCA) framework and its direct applications. The framework consists of three main stages: Goal and Scope Definition, Inventory Analysis, and Impact Assessment, connected by vertical arrows. A vertical box labeled 'Interpretation' is positioned to the right of these stages. To the right of the framework is a box labeled 'Direct Applications' containing a list of uses: Product Development and Improvement, Strategic Planning, Public Policy Making, Marketing, and Other. Bidirectional arrows connect the 'Interpretation' box to the 'Direct Applications' box.](8b663a8371fe20ff0f4dff9da6bf7f45_img.jpg)
+
+Diagram illustrating the Life Cycle Assessment (LCA) framework and its direct applications. The framework consists of three main stages: Goal and Scope Definition, Inventory Analysis, and Impact Assessment, connected by vertical arrows. A vertical box labeled 'Interpretation' is positioned to the right of these stages. To the right of the framework is a box labeled 'Direct Applications' containing a list of uses: Product Development and Improvement, Strategic Planning, Public Policy Making, Marketing, and Other. Bidirectional arrows connect the 'Interpretation' box to the 'Direct Applications' box.
+
+Fig. 3. Stages and applications of an LCA, adapted from [47,50].
+
+The life-cycle interpretation is important to “identify, quantify, check, and evaluate information from the results of the LCI and the LCIA, and communicate them effectively” [48,53,54]. Results obtained from the GreenConcrete LCA tool are discussed in the following sections.
+
+#### 3.4.2. Environmental assessment of concrete mixtures
+
+This study used a concrete production LCA tool, GreenConcrete LCA [24], to assess the environmental profiles of concrete mixtures through both direct and supply-chain inputs. For example, when a process involves the use of electricity, the tool estimates not only direct electricity generation impact but also supply-chain impact that encompasses the construction and operation of a power plant, as well as the life-cycle impact of the major resources used in the construction of the plant, the operation of the plant, and so on. Moreover, integration of regional variations and technological alternatives in the material production processes within the tool offers a wide range of applicability and flexibility for cement and concrete manufacturers in the United States and worldwide.
+
+The Class F-fly ash was obtained from Jim Bridger Plant located in Wyoming, United States, and it was transported by rail. The coarse aggregate was sourced from a quarry located in British Columbia, Canada. The demand for aggregates in California is quite high, and importing coarse aggregates from British Columbia by barges and ships is a common approach. The coarse aggregate used in this study was transported to a nearby port by barge, and then carried by trucks to the casting site. The limestone and cement used were purchased from local producers located 130 km and 60 km away from the casting site respectively. Hence, in the LCA calculations, the electricity grid mixes of Wyoming and Canada were used for the fly ash and the coarse aggregate production phases. The California grid mix was used for the remaining phases.
+
+Tables 4 and 5 summarize the LCA inputs used in the GreenConcrete LCA tool regarding production technologies, geographic locations, electricity grid mix percentages, transportation distances and modes, as well as type of material choices.
+
+## 4. Results and discussion
+
+### 4.1. Normal consistency and setting time
+
+Water-to-cementitious material ratios desired for normal consistency and initial and final times of setting of cement blends are shown in Table 6 and Fig. 4. Water demand of C70-F30 and C50-F50 was 8% and 12% lower than that of control C100, respectively. The ternary C25-F60-L15 blends showed 19% less water demand than the control C85-L15. This indicates that addition of
+
+**Table 5**
+
+Electricity grid mix percentage by source of energy adapted from EIA [69,70] for United States and from CEA [71] for Canada<sup>a</sup>.
+
+| User-Input Data | California (%) | Wyoming (%) | Canada (%) |
+|-----------------|----------------|-------------|------------|
+| Coal            | 1              | 91          | 19         |
+| Natural gas     | 55             | 1           | 6          |
+| Fuel oil        | 0.1            | 0.1         | 3          |
+| Petroleum coke  | 1              |             |            |
+| Nuclear         | 16             |             | 13         |
+| Hydropower      | 14             | 2           | 58         |
+| Biomass         | 3              |             |            |
+| Geothermal      | 6              |             |            |
+| Solar           | 0.3            |             | 1          |
+| Wind            | 3              | 5           |            |
+
+<sup>a</sup> Percentages may not add up to 100% due to rounding.
+
+**Table 4**
+
+Assumptions for the concrete mixture production LCA calculations.<sup>a</sup>
+
+| User-Input Data                         | Assumption                                                    | Distance (km)                       |
+|-----------------------------------------|---------------------------------------------------------------|-------------------------------------|
+| Type of cement                          | Type I                                                        |                                     |
+| Type of SCM                             | Fly ash, limestone                                            |                                     |
+| Type of admixture                       | Superplasticizer                                              |                                     |
+| Electricity grid mix for                | Location                                                      |                                     |
+| Cement supplier                         | California, US                                                |                                     |
+| Fine aggregates supplier                | California, US                                                |                                     |
+| Coarse aggregates supplier              | Canada, average                                               |                                     |
+| Gypsum supplier                         | California, US                                                |                                     |
+| Limestone supplier                      | California, US                                                |                                     |
+| Fly ash supplier                        | Wyoming, US                                                   |                                     |
+| Transportation details for              | Mode                                                          | Distance (km)                       |
+| Cement raw materials to cement plant    | Truck_Class 8b (Model 2005)                                   | 1                                   |
+| Gypsum to cement plant                  | Truck_Class 8b (Model 2005)                                   | 200                                 |
+| Cement to concrete plant                | Truck_Class 8b (Model 2005)                                   | 60                                  |
+| Fine aggregates to concrete plant       | Truck_Class 8b (Model 2005)                                   | 50                                  |
+| Coarse aggregates to concrete plant     | Water_Barge and Truck_Class 8b (Model 2005)                   | 1000 km by barge and 10 km by truck |
+| Admixture to concrete plant             | Truck_Class 8b (Model 2005)                                   | 1000                                |
+| Fly ash to concrete plant               | Rail                                                          | 1000                                |
+| Limestone to concrete plant             | Truck_Class 8b (Model 2005)                                   | 130                                 |
+| Technology options for                  | Type of technology selected                                   | Distance (m)                        |
+| Cement raw materials prehomogenization  | Dry, raw storing, preblending                                 |                                     |
+| Cement raw materials grinding           | Dry, raw grinding, ball mill                                  |                                     |
+| Cement raw meal blending/homogenization | Dry, raw meal blending, storage                               |                                     |
+| Clinker pyroprocessing                  | Preheater/Precalciner kiln with US average kiln fuel mix [75] |                                     |
+| Clinker cooling                         | Reciprocating grate cooler (modern)                           |                                     |
+| Cement finish milling/grinding/blending | Roller press                                                  |                                     |
+| Cement PM control technology            | ESP                                                           |                                     |
+| Conveying within the cement plant       | Screw pump                                                    | 20 m between process stations       |
+| Concrete batching plant loading/mixing  | Mixer loading (central mix)                                   |                                     |
+| Concrete batching plant PM control      | Fabric filter                                                 |                                     |
+
+<sup>a</sup> For further details see GreenConcrete LCA tool (Website: <http://greenconcrete.berkeley.edu/>).
+
+**Table 6**  
+Setting time of the mixtures.
+
+|                       | C-F-L    | w/cm for normal consistency | Setting time, minutes |       |
+|-----------------------|----------|-----------------------------|-----------------------|-------|
+|                       |          |                             | Initial               | Final |
+| Control mixtures      | 100-0-0  | 0.25                        | 136                   | 185   |
+|                       | 85-0-15  | 0.25                        | 134                   | 185   |
+|                       | 75-0-25  | 0.25                        | 128                   | 185   |
+| Binary HVFA blends    | 70-30-0  | 0.23                        | 189                   | 260   |
+|                       | 50-50-0  | 0.22                        | 353                   | 420   |
+| Ternary HVFA-L blends | 55-30-15 | 0.24                        | 267                   | 315   |
+|                       | 45-40-15 | 0.22                        | 282                   | 345   |
+|                       | 35-50-15 | 0.22                        | 340                   | 360   |
+|                       | 25-60-15 | 0.21                        | 278                   | 390   |
+|                       | 55-20-25 | 0.24                        | 214                   | 270   |
+|                       | 45-30-25 | 0.23                        | 245                   | 300   |
+|                       | 35-40-25 | 0.22                        | 285                   | 345   |
+|                       | 25-50-25 | 0.22                        | 359                   | 405   |
+
+![Figure 4: A dual-axis chart showing setting times and w/cm for normal consistency across various C-F-L mixtures. The x-axis represents C-F-L (%) from 100-0-0 to 25-50-25. The left y-axis is Setting time (min.) from 100 to 450. The right y-axis is w/cm from 0.000 to 0.300. The chart includes three data series: Final setting time (white bars), Initial setting time (grey bars), and w/cm for normal consistency (red line with triangle markers).](c64e9e9f3b0b828a5f6ac70441877764_img.jpg)
+
+| C-F-L (%) | Initial (min) | Final (min) | w/cm |
+|-----------|---------------|-------------|------|
+| 100-0-0   | 136           | 185         | 0.25 |
+| 85-0-15   | 134           | 185         | 0.25 |
+| 75-0-25   | 128           | 185         | 0.25 |
+| 70-30-0   | 189           | 260         | 0.23 |
+| 50-50-0   | 353           | 420         | 0.22 |
+| 55-30-15  | 267           | 315         | 0.24 |
+| 45-40-15  | 282           | 345         | 0.22 |
+| 35-50-15  | 340           | 360         | 0.22 |
+| 25-60-15  | 278           | 390         | 0.21 |
+| 55-20-25  | 214           | 270         | 0.24 |
+| 45-30-25  | 245           | 300         | 0.23 |
+| 35-40-25  | 285           | 345         | 0.22 |
+| 25-50-25  | 359           | 405         | 0.22 |
+
+Figure 4: A dual-axis chart showing setting times and w/cm for normal consistency across various C-F-L mixtures. The x-axis represents C-F-L (%) from 100-0-0 to 25-50-25. The left y-axis is Setting time (min.) from 100 to 450. The right y-axis is w/cm from 0.000 to 0.300. The chart includes three data series: Final setting time (white bars), Initial setting time (grey bars), and w/cm for normal consistency (red line with triangle markers).
+
+**Fig. 4.** w/cm for normal consistency, and initial and final times of setting of the cement blends.
+
+F in the cement system greatly decreased the water demand in the cement paste. In general, more L in the cement blends requires slightly more w/cm for normal consistency. The water demand of C45-F30-L25, for instance, was approximately 5% higher than that of C45-F40-L15.
+
+Fig. 4 shows that changing the mixture proportions of F and L had a strong influence on the initial and final times of setting. Binary and ternary blends showed longer setting times compared to the control specimens. The larger amounts of cement replacement with F elevate the initial and final setting times in both of the binary and ternary cement systems. Significantly, the final setting times of C70-F30 and C50-F50 were about 1.4 and 2.3 times longer than the control C100. When the F30 mixtures are compared, the C70-F30 had much lower initial and final setting times than the C55-F30-L15 and C45-F30-L25. However, when compared to C50-F50, the cement replacement with L in ternary mixtures lowered the setting times. For example, the final setting time of C45-F40-L15 and C45-F30-L25 was almost 18% and 29% shorter than that of C50-F50, respectively.
+
+### 4.2. Fresh concrete flowability
+
+The slump flow diameter ( $d_s$ ) and  $T_{50}$  times of the concrete mixtures are presented in Table 7. According to the slump flow results, all mixtures met the specified SCC requirements; see Table 8 [52].
+
+The visual stability index (VSI) values of the mixtures were evaluated between zero and one: zero showed no evidence of segregation or bleeding, and one showed no evidence of segregation and slight bleeding as a sheen on the concrete mass, in accordance with ASTM C1611 [32]. Due the constant water content and variable use of water reducing agent, the impact of F and L replacement on flowability is not clearly discernible. However, it was noted that generally the necessary water-reducer content, and  $T_{50}$  decreased, or  $d_s$  increased with the addition of fly ash to the mixtures (Table 7). Notably, the 100C control concrete had a lower flow diameter and longer flow time compared to the more workable 50C-50F concrete, even though the amount of water reducer used in the 100C concrete was 25% greater.
+
+### 4.3. Compressive strength
+
+Table 9 presents the average compressive strength for all concrete mixtures, while Fig. 5 shows the results in graphic form. A wide range of strengths are attainable depending on the specific ratios of cement replacement and curing time specified for a given project. Similarly, a given strength can be obtained using a variety of mixtures and cement replacement ratios. For example, a strength level of 30 MPa can be obtained either at 28 days with a total cement replacement level of up to 55% (either using 15% L + 40% F or 25% L + 30% F), or at 91 days with a cement replacement level as high as 75%. Higher strengths can also be easily achieved. The 45% replacement mixture with 30% F and 15% L reached approximately 38 MPa at 28 days, increasing to about 47 MPa at 91 days.
+
+The early age data are very similar for the 15% L and 25% L series. At 7 days, F-L mixtures ranged between 10 MPa for 75% replacement (either using 15% L + 60% F or 25% L + 50% F) and about 20 MPa for 45% replacement (either using 15% L + 30% F or
+
+**Table 7**  
+Slump flow diameter and  $T_{50}$ .
+
+| C-F-L    | $d_s$ (mm) | $T_{50}$ (sec.) | SP (%) |
+|----------|------------|-----------------|--------|
+| 100-0-0  | 584        | 4.5             | 1.43   |
+| 85-0-15  | 622        | 4.4             | 1.43   |
+| 75-0-25  | 559        | 4.6             | 1.32   |
+| 70-30-0  | 610        | 4.5             | 1.43   |
+| 50-50-0  | 660        | 3.8             | 1.14   |
+| 55-30-15 | 622        | 3.6             | 1.14   |
+| 45-40-15 | 572        | 3.2             | 1.03   |
+| 35-50-15 | 635        | 2.6             | 1.00   |
+| 25-60-15 | 667        | 2.8             | 1.00   |
+| 55-20-25 | 635        | 4.0             | 1.34   |
+| 45-30-25 | 622        | 3.8             | 1.14   |
+| 35-40-25 | 653        | 3.0             | 1.14   |
+| 25-50-25 | 692        | 3.5             | 1.14   |
+
+**Table 8**  
+Specifications and recommended values for SCC [55].
+
+| Workability characteristic                                       | Test methods | Recommended values                                                                                                                                                                                             |
+|------------------------------------------------------------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Deformability and flow rate (filling ability, unrestricted flow) | Slump flow   | Hwang et al. 620–720 mm<br>EFNARC: 650–800 mm<br>JSCE: 600–700 mm<br>PCI: $\ge$ 660 mm<br>Swedish concrete association: 650 mm to 750 mm<br>EFNARC: 2–5 s<br>PCI: 3–5 s<br>Swedish concrete association: 3–7 s |
+|                                                                  | $T_{50}$     |                                                                                                                                                                                                                |
+
+**Table 9**  
+Average compressive strength (MPa).
+
+| C-F-L    | Compressive strength (MPa) |         |         |          |
+|----------|----------------------------|---------|---------|----------|
+|          | 7 days                     | 28 days | 91 days | 365 days |
+| 100-0-0  | 43.9                       | 53.9    | 66.3    | 77.1     |
+| 85-0-15  | 28.0                       | 43.2    | 49.7    | 53.0     |
+| 75-0-25  | 22.2                       | 33.6    | 38.7    | 42.2     |
+| 70-30-0  | 35.6                       | 51.0    | 64.6    | 71.8     |
+| 50-50-0  | 27.9                       | 41.6    | 54.8    | 64.8     |
+| 55-30-15 | 21.5                       | 37.5    | 47.3    | 56.8     |
+| 45-40-15 | 17.1                       | 33.9    | 46.2    | 56.5     |
+| 35-50-15 | 12.9                       | 26.0    | 39.3    | 49.0     |
+| 25-60-15 | 10.3                       | 20.6    | 29.4    | 39.5     |
+| 55-20-25 | 19.6                       | 36.3    | 42.9    | 54.2     |
+| 45-30-25 | 14.9                       | 31.5    | 43.3    | 55.3     |
+| 35-40-25 | 12.4                       | 28.9    | 41.8    | 50.4     |
+| 25-50-25 | 10.1                       | 20.6    | 32.8    | 38.0     |
+
+25% L + 20% F). At 28 days, these mixtures reached 21 MPa for 75% replacement and approximately 37 MPa for 45% replacement.
+
+As expected, at a fixed  $w/cm$  ratio as used herein, increased F content led to relatively lower early strengths but steady strength gain over time, as shown in Fig. 5, which plots  $\sigma'_c$  against time.
+
+Note the remarkable synergistic effect between limestone powder and fly ash shown in Fig. 5(b) and (c) compared to the control mixtures, shown in Fig. 5(d). The addition of fly ash led to reduced compressive strength in many cases. But in several cases, the compressive strength actually increased for the limestone series mixtures when portland cement was replaced by fly ash up to a certain amount. For the 25% limestone series with 20% fly ash (45% total replacement ratio), at 28 days the strength was 8% higher than the zero fly ash mixture (with only 25% replacement); the strength was kept increasing over time. With 30% fly ash and 25% limestone powder, the strength was only slightly lower than for the zero fly ash mixture (75C-25L) at 28 days, however, it exceeded 75C-25L at 91 days and 365 days. At one year the strength of 55C-30F-15L was somewhat higher than the control specimen of 85C-15L. This indicates that a less environmentally burdensome product can be obtained with more cement replacement by fly ash. Investigating the influence of fine additives on the viscosity of cement paste, Diamantonis et al. [56] also observed a synergistic effect in a mixture with 20% limestone powder and 20% fly ash. The authors concluded that the synergy between the materials can lead to a higher packing density that in turn results in a denser microstructure, a hypothesis also supported by Liu and Yan [57].
+
+### 4.4. Durability assessment
+
+#### 4.4.1. Coefficient of chloride migration
+
+Fig. 6(a) demonstrates that the mixing ratio of F and F-L as a cement replacement had a strong effect on the chloride migration coefficient of the experimental concretes. All the concretes with blended cement mixtures demonstrated a higher resistance to chloride migration relative to the 100C, 85C-15L and 75C-25L. Based on standard guidelines [58], the chloride penetration resistance of the C-F binary mixes and C-F-L ternary mixtures ranged from extremely high to very high (Table 10). This result suggests that hydration of F and L impedes voids and pores, leading to pore-size reduction and smaller effective chloride diffusivity.
+
+The 50C-50F showed higher resistance to chloride penetration than the 70C-30F. This suggests that the more the F replacement, the higher chloride penetration resistance for the binary mixtures.
+
+![Figure 5: Compressive strength development over time. Four subplots (a, b, c, d) show Compressive Strength (MPa) vs. Curing time (days) for various mixtures. (a) binary mixtures (without limestone powder): 100-0-0, 70-30-0, 50-50-0. (b) 15% L series: 85-0-15, 55-30-15, 45-40-15, 35-50-15, 25-60-15. (c) 25% L series: 75-0-25, 55-20-25, 45-30-25, 35-40-25, 25-50-25. (d) control mixtures: 100-0-0, 85-0-15, 75-0-25. All series show strength increasing over time, with higher F content mixtures gaining strength more steadily.](635262c3456135a70f7585ae445951e7_img.jpg)
+
+Figure 5: Compressive strength development over time. Four subplots (a, b, c, d) show Compressive Strength (MPa) vs. Curing time (days) for various mixtures. (a) binary mixtures (without limestone powder): 100-0-0, 70-30-0, 50-50-0. (b) 15% L series: 85-0-15, 55-30-15, 45-40-15, 35-50-15, 25-60-15. (c) 25% L series: 75-0-25, 55-20-25, 45-30-25, 35-40-25, 25-50-25. (d) control mixtures: 100-0-0, 85-0-15, 75-0-25. All series show strength increasing over time, with higher F content mixtures gaining strength more steadily.
+
+**Fig. 5.** Compressive strength development over time. (a) binary mixtures (without limestone powder) (b) 15% L series, (c) 25% L series, (d) control mixtures. Mixtures with higher F content gain strength steadily over time.
+
+![Figure 6: Results of durability tests of the experimental C-F-L concretes. (a) Non-steady state chloride migration coefficient as a function of cement replacement. (b) Relationship between water absorption and cement replacement. (c) Gas permeability coefficient in function of cement replacement. All ratios listed as wt% C-F-L.](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+**(a) Chloride penetration migration coefficient ( $\times 10^{-12} \text{ m}^2/\text{s}$ )**
+
+| Ratio (wt% C-F-L) | Control mixtures | Binary mixtures | Ternary mixtures (with 15% L) | Ternary mixtures (with 25% L) |
+|-------------------|------------------|-----------------|-------------------------------|-------------------------------|
+| 100-0-0           | 9.5              | -               | -                             | -                             |
+| 85-0-15           | 13.8             | -               | -                             | -                             |
+| 75-0-25           | 19.8             | -               | -                             | -                             |
+| 70-30-0           | -                | 2.0             | -                             | -                             |
+| 50-50-0           | -                | 1.2             | -                             | -                             |
+| 55-40-15          | -                | -               | 2.8                           | -                             |
+| 45-40-15          | -                | -               | 2.0                           | -                             |
+| 35-50-15          | -                | -               | 4.8                           | -                             |
+| 25-60-15          | -                | -               | 5.2                           | -                             |
+| 55-20-25          | -                | -               | -                             | 2.8                           |
+| 45-30-25          | -                | -               | -                             | 2.8                           |
+| 35-40-25          | -                | -               | -                             | 1.5                           |
+| 25-50-25          | -                | -               | -                             | 3.0                           |
+
+**(b) Water absorption (%)**
+
+| Ratio (wt% C-F-L) | Binary mixtures | Control mixtures | Ternary mixtures (with 25% L) | Ternary mixtures (with 15% L) |
+|-------------------|-----------------|------------------|-------------------------------|-------------------------------|
+| 100-0-0           | 2.7             | -                | -                             | -                             |
+| 85-0-15           | 3.1             | -                | -                             | -                             |
+| 75-0-25           | 3.8             | -                | -                             | -                             |
+| 70-30-0           | -               | 1.8              | -                             | -                             |
+| 50-50-0           | -               | 2.1              | -                             | -                             |
+| 55-40-15          | -               | -                | 3.0                           | -                             |
+| 45-40-15          | -               | -                | 3.3                           | -                             |
+| 35-50-15          | -               | -                | 3.2                           | -                             |
+| 25-60-15          | -               | -                | 3.5                           | -                             |
+| 55-20-25          | -               | -                | -                             | 2.6                           |
+| 45-30-25          | -               | -                | -                             | 3.3                           |
+| 35-40-25          | -               | -                | -                             | 3.6                           |
+| 25-50-25          | -               | -                | -                             | 3.7                           |
+
+**(c) Gas permeability coefficient ( $\times 10^{-17} \text{ m}^2$ )**
+
+| Ratio (wt% C-F-L) | Binary mixtures | Control mixtures | Ternary mixtures (with 25% L) | Ternary mixtures (with 15% L) |
+|-------------------|-----------------|------------------|-------------------------------|-------------------------------|
+| 100-0-0           | 5.4             | -                | -                             | -                             |
+| 85-0-15           | 6.1             | -                | -                             | -                             |
+| 75-0-25           | 7.4             | -                | -                             | -                             |
+| 70-30-0           | -               | 2.4              | -                             | -                             |
+| 50-50-0           | -               | 2.1              | -                             | -                             |
+| 55-40-15          | -               | -                | 5.5                           | -                             |
+| 45-40-15          | -               | -                | 6.7                           | -                             |
+| 35-50-15          | -               | -                | 4.2                           | -                             |
+| 25-60-15          | -               | -                | 4.0                           | -                             |
+| 55-20-25          | -               | -                | -                             | 6.9                           |
+| 45-30-25          | -               | -                | -                             | 6.0                           |
+| 35-40-25          | -               | -                | -                             | 6.9                           |
+| 25-50-25          | -               | -                | -                             | 4.4                           |
+
+Figure 6: Results of durability tests of the experimental C-F-L concretes. (a) Non-steady state chloride migration coefficient as a function of cement replacement. (b) Relationship between water absorption and cement replacement. (c) Gas permeability coefficient in function of cement replacement. All ratios listed as wt% C-F-L.
+
+**Fig. 6.** Results of durability tests of the experimental C-F-L concretes: (a) non-steady state chloride migration coefficient as a function of cement replacement of the concrete mix. Zones 1, 2, 3 and 4 indicate extremely high to moderate resistance to chloride penetration (Table 10); (b) relationship between water absorption and cement replacement; and (c) gas permeability coefficient in function of cement replacement of the concrete mixture. All ratios listed as wt% C-F-L.
+
+**Table 10**
+
+Resistance against chloride penetration based on non-steady state migration testing [58].
+
+| Chloride diffusion $D$ ( $\times 10^{-12}$ m <sup>2</sup> /s) | Concrete resistance |
+|---------------------------------------------------------------|---------------------|
+| >15                                                           | Low                 |
+| 10–15                                                         | Moderate            |
+| 5–10                                                          | High                |
+| 2.5–5                                                         | Very high           |
+| <2.5                                                          | Extremely high      |
+
+However, the 35C-50F-15L showed lower resistance to chloride penetration than the 45C-40F-15L, whereas the 45C-40F-15L presented higher resistance to chloride penetration than 55C-30F-15L. This indicates that more than 55% replacement for the ternary mixtures lowers the resistance to chloride migration.
+
+Significantly, for the same ratio of cement replacement with F and L, the ternary 35C-40F-25L mixture results in lower chloride migration than the 35C-50F-15L mixture. This indicates that the 25% L replacement in ternary blends had the added advantage of improving chloride resistance.
+
+#### 4.4.2. Water absorption
+
+Fig. 6(b) shows that alterations in the cement replacement mixtures have a strong influence on the water absorption of the experimental concretes. The 70C-30F and 50C-50F binary mixtures displayed lower water absorption compared to the control mixtures and ternary mixtures due to possibly lower porosity. For the control specimens and ternary blends, higher L replacement resulted in more water absorption, with the exception of the 55C-20F-25L which had lower absorption than the 55C-30F-15L. In general, increasing the ratio of F replacement resulted in the higher water absorption in the binary and ternary mixtures.
+
+#### 4.4.3. Gas permeability
+
+Fig. 6(c) indicates that F and F-L mixtures had a strong influence on the coefficient of gas permeability in the experimental concretes. Greater amounts of cement replacement with F lower the gas permeability in both the binary and ternary cement mixtures, with the exception of the 45C-40F-15L and the 35C-40F-25L mixtures. Adding L acts to increase the gas permeability with the exception of the 45C-30F-25L that has 10% lower gas permeability than the 45C-40F-15L; note that gas permeability is affected by drying procedure [59–62]. Although there is a correlation between resistance to chloride penetration and gas permeability of concrete subjected to short-term air or oven drying, this correlation weakens with longer drying periods [63]. This is demonstrated for the specimens tested here with the CEMBUREAU method: even though increasing F replacement of C in the binary and ternary mixtures generally decreased gas permeability, it increased the chloride penetration coefficient for the 50% and more
+
+F replacement in ternary blends, which is the more straightforward measurement. Long-term drying in the gas permeability tests may have introduced artifacts into the specimens that obscure the meaning of the experimental results. Thus, microcracks induced in the concrete during longer drying periods may result in higher gas permeability in specimens with less OPC replacement [37,59–63].
+
+### 4.5. Environmental assessment
+
+Estimated GWP (in CO<sub>2</sub>-eq) and criteria air emissions associated with each concrete mixture are shown in Table 11. Calculations are obtained from the GreenConcrete LCA tool based on assumptions presented in Table 4 and Table 5.
+
+For comparison purposes, typical ordinary portland cement (OPC) concrete having a 28-day strength of 18, 30, and 60 MPa (low-strength, medium-strength, and high-strength, respectively) causes emissions of about 220, 300 and 440 kg CO<sub>2</sub>/m<sup>3</sup>, respectively.
+
+These estimates can be compared to typical SCC mixtures obtained from the literature [19,20,64,65]. An example SCC, which used 30% silica fume (SF) and 10% F, would result in higher CO<sub>2</sub> emissions than typical concrete mixtures. Because of the high volumes of SCMs in the mixture, it has similar estimated CO<sub>2</sub>-eq emissions (299 kg CO<sub>2</sub>/m<sup>3</sup>) compared to medium strength OPC concrete. This is still higher than the F-L SCCs studied herein. Fig. 7 shows strength versus GWP trends for the mixtures and compares average compressive strength (MPa) of the concrete mixtures over time (days). The red line shows the calculated total GWP for concrete production (kg CO<sub>2</sub>-eq/m<sup>3</sup> of concrete) and the blue line shows the contribution to the GWP of the portland cement used in the mixtures. GWP increases with the quantity of portland cement used in concrete mix. Fig. 8 shows the calculated intensity of CO<sub>2</sub>-eq emissions per unit volume of concrete per 365-day compressive strength versus 365-day compressive strength for the concrete mixtures used in the study. The CO<sub>2</sub>-eq intensity is considered a good measure of the impact of concrete use [66] because this indicator allows for the consideration of both performance (e.g., compressive strength) and contribution of concrete mixtures to GWP per unit volume and strength. For a given strength, lower CO<sub>2</sub>-eq intensities are achieved by portland cement being replaced with SCMs as observed in Fig. 8. For example, at about 53 MPa strength, a 85% OPC – 15% L concrete mixture produces 9.2 kg CO<sub>2</sub>-eq·m<sup>-3</sup>/MPa, while a 55% OPC – 20% F – 25% L mixture has a lower intensity, 6.1 kg CO<sub>2</sub>-eq·m<sup>-3</sup>/MPa. Therefore, for a given performance measure, with improvements in mixture design as well as selection of materials, it is possible to reduce the CO<sub>2</sub>-eq intensity of concrete mixtures.
+
+As shown in Table 11, similarly to GWP, criteria air emissions appear to increase with increase in portland cement use, mostly
+
+**Table 11**
+
+Material GWP, and criteria air pollutants.
+
+| C-F-L    | CO <sub>2</sub> -eq (kg/m <sup>3</sup> ) | CO (kg/m <sup>3</sup> ) | NO <sub>x</sub> (kg/m <sup>3</sup> ) | PMtotal (kg/m <sup>3</sup> ) | SO <sub>2</sub> (kg/m <sup>3</sup> ) |
+|----------|------------------------------------------|-------------------------|--------------------------------------|------------------------------|--------------------------------------|
+| 100-0-0  | 5.69E+02                                 | 1.35E-01                | 2.99E+00                             | 3.64E-01                     | 1.35E+00                             |
+| 85-0-15  | 4.87E+02                                 | 1.26E-01                | 2.61E+00                             | 3.09E-01                     | 1.15E+00                             |
+| 75-0-25  | 4.34E+02                                 | 1.20E-01                | 2.36E+00                             | 2.73E-01                     | 1.03E+00                             |
+| 70-30-0  | 4.12E+02                                 | 1.49E-01                | 2.27E+00                             | 2.62E-01                     | 9.74E-01                             |
+| 50-50-0  | 3.11E+02                                 | 1.57E-01                | 1.82E+00                             | 1.97E-01                     | 7.31E-01                             |
+| 55-30-15 | 3.33E+02                                 | 1.39E-01                | 1.91E+00                             | 2.09E-01                     | 7.84E-01                             |
+| 45-40-15 | 2.82E+02                                 | 1.43E-01                | 1.68E+00                             | 1.77E-01                     | 6.63E-01                             |
+| 35-50-15 | 2.32E+02                                 | 1.47E-01                | 1.45E+00                             | 1.44E-01                     | 5.44E-01                             |
+| 25-60-15 | 1.83E+02                                 | 1.52E-01                | 1.23E+00                             | 1.12E-01                     | 4.27E-01                             |
+| 55-20-25 | 3.32E+02                                 | 1.29E-01                | 1.90E+00                             | 2.07E-01                     | 7.83E-01                             |
+| 45-30-25 | 2.81E+02                                 | 1.33E-01                | 1.67E+00                             | 1.74E-01                     | 6.61E-01                             |
+| 35-40-25 | 2.31E+02                                 | 1.38E-01                | 1.44E+00                             | 1.42E-01                     | 5.42E-01                             |
+| 25-50-25 | 1.82E+02                                 | 1.43E-01                | 1.22E+00                             | 1.10E-01                     | 4.26E-01                             |
+
+![Figure 7: Comparison of average compressive strength (MPa) and GWP (kg CO2-eq/m3) for concrete mixtures over time (days).](10c82dcc5f2c237961329dd29d65859c_img.jpg)
+
+Figure 7 is a dual-axis chart. The x-axis represents 'Concrete mix' with labels L, F, C and values 100, 0, 70, 30, 0, 50, 0, 60, 15, 25, 35, 40, 25, 35, 15, 50, 25, 50, 45, 30, 55, 20, 85, 75. The left y-axis is 'Compressive strength (MPa)' ranging from 0 to 90. The right y-axis is 'GWP (kg CO2-eq/m3 of concrete)' ranging from 0 to 600. The legend indicates: 356 days (white bar), 91 days (black bar), 28 days (light gray bar), 7 days (hatched bar), Total GWP (red line with circles), and OPC GWP (blue line with squares). The chart shows that as the amount of portland cement (C) decreases and the amount of fly ash (F) increases, the compressive strength generally decreases, while the GWP generally decreases as well.
+
+Figure 7: Comparison of average compressive strength (MPa) and GWP (kg CO2-eq/m3) for concrete mixtures over time (days).
+
+**Fig. 7.** Comparison of average compressive strength (MPa) of the concrete mixtures over time (days). Red line shows the calculated total GWP for concrete production ( $\text{kg CO}_2\text{-eq}/\text{m}^3$  of concrete). Blue line shows the contribution of the portland cement used in the mixtures to the GWP. (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.)
+
+![Figure 8: Comparison of 365-day compressive strength (MPa) and CO2-eq intensity (kg CO2-eq/m3) for studied concrete mixtures.](86089bb74e9c313a8c62cd0cb41c3e66_img.jpg)
+
+Figure 8 is a dual-axis chart. The x-axis is 'Concrete Mixture Label' with values 100-0-0, 85-0-15, 75-0-25, 70-30-0, 50-50-0, 55-30-15, 45-40-15, 35-50-15, 25-60-15, 55-20-25, 45-30-25, 35-40-25, 25-50-25. The left y-axis is '365-day Compressive Strength (MPa)' ranging from 0 to 90. The right y-axis is 'CO2-eq Intensity (kg CO2-eq/m3)' ranging from 0.0 to 12.0. The legend indicates: 365-d Compressive Strength (MPa) (blue bars) and CO2-eq Intensity (kg CO2-eq/m3) (red line with circles). The chart shows that compressive strength generally decreases as the CO2-eq intensity increases.
+
+Figure 8: Comparison of 365-day compressive strength (MPa) and CO2-eq intensity (kg CO2-eq/m3) for studied concrete mixtures.
+
+**Fig. 8.** Comparison of 365-day compressive strength (MPa) of the studied concrete mixtures and  $\text{CO}_2\text{-eq}$  intensity values.
+
+because of fuel combustion during pyroprocessing. The CO emissions are the only exception, which appear higher for concrete mixtures with higher fly ash content. This is attributable to the natural gas, with a comparably higher CO emission factor, used for drying the fly ash.
+
+GWP by major concrete ingredients are investigated in further details through Figs. 9–12. In Fig. 9, total GWP for each of the concrete mixtures involve direct and supply-chain emissions from all the quarrying, production, and transportation processes taking place within the system boundary. With a total of about 570 kg of  $\text{CO}_2\text{-eq}$ , the concrete mixture with 100 wt% portland cement (which is responsible for about 93% of the total) has the largest of GWP (see Figs. 9 and 10). With the decreasing amount of portland cement and increasing amount of SCMs, e.g. for the 60F-15L mixture, GWP from portland cement can be as low as 69% of the
+
+![Figure 9: Comparison of total GWP for the studied concrete mixtures.](0ac183e926716c7de215c87c38e61dbc_img.jpg)
+
+Figure 9 is a horizontal bar chart. The x-axis is 'Total GWP for concrete production (kg CO2-eq/m3 of concrete)' ranging from 0 to 600. The y-axis is 'Concrete Mixture Label (C-F-L)'. The legend indicates 'Concrete' (gray bars). The chart shows that the total GWP for concrete production is highest for the 100-0-0 mixture (569 kg CO2-eq/m3) and decreases as the amount of fly ash and limestone increases.
+
+Figure 9: Comparison of total GWP for the studied concrete mixtures.
+
+**Fig. 9.** Comparison of total GWP for the studied concrete mixtures ( $\text{kg CO}_2\text{-eq}/\text{m}^3$  of concrete).
+
+![Figure 10: Comparison of GWP associated with cement production only.](2f73c3f1961c12d27d0d18fe7befbf0c_img.jpg)
+
+Figure 10 is a horizontal bar chart. The x-axis is 'Total GWP during concrete production due to cement production (kg CO2-eq/m3 of concrete)' ranging from 0 to 500. The y-axis is 'Concrete Mixture Label (C-F-L)'. The legend indicates 'Cement' (gray bars). The chart shows that the GWP associated with cement production is highest for the 100-0-0 mixture (528 kg CO2-eq/m3) and decreases as the amount of fly ash and limestone increases.
+
+Figure 10: Comparison of GWP associated with cement production only.
+
+**Fig. 10.** Comparison of GWP associated with cement production only ( $\text{kg CO}_2\text{-eq}/\text{m}^3$  of concrete).
+
+![Figure 11: Horizontal bar chart showing Total GWP during concrete production excluding cement, fly ash and limestone production (kg CO2-eq/m³ of concrete) for various concrete mixtures. The mixtures are labeled on the y-axis as (C-F-L) pairs: 50-0-0, 70-30-0, 75-0-25, 85-0-15, 100-0-0, 25-20-25, 35-40-25, 45-30-25, 55-20-25, 25-60-15, 35-50-15, 45-40-15, and 55-30-15. The x-axis ranges from 0 to 45 kg CO2-eq/m³. Each bar is divided into segments representing different production processes: Fine Aggregate, Superplasticizer, Transportation to Concrete Plant, Coarse Aggregate, Concrete Mixing and Batching. The total GWP values for each mixture are: 31.2, 29.7, 28.0, 27.8, 27.3, 31.9, 31.1, 30.3, 29.6, 32.3, 31.5, 30.7, and 30.0 respectively.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+Figure 11: Horizontal bar chart showing Total GWP during concrete production excluding cement, fly ash and limestone production (kg CO2-eq/m³ of concrete) for various concrete mixtures. The mixtures are labeled on the y-axis as (C-F-L) pairs: 50-0-0, 70-30-0, 75-0-25, 85-0-15, 100-0-0, 25-20-25, 35-40-25, 45-30-25, 55-20-25, 25-60-15, 35-50-15, 45-40-15, and 55-30-15. The x-axis ranges from 0 to 45 kg CO2-eq/m³. Each bar is divided into segments representing different production processes: Fine Aggregate, Superplasticizer, Transportation to Concrete Plant, Coarse Aggregate, Concrete Mixing and Batching. The total GWP values for each mixture are: 31.2, 29.7, 28.0, 27.8, 27.3, 31.9, 31.1, 30.3, 29.6, 32.3, 31.5, 30.7, and 30.0 respectively.
+
+**Fig. 11.** Total GWP associated with concrete production, excluding cement, fly ash and limestone production ( $\text{kg CO}_2\text{-eq/m}^3$  of concrete).
+
+![Figure 12: Horizontal bar chart showing Total GWP during concrete production due to supplementary cementitious materials production (kg CO2-eq/m³ of concrete) for the same mixtures as Fig. 11. The y-axis is labeled 'Concrete Mixture Label (C-F-L)' and the x-axis ranges from 0 to 6 kg CO2-eq/m³. Each bar is divided into segments for Fly Ash and Limestone. The total GWP values for each mixture are: 5.0, 3.0, 0.5, 0.3, 5.0, 4.0, 3.0, 2.0, 5.9, 5.0, 4.0, 0.3, and 3.0 respectively.](252ea48d02dce93965b91746fb376f35_img.jpg)
+
+Figure 12: Horizontal bar chart showing Total GWP during concrete production due to supplementary cementitious materials production (kg CO2-eq/m³ of concrete) for the same mixtures as Fig. 11. The y-axis is labeled 'Concrete Mixture Label (C-F-L)' and the x-axis ranges from 0 to 6 kg CO2-eq/m³. Each bar is divided into segments for Fly Ash and Limestone. The total GWP values for each mixture are: 5.0, 3.0, 0.5, 0.3, 5.0, 4.0, 3.0, 2.0, 5.9, 5.0, 4.0, 0.3, and 3.0 respectively.
+
+**Fig. 12.** Total GWP associated with fly ash preparation and limestone production processes ( $\text{kg CO}_2\text{-eq/m}^3$  of concrete).
+
+total concrete production. Transportation of materials to the concrete batching plant is the second highest source of emissions, changing between 4% and 18% of the total depending on the amount of materials conveyed and transportation distance and mode (Fig. 11). When we further examine the sources of the major GHG emissions from other non-cementitious ingredients, their mass contribution remains almost constant for all mixtures, about 4 kg for fine aggregates (1–2%), 4–5 kg for superplasticizers (1–2%), 3 kg for coarse aggregates (1%), and 1.5 kg for concrete mixing and batching activities (0.3–1%), as shown in Fig. 11. Finally, Fig. 12 summarizes the GWP from limestone production and fly ash preparation, which can be as high as 3% of the total for the mixture with highest cement replacement content, e.g., 25C–60F–15L. GWP from fly ash is found to be larger by a factor of 5–10 for the same weight of limestone powder used in the mixture. This difference can be explained by the higher amount of fuel utilized per unit mass of fly ash during the drying process as part of treatment prior to mixing in the concrete [67].
+
+## 5. Conclusions
+
+1. Without the use of any viscosity-modifying admixtures, self-consolidating concrete mixtures can be produced with cement, high-volume of fly ash, limestone powder, high ratio of the
+
+aggregate to cementing powders, and a low dose of superplasticisers.
+
+2. A wide range of early and long-term strengths were attainable depending on the selected mixture proportions. In some cases, strength gain can be achieved by increasing fly ash content when limestone powder is also present. For example, it was observed that by 28 days the mixture with 20% fly ash exceeded the strength of the control mixture containing only 25% limestone powder. The mixtures with 30% or 40% fly ash and 25% limestone powder also gained strength relative to the control mixture containing only 25% limestone powder, but by 91 days. The 20%, 30%, and 40% fly ash and 25% limestone mixtures had higher 365-day strength than the mixture containing only 25% limestone. 365-day strength gain was also observed for 30% and 40% fly ash mixtures, that contain 15% limestone powder, relative to the mixture containing only 15% limestone. Zero limestone powder and 30% or 50% fly ash mixtures had higher strength than any mixtures containing fly ash and limestone.
+3. Concrete mixtures with 50% or less SCMs attained 30 MPa compressive strength by 28 days. All but one concrete mixtures attained 30 MPa by 91 days.
+4. The binary and ternary mixtures with fly ash or fly ash and limestone powder resulted in higher resistance to chloride penetration compared to 100C, 85C–15L, and 75C–25L control mixtures. The binary mixtures and ternary mixtures with 25% L showed lower water absorption capacity than the reference mixtures of 100C and 75C–25L, respectively. However, the greater than 45% fly ash and limestone powder addition in the ternary mixtures containing 15% limestone powder demonstrated higher water absorption than the 85C–15L control mixture. It is worth noting that an additional benefit of using large amounts of SCMs in the reduction of heat of hydration [68] was not tested in this study. The reduction of heat of hydration could result in higher strength and durability performance for concrete with high cement content and concrete members with large size (i.e., foundations, piers, and dams).
+5. GHG emissions and the analyzed criteria air pollutants were in all cases similar to or lower than emissions from typical ordinary portland cement concrete. The only exception to this was CO emissions, which were estimated to be slightly higher for mixtures with higher fly ash content due to the use of natural gas in drying the fly ash prior to use in concrete. Regarding GHG emissions from other non-cementitious ingredients, their mass contribution remains almost constant for all mixtures. The GWP from fly ash is found to be 5–10 times greater for the same weight of limestone powder used in the mixture. This difference can be explained by the higher amount of fuel utilized per unit mass of fly ash handled during the drying process as part of treatment prior to mixing in the concrete.
+
+## Acknowledgement
+
+This research is funded by the Republic of Singapore's National Research Foundation through a grant to the Berkeley Education Alliance for Research in Singapore (BEARS) for the Singapore-Berkeley Building Efficiency and Sustainability in the Tropics (SinBerBEST) Program. BEARS has been established by the University of California, Berkeley as a center for intellectual excellence in research and education in Singapore. The Advanced Light Source is supported by the Director, Office of Science, Office of Basic Energy Sciences, of the U.S. Department of Energy under Contract No. DE-AC02-05CH11231.
+
+## References
+
+- [1] USGS, Cement – Mineral Commodity Summaries. In: Cement statistics and information – annual publications. U.S. Department of the Interior, U.S. Geological Survey; 2011.
+- [2] Mehta PK, Monteiro PJM. Concrete: microstructure, properties, and materials. 4th ed. USA: McGraw-Hill; 2014.
+- [3] World Business Council for Sustainable Development (WBCSD-CSI). Cement industry energy and CO<sub>2</sub> performance “Getting the Numbers Right”. Washington, DC; 2009.
+- [4] International Energy Agency & World Business Council for Sustainable Development (IEA-WBCSD). Cement Technology Roadmap 2009 - Carbon emissions reductions up to 2050; 2009.
+- [5] Marceau ML, Nisbet MA, VanGeem MG. Life cycle inventory of portland cement manufacture. Portland Cement Association [PCA], Skokie, IL; 2006.
+- [6] Carnegie Mellon University Green Design Institute (CMU GDI). Economic input–output life cycle assessment (EIO-LCA), US 2002 industry benchmark model; 2014 (accessed November 8, 2014).
+- [7] Tomkins CD. Redefining what's possible for clean energy by 2020. Gigaton Throwdown, San Francisco; 2009.
+- [8] Mehta PK. Global concrete industry sustainability: tools for moving forward to cut carbon emissions. *Concr Int* 2009;45–8.
+- [9] Malhotra VM. High-performance high-volume fly ash concrete. *Concr Int* 2002;24:30–4.
+- [10] Mehta PK, Manmohan D. Sustainable high-performance concrete structures. *Concr Int* 2006;28:37–42.
+- [11] Mehta PK. Sustainable cements and concrete for the climate change era – a review. In: Zachar PC, Naik TR, Ganjian E, editors. Second international conference on sustainable construction materials and technologies. Coventry University and The University of Wisconsin Milwaukee Centre for By-products Utilization, Italy; 2010.
+- [12] Bentz DP, Irassar EF, Bucher BE, Weiss J. Limestone fillers conserve cement Part 1: An analysis based on Powers' model. *Concr Int* 2009.
+- [13] Bentz DP, Irassar EF, Bucher BE, Weiss WJ. Limestone fillers conserve cement Part 2: Durability issues and the effects of limestone fineness on mixtures. *Concr Int* 2009;35–9. December.
+- [14] Matschei T, Lothenbach B, Glasser FP. The role of calcium carbonate in cement hydration. *Cem Concr Res* 2007;37:551–8.
+- [15] Poppe A-M, De Schutter G. Cement hydration in the presence of high filler contents. *Cem Concr Res* 2005;35:2290–9.
+- [16] Ipavec A, Gabrovšek R, Vuk T, Kaučič V, Maček J, Meden A. Carboaluminate phases formation during the hydration of calcite-containing portland cement. *J Am Ceram Soc* 2011;94:1238–42.
+- [17] Lothenbach B, Le Saout G, Gallucci E, Scrivener K. Influence of limestone on the hydration of portland cements. *Cem Concr Res* 2008;38:848–60.
+- [18] Bonavetti V, Donza H, Rahhal V, Irassar E. Influence of initial curing on the properties of concrete containing limestone blended cement. *Cem Concr Res* 2000;30:703–8.
+- [19] Ouchi M, Nakamura S, Osterson T, Hallberg S, Lwin M. Applications of self-compacting concrete in Japan, Europe and the United States. In: International symposium on high performance concrete, Orlando, FL; 2003. p. 20.
+- [20] Saak AW, Jennings HM, Shah SP. New methodology for designing self-compacting concrete. *ACI Mater J* 2001;98:429–39.
+- [21] Saak AW, Jennings HM, Shah SP. A generalized approach for the determination of yield stress by slump and slump flow. *Cem Concr Res* 2004;34:363–71.
+- [22] Le Saout G, Kocaba V, Scrivener K. Application of the Rietveld method to the analysis of anhydrous cement. *Cem Concr Res* 2011;41:133–48.
+- [23] Maggenti R. From passive to active thermal control. *Concr Int* 2007;2007:24–30.
+- [24] Gursel AP, Horvath A. GreenConcrete LCA Tool. University of California, Berkeley, CA; 2012.
+- [25] Cicas G, Hendrickson C, Horvath A, Matthews HS. A regional version of a US economic input-output life-cycle assessment model. *Int J Life Cycle Ass* 2007;12:365–72.
+- [26] Meral C, Benmore CJ, Monteiro PJM. The study of disorder and nanocrystallinity in C–S–H, supplementary cementitious materials and geopolymers using pair distribution function analysis. *Cem Concr Res* 2011;41:696–710.
+- [27] Bilgrami SA. Serpentine-limestone contact at Taleri Mohammad Jan, Zhob Valley, West Pakistan. The American Mineralogist 1960;45:1008–19.
+- [28] Lumsden DN. Discrepancy between thin-section and X-ray estimates of dolomite in limestone. *J Sediment Res* 1979;49:429–35.
+- [29] Durn G, Ottner F, Slovenec D. Mineralogical and geochemical indicators of the polygenic nature of terra rossa in Istria, Croatia. *Geoderma* 1999;91:125–50.
+- [30] Bonen D, Shah SP. Fresh and hardened properties of self-consolidating concrete. *Prog Struct Eng Mat* 2005;7:14–26.
+- [31] ASTM, C192/C192M – 07. Standard practice for making and curing concrete test specimens in the laboratory, safety precautions, manual of aggregate and concrete testing. ASTM; 2009. p. 1–8.
+- [32] ASTM, C187 – 11. Standard test method for amount of water required for normal consistency of hydraulic cement paste. ASTM; 2011. p. 1–3.
+- [33] ASTM, C191 – 08. Standard test methods for time of setting of hydraulic cement by Vicat needle. ASTM; 2008. p. 1–8.
+- [34] ASTM, C1611/C1611M – 09b. Standard test method for slump flow of self-consolidating concrete. ASTM; 2009. p. 1–6.
+- [35] S.E.P. Group. The European guidelines for self compacting concrete; 2005.
+- [36] Koehler EP, Fowler DW. Inspection manual for self-consolidating concrete in precast members. Center for Transportation Research The University of Texas at Austin; 2007.
+- [37] Celik K, Jackson MD, Mancio M, Meral C, Emwas AH, Mehta PK, et al. High-volume natural volcanic pozzolan and limestone powder as partial replacements for portland cement in self-compacting and sustainable concrete. *Cement Concr Compos* 2014;45:136–47.
+- [38] ASTM, C39/C39M – 10. Standard test method for compressive strength of cylindrical concrete specimens. ASTM; 2010. p. 1–7.
+- [39] ASTM, C1231/C1231M-12. Standard practice for use of unbonded caps in determination of compressive strength of hardened concrete cylinders. ASTM; 2012. p. 1–5.
+- [40] ASTM, C617/C617M-12. Standard practice for capping cylindrical concrete specimens; 2012. p. 1–6.
+- [41] Issa SA, Islam MS, Issa MA, Yousif AA, Issa MA. Specimen and aggregate size effect on concrete compressive strength. *Cem Concr Aggr* 2000;22:103–15.
+- [42] Tokyay M, Ozdemir M. Specimen shape and size effect on the compressive strength of higher strength concrete. *Cem Concr Res* 1997;27:1281–9.
+- [43] NORDTEST, NT BUILD 492: Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments. Nordtest, Finland; 1999. p. 1–8.
+- [44] ASTM, C948 – 81. Standard test method for dry and wet bulk density, water absorption, and apparent porosity of thin sections of glass-fiber reinforced concrete. ASTM; 2009. p. 1–2.
+- [45] RILEM TC 116-PCD. Recommendations of TC 116-PCD: Tests for gas permeability of concrete. A. Preconditioning of concrete test specimens for the measurement of gas permeability and capillary absorption of water, B. Measurement of the gas permeability of concrete by the RILEM–CEMBUREAU method, C. Determination of the capillary absorption of water of hardened concrete. *Mater Struct* 1999;32:174–9.
+- [46] Kollek JJ. The determination of the permeability of concrete to oxygen by the Cembureau method-a recommendation. *Mater Struct* 1989;22:225–30.
+- [47] ISO, Environmental management - Life cycle assessment: principles and framework. ISO 14040:2006, International Organization for Standardization, Geneva, Switzerland; 2006.
+- [48] ISO, Environmental management. Life cycle assessment: requirements and guidelines. ISO 14044:2006, International Organization for Standardization, Geneva, Switzerland; 2006.
+- [49] Gursel AP, Masanet E, Horvath A, Stadel A. Life-cycle inventory analysis of concrete production: a critical review. *Cement Concr Compos* 2014;51:38–48.
+- [50] EPA, Life cycle assessment: principles and practice. U.S. Environmental Protection Agency – National Risk Management Research Laboratory, Office of Research and Development, Cincinnati, Ohio; 2006.
+- [51] IPCC, IPCC guidelines for national greenhouse gas inventories. In: Intergovernmental Panel on Climate Change – National Greenhouse Gas Inventories Programme Technical Support Unit Geneva, Switzerland; 2006.
+- [52] IPCC, Climate Change 2007: The Physical Science Basis. In: Press CU, editor. Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP), Cambridge, United Kingdom; 2007. p. 996.
+- [53] Hans-Henning S. Fundamentals of corrosion. Corrosion mechanisms in theory and practice, 3rd ed. CRC Press; 2011. p. 1–104.
+- [54] Vieira PS, Horvath A. Assessing the end-of-life impacts of buildings. *Environ Sci Technol* 2008;42:4663–9.
+- [55] Hwang SD, Khayat KH, Bonneau O. Performance-based specifications of self-consolidating concrete used in structural applications. *ACI Mater J* 2006;103:121–9.
+- [56] Diamantoni N, Marinos I, Katsiotis MS, Sakellariou A, Papathanasiou A, Kaloidas V, et al. Investigations about the influence of fine additives on the viscosity of cement paste for self-compacting concrete. *Constr Build Mater* 2010;24:1518–22.
+- [57] Liu S, Yan P. Effect of limestone powder on microstructure of concrete. *J Wuhan Univ Technol-Mat Sci Edit* 2010;25:328–31.
+- [58] Gjørøv OE. Durability design of concrete structures in severe environments. New York: Taylor & Francis; 2009.
+- [59] Hassan KE, Cabrera JG, Maliehe RS. The effect of mineral admixtures on the properties of high-performance concrete. *Cem Concr Compos* 2000;22:267–71.
+- [60] Abbas A, Carcasses M, Ollivier JP. Gas permeability of concrete in relation to its degree of saturation. *Mater Struct* 1999;32:3–8.
+- [61] Sugiyama T, Bremner TW, Holm TA. Effect of stress on gas permeability in concrete. *ACI Mater J* 1996;93:443–50.
+- [62] Abbas A, Carcasses M, Ollivier JP. The importance of gas permeability in addition to the compressive strength of concrete. *Mag Concrete Res* 2000;52:1–6.
+- [63] Sugiyama T, Bremner TW, Tsuji Y. Determination of chloride diffusion coefficient and gas permeability of concrete and their relationship. *Cem Concr Res* 1996;26:781–90.
+- [64] DOE. Transportation data book. Oak Ridge National Laboratory-Vehicle Technologies Program Office of Energy Efficiency and Renewable Energy U.S. Department of Energy (USDOE), Oak Ridge, Tennessee; 2011.
+- [65] DOE. Buildings energy data book. Chapter:1 Buildings sector, 1.1 Buildings sector energy consumption. 1.1.1 U.S. Residential and commercial buildings
+
+- total primary energy consumption, U.S. Department of Energy [DOE] - Energy Efficiency and Renewable Energy; 2011.
+- [66] Damiteli BL, Kemeid FM, Aguiar PS, John VM. Measuring the eco-efficiency of cement use. *Cement Concr Compos* 2010;32:555–62.
+  - [67] Chen C, Habert G, Bouzidi Y, Jullien A, Ventura A. LCA allocation procedure used as an incitative method for waste recycling: an application to mineral additions in concrete. *Resour Conserv Recycl* 2010;54:1231–40.
+  - [68] Lothenbach B, Scrivener K, Hooton RD. Supplementary cementitious materials. *Cem Concr Res* 2011;41:1244–56.
+  - [69] EIA, Electricity Net Generation by State by Type of Producer by Energy Source, Annual Back to 1990 (EIA-906, EIA-920, and EIA-923). U.S. Energy Information Administration Washington, DC; 2011.
+  - [70] Shi H-S, Xu B-W, Zhou X-C. Influence of mineral admixtures on compressive strength, gas permeability and carbonation of high performance concrete. *Constr Build Mater* 2009;23:1980–5.
+  - [71] CEA, Canadian Electricity Association – Industry Data; 2012. <http://www.electricity.ca/resources/industry-data.php>, (accessed November 8, 2014).

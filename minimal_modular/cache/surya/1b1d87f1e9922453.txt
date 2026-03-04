@@ -1,0 +1,527 @@
+
+
+# Durability performance of self-compacting concrete (SCC) with binary and ternary mixes of fly ash and limestone filler
+
+Pedro Raposeiro da Silva · Jorge de Brito
+
+Received: 28 February 2015 / Accepted: 22 July 2015 / Published online: 29 July 2015  
+© RILEM 2015
+
+**Abstract** The basic objective of this work is to evaluate the durability of self-compacting concrete (SCC) produced in binary and ternary mixes using fly ash (FA) and limestone filler (LF) as partial replacement of cement. The main characteristics that set SCC apart from conventional concrete (fundamentally its fresh state behaviour) essentially depend on the greater or lesser content of various constituents, namely: greater mortar volume (more ultrafine material in the form of cement and mineral additions); proper control of the maximum size of the coarse aggregate; use of admixtures such as superplasticizers. Significant amounts of mineral additions are thus incorporated to partially replace cement, in order to improve the workability of the concrete. These mineral additions necessarily affect the concrete's microstructure and its durability. Therefore, notwithstanding the many well-documented and acknowledged advantages of SCC, a better understanding its behaviour is still required, in particular when its composition includes significant
+
+amounts of mineral additions. An ambitious working plan was devised: first, the SCC's microstructure was studied and characterized and afterwards the main transport and degradation mechanisms of the SCC produced were studied and characterized by means of SEM image analysis, chloride migration, electrical resistivity, and carbonation tests. It was then possible to draw conclusions about the SCC's durability. The properties studied are strongly affected by the type and content of the additions. Also, the use of ternary mixes proved to be extremely favourable, confirming the expected beneficial effect of the synergy between LF and FA.
+
+**Keywords** Self-compacting concrete · Durability · SEM image analysis · Chloride migration · Electrical resistivity · Carbonation
+
+## 1 Introduction
+
+### 1.1 Preliminary remarks and objectives
+
+An SCC is composed essentially of the same materials as a conventional concrete (CC) and its properties in the fresh state are what primarily set it apart from CC. Nevertheless, and due to the differences in the contents of the constituent materials and the casting process, the durability of SCC is different from that of CC. This difference derives from the reduction of the ratios between the contents of coarse aggregate and
+
+P. R. da Silva  
+ADEC-ISEL, Instituto Superior de Engenharia de  
+Lisboa - Polytechnic Institute of Lisbon, Rua Conselheiro  
+Emídio Navarro, 1959-007 Lisbon, Portugal
+
+J. de Brito (✉)  
+Department of Civil Engineering, Architecture and  
+Georesources, CERis-ICIST, Instituto Superior Técnico,  
+Universidade de Lisboa, Av. Rovisco Pais,  
+1049-001 Lisbon, Portugal  
+e-mail: jb@civil.ist.utl.pt
+
+mortar, and the corresponding increase of the volume of binder and additions, and from an adequate control of the aggregate's maximum size. Despite these reasons, technical, economic and even ecological (the use of resources to ensure a sustainable growth), for the use of larger quantities of additions, if these are too high, they can substantially affect SCC's durability. However, it is still possible to increase the amount of additions used, both in binary mixes of cement and one addition and in ternary mixes of cement and two additions. One can therefore combine the need to have a greater volume of ultrafine material in the SCC with the benefit of decreasing the total consumption of cement, which in the short term can be achieved by replacing the clinker and/or the cement itself with other materials, such as LF and FA. However, its applicability in higher amounts in binary and ternary mixes still remains to be demonstrated.
+
+An experimental programme to assess the durability of SCC produced with binary and ternary mixes with significant content of LF and FA was therefore devised. Eleven self-compacting mixes were produced using a mixer with a vertical axis. They comprised: one with cement (C) only; three with C + FA in 30, 60 and 70 % replacement by volume ( $f_{ad}$ ); three with C + LF in 30, 60 and 70 %  $f_{ad}$ ; and finally four with C + FA + LF in combinations of 10–20, 20–10, 20–40 and 40–20 %  $f_{ad}$ .
+
+This study focused on the main transport and degradation mechanisms, which were evaluated by means of SEM image analysis, chloride migration, electrical resistivity, and carbonation tests.
+
+A detailed evaluation of the fresh-state behaviour and the microstructure of these mixes can be found in [1].
+
+### 1.2 Influence of the ultrafine material, LF and FA, on the microstructure of concrete
+
+On the use of LF to partially replace cement in the production of SCC, Poppe and Schutter [2] mention an increase in the hydration reactions and the emergence of a third hydration peak. These phenomena occur even though LF is practically chemically inert and has no pozzolanic activity, i.e. it has an almost zero reaction both to the mixing water and the hydrated cement compounds. However, the use of LF may speed up cement hydration, acting as nucleation points for the precipitation of hydrated calcium silicates
+
+[3, 4]. By comparison with a concrete with equivalent binder content and without any type of addition, the effect mentioned, in a concrete with LF in substitution of cement, may cause a slight increase of mechanical strength at early ages. However, for the same examples, at older ages the partial replacement of cement with LF may cause a decrease in strength due to there being less of the most reactive component (cement) and more of a less reactive one (LF). The latter effect is usually called the dilution effect. Furthermore, the interaction between the calcium carbonate of the LF and the cement aluminates is known to favour the formation of more stable ettringite, which can lead to a slight increase of mechanical strength and decrease of permeability [3, 4]. However, this effect is strongly influenced by the replacement ratio of cement with LF. In SCC the use of LF as addition may still significantly help to improve some of its properties, such as increasing the cohesion of the paste (with a consequent decrease of the interstitial voids at the hardening stage) and reducing the water trapped within. It is known that the better size distribution of the ultrafine material in the mix means that a lower content of that fraction is needed to guarantee the adequate deformability of the SCC.
+
+Regarding SCC mixes using FA as addition, various authors report that the initial hardening period is delayed, the second hydration peak is smaller and, as with LF, a third peak emerges [2, 5–7]. In terms of pozzolanic activity, the production of compounds similar to hydrated calcium silicate from the hydration reactions of cement is mentioned [7, 8]. In other words, FA can react with the calcium oxide released during the hydration process of cement and form compounds similar to those produced by cement. This reaction is slow (the duration of this phase depends on the alkalinity of the water in the concrete pores and thus on the cement type used) and little hydration heat is produced during the process. In terms of the development of the microstructure of SCC with FA, an increase of the average size of the pores at early ages is expected [7, 9]. This leads to a better size distribution of these pores, as well as to an increase in the fine and ultrafine pores, associated with the longer hardening process for these concretes (longer curing time) [7, 9]. However, at older ages the volume of pores tends to decrease. Consequently, in the long term these mixes have lower permeability, which reduces the possibility of aggressive agents
+
+penetrating the concrete and lowers the risk of corrosion of the reinforcement [1].
+
+In ternary SCC mixes with cement, LF and FA, a synergy effect is expected to occur between these additions. FA is rich in aluminium oxides that will increase the aluminate content in the mix when they react. This effect favours the action/impact of LF on the formation of hydration products, because the beginning of the LF action is triggered by the reaction between  $\text{CaCO}_3$ ,  $\text{C}_3\text{A}$  and  $\text{H}_2\text{O}$  (calcium carbonate + tricalcium aluminate + water) [10]. If these additions are used in ternary mixes it is possible to have both higher mechanical strength and more favourable durability parameters from the early ages, with equally satisfactory long-term overall values being maintained.
+
+## 2 Experimental programme
+
+### 2.1 Materials and mix proportions
+
+The following materials were used:
+
+- One type of cement complying with NP EN 197-1 [11] (cement type I-42.5 R with specific gravity of 3.14), whose chemical composition and size distribution are provided in Tables 1 and 2, respectively;
+- Two mineral additions: fly ash (FA) complying with NP EN 450-1 [12] and NP EN 450-2 [13] with specific gravity of 2.30, and limestone filler (LF)
+
+**Table 1** Chemical composition of raw materials
+
+| Chemical composition of raw materials (%) <sup>a</sup> | CEM I | FA    | LF    |
+|--------------------------------------------------------|-------|-------|-------|
+| $\text{Al}_2\text{O}_3$                                | 5.24  | 24.7  | 0.13  |
+| $\text{CaCO}_3$                                        | –     | –     | 98.35 |
+| $\text{CaO}$                                           | 62.71 | 2.63  | 55.10 |
+| $\text{Cl}^-$                                          | 0.01  | <0.01 | –     |
+| $\text{Fe}_2\text{O}_3$                                | 3.17  | 5.40  | 0.03  |
+| $\text{K}_2\text{O}$                                   | –     | 1.112 | 0.016 |
+| $\text{MgO}$                                           | 2.23  | 1.01  | 0.40  |
+| $\text{Na}_2\text{O}$                                  | –     | 0.89  | –     |
+| $\text{SiO}_2$                                         | 19.59 | 54.70 | 0.30  |
+| $\text{SO}_3$                                          | 3.13  | 1.38  | –     |
+| $\text{TiO}_2$                                         | –     | –     | 0.007 |
+| Insoluble residue                                      | 1.37  | –     | –     |
+| Loss of ignition                                       | 2.94  | 5.10  | 43.80 |
+
+<sup>a</sup> The data in this table correspond to indicative values provided by the suppliers
+
+**Table 2** Size distribution of the raw materials
+
+| Particle size (microns) <sup>a</sup> | Passing (%) |     |     |
+|--------------------------------------|-------------|-----|-----|
+|                                      | CEM I       | FA  | LF  |
+| 1000                                 | 100         | 100 | 100 |
+| 100                                  | 98          | 96  | 60  |
+| 10                                   | 38          | 45  | 20  |
+| 1                                    | 5           | 2   | 0   |
+| 0.1                                  | 0           | 0   | 0   |
+
+<sup>a</sup> The data in this table correspond to indicative values provided by the producers
+
+complying with specification LNEC-E466 [14] with specific gravity of 2.72, whose chemical composition and size distribution are given in Tables 1 and 2, respectively;
+
+- Two limestone coarse aggregates complying with NP EN 12620 [15], gravel 1 with specific gravity of 2.59,  $D_{\max}$  of 11 mm and water absorption of 1.46 %, and gravel 2 with specific gravity of 2.64,  $D_{\max}$  of 20 mm and water absorption of 0.78 %;
+- Two siliceous sands complying with NP EN 12620 [15], one coarse (0/4) with specific gravity of 2.55, fineness modulus of 3.70 and water absorption of 1.10 % and one fine (0/1) with specific gravity of 2.58, fineness modulus of 2.03 and water absorption of 0.70 %;
+- A third-generation high-range/strong water-reducing admixture ( $S_p$ ) complying with NP EN 934-1 [16] and NP EN 934-2 [17] (a modified
+
+polycarboxylic high-range water-reducing admixture in liquid form with a density of 1.07);
+
+- Tap water complying with NP EN 1008 [18].
+
+To cover all the content alternatives used in the mixes and the analysis of the binary and ternary mixes of FA and LF, 11 SCC mixes were produced according to NP EN 206-9 [19]. These data are shown in Table 3.
+
+The change in the cement/mineral additions replacement ratio ( $f_{ad}$  by volume) was evaluated based on the following conditions: the volumetric ratio between mortar and coarse aggregate content ( $V_m/V_g = 2.625$ ), as well as the absolute volumes of coarse aggregate ( $V_g = 0.268 \text{ m}^3/\text{m}^3$ ) and mortar ( $V_m = 0.702 \text{ m}^3/\text{m}^3$ ), were kept constant; the volumetric ratio between the total powder content, cement and mineral admixtures, and fine aggregates in the mix ( $V_p/V_s = 0.80$ ) was kept constant; the volumetric ratio between water and fine material content in the mix ( $V_w/V_p$ ) and the percentile ratio in mass between the high-range water reducing admixture ( $S_p$ ) and the fine material content ( $S_p/p \%$ ) both varied depending on the water and  $S_p$  needed by each mix to achieve the self-capacity parameters specified by Nepomuceno and Oliveira [20] and Silva et al. [21].
+
+As a consequence of the option made, i.e. to analyse the variations in volume ( $f_{ad}$ ), some parameters necessarily present slight differences between the various mixes essentially due to the differences in the bulk density of the additions used. Furthermore, the water and  $S_p$  quantities are kept constant, varying in function of the self-compactability required for all the mixes, which contributes to the differences mentioned. Therefore, despite the  $V_p/V_s$  ratio being kept constant, one can see that, with the change in  $f_{ad}$ , the total absolute volumes, both of the fine materials and of the fine aggregates, vary, even if only slightly. The same happens with the ratio, in mass, of the water and the fine materials quantities in the mix (W/VM).
+
+The mentioned variations of the values of some parameters and consequently the slight differences between the studied mixes are a direct consequence of the methodology adopted, which is considered necessary to obtain SCC.
+
+Thus, the analysis of the consequences of the variation of the  $f_{ad}$  values on the behaviour of SCC in the hardened state, presented in Sect. 3, will always, implicitly, take into consideration, the variations of the composition mentioned in the previous points.
+
+### 2.2 Test methods and preparation of samples
+
+The samples subjected to scanning electron microscopy (SEM) by secondary electron imaging were moulded in  $\phi 100 \times 200 \text{ mm}$  cylinders that were kept in a dry chamber at  $20 \text{ }^\circ\text{C}$  and 50 % relative humidity until test age, in this case 91 days. The samples were then removed from the chamber and fractured by impact, to an approximate size of  $25 \times 25 \text{ mm}$  to obtain representative sections suitable for the size of the samples holder. The samples were then immersed in ethylic alcohol and stored for at least 72 h to stop the hydration and drying by solvent replacement, according to Beaudoin and Marchand [22]. To prepare for SEM visualization in secondary electron mode, the surface to be analysed was sputtered with gold to improve its conductivity. A Jeol JSM-7001F microscope coupled with an EDS Inca PentaFETx3 depth-gauge, from Oxford Instruments, was used.
+
+The test procedure used to determine the chloride diffusion coefficient was the one described in NT Build 492 [23], specification LNEC-E463 [24] and Luping et al. [25]. For this, three 100 mm diameter and 50 mm thick cylindrical specimens were used per mix and age studied. After an appropriate period of wet curing (ambient temperature of  $20 \pm 2 \text{ }^\circ\text{C}$  and more than 95 % RH), the specimens were preconditioned under vacuum and immersed in a saturated calcium hydroxide ( $\text{Ca}(\text{OH})_2$ ) solution prepared with distilled water. Afterwards, the specimens were connected to a rubber sleeve in order to contain the anodic solution of sodium hydroxide prepared with distilled water ( $\text{NaOH} 0.3 \text{ N}$ ), without chlorides (Fig. 1). The rubber sleeve, with the specimen properly sealed according to NT Build 492 [23], specification LNEC-E463 [24] and Luping et al. [25], was inserted in the sodium chloride catholyte solution (10 % NaCl by mass in tap water). Then, an electric potential (according to point 6.4.4 in specification NT Build 492 [23] or LNEC-E463 [24]) was applied via the stainless steel plates on the top of the specimens, which forced the transportation of the chloride ions through the specimen, by migration. After a given test period, the specimen was broken by axial splitting and the rectangular sections obtained were sprayed with a silver nitrate solution ( $\text{AgNO}_3 0.1 \text{ N}$ ). The penetration depth was measured based on the visible white silver chloride precipitation. Using the penetration depth measurement performed as well
+
+**Table 3** Mix proportions and basic properties of SCC
+
+| Mix proportions                                                                 | SCC1.100C     | SCC2.30LF | SCC2.60LF | SCC2.70LF | SCC3.30FA | SCC3.60FA | SCC3.70FA | SCC4.10FA20LF |               |
+|---------------------------------------------------------------------------------|---------------|-----------|-----------|-----------|-----------|-----------|-----------|---------------|---------------|
+| CEM I 42.5 R (kg/m <sup>3</sup> )                                               | 707           | 512       | 297       | 222       | 503       | 290       | 218       | 506           |               |
+| Fly ash (kg/m <sup>3</sup> )                                                    | –             | –         | –         | –         | 158       | 318       | 373       | 53            |               |
+| Limestone filler (kg/m <sup>3</sup> )                                           | –             | 190       | 386       | 449       | –         | –         | –         | 125           |               |
+| Superplasticizer (kg/m <sup>3</sup> )                                           | 7             | 5         | 3         | 3         | 5         | 4         | 3         | 5             |               |
+| Water (l/m <sup>3</sup> )                                                       | 189           | 175       | 168       | 170       | 183       | 180       | 178       | 180           |               |
+| Fine aggregate <sub>0/1</sub> (kg/m <sup>3</sup> )                              | 436           | 450       | 457       | 456       | 443       | 447       | 448       | 446           |               |
+| Fine aggregate <sub>0/4</sub> (kg/m <sup>3</sup> )                              | 287           | 297       | 301       | 300       | 292       | 294       | 295       | 294           |               |
+| Coarse aggregate <sub>1</sub> (kg/m <sup>3</sup> )                              | 417           | 417       | 417       | 417       | 417       | 417       | 417       | 417           |               |
+| Coarse aggregate <sub>2</sub> (kg/m <sup>3</sup> )                              | 283           | 283       | 283       | 283       | 283       | 283       | 283       | 283           |               |
+| W/C (–)                                                                         | 0.27          | 0.34      | 0.57      | 0.76      | 0.36      | 0.62      | 0.82      | 0.36          |               |
+| W/CM (–)                                                                        | 0.27          | 0.34      | 0.57      | 0.76      | 0.28      | 0.30      | 0.30      | 0.32          |               |
+| W/FM (–)                                                                        | 0.27          | 0.25      | 0.25      | 0.25      | 0.28      | 0.30      | 0.30      | 0.26          |               |
+| Basic properties                                                                |               |           |           |           |           |           |           |               |               |
+| Slump flow (mm)                                                                 | 770           | 710       | 710       | 680       | 680       | 670       | 660       | 780           |               |
+| V-funnel (s)                                                                    | 9.3           | 10.3      | 9.1       | 9.9       | 7.3       | 8.4       | 8.6       | 9.3           |               |
+| L-box (–)                                                                       | 0.91          | 0.89      | 0.85      | 0.82      | 0.84      | 0.81      | 0.79      | 0.91          |               |
+| Sieve segregation (%)                                                           | 20            | 18        | 20        | 20        | 17        | 17        | 15        | 13            |               |
+| $f_{cm,7\text{ days}}$ (MPa)                                                    | 64.6          | 66.7      | 38.5      | 26.4      | 58.8      | 34.4      | 21.6      | 60.7          |               |
+| $f_{cm,28\text{ days}}$ (MPa)                                                   | 83.6          | 70.1      | 42.3      | 30.5      | 68.4      | 54.0      | 35.3      | 63.4          |               |
+| $f_{cm,91\text{ days}}$ (MPa)                                                   | 85.5          | 70.0      | 42.8      | 32.6      | 71.7      | 62.5      | 48.9      | 70.4          |               |
+| $f_{cm,182\text{ days}}$ (MPa)                                                  | 88.2          | 74.1      | 49.2      | 35.5      | 69.5      | 59.9      | 49.6      | 71.1          |               |
+| Capillary absorption coefficient (Abs Coef) ( $10^{-3}$ mm/min <sup>0.5</sup> ) |               |           |           |           |           |           |           |               |               |
+| 28 days                                                                         | 93            | 112       | 141       | 184       | 111       | 137       | 166       | 73            |               |
+| 91 days                                                                         | 71            | 86        | 96        | 115       | 64        | 107       | 108       | 68            |               |
+| 182 days                                                                        | 62            | 81        | 75        | 101       | 36        | 49        | 96        | 57            |               |
+| Mix proportions                                                                 | SCC5.20FA40LF |           |           |           |           |           |           |               | SCC5.40FA20LF |
+| CEM I 42.5 R (kg/m <sup>3</sup> )                                               | 506           |           |           |           |           |           |           |               | 293           |
+| Fly ash (kg/m <sup>3</sup> )                                                    | 106           |           |           |           |           |           |           |               | 215           |
+| Limestone filler (kg/m <sup>3</sup> )                                           | 63            |           |           |           |           |           |           |               | 127           |
+| Superplasticizer (kg/m <sup>3</sup> )                                           | 5             |           |           |           |           |           |           |               | 3             |
+| Water (l/m <sup>3</sup> )                                                       | 180           |           |           |           |           |           |           |               | 175           |
+| Fine aggregate <sub>0/1</sub> (kg/m <sup>3</sup> )                              | 446           |           |           |           |           |           |           |               | 451           |
+
+**Table 3** continued
+
+| Mix proportions                                                                 | SCC4.20FA10LF | SCC5.20FA40LF | SCC5.40FA20LF |
+|---------------------------------------------------------------------------------|---------------|---------------|---------------|
+| Fine aggregate <sub>0/4</sub> (kg/m <sup>3</sup> )                              | 294           | 301           | 297           |
+| Coarse aggregate <sub>1</sub> (kg/m <sup>3</sup> )                              | 417           | 417           | 417           |
+| Coarse aggregate <sub>2</sub> (kg/m <sup>3</sup> )                              | 283           | 283           | 283           |
+| W/C (-)                                                                         | 0.36          | 0.57          | 0.60          |
+| W/CM (-)                                                                        | 0.29          | 0.41          | 0.35          |
+| W/FM (-)                                                                        | 0.27          | 0.25          | 0.28          |
+| Basic properties                                                                |               |               |               |
+| Slump flow (mm)                                                                 | 740           | 690           | 650           |
+| V-funnel (s)                                                                    | 10.8          | 9.1           | 10.0          |
+| L-box (-)                                                                       | 0.90          | 0.89          | 0.83          |
+| Sieve segregation (%)                                                           | 15            | 12            | 8             |
+| $f_{cm,7\text{ days}}$ (MPa)                                                    | 62.7          | 32.6          | 31.6          |
+| $f_{cm,28\text{ days}}$ (MPa)                                                   | 70.9          | 47.8          | 49.1          |
+| $f_{cm,91\text{ days}}$ (MPa)                                                   | 75.8          | 57.9          | 56.9          |
+| $f_{cm,182\text{ days}}$ (MPa)                                                  | 74.7          | 59.9          | 55.9          |
+| Capillary absorption coefficient (Abs Coef) ( $10^{-3}$ mm/min <sup>0.5</sup> ) |               |               |               |
+| 28 days                                                                         | 93            | 88            | 95            |
+| 91 days                                                                         | 72            | 76            | 84            |
+| 182 days                                                                        | 55            | 51            | 74            |
+
+![Springer logo](bdc6095967437c168a3f2a4ff8ca38bd_img.jpg)
+
+Springer logo
+
+![Figure 1: (a) Migration test setup and (b) Electrical resistivity setup. (a) shows a cross-section of the migration test setup with labels a-h. (b) shows the electrical resistivity setup with a specimen, a power supply, and a multimeter.](1dba94e9a65ea5fbd805e44a5a2c8cd5_img.jpg)
+
+Figure 1(a) is a schematic diagram of a migration test setup. It shows a vertical plastic box (h) containing a specimen (d) on a plastic support (g). The specimen is immersed in an electrolyte (e). An anode (c) and a cathode (f) are placed on either side of the specimen. A rubber sleeve (a) is used to seal the setup. Arrows indicate the direction of chloride ion migration. Labels a-h correspond to: a. Rubber sleeve, b. Anolyte, c. Anode, d. Specimen, e. Catholyte, f. Cathode, g. Plastic support, h. Plastic box. Figure 1(b) is a photograph of the electrical resistivity setup. It shows a cylindrical specimen (a concrete core) placed on a base, with wires connected to a power supply (left) and a digital multimeter (right). The power supply is set to 60V DC. The multimeter is set to measure current (mA).
+
+Figure 1: (a) Migration test setup and (b) Electrical resistivity setup. (a) shows a cross-section of the migration test setup with labels a-h. (b) shows the electrical resistivity setup with a specimen, a power supply, and a multimeter.
+
+**Fig. 1** **a** Migration test setup [23, 24] and **b** Electrical resistivity setup
+
+as other parameters, it was possible to calculate the chloride ( $D_{nssm}$ ) diffusion coefficient in non-stationary regime from the simplified Eq. (1) in which:  $D_{nssm}$  is the non-steady-state migration coefficient ( $\times 10^{-12} \text{ m}^2/\text{s}$ );  $U$  is the absolute value of the applied voltage (V);  $T$  is the average value of the initial and final temperatures in the anolyte solution ( $^{\circ}\text{C}$ );  $L$  is the thickness of the specimen (mm);  $x_d$  is the average value of the penetration depths (mm);  $t$  is the test duration (h).
+
+$$D_{nssm} = \frac{0.0239 (273 + T)L}{(U - 2)t} \left( x_d - 0.0238 \sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right) \quad (1)$$
+
+The test procedure to determine the electrical resistivity is presented in Luping et al. [25], in the proposal of European norm EU-Project CHLORTEST (EU funded research Project under 5FP GROWTH programme) [26], in the manual for inspecting, evaluating and diagnosing corrosion in reinforced concrete structures DURAR [27] and in the technical recommendation RILEM TC-154 EMC [28]. This test was performed at 28, 91 and 182 days.
+
+Cylindrical moulds 100 mm diameter and 200 mm thick were used, from which three  $\phi 100 \times 50$  mm specimens were cut, per mix and test age (cutting approximately 20–25 mm from each top). After the appropriate period of wet curing ( $20 \pm 2 \text{ }^{\circ}\text{C}$  and  $\text{RH} \ge 95 \text{ \%}$ ), the specimens were preconditioned under vacuum and immersed in distilled water.
+
+Later, the saturated  $\phi 100 \times 50$  mm specimens (from whose surface the excess water had been removed) were placed between two copper plates lined with two sponges moistened with water and compressed with a 2 kg weight (Fig. 1). Next, as seen in Fig. 1, a 60 volt electric potential (dc) was applied through the copper plates and the electrical current that crossed the specimen was recorded.
+
+Based on the current measured on the applied electrical potential, on the specimen's dimensions and on the weighing of the sponges electrical resistance, it is possible to calculate the electrical resistivity from Eq. (2), in which:  $\rho$  is the concrete's electrical resistivity ( $\Omega \text{ m}$ );  $U$  is the applied voltage (V);  $I$  is the current intensity (A);  $A$  is the top area of the specimen ( $\text{m}^2$ );  $L$  is the length of the specimen (m).
+
+$$\rho = \frac{U}{I} \times \frac{A}{L} \quad (2)$$
+
+Specification LNEC-E391 [29] and recommendation RILEM CPC-18 [30] were used to determine the carbonation resistance. A 100 mm diameter and approximately 50 mm thick sample of each SCC mix was tested at each of the four ages (7, 28, 91 and 182 days of exposure in the  $\text{CO}_2$  chamber). All the specimens tested were subjected to wet curing by immersion in water at  $20 \pm 2 \text{ }^{\circ}\text{C}$  until 14 days prior to the start of the test, i.e. placing in the carbonation chamber. At that time, the specimens were sectioned and their tops protected with an insulating coating. Then, the specimens were conditioned at  $20 \pm 2 \text{ }^{\circ}\text{C}$
+
+and 50 % RH until they were placed in the carbonation chamber (28 days). The chamber had  $5 \pm 1$  % of  $\text{CO}_2$ , at  $60 \pm 5$  % RH and  $23 \pm 3$  °C. After 7, 28, 91 and 182 days of exposure to these conditions the specimens were removed from the chamber, sectioned and the carbonation depth was measured using a colorimetric method (with phenolphthalein at 0.1 %).
+
+Due to the extension of the experimental campaign, all parameters related to porosity and microstructure are presented in detail in Silva and de Brito [1, 31].
+
+## 3 Results and discussion
+
+### 3.1 SEM image analysis
+
+The images collected in secondary electron mode (Figs. 2, 3, 4, 5, 6) allow examination and characterization of the crystallization products on the fracture surfaces, as well as analysis of their scale and morphology. This technique is very useful for analysis of the initial stages of the hydration process, when the cement paste has a voids content where the hydration products take shape and develop and can be studied more easily. At older ages these voids are fewer due to clogging with the various hydration products. Under these conditions the crystals of hydration products, already well-shaped, can only be seen in certain areas such as cracks and voids or where there is great porosity. However, the analysis of images in secondary electron mode at older ages may provide some data on the paste uniformity, the aggregate–paste interface, the porous structure and the degree of paste hydration.
+
+In larger voids and pores where there are fewer space restrictions, euhedral shapes can be seen, i.e. well-shaped crystals with clear and easily recognizable facets. Figures 3b, 4b shows larger pores with faceted hexagonal calcium hydroxide (CH) crystals, as well as acicular hydrated aluminates (ettringite) crystals. Figure 5b shows well-shaped ettringite, calcium hydroxide and non-hydrated cement crystals inside a large pore.
+
+The crystals in smaller pores are less visible and harder to identify, tending to be subhedral to anhedral. In these spaces, as seen in Figs. 4a, 5a, it is possible to identify agglomerates of elements with a more fibrous matrix, i.e. hydrated calcium silicates (C–S–H) and shapes with more facets of CH.
+
+The SEM (secondary electron mode) analysis of the mixes produced concentrated on the microstructure (possible to observe with this type of images) of the aggregate–paste interface and the paste matrix. It was found that the SCC1.100C mix (Fig. 2) had the most dense, most homogeneous and least porous paste (including the interface area) microstructure, practically without any large voids such as are easily seen, for example, in the images of the SCC3.FA mixes. There is minimal micro-cracking of the paste matrix in the SCC1.100C mix which, when greatly amplified, extends into the aggregates (Fig. 2b). Large voids, larger than approximately 10  $\mu\text{m}$ , are scarce, unlike in the SCC3.FA mixes, for example. Figure 2 also shows that there is no difference in terms of density and porosity between the interface area and the rest of the paste matrix.
+
+The SCC2.LF mixes (Fig. 3) have a dense microstructure with few pores, and even fewer larger
+
+![Figure 2: Two secondary electron micrographs (SEM) of SCC1.100C mix at 91 days. (a) shows the interfacial transition zone (ITZ) between the aggregate and the paste matrix, with a 50 µm scale bar. (b) shows a fracture propagation through the paste matrix with a 10 µm scale bar.](bfeb269e87832e1443c8d017e685dbc8_img.jpg)
+
+Figure 2: Two secondary electron micrographs (SEM) of SCC1.100C mix at 91 days. (a) shows the interfacial transition zone (ITZ) between the aggregate and the paste matrix, with a 50 µm scale bar. (b) shows a fracture propagation through the paste matrix with a 10 µm scale bar.
+
+**Fig. 2** **a** Interfacial transition zone in SCC1.100C ( $\times 1500$ ) and **b** secondary electron image showing typical fracture propagation through the paste of SCC1.100C (4 kx)
+
+![Figure 3: Scanning electron micrographs of SCC2.30LF and SCC2.70LF at 91 days. (a) shows the interfacial transition zone (ITZ) between aggregate and matrix at 1500x magnification. (b) shows ettringite and CH (calcium hydroxide) concealed in a pore of SCC2.70LF at 4x magnification.](0ba998c66ef6a980bac9c0c12e9452bf_img.jpg)
+
+Figure 3: Scanning electron micrographs of SCC2.30LF and SCC2.70LF at 91 days. (a) shows the interfacial transition zone (ITZ) between aggregate and matrix at 1500x magnification. (b) shows ettringite and CH (calcium hydroxide) concealed in a pore of SCC2.70LF at 4x magnification.
+
+**Fig. 3** **a** Interfacial transition zone in SCC2.30LF ( $\times 1500$ ) and **b** secondary electron image showing ettringite and CH concealed in a pore of SCC2.70LF (4 kx)
+
+![Figure 4: Scanning electron micrographs of SCC3.60FA at 91 days. (a) shows the pore structure with a perimeter of C-S-H at 10x magnification. (b) shows ettringite concealed in a pore of SCC3.60FA at 4x magnification.](a86610f7a0e579fec9f34dea52fa088b_img.jpg)
+
+Figure 4: Scanning electron micrographs of SCC3.60FA at 91 days. (a) shows the pore structure with a perimeter of C-S-H at 10x magnification. (b) shows ettringite concealed in a pore of SCC3.60FA at 4x magnification.
+
+**Fig. 4** **a** SCC3.60FA (10 kx) pore structure with a perimeter consisting of a layer of C–S–H and **b** secondary electron image showing ettringite concealed in a pore of SCC3.60FA (4 kx)
+
+![Figure 5: Scanning electron micrographs of SCC4.10FA20LF and SCC4.20FA10LF at 91 days. (a) shows ettringite and other reaction products concealed in a pore of SCC4.10FA20LF at 8x magnification. (b) shows agglomerates of elements with a more fibrous matrix concealed in pores of SCC4.20FA10LF at 8x magnification.](3e513f3d2635342934cf8ad226cfa879_img.jpg)
+
+Figure 5: Scanning electron micrographs of SCC4.10FA20LF and SCC4.20FA10LF at 91 days. (a) shows ettringite and other reaction products concealed in a pore of SCC4.10FA20LF at 8x magnification. (b) shows agglomerates of elements with a more fibrous matrix concealed in pores of SCC4.20FA10LF at 8x magnification.
+
+**Fig. 5** **a** Secondary electron image showing ettringite and other reaction products concealed in a pore of SCC4.10FA20LF (8 kx) and **b** agglomerates of elements with a more fibrous matrix concealed in pores of SCC4.20FA10LF (8 kx)
+
+voids. As the  $f_{ad}$  value increases, the voids volume also increases, albeit still smaller than approximately  $10\ \mu\text{m}$ . In these mixes the paste matrix shows some micro-cracking. However, as seen in the SCC1.100C mix, the interface area does not differ from the rest of the paste (Fig. 3). The SCC2.LF mixes show a more
+
+irregular pore structure, with a less defined shape when compared for example with the SCC3.FA mixes, whose pores are clearly delimited by a more defined “frontier line” (Fig. 4a), with a more regular perimeter made of a limited layer of C–S–H, as seen in some of the images.
+
+![Figure 6: Scanning electron micrographs (SEM) of concrete microstructures. (a) 91 days: Shows a cenosphere (large, hollow sphere) and the interfacial transition zone (ITZ) between the cenosphere and the surrounding matrix. (b) 91 days: Shows the surface of particles with capillary pores. Both images include a 10 µm scale bar.](349ca0a6a9c2e2651a4deeeaf8be6da1_img.jpg)
+
+Figure 6: Scanning electron micrographs (SEM) of concrete microstructures. (a) 91 days: Shows a cenosphere (large, hollow sphere) and the interfacial transition zone (ITZ) between the cenosphere and the surrounding matrix. (b) 91 days: Shows the surface of particles with capillary pores. Both images include a 10 µm scale bar.
+
+**Fig. 6** **a** Interfacial transition zone in SCC5.20FA40LF (4 kx) and **b** surface of particles showing interface between paste and aggregates in SCC5.40FA20LF (4 kx)
+
+The pores with a more irregular shape and associated with the SCC2.LF mixes, may be correlated with spaces that were originally filled with water and which, after the drying process, are usually referred to as capillary pores. The more regular shaped pores, apparently delimited by a well-defined perimeter and associated with the SCC3.FA mixes, are more associated with less accessible hydration pores than with a fluid continuous phase arising from the capillary pores. Similar observations are reported by Diamond [32, 33] and may be confirmed for example by the results of the water absorption by capillarity [1].
+
+The images for the SCC3.FA mixes show a clear difference from the other mixes (SCC1.100C and SCC2.LF), as well as within the FA mixes, due to the variation of  $f_{ad}$ . Therefore, the differences in terms of porosity noted in the previous paragraph remain and a greater micro-cracking of the paste matrix emerges in the SCC3.FA mixes. While in the SCC2.LF mixes the differences between the  $f_{ad}$  levels are minimal, in the SCC3.FA mixes there is a significant difference between the  $f_{ad}$  of 30 % and the rest. Both the observed porosity and the micro-cracking increase significantly in the mixes with  $f_{ad}$  of 60 and 70 %. The SCC3.30FA mix shows some micro-cracking but the aggregate–paste transition zone is the same as the remaining paste matrix. In the SCC3.60FA and SCC3.70FA mixes there is greater micro-cracking and a clear micro-crack along the aggregate–paste interface. Generally, the microstructure of the SCC3.FA mixes (Fig. 3) is apparently less “cavernous” than that of the SCC1.100C and SCC2.LF mixes, especially SCC3.60FA and SCC3.70FA.
+
+The microstructure of the SCC4 and SCC5 ternary mixes (Figs. 4, 5) is similar to that of the SCC2.LF mixes, i.e. dense and with an aggregate–paste interface area indistinguishable from the remaining paste matrix. However, they have a porous structure and some micro-cracking, somewhat similar to the SCC3.FA mixes, mostly the ternary mixes with higher FA content. But there is no regular micro-cracking in the aggregate–paste interface area of the SCC4 and SCC5 mixes, as there is in the SCC3.FA mixes.
+
+### 3.2 Chloride migration test
+
+A preliminary analysis of the results (Fig. 7) shows that chloride penetration resistance is strongly influenced by the use of mineral additions in SCC production and by their type. This can be seen in the values of SCC3.FA, which are significantly lower than those of SCC2.LF. These results confirm the one mentioned, for example, by Zhu and Bartos [34] and Audenaert et al. [35]. A comparison of all these results shows that the use of FA may result in greater resistance to chloride penetration when compared to concrete produced with cement only or with cement and LF. Zhu and Bartos [34] state that the observed increased resistance to chloride penetration due to the incorporation of FA may result from the chloride ions passage by diffusion being more difficult or even blocked, since the rounder FA particles contribute significantly to the improved capacity both of the SCC paste matrix and of the ITZ around the coarser aggregates.
+
+Regarding the  $D_{nssm}$  variation with age and the  $f_{ad}$  value, for SCC2.LF mixes the differences decrease
+
+**Fig. 7** Results of the chloride non-steady-state migration coefficient ( $D_{nssm}$ )
+
+![Bar chart showing the chloride non-steady-state migration coefficient (D_nssm) in units of 10^-12 m^2/s for various concrete mixes at 28, 91, and 182 days. The y-axis ranges from 0 to 55. The x-axis shows three time points: 28 days, 91 days, and 182 days. The legend lists 12 mixes: SCC1.100C, SCC2.30LF, SCC2.60LF, SCC2.70LF, SCC3.30FA, SCC3.60FA, SCC3.70FA, SCC4.10FA20LF, SCC4.20FA10LF, SCC5.20FA40LF, and SCC5.40FA20LF. SCC2.70LF consistently shows the highest values, while SCC5.40FA20LF shows the lowest.](ff2492be4fa814905acbad18f261b8a5_img.jpg)
+
+| Mix           | 28 days ( $10^{-12} \text{ m}^2/\text{s}$ ) | 91 days ( $10^{-12} \text{ m}^2/\text{s}$ ) | 182 days ( $10^{-12} \text{ m}^2/\text{s}$ ) |
+|---------------|---------------------------------------------|---------------------------------------------|----------------------------------------------|
+| SCC1.100C     | 7.5                                         | 6.5                                         | 5.5                                          |
+| SCC2.30LF     | 12.5                                        | 8.5                                         | 7.5                                          |
+| SCC2.60LF     | 28.5                                        | 22.5                                        | 21.5                                         |
+| SCC2.70LF     | 48.5                                        | 42.5                                        | 37.5                                         |
+| SCC3.30FA     | 6.5                                         | 4.5                                         | 2.5                                          |
+| SCC3.60FA     | 12.5                                        | 11.5                                        | 10.5                                         |
+| SCC3.70FA     | 23.5                                        | 7.5                                         | 6.5                                          |
+| SCC4.10FA20LF | 10.5                                        | 3.5                                         | 2.5                                          |
+| SCC4.20FA10LF | 14.5                                        | 3.5                                         | 2.5                                          |
+| SCC5.20FA40LF | 15.5                                        | 8.5                                         | 5.5                                          |
+| SCC5.40FA20LF | 8.5                                         | 4.5                                         | 3.5                                          |
+
+Bar chart showing the chloride non-steady-state migration coefficient (D\_nssm) in units of 10^-12 m^2/s for various concrete mixes at 28, 91, and 182 days. The y-axis ranges from 0 to 55. The x-axis shows three time points: 28 days, 91 days, and 182 days. The legend lists 12 mixes: SCC1.100C, SCC2.30LF, SCC2.60LF, SCC2.70LF, SCC3.30FA, SCC3.60FA, SCC3.70FA, SCC4.10FA20LF, SCC4.20FA10LF, SCC5.20FA40LF, and SCC5.40FA20LF. SCC2.70LF consistently shows the highest values, while SCC5.40FA20LF shows the lowest.
+
+significantly with age, i.e. for all values of  $f_{ad}$  the variation from 91 days to 182 days is negligible.
+
+This is not true for the SCC3.FA mixes. For them, there is a small decrease at 91 days in the  $D_{nssm}$  value with the increase of  $f_{ad}$  to 60 %. This tends to stabilize, especially for values of  $f_{ad}$  of 60 % at 182 days. For  $f_{ad}$  of 70 %, the value of  $D_{nssm}$  tends to increase though it is still significantly below the figure obtained for the SCC2.LF mixes.
+
+Figure 7 shows there is a consistent trend in the variation of  $D_{nssm}$  with age and with the  $f_{ad}$  used. These results also agree with those obtained by the other authors mentioned. The best behaviour at all ages is exhibited by the mix with 30 % FA (SCC3.30FA) relative to all the mixes produced (except SCC2.60FA, which shows a slightly lower  $D_{nssm}$  at 91 days).
+
+Figure 7 shows that the ternary mixes have a very satisfactory behaviour compared to the rest. The behaviour of SCC5.40FA20LF at early ages stands out, with  $D_{nssm}$  27.6 % lower than SCC3.60FA (both with total  $f_{ad}$  of 60 %). This difference  $f_{ad}$ es as age increases, though keeping small values of the migration coefficients for both SCC. At 28 days the ternary mix SCC4.20FA10LF (with total  $f_{ad}$  of 30 %) has a value of  $D_{nssm}$  that is only about 3.3 % different from that of SCC3.30FA. At 182 days, this difference has increased to approximately 50 %, but it is still the lowest value for the ternary mixes at that age.
+
+Next, possible correlations between the chloride non-steady-state migration coefficient ( $D_{nssm}$ ) and the capillary absorption coefficient (Abs Coef) are analysed. The water absorption by capillarity results of the mixes are discussed in Silva and de Brito [1], and Table 3 summarises them. Figure 8, without the
+
+ternary mixes, shows that there is generally a weak correlation between these two parameters. In the binary mixes the correlation coefficients were relatively low, around 0.60, and only the 91-day (SCC2.LF mixes) and 182-day (SCC3.FA mixes) results yield correlation values above 0.80. However, Fig. 8 clearly shows the influence of LF and FA on the diffusion and capillary transport mechanisms. In the binary mixes with LF there is a more constant trend between the ages studied and a more marked evolution of the diffusion coefficient relative to capillary absorption. The binary mixes with FA show a clearly distinct behaviour in that the evolution trend between ages is not constant. At 28 days, the mixes with FA have a similar behaviour to those with LF. However, the mechanisms' evolution is practically proportional in the other ages.
+
+Lastly, comparing the results obtained in our work with the reference values regarding the composition limits established for the XS environmental exposure classes of the E 464 specification [36] in reference to NP EN 206-1 [37], determined by Silva and de Brito [38], it can be stated that, with the exceptions of SCC2 with LF and SCC3 70FA, all the SCC produced are within the specified limits, both for the XS1 and 2 classes and for the XS3. The reference results presented by Silva and de Brito [38] vary, at 28 days of age, between  $18.6 \times 10^{-12} \text{ m}^2/\text{s}$  for the XS1 and XS2 mixes and  $16.6 \times 10^{-12} \text{ m}^2/\text{s}$  for the XS3 mixes. At the 182 days, they vary between  $6.8 \times 10^{-12}$  and  $6.4 \times 10^{-12} \text{ m}^2/\text{s}$ , also for XS1 and XS2 and XS3 respectively. It is stressed that, as for the SCC mixes, the migration coefficients for the reference concretes decreased significantly with age.
+
+![Figure 8: Two scatter plots showing the relationship between the chloride non-steady-state migration coefficient (D_nssm) and the capillary absorption coefficient (Abs Coef) for binary mixtures. The left plot shows SCC2.LF mixtures (28, 91, 182 days) with R^2 values of 0.580, 0.891, and 0.674 respectively. The right plot shows SCC3.FA mixtures (28, 91, 182 days) with R^2 values of 0.616, 0.853, and 0.853 respectively. Both plots show a positive correlation between D_nssm and Abs Coef.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+Figure 8: Two scatter plots showing the relationship between the chloride non-steady-state migration coefficient (D\_nssm) and the capillary absorption coefficient (Abs Coef) for binary mixtures. The left plot shows SCC2.LF mixtures (28, 91, 182 days) with R^2 values of 0.580, 0.891, and 0.674 respectively. The right plot shows SCC3.FA mixtures (28, 91, 182 days) with R^2 values of 0.616, 0.853, and 0.853 respectively. Both plots show a positive correlation between D\_nssm and Abs Coef.
+
+**Fig. 8** Relationship between the chloride non-steady-state migration coefficient ( $D_{nssm}$ ) and the capillary absorption coefficient (Abs Coef) for binary mixtures
+
+### 3.3 Electrical resistivity
+
+The average values for electrical resistivity for the ages studied are presented in Fig. 9. Contrary to the chloride migration coefficient, the binary mixes show a significantly distinct behaviour, not only compared with each other, but also in their evolution over time. The use of FA is clearly favourable to increasing the SCC's electrical resistivity, which can be confirmed in both the binary and ternary mixes.
+
+The SCC1.100C and SCC.LF mixes have the lowest values of electrical resistivity and no significant evolution over time. The SCC.FA mixes, however, show a very significant evolution over time (e.g. the electrical resistivity of SCC3.30FA increased 9.92 times between 28 and 182 days). Still concerning the SCC.FA mixes, at 28 days the values for different  $f_{ad}$  are practically constant, while as age increases one can
+
+see a clear distinction between them, i.e. an increase of electrical resistivity with the decrease in the  $f_{ad}$  value.
+
+The ternary mixes show a more constant evolution, as a function of both the curing period and the  $f_{ad}$  value. SCC5.40FA20LF (total  $f_{ad}$  of 60 %) shows an excellent compromise between the evolution of electrical resistivity and its value at early ages. Analysing the results of the ternary mixes, one can see that the value of electrical resistivity also appears to be strongly affected by the addition of FA. The presence of LF in these mixes has practically no consequences when one compares, for example, the SCC4.20FA10LF and SCC5.20FA40LF mixes.
+
+Comparing the results presented here for the binary mixes with FA with those obtained by Dinakar et al. [39] (in mixes with 30, 50 and 70 % FA), a similar scatter of results is observed, despite the difference in terms of order of magnitude. The evolution of electrical
+
+**Fig. 9** Electrical resistivity for all mixes
+
+![Figure 9: Bar chart showing Electrical resistivity (Ω.m) for all mixes at 28 days, 91 days, and 182 days. The mixes are SCC1.100C, SCC2.30LF, SCC2.60LF, SCC2.70LF, SCC3.30FA, SCC3.60FA, SCC3.70FA, SCC4.10FA20LF, SCC4.20FA10LF, SCC5.20FA40LF, and SCC5.40FA20LF. The chart shows that electrical resistivity increases significantly with age and decreases with the addition of fly ash (FA).](c8cbc7250125f5d48395f1885ef248d9_img.jpg)
+
+| Mix           | 28 days (Ω.m) | 91 days (Ω.m) | 182 days (Ω.m) |
+|---------------|---------------|---------------|----------------|
+| SCC1.100C     | ~40           | ~90           | ~650           |
+| SCC2.30LF     | ~40           | ~60           | ~120           |
+| SCC2.60LF     | ~40           | ~70           | ~100           |
+| SCC2.70LF     | ~40           | ~80           | ~110           |
+| SCC3.30FA     | ~70           | ~280          | ~350           |
+| SCC3.60FA     | ~70           | ~300          | ~520           |
+| SCC3.70FA     | ~70           | ~180          | ~340           |
+| SCC4.10FA20LF | ~40           | ~120          | ~150           |
+| SCC4.20FA10LF | ~40           | ~200          | ~290           |
+| SCC5.20FA40LF | ~40           | ~100          | ~290           |
+| SCC5.40FA20LF | ~40           | ~120          | ~450           |
+
+Figure 9: Bar chart showing Electrical resistivity (Ω.m) for all mixes at 28 days, 91 days, and 182 days. The mixes are SCC1.100C, SCC2.30LF, SCC2.60LF, SCC2.70LF, SCC3.30FA, SCC3.60FA, SCC3.70FA, SCC4.10FA20LF, SCC4.20FA10LF, SCC5.20FA40LF, and SCC5.40FA20LF. The chart shows that electrical resistivity increases significantly with age and decreases with the addition of fly ash (FA).
+
+resistivity over time in the binary mixes with FA is confirmed in the work of Sengul and Gjørv [40] and Hornbostel et al. [41].
+
+The results for binary mixes (with 20, 40 and 60 % FA) reported by Gesoglu et al. [41] at 90 days of curing show less scatter and a lower order of magnitude compared to our results and those of Dinakar et al. [39]. The main differences are associated with the evolution of electrical resistivity and the variation of  $f_{ad}$  in the binary mixes with FA for longer curing periods, in particularly 182 days. At 182 days the binary mixes of FA in our work had a maximum value of electrical resistivity for  $f_{ad}$  30 %, but Dinakar et al. [39] report a monotonic increase of the value mentioned with an increase of  $f_{ad}$ . The differences shown can be explained by two factors: the mix design and the test procedure. We considered the parameters  $V_p/V_s$  and  $V_m/V_g$  to be constant, which causes a decrease in the W/C ratio with an increase in  $f_{ad}$ . The specimens' preconditioning, i.e. the solution used to saturate them, is different in practically all the works consulted. For example, authors often take advantage of the preconditioning process of the chloride penetration test (calcium hydroxide  $\text{Ca}(\text{OH})_2$  solution saturated using distilled water) to evaluate the initial electrical resistivity in those same specimens. Some adopt other techniques such as different contact pressures, which gives different results from those obtained with preconditioning, in this case in distilled water and with a contact pressure corresponding to a 2 kg weight. The differences mentioned are described in the work by Newlands et al. [42] and in the results shown by Hornbostel et al. [41].
+
+In binary mixes with LF, the work of Ramezani-anpour et al. [43] studies different  $f_{ad}$  values with various W/CM at three ages (28, 90 and 180 days). It is confirmed that in these SCC the electrical resistivity increases slightly over time and does not vary significantly with  $f_{ad}$ . The main factor of influence in these mixes is the W/CM ratio. Electrical resistivity decreases with an increase in the W/CM ratio. In the mixes with a higher W/CM ratio (around 0.55) the variation of electrical resistivity with the curing period is still lower than that of the other mixes with a lower W/CM ratio.
+
+No results for ternary mixes of FA and LF were found that could be evaluated. But Gesoğlu et al. [44] produced binary, ternary and quaternary mixes of FA, silica fume and blast-furnace slag and, as in the present work, the
+
+ternary mixes showed very satisfactory behaviour regarding electrical resistivity. Hornbostel et al. [41] also presented numerous results of binary and ternary mixes from other authors with electrical resistivity values very similar to those obtained in our work.
+
+There are many proposals to correlate concrete's electrical resistivity with the risk of reinforcement corrosion. The various works consulted are not unanimous, mostly because of the humidity level considered in the specimens. The reference values presented by Luping et al. [25] and in the recommendations of RILEM TC 154 [28] are mentioned by many authors, as Hornbostel et al. [41], and seem to be consensual. This document gives a set of values for concrete in structures more than 10 years old, considering a temperature of 20 °C, and proposes a correspondence with laboratory values (Table 4).
+
+Figure 9 and Table 4 show that the electrical resistivity values obtained in our work at 182 days fit perfectly within the reference values. The binary mixes with FA ( $f_{ad} > 25$  %) have resistivity values above 345  $\Omega\text{m}$  (reference: 300–1000  $\Omega\text{m}$ ) and the other binary mixes have values above 90  $\Omega\text{m}$  (reference: 50–200  $\Omega\text{m}$ ). The ternary mixes also fit within the reference values, notably those with  $f_{ad}$  of FA < 25 %, with values above 150  $\Omega\text{m}$  (reference: 50–200  $\Omega\text{m}$ ) and the SCC4.40FA20LF mix, with a resistivity of 451.1  $\Omega\text{m}$  (reference: 300–1000  $\Omega\text{m}$ ).
+
+Other authors such as Hornbostel et al. [41], Smith et al. [45], or CEB [46] propose electrical resistivity classifications that state corrosion probabilities, i.e. with a more qualitative approach. As an evaluation criterion, these proposals mention a very high corrosion probability for resistivity values below approximately 5  $\text{k}\Omega\text{cm}$ , a high corrosion probability for values between approximately 5 and 10  $\text{k}\Omega\text{cm}$ , a low corrosion probability for values between approximately 10 and 20  $\text{k}\Omega\text{cm}$  and a negligible corrosion probability for values higher than 20  $\text{k}\Omega\text{cm}$  approximately. By these classification criteria, the SCC produced in our work fall in the low or negligible corrosion probability classes.
+
+Theoretically it can be stated that the two parameters for evaluating the diffusion mechanism, electrical resistivity and the chloride diffusion coefficient, are inversely proportional to each other [41, 47]. Since electrical resistivity evaluates the capacity of a given element to resist the passage of an electrical current, a value as high as possible is wanted. On the other hand,
+
+**Table 4** Reference values of concrete resistivity, adapted from Polder [28]
+
+| Environment                                                                              | Concrete resistivity $\rho_{\text{concrete}}^{\text{a}}$ ( $\Omega \text{ m}$ ) |                                                                                            |
+|------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+|                                                                                          | Ordinary Portland cement CEM I                                                  | Blast furnace slag cement ( $>65\%$ slag) or fly ash ( $>25\%$ ) or silica fume ( $>5\%$ ) |
+| Very wet, submerged, splash zone [20 °C/>95 % HR]                                        | 50–200                                                                          | 300–1000                                                                                   |
+| Outside, exposed                                                                         | 100–400                                                                         | 500–2000                                                                                   |
+| Outside, sheltered, coated, with hydrophobic treatments (not carbonated) [20 °C/80 % HR] | 200–500                                                                         | 1000–4000                                                                                  |
+| Ditto (carbonated)                                                                       | 1000 and higher                                                                 | 2000–6000 and higher                                                                       |
+| Indoor climate (carbonated) [20 °C/50 % HR]                                              | 3000 and higher                                                                 | 4000–10,000 and higher                                                                     |
+
+<sup>a</sup> Overall reference values at 20 °C for the electrical resistivity of dense aggregate concrete of mature structures (age >10 years); corresponding laboratory conditions given in square brackets
+
+the diffusion coefficient evaluates the capacity of the element being crossed by the chloride ions, and therefore it should be as low as possible. In practice and as noted, unlike the chloride diffusion coefficient the electrical resistivity measurement depends on all ions within the paste, especially the hydroxides. Therefore, electrical resistivity is strongly influenced by the presence of pozzolanic additions such as FA [41].
+
+To convert electrical resistivity into a diffusion coefficient we need to know the concentration ratio between chloride ions and all the ions in the concrete paste in question [26, 41]. Since it is not easy to determine this ratio, electrical resistivity is usually taken only as an indirect measure of chloride diffusion or as a parameter to calibrate the probability of corrosion of steel embedded in concrete. However, based on the results from this work, the following correlation was established between these two parameters: a concrete with a high chloride ion diffusion coefficient potentially has lower electrical resistivity and a concrete with high electrical resistivity tends to have a low chloride ion diffusion coefficient, obviously depending on the ion concentration in the paste. This behaviour is clear in Fig. 10, where the correlation between electrical resistivity and diffusion coefficient at 182 days is presented for all the SCC produced in this work, and is confirmed by the results of the Duracrete report [47] presented in Fig. 10.
+
+### 3.4 Carbonation test
+
+The carbonation depth results listed in Table 5 allow the conclusion that no carbonation is observed in the
+
+SCC mixes with  $f_{\text{ad}}$  values up to 30 % after 6 months of exposure in the accelerated carbonation chamber. This is regardless of the type of additions used, i.e. in the binary mixes SCC2.LF, SCC3.FA and  $f_{\text{ad}}$  of 30 %, in the ternary mixes with overall  $f_{\text{ad}}$  also of 30 % and obviously in the SCC1.100C mixes, which are practically impervious to carbonation at the ages studied. No measurable carbonation was detected in those mixes at any of the ages studied and the coefficient was set at a minimum value of 1 mm/year<sup>0.5</sup>.
+
+The other mixes show a significantly distinct behaviour, with carbonation even after 7 days' exposure in the accelerated carbonation chamber. Table 5 shows that the binary mixes with  $f_{\text{ad}}$  of 60 %, no matter which addition was used, show the greatest resistance to carbonation with average depths between 16 and 20 mm after 6 months of exposure. The binary mixes with  $f_{\text{ad}}$  of 70 % display greater penetration depths than those with  $f_{\text{ad}}$  of 60 % and have a greater increase between 3 and 6 months of exposure in the accelerated carbonation chamber. Nevertheless, these mixes show a clear difference in the resistance to carbonation between the SCC2.LF and SCC3.FA mixes. For SCC2.LF the depth varies between 47 and 48 mm and for SCC3.FA it varies between 31 and 32 mm, in both cases after 6 months of exposure.
+
+The ternary mixes with an overall  $f_{\text{ad}}$  of 60 % show a slightly lower carbonation resistance than the binary mixes with the same  $f_{\text{ad}}$ . Those mixes (SCC5) reach a carbonation depth of between 24 and 26 mm after 6 months of exposure, i.e. 6 mm to 7 mm more than the corresponding binary mixes.
+
+The carbonation of concrete can also be quantified by the corresponding coefficient, in the graphs
+
+![Figure 10: (a) Relationship between the chloride non-steady-state migration coefficient (D_nssm,182 days) and electrical resistivity (rho_m,182d in Ohm m). (b) Relationship between the chloride non-steady-state migration coefficient and electrical resistivity, from Duracrete [47].](177e8bc1c595b7fe3461d9919f87e044_img.jpg)
+
+Figure 10(a) is a scatter plot showing the relationship between the chloride non-steady-state migration coefficient ( $D_{nssm,182d}$  in  $10^{-12} \text{ m/s}$ ) on the y-axis (0 to 40) and electrical resistivity ( $\rho_{m,182d}$  in  $\Omega \text{ m}$ ) on the x-axis (100 to 700). Data series include SCC1.100C (black squares), SCC2.LF (red circles), SCC3.FA (blue triangles), and SCC4 & SCC5 (magenta inverted triangles). A dashed red line represents a power-law fit:  $D = a(1+\rho)^b$  with  $a=6.67E7$  and  $b=-3.17$  ( $R^2=0.720$ ).
+
+Figure 10(b) is a scatter plot showing the relationship between the Rapid Chloride Migration Coefficient ( $D_{RCM}$  in  $10^{-12} \text{ m/s}$ ) on the y-axis (0 to 50) and Electrolytic Resistivity ( $\rho_{TEM}$  in  $\Omega \text{ m}$ ) on the x-axis (0 to 1200). The data points follow a power-law relationship:  $D_{RCM} = A \rho_{TEM}^b$  with  $A = \text{LN}(965; 384)$  and  $b = -1.0027$ .
+
+Figure 10: (a) Relationship between the chloride non-steady-state migration coefficient (D\_nssm,182 days) and electrical resistivity (rho\_m,182d in Ohm m). (b) Relationship between the chloride non-steady-state migration coefficient and electrical resistivity, from Duracrete [47].
+
+**Fig. 10** **a** Relationship between the chloride non-steady-state migration coefficient ( $D_{nssm,182 \text{ days}}$ ) and electrical resistivity ( $\rho_{m,182 \text{ days}}$ ) and **b** Relationship between the chloride non-
+
+steady-state migration coefficient and electrical resistivity, from Duracrete [47]
+
+**Table 5** Depth of carbonation and corresponding coefficients for all mixes
+
+| Mix           | $d_{km,7 \text{ days}}$<br>(mm) | $S$ (mm) | $d_{km,28 \text{ days}}$<br>(mm) | $S$ (mm) | $d_{km,91 \text{ days}}$<br>(mm) | $S$ (mm) | $d_{km,182 \text{ days}}$<br>(mm) | $S$ (mm) | $K_c$ ( $\text{mm/year}^{0.5}$ ) | $R^2$ |
+|---------------|---------------------------------|----------|----------------------------------|----------|----------------------------------|----------|-----------------------------------|----------|----------------------------------|-------|
+| SCC1.100C     | <1                              | –        | <1                               | –        | <1                               | –        | <1                                | –        | 1.00                             | –     |
+| SCC2.30LF     | <1                              | –        | <1                               | –        | <1                               | –        | <1                                | –        | 1.00                             | –     |
+| SCC2.60LF     | 5                               | 0.58     | 9                                | 0.50     | 13                               | 0.58     | 16                                | 0.96     | 22.57                            | 0.97  |
+| SCC2.70LF     | 10                              | 0.50     | 19                               | 0.50     | 28                               | 1.00     | 48                                | 0.50     | 64.23                            | 0.97  |
+| SCC3.30FA     | <1                              | –        | <1                               | –        | <1                               | –        | <1                                | –        | 1.00                             | –     |
+| SCC3.60FA     | 5                               | 0.58     | 10                               | 0.50     | 11                               | 1.15     | 16                                | 1.26     | 20.78                            | 0.91  |
+| SCC3.70FA     | 9                               | 0.58     | 14                               | 0.82     | 18                               | 0.50     | 32                                | 2.63     | 40.89                            | 0.94  |
+| SCC4.10FA20LF | <1                              | –        | <1                               | –        | <1                               | –        | <1                                | –        | 1.00                             | –     |
+| SCC4.20FA10LF | <1                              | –        | <1                               | –        | <1                               | –        | <1                                | –        | 1.00                             | –     |
+| SCC5.20FA40LF | 6                               | 0.50     | 13                               | 0.96     | 23                               | 1.50     | 26                                | 2.71     | 37.96                            | 0.96  |
+| SCC5.40FA20LF | 5                               | 0.50     | 12                               | 1.15     | 21                               | 2.22     | 24                                | 0.82     | 35.53                            | 0.97  |
+
+showing the depth of carbonation *versus* time, by the expression  $x = k\sqrt{t}$  ( $x = kt^{(1/n)}$  with  $n = 2$ ). Figure 11 shows that the change in the carbonation depth as time elapses is adequately characterised by that expression, with good correlation coefficients that are always greater than 0.9.
+
+As found by other authors, e.g. Neville [8], Bertolini et al. [48] and Siddique [49], it is concluded in our work that carbonation is negligible for an exposure of up to 6 months, for the mixes with W/C ratio below 0.36 (namely: SCC1, W/C = 0.27;
+
+SCC2.30LF, W/C = 0.34; SCC3.30FA and SCC4, W/C = 0.27).
+
+In general terms, the greater capacity of the SCC produced with a lower W/C ratio creates an almost impenetrable barrier to  $\text{CO}_2$ , and thus significantly delays its penetration. Low porosity accessible to water (essentially capillary pores, which represent the main route for  $\text{CO}_2$  penetration) is usually a characteristic of these high capacity mixes. As confirmed by Silva and de Brito [1] with the results of water absorption by immersion and capillary absorption,
+
+![Figure 11: Depths of carbonation as function of √t for all mixes. The graph plots d_km (mm) on the y-axis (0 to 50) against Age (year^0.5) on the x-axis (0.0 to 0.8). Four data series are shown: SCC2.60LF (black squares), SCC2.70LF (red circles), SCC3.60FA (blue triangles), and SCC3.70FA (purple inverted triangles). Linear regression lines are provided for each series with their respective equations and R-squared values.](b3df5964338063224492c01f09e4fed6_img.jpg)
+
+| Mix       | Equation   | R <sup>2</sup> |
+|-----------|------------|----------------|
+| SCC2.60LF | y = 22.57x | 0.965          |
+| SCC2.70LF | y = 64.23x | 0.970          |
+| SCC3.60FA | y = 20.78x | 0.913          |
+| SCC3.70FA | y = 40.89x | 0.943          |
+
+Figure 11: Depths of carbonation as function of √t for all mixes. The graph plots d\_km (mm) on the y-axis (0 to 50) against Age (year^0.5) on the x-axis (0.0 to 0.8). Four data series are shown: SCC2.60LF (black squares), SCC2.70LF (red circles), SCC3.60FA (blue triangles), and SCC3.70FA (purple inverted triangles). Linear regression lines are provided for each series with their respective equations and R-squared values.
+
+![Figure 11 (continued): Depths of carbonation as function of √t for all mixes. This graph shows a subset of the data from the first graph, focusing on SCC5.20FA40LF (black squares) and SCC5.40FA20LF (red circles). Linear regression lines are provided for each series with their respective equations and R-squared values.](cbc4516eb885829fe8c9dabc0946dcbe_img.jpg)
+
+| Mix           | Equation   | R <sup>2</sup> |
+|---------------|------------|----------------|
+| SCC5.20FA40LF | y = 37.96x | 0.962          |
+| SCC5.40FA20LF | y = 35.53x | 0.967          |
+
+Figure 11 (continued): Depths of carbonation as function of √t for all mixes. This graph shows a subset of the data from the first graph, focusing on SCC5.20FA40LF (black squares) and SCC5.40FA20LF (red circles). Linear regression lines are provided for each series with their respective equations and R-squared values.
+
+**Fig. 11** Depths of carbonation as function of  $\sqrt{t}$  for all mixes
+
+SCC1, SCC2.30LF, SCC3.30FA and SCC4 are the mixes with the lowest accessible porosity values and also the lowest capillary coefficients.
+
+## 4 Conclusions
+
+The observation of the images obtained in microscopic analysis in secondary electron mode of the fracture surfaces of the mixes produced showed that the binary mixes with LF have a denser and less porous microstructure and less micro-cracking of the paste matrix than the mixes with FA. As the  $f_{ad}$  value of the mixes with LF increases, there is an increase in the voids volume, though with sizes below approximately 10  $\mu\text{m}$ . In the mixes with FA there is a significant increase in the voids (size  $\ge 10 \mu\text{m}$ ). The ternary mixes have a similar microstructure to that of the binary mixes with equivalent  $f_{ad}$ . No difference was observed in the images mentioned above in terms of density and porosity between the aggregate-paste interface zones (ITZ) and the rest of the paste matrix, even though the binary mixes with FA and higher  $f_{ad}$  (60–70 %) exhibited some micro-cracking in the interface area.
+
+The chloride ion diffusion coefficient results indicate that the penetration of these ions in SCC is strongly affected by the use of additions and by their type. For FA content ( $f_{ad}$ ) up to 60 % and mostly at older ages, the diffusion coefficient hardly varies relative to the values of the control mixes (with cement only), which indicates that the use of such FA content
+
+does not harm chloride penetration resistance. It can thus be considered that the  $f_{ad}$  optimal value for binary mixes with FA is between 30 and 60 %. However, the mixes with  $f_{ad}$  of 70 % of FA still have very favourable values, especially for older ages.
+
+For LF content up to 30 % the diffusion content shows a slight difference relative to the control mixes, which indicates that up to this cement replacement level the use of LF does not harm chloride penetration resistance. Based on the results, the  $f_{ad}$  optimal value for binary mixes with LF is up to around 30 %.
+
+Generally the ternary mixes follow the same trend as the binary mixes with FA in terms of chloride penetration resistance, i.e. the addition of FA represents a significant advantage relative to the addition of LF.
+
+With the exception of the mixes with LF and 70 % of FA, all SCC produced show lower values than those of the reference concrete produced according to LNEC's specification.
+
+The results from the SCC mixes studied in this work show that the use of FA clearly improves their electrical resistivity, in both binary and ternary mixes.
+
+It was found that there was no measurable carbonation in the SCC mixes with  $f_{ad}$  values up to 30 % (regardless of the additions or mix type) after 6 months of exposure in the accelerated carbonation chamber. It is generally concluded that binary mixes with  $f_{ad}$  values up to 60 % have a reasonable carbonation coefficient, with a minimal difference between LF and FA and in agreement with the results of previous studies. The ternary mixes with an overall
+
+$f_{ad}$  value of 60 % show a slight increase in this coefficient relative to the binary mixes. It is concluded that, contrary to what was found for the other durability properties, there was no benefit from using ternary mixes of LF and FA (in the mixes studied in this work) in terms of carbonation.
+
+In terms of the overall performance of the mixes studied, the viability of producing SCC in binary and ternary mixes of LF and FA with high cement replacement ratios was confirmed, as durability behaviour is good enough for structural applications. The results of all the SCC mixes fell within the range of those found in other studies on both SCC and CC, and within the reference values given by various authors for the properties studied.
+
+## References
+
+- Silva PR, de Brito J (2015) Experimental study of the porosity and microstructure of self-compacting concrete (SCC) with binary and ternary mixes of fly ash and limestone filler. *Constr Build Mater* 86:101–112
+- Poppe AM, Schutter G (2005) Cement hydration in the presence of high filler contents. *Cem Concr Res* 35(12): 2290–2299
+- Bouasker M, Mounanga P, Turecy P, Loukil A, Khelidj A (2008) Chemical shrinkage of cement pastes and mortars at very early age: effect of limestone filler and granular inclusions. *Cem Concr Compos* 30(1):13–22
+- Uysal M, Yilmaz K (2011) Effect of mineral admixtures on properties of self-compacting concrete. *Cem Concr Compos* 33(7):771–776
+- Khayat KH, Kamal H, Assaad J, Daczko J (2004) Comparison of field-oriented test methods to assess dynamic stability of self-consolidating concrete. *ACI Mater J* 101(2): 168–172
+- Taha MMR, Grahn R, Hays J, Reinhart AK (2011) Examining short and long term properties of self-consolidating concrete (SCC). Report No. NM09MSC-02. University of New Mexico, Department of Civil Engineering, sponsored by New Mexico Department of Transportation (NMDOT) Research Bureau, Albuquerque
+- Lothenbach B, Scrivener K, Hooton RD (2011) Supplementary cementitious materials. *Cem Concr Res* 41: 1244–1256
+- Neville AM (1995) Properties of concrete, 4th edn. Pearson, England. ISBN 978-0-582-23070-5
+- RILEM Report 7 (1991) Fly ash in concrete, properties and performance. In: Wesche K (ed) Report of technical committee 67-FAB use of fly ash in building. RILEM Publications, Bagneux. ISBN: 0-203-62641-9
+- De Weerdt K, Kjellsen KO, Sellevold EJ, Justnes H (2011) Synergy between fly ash and limestone powder in ternary cements. *Cem Concr Compos* 33(1):30–38
+- NP EN 197-1, A3 (2008) Cement, part 1: composition, specifications and conformity criteria for common cements. IPQ, Lisbon
+- NP EN 450-1, A1 (2008) Fly ash for concrete, part 1: definition, specifications and conformity criteria. IPQ, Lisbon
+- NP EN 450-2 (2006) Fly ash for concrete, part 2: conformity evaluation. IPQ, Lisbon
+- LNEC E 466 (2005) Limestone fillers for hydraulic binders. National Laboratory for Civil Engineering, Lisbon
+- NP EN 12620 (2010) Aggregates for concrete. IPQ, Lisbon
+- NP EN 934-1 (2008) Admixtures for concrete, mortar and grout, part 1: common requirements. IPQ, Lisbon
+- NP EN 934-2 (2009) Admixtures for concrete, mortar and grout, part 2: concrete admixtures, definitions, requirements, conformity, marking and labelling. IPQ, Lisbon
+- NP EN 1008 (2003) Mixing water for concrete, specification for sampling, testing and assessing the suitability of water, including water recovered from processes in the concrete industry, as mixing water for concrete. IPQ, Lisbon
+- NP EN 206-9, Concrete (2010) Part 9: additional rules for self-compacting concrete (SCC). IPQ, Lisbon
+- Nepomuceno M, Oliveira L (2008) Parameters for self-compacting concrete mortar phase. *ACI Mater J* SP253-21:323–340
+- Silva P, de Brito J, Costa J (2011) Viability of two new mix design methodologies for SCC. *ACI Mater J* 108(6):579–588
+- Beaudoin JJ, Marchand J (2001) Pore structure, chap 14. In: Ramachandran VS, Beaudouin JJ (eds) *Handbook of analytical techniques in concrete science and technology*. Noyes Publications, Park Ridge, pp 528–628. ISBN 0-8155-1437-9
+- NT Build 492 (1999) Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments. Nordtest, Espoo
+- LNEC E 463 (2004) Concrete, Determination of diffusion coefficient of chlorides from non-steady-state migration test. National Laboratory for Civil Engineering, Lisbon
+- Luping T, Nilsson L, Basheer PA (2012) Resistance of concrete to chloride ingress testing and modelling. CRC Press, Taylor Francis Group, U.S., Boca Raton. ISBN: 978-0-203-88241-2
+- Luping T (2005) Guidelines for practical use of methods for testing the resistance of concrete to chloride ingress, EU-Project CHLORTEST (EU funded research Project under 5FP GROWTH programme). SP Swedish National, Testing and Research Institute, Boras
+- DURAR (2000) Thematic network XV.B durability of rebars. Manual for inspecting, evaluating and diagnosing corrosion in reinforced concrete structures. CYTED, Ibero-American Program Science and Technology for Development, Subprogram XV, Corrosion/Environmental Impact on Materials. ISBN: 980-296-541-3
+- Polder R (2000) Test methods for on-site measurement of resistivity of concrete, RILEM TC 154-EMC: electrochemical techniques for measuring metallic corrosion. *Mater Struct* 33:603–611
+- LNEC E 391 (1993) Concrete, Determination of carbonation resistance. National Laboratory for Civil Engineering, Lisbon
+- CPC-18 (1988) Measurement of hardened concrete carbonation depth. RILEM recommendation. *Mater Struct* 21(6):435–455
+
+31. Silva PR, de Brito J (2013) Evaluation of porosity in self-compacting concrete (SCC) produced with fly ash (FA) and limestone filler (LF). In: Roussel N, Bessaies-Bey H (eds) Rheology and processing of construction materials – 7th RILEM international conference on self-compacting concrete and 1st RILEM international conference on rheology and processing of construction materials (RILEM PRO 90), 2013, pp 293–300
+32. Diamond S (1999) Aspects of concrete porosity revisited. *Cem Concr Res* 29(8):1181–1188
+33. Diamond S (2004) The microstructure of cement paste and concrete: a visual primer. *Cem Concr Compos* 26(8): 919–933
+34. Zhu W, Bartos PJM (2003) Permeation properties of self-compacting concrete. *Cem Concr Res* 33(6):921–926
+35. Audenaert K, Boel V, Schutter G (2005) Chloride penetration in self-compacting concrete by cyclic immersion. In: Proceedings of SCC2005, China, May 2005, RILEM PRO 42, pp 355–362
+36. LNEC E 464 (2007) Concrete, prescriptive methodology for a design working life of 50 and of 100 years under the environmental exposure (in Portuguese). National Laboratory for Civil Engineering, Lisbon
+37. NP EN 206-1 (2007) Concrete, part 1: specification, performance, production and conformity (in Portuguese). IPQ, Lisbon
+38. Silva PR, de Brito J (2013) Experimental study on chloride migration coefficients of SCC with binary and ternary mixtures of fly ash and limestone filler. In: UKIERI Concrete Congress: Innovations in Concrete Construction, Jalandhar (Punjab), India. National Institute of Technology, Engineering College, 5–8 March 2013, pp 905–918
+39. Dinakar P, Babu KG, Samthanam M (2008) Durability properties of high volume fly ash self-compacting concretes. *Cem Concr Compos* 30(10):880–886
+40. Sengul O, Gjørv OE (2008) Electrical resistivity measurements for quality control during concrete construction. *ACI Mater J* 105(6):541–547
+41. Hornbostel K, Larsen CK, Geiker MR (2013) Relationship between concrete resistivity and corrosion rate—a literature review. *Cem Concr Compos* 39:60–72
+42. Newlands MD, Jones MR, Kandasami S, Harrison TA (2008) Sensitivity of electrode contact solutions and contact pressure in assessing electrical resistivity of concrete. *Mater Struct* 41(4):621–632
+43. Ramezaniapour A, Ghiasvand E, Nickseresht I, Mahdikhani M, Moodi F (2009) Influence of various amounts of limestone powder on performance of Portland limestone cement concretes. *Cem Concr Compos* 31(10):715–720
+44. Gesoğlu M, Güneyisi E, Özbay E (2009) Properties of self-compacting concretes made with binary, ternary, and quaternary cementitious blends of fly ash, blast furnace slag, and silica fume. *Constr Build Mater* 23(5):1847–1854
+45. Smith KM, Schokker AJ, Tikalsky PJ (2004) Performance of supplementary cementitious materials in concrete resistivity and corrosion monitoring evaluations. *ACI Mater J* 101(5):385–390
+46. CEB Comité Euro-International du Béton (1992) Durable concrete structures, 2nd edn. CEB Design Guide, Edition Thomas Telford, London. ISBN: 978-0-7277-3549-2
+47. Duracrete (2000) General guidelines for durability design and redesign. Final Technical Report. The European Union—Brite EuRam III, Probabilistic performance based durability design of concrete structures, document B 95-1347/R15
+48. Bertolini L, Elesener B, Pedferri P, Polder R (2004) Corrosion of steel in concrete, prevention, diagnosis, repair. WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim. ISBN 3-527-30800-8
+49. Siddique R (2011) Properties of self-compacting concrete containing class F fly ash. *Mater Des* 32(3):1501–1507

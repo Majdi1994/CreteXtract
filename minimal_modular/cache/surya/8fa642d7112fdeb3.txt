@@ -1,0 +1,376 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+# Effects of calcined perlite powder as a SCM on the strength and permeability of concrete
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+A.A. Ramezaniapour<sup>a</sup>, S. Mahmoud Motahari Karein<sup>b</sup>, Payam Vosoughi<sup>b</sup>, Amirreza Pilvar<sup>b,\*</sup>, Soroush Isapour<sup>c</sup>, Faramarz Mooti<sup>a</sup>
+
+<sup>a</sup> Concrete Technology and Durability Research Center, Amirkabir University of Technology, Tehran, Iran
+
+<sup>b</sup> Department of Civil and Environmental Engineering, Amirkabir University of Technology, Tehran, Iran
+
+<sup>c</sup> Department of Civil Engineering, Guilan University, Rasht, Iran
+
+## H I G H L I G H T S
+
+- Calcined perlite powder could be used as a suitable SCM.
+- Effect of CPP on the compressive strength of concrete is studied.
+- Influence of CPP on the concrete resistance to chloride ions ingress is investigated.
+- Surface resistivity has a close relationship with the RCP and chloride migration coefficient.
+
+## A R T I C L E I N F O
+
+### Article history:
+
+Received 29 November 2013  
+Received in revised form 25 May 2014  
+Accepted 27 May 2014  
+Available online 14 June 2014
+
+### Keywords:
+
+Supplementary Cementitious Materials (SCMs)  
+Perlite powder  
+Compressive strength  
+Chloride ions permeability  
+Surface electrical resistivity  
+RCP  
+RCMT
+
+## A B S T R A C T
+
+The use of Supplementary Cementitious Materials (SCMs) has been developed to reduce the environmental pollution and the consumption of precious natural resources in the concrete industries. Furthermore, use of these materials usually reduces the cost and enhances the durability of concrete. Perlite, as a natural glassy volcanic rock, is easily accessible in the most parts of the world; besides, previous studies have demonstrated that Calcined Perlite Powder (CPP) could be used as an effective SCM. However, few studies have investigated the impact of it on different properties of concrete. In this study, the influence of partial replacement of Ordinary Portland Cement (OPC) with CPP on the compressive strength and concrete resistance to chloride ions ingress is investigated. For this purpose, eight different concretes by two w/b ratios and three levels of OPC replacement were cast, cured, and tested at 7, 28 and 91 days. Results reveal that although replacement of OPC with CPP insignificantly decreases the compressive strength of concrete, the permeability is highly improved. Besides, it was known that surface resistivity as a simple non-destructive test, even in concretes containing CPP, could reliably predict the rapid chloride permeability and the migration coefficient of concrete.
+
+© 2014 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+It is currently well known that using Supplementary Cementitious Materials (SCMs) is imperative for both producing high performance concrete and preserving the environment. Concrete industry, indeed, is one of the major consumers of natural resources and producers of greenhouse gases all around the world, mainly as a result of manufacturing clinker [1,2]. Therefore, each choice resulting in decline in consumption of Ordinary Portland Cement (OPC) should be taken into account if it provides minimum requirements for fresh and hardened concrete. Thus, there are
+
+strong demands to investigate assorted substances for replacing a part of Portland clinker.
+
+Perlite, as a natural glassy volcanic rock, is easily accessible in the most parts of the world. In fact, it is estimated that there are about 6700 million tons of perlite reserves all around the world [3]. Previously, expanded perlite, mainly because of its lightness, thermal and acoustic insulation properties, was employed as lightweight aggregate in the construction industry [4–6]. However, according to the former studies [3], perlite powder has an amorphous siliceous nature and conforms to all specifications of ASTM C618 [7]; consequently, it probably could be used as a beneficial SCM. Nevertheless, there are few studies on how it affects the main characteristics of fresh and hardened concrete in different replacement levels.
+
+\* Corresponding author. Tel.: +98 21 64543074.
+
+E-mail address: [amir63p@aut.ac.ir](mailto:amir63p@aut.ac.ir) (A. Pilvar).
+
+Erdem et al. [3] demonstrated that replacing OPC with perlite powder in 20% and 30% (by weight of OPC) leads to rising water demand of normal consistent paste, initial and final setting time. Furthermore, Yu et al. [8] investigated effects of replacement percentage, age, fineness, and  $w/c$  ratio on the pozzolanic reaction of perlite powder by studying the concrete compressive strength. They found that the optimum replacement percentage of OPC with perlite powder is equal to 15% and 20% for the strength at 28 and 91 days, respectively. It was also demonstrated that perlite powder of which only 5.6% remains on the 80- $\mu\text{m}$  sieve had the highest activity. In addition, they detected perlite powder has a greater contribution to the improvement of compressive strength at higher  $w/c$  ratio [8]. Moreover, Bektas et al. [6] investigated the influence of calcined and natural perlite powder in suppressing the expansion resulting from Alkali–Silica Reaction (ASR). They found that although both of them can effectively limit the expansion of mortars, Calcined Perlite Powder (CPP) is more effective.
+
+SCMs, at a proper level of replacing with OPC, generally reduce porosity, mean pore size, and pore diameter of microstructure of cement paste [9]. Yu et al. [10] studied the influence of perlite powder as an admixture on the pore structure of cement pastes. Their study demonstrated that due to the pozzolanic reactions, it could diminish porosity and pores diameter in cement pastes. Furthermore, SCMs could generally inhibit reinforcement corrosion by increasing chloride binding [11], decreasing chloride permeability [12], boosting threshold chloride content [13], and/or modifying the pore volume, size and connectivity of concrete matrix [14,15].
+
+In this study, influence of utilizing CPP as a SCM on the compressive strength and chloride penetration resistance of concrete is investigated. For this purpose, eight different concretes by two  $w/b$  ratios and three levels of replacing OPC were casted, cured, and tested at 7, 28 and 91 days. In addition to the compressive strength test, surface resistivity, Rapid Chloride Permeability (RCP), and Rapid Chloride Migration (RCM) tests were carried out to show the effects of CPP over the permeability of concrete. Finally, results of these experiments are compared to each other in order to study their relationships and possibility of prediction of RCP and chloride migration coefficient of concrete by its surface resistivity, as a non-destructive, simple, and inexpensive test.
+
+## 2. Experimental program
+
+### 2.1. Materials
+
+Type 1 Portland cement conforming to the requirements of ASTM C150 was used in this study for all of the concrete mixtures. Crushed perlite rocks were calcined for one hour at a temperature of 850 °C; then, they were ground to reach the same fineness as that of OPC. Chemical and physical characteristics of both OPC and CPP are demonstrated in Table 1. As it can be seen, the summation of  $\text{SiO}_2$ ,  $\text{Al}_2\text{O}_3$  and  $\text{Fe}_2\text{O}_3$  is equal to 88.48% which exceeds the minimum required level of calcined natural pozzolans defined in ASTM C618. Besides, strength activity indexes at 7 and 28 days show that although substituting 20% of OPC with CPP leads to decreased the compressive strength of mortar, this reduction is less than the maximum permitted range based on ASTM C618.
+
+The fine aggregate used was natural river sand with fineness modulus of 2.95; its specific gravity and water absorption were equal to 2.56% and 1.82%, respectively. Furthermore, coarse aggregate were made up of crushed calcareous aggregate with 19 mm nominal maximum size, 2.58 specific gravity and 1.61% water absorption. Both aggregates were in compliance with the requirement of ASTM C33.
+
+Potable water was used for casting and curing of all the specimens. Also, the Polycarboxylate Ether (PCE) based superplasticizer with specific gravity of 1.05, solids content of 28% and pH of 6.6 was employed to achieve relatively constant workability.
+
+### 2.2. Specimens preparation
+
+Eight different concrete mixtures were designed by two water/binder ratios (0.35, and 0.45) and three replacement percentage levels of CPP (10%, 20%, and 30% by mass of OPC); besides, all the mixtures have constant total binder content of 350  $\text{kg}/\text{m}^3$ . Further details of the mixture proportions are demonstrated in Table 2.
+
+**Table 1**  
+Chemical and physical characteristics of OPC and CPP.
+
+| Chemical composition <sup>a</sup> (%)            | OPC  | CPP   |
+|--------------------------------------------------|------|-------|
+| CaO                                              | 65.3 | 2.24  |
+| $\text{SiO}_2$                                   | 20.8 | 72.62 |
+| $\text{Al}_2\text{O}_3$                          | 4.3  | 14.32 |
+| $\text{Fe}_2\text{O}_3$                          | 2.2  | 1.54  |
+| MgO                                              | 2.17 | 0.82  |
+| K <sub>2</sub> O                                 | 0.63 | 4.90  |
+| Na <sub>2</sub> O                                | 0.36 | 2.85  |
+| Loss on ignition (%)                             | 0.91 | 2.67  |
+| Physical properties                              |      |       |
+| Specific gravity                                 | 3.15 | 2.87  |
+| Fineness <sup>b</sup> ( $\text{cm}^2/\text{g}$ ) | 2800 | 3100  |
+| Strength activity index <sup>c</sup>             |      |       |
+| 7 days                                           | –    | 77    |
+| 28 days                                          | –    | 81    |
+
+<sup>a</sup> Chemical composition is specified according to ASTM C114.
+
+<sup>b</sup> Fineness is determined by blaine apparatus based on ASTM C204.
+
+<sup>c</sup> Strength activity index is determined based on ASTM C311 by substituting 20% of OPC with CPP.
+
+Slump of all the mixtures, as an indicator of their workability, were kept constant in the range of  $90 \pm 10$  mm using adequate amount of the super plasticizer (see Table 2). As it is clear in the table, higher amount of super plasticizer was required to recoup the effect of replacement OPC with CPP in a higher level and gain desire slump.
+
+All the specimens were casted in two layers; each layer was consolidated on a vibrating table to reduce the air voids. Then, the specimens were kept under a wet towel in the laboratory for 24 h. After that, they were demolded and cured in lime-saturated water at  $23 \pm 2$  °C until the test day to impede possible leaching of  $\text{Ca}(\text{OH})_2$  from these specimens.
+
+### 2.3. Test methods
+
+#### 2.3.1. Compressive strength
+
+Three 100 mm cubic specimens of every mixture were tested at 7, 28 and 91 days to evaluate effects of using CPP as a SCM on this parameter. The average of three test results for every mixture is reported at each test age.
+
+#### 2.3.2. Surface Electrical Resistivity (SR)
+
+In 1915, Wenner [16] proposed a practical method to investigate characteristics of the earth by its surface electrical resistivity. Then, this test is adopted and standardized later by FDOT [17] and AASHTO [18] for concrete specimens. This method, as a non-destructive, fast, simple, inexpensive and reliable test [19], is being used to assess the permeability of concrete [20]. In this study, at the age of 7, 28 and 91 days, surface resistivity of three  $100 \times 200$  mm cylindrical specimens were measured via a four-point Wenner array probe. The probe spacing was set to 38.1 mm during the test. Eight measurements were conducted on each specimens and the mean of three specimens' result is reported.
+
+#### 2.3.3. Rapid Chloride Permeability Test (RCPT)
+
+The most frequently accelerated test to evaluate concrete resistance to chloride ions ingress is RCPT test. This test firstly proposed by Whiting [21] to predict diffusion coefficient of concrete determined by salt ponding test [22] which is time-consuming and costly. In fact, RCPT indirectly appraises the concrete permeability by measuring the charge passed through the specimen as a result of applied electrical gradient during the test. This test method is standardized by ASTM C1202 [23] and AASHTO T277 [24].
+
+In this study, at the each age of 28 and 91 days, three 50 mm thick slices were cut from the middle part of  $100 \times 200$  mm cylindrical specimens of each mixture. After standard preparation and assembling the slices in test cells, a direct current (DC) by a constant 60 V potential difference was applied to them for a six-hour period. Simultaneously, by monitoring the current flowing through the slices every 5 min, the total passed charge was calculated via time integration. The average of three test results is used to minimize the discrepancy of RCPT results.
+
+#### 2.3.4. Rapid Chloride Migration Test (RCMT)
+
+Tang and Nilsson [25] proposed RCM test to evaluate the chloride penetration resistance of concrete without the main problems of RCPT [26]. Migration coefficient of concrete is not affected by using different SCMs or conductive admixtures [27]. Furthermore, the specimen does not experience rising temperature, and this test method is more reliable than RCPT [28]. Both AASHTO [29] and NORDTEST [30] standardized this method. In this study, RCMT was conducted at the age of 28 and 91 days in compliance with NORDTEST [30] by specimens similar to RCPT.
+
+**Table 2**  
+Mix proportion of concretes.
+
+| Mix   | w/b  | Perlite |                      | Cement (kg/m <sup>3</sup> ) | Water (kg/m <sup>3</sup> ) | Aggregate (kg/m <sup>3</sup> ) |      | HRWRA <sup>a</sup> (%) |
+|-------|------|---------|----------------------|-----------------------------|----------------------------|--------------------------------|------|------------------------|
+|       |      | (%)     | (kg/m <sup>3</sup> ) |                             |                            | Coarse                         | Fine |                        |
+| P4500 | 0.45 | 0       | 0                    | 350                         | 157.5                      | 712                            | 1043 | 0.00                   |
+| P4510 | 0.45 | 10      | 35                   | 315                         | 157.5                      | 712                            | 1043 | 0.10                   |
+| P4520 | 0.45 | 20      | 70                   | 280                         | 157.5                      | 712                            | 1043 | 0.15                   |
+| P4530 | 0.45 | 30      | 105                  | 245                         | 157.5                      | 712                            | 1043 | 0.42                   |
+| P3500 | 0.35 | 0       | 0                    | 350                         | 122.5                      | 754                            | 1131 | 0.54                   |
+| P3510 | 0.35 | 10      | 35                   | 315                         | 122.5                      | 754                            | 1131 | 0.72                   |
+| P3520 | 0.35 | 20      | 70                   | 280                         | 122.5                      | 754                            | 1131 | 0.90                   |
+| P3530 | 0.35 | 30      | 105                  | 245                         | 122.5                      | 754                            | 1131 | 1.11                   |
+
+<sup>a</sup> Super plasticizer percentage is presented by Portland cement mass.
+
+## 3. Results and discussion
+
+### 3.1. Compressive strength
+
+The compressive strength of the mixtures at three ages of 7, 28 and 91 days are demonstrated in Fig. 1. As it is expected, it shows compressive strength of all the specimens increases over the time; also, the mean compressive strength of the mixtures increases for longer curing periods and lower w/b ratios. Furthermore, as seen in the figure, substitution of OPC with CPP even up to 30% does not lead to a significant reduction in the compressive strength at the age of 91 days. Indeed, its maximum reduction is limited to 12% and 8% (7.8 and 3.7 MPa) for mixtures with w/b equal to 0.35 and 0.45, respectively.
+
+SCMs affect the compressive strength of concrete by three main factors: (a) the filling effect, (b) the dilution effect, and (c) the pozzolanic reaction [31]. Based on the results, it could be inferred that at all the replacement levels, dilution is the dominant effect and concrete containing CPP cannot reach the compressive strength of the control mixtures; however, at 10% substitution and 91-day age this diminution is minimized due to the positive effects of pozzolanic reaction and filling effect.
+
+Furthermore, the positive effect of CPP over the compressive strength of concrete is more remarkable on the mixtures with w/b = 0.45 than those of w/b = 0.35; therefore, compressive strength reduction in these mixtures is lower. In fact, there is more porous space in these mixtures which leads to lower density and compressive strength. However, these spaces simultaneously provide suitable place for nucleus generation and development of pozzolanic reaction around them in concrete containing SCMs. Therefore, products of pozzolanic reaction can fill these spaces; as a result,
+
+this reaction has more important positive effect in porous concrete than the concretes with low w/b.
+
+### 3.2. Surface Electrical Resistivity (SR)
+
+Concrete resistivity is reliant on both the pore structure and the pore solution chemistry. Indeed, it represents mobility of ions in concrete, so it can be a suitable indicator for chloride penetration resistance of concrete. Besides, low conductive concrete impedes movement of ions from anodic to cathodic regions during the procedure of reinforcement corrosion [32], so it also can be an index of corrosion rate [33].
+
+The results of surface resistivity test are shown in Fig. 2. They depict that in each group of specimens with equal w/b, surface resistivity of control mixture is slightly higher than that of pozzolanic concretes at the age of 7 days. Indeed, due to low pozzolanic activity at early age, the mixtures with higher OPC content have lower porosity and conductivity. On the other hand, replacing OPC with CPP of different levels leads to an increase in the surface resistivity up to two times at 28 days. Probably, dilution effect and pozzolanic reactions are the main reasons. In fact, substitution of OPC causes reduction in the amount of available ions in the pore solution, and pozzolanic reactions can also intensify this occurrence.
+
+Furthermore, at the age of 91 days, this increment is more sharply up to four times in comparison with the control mixtures. It seems that, in addition to dilution effect, the main reason of this great increase is the pozzolanic reaction which can result in the reduction of the conductivity of pore solution. OH<sup>−</sup> ions being consumed in this reaction are the most conductive ions in the pore solution of concrete [34]; consequently, by their consumption, the concrete resistivity is strongly increased. This severe difference
+
+![Bar chart showing Compressive Strength (MPa) at 7, 28, and 91 days for various mixtures (P4500, P4510, P4520, P4530, P3500, P3510, P3520, P3530). The chart shows that strength increases with age and is higher for lower w/b ratios. P3500 (w/b=0.35) generally shows higher strength than P4500 (w/b=0.45) at 91 days.](7de072ceecb3e5ce59cf8fbdbdc89941_img.jpg)
+
+|           | P4500 | P4510 | P4520 | P4530 | P3500 | P3510 | P3520 | P3530 |
+|-----------|-------|-------|-------|-------|-------|-------|-------|-------|
+| ■ 7 days  | 29.5  | 27.7  | 23.2  | 23.8  | 44.0  | 40.3  | 37.0  | 33.2  |
+| ■ 28 days | 43.3  | 40.0  | 39.0  | 40.0  | 59.0  | 53.8  | 53.0  | 51.3  |
+| ■ 91 days | 47.0  | 46.8  | 45.3  | 43.3  | 62.8  | 61.8  | 58.3  | 55.0  |
+
+Bar chart showing Compressive Strength (MPa) at 7, 28, and 91 days for various mixtures (P4500, P4510, P4520, P4530, P3500, P3510, P3520, P3530). The chart shows that strength increases with age and is higher for lower w/b ratios. P3500 (w/b=0.35) generally shows higher strength than P4500 (w/b=0.45) at 91 days.
+
+**Fig. 1.** The effect of perlite powder on the compressive strength.
+
+![Bar chart showing Surface Resistivity (kΩ.cm) for various mixtures (P4500, P4510, P4520, P4530, P3500, P3510, P3520, P3530) at 7, 28, and 91 days. The chart shows that surface resistivity generally increases with age and is higher for mixtures with higher perlite content. A table below the chart provides the exact values.](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+|           | P4500 | P4510 | P4520 | P4530 | P3500 | P3510 | P3520 | P3530 |
+|-----------|-------|-------|-------|-------|-------|-------|-------|-------|
+| ■ 7 days  | 8.9   | 9.4   | 9.5   | 8.3   | 11.8  | 11.1  | 11.0  | 9.2   |
+| ■ 28 days | 9.9   | 11.9  | 14.2  | 19.9  | 14.8  | 16.1  | 19.1  | 21.7  |
+| ■ 91 days | 14.5  | 24.3  | 40.0  | 57.8  | 19.9  | 33.8  | 48.8  | 58.0  |
+
+Bar chart showing Surface Resistivity (kΩ.cm) for various mixtures (P4500, P4510, P4520, P4530, P3500, P3510, P3520, P3530) at 7, 28, and 91 days. The chart shows that surface resistivity generally increases with age and is higher for mixtures with higher perlite content. A table below the chart provides the exact values.
+
+Fig. 2. The effect of perlite powder on the surface electrical resistivity.
+
+between the surface resistivity of the mixtures at the age of 28 and 91 days shows that the main part of pozzolanic reaction of CPP has probably occurred after the age of 28 days.
+
+In addition, based upon the chloride ion permeability classes presented in Table 3, it is evident that at 28-day age, utilizing CPP improves the concrete permeability class from high to moderate, and moderate to low, respectively for the control mixture with  $w/b$  ratios equal to 0.45 and 0.35.
+
+By comparison of how substitution of CPP by OPC influences the strength and conductivity of the concretes, it can be concluded that although pozzolanic reaction products interrupt the connectivity of porous spaces, they cannot effectively reduce the porosity of the mixtures. Indeed, compressive strength of a definite type of concrete directly related to its density and porosity; as it is described, none of the mixtures could even reach the strength of the control mixtures. Nevertheless, the permeability of the concrete is sharply reduced as it is clarified in this section.
+
+### 3.3. Rapid Chloride Permeability Test (RCPT)
+
+This test method, in fact, measures the electrical charge passed through the slice specimen during the test as an indication of its permeability. As it is expected, duo to the resistivity of concrete, passing this electrical current increased the temperature of specimens, especially this was remarkable for more permeable ones. RCP results of all the mixtures are indicated in Fig. 3. The results show that substitution of OPC with CPP has improved the concrete impermeability of the mixtures similar to the surface resistivity.
+
+This substitution decreases the RCP of the mixture with half at 28 days; nevertheless, at the age of 91 days, it sharply decreases to less than one fifth. This reduction is more strongly than that of conductivity which is represented by surface resistivity test. Besides, the rate of reduction of the charge passed through the slices with  $w/b = 0.35$ , at different levels of replacement, is much lower than that of specimens in which  $w/b$  is equal to 0.45. For
+
+instance, at the age of 91 days, although RCP of the control mixture with  $w/b = 0.45$  decreases to lower than one-fifth by substitution of 30% of OPC, that of mixture with  $w/b = 0.35$  only decreases to more than a forth at the same replacement level. Mainly, the inherent problem of RCPT which underestimates the permeability of the porous concrete [20,35] might be the underlying reason of these differences.
+
+Furthermore, according to the classification of 28-day chloride ion permeability in Table 3, although all the mixtures with  $w/b = 0.35$  are in the moderate permeability class, replacement of 30% of OPC with CPP improves the permeability class of control mixture with  $w/b$  of 0.45 from high to moderate class.
+
+### 3.4. Rapid Chloride Migration Test (RCMT)
+
+Contrary to surface resistivity and RCP tests, depth of the chloride penetration is directly measured in RCMT, so it seems that its results is fundamentally more appropriate to assess the chloride ions permeability, especially in the concrete containing SCMs. According to the equations presented in the NORDTEST standard method [30], non-steady-state chloride migration coefficient ( $D_{nssm}$ ) is calculated using the applied potential difference, time and chloride penetration depth of the specimens in the test. All the results are demonstrated in Fig. 4.
+
+As it is expected, the general trend of the results is similar to surface resistivity and RCP. The results show that generally, the mixtures with  $w/b = 0.45$  have a greater migration coefficient than that of with  $w/b$  equal to 0.35. Furthermore, it is clear that reduction in the permeability of concrete with  $w/b = 0.45$  is more intensive than that of  $w/b = 0.35$ . For instance, although the migration coefficient of the mixture with  $w/b = 0.45$  and 30% OPC substitution at the age of 91 days is about 26% of the control mixture, that of the same mixture with  $w/b = 0.35$  is only about 34% of control mixture.
+
+### 3.5. Relationships among SR, RCP, and RCM test results
+
+Fig. 5 illustrates that there is a power correlation between surface resistivity and RCP. In fact, as it is previously described, both of these tests have the same physical base and it is expected that they have a linear correlation. Nonetheless, due to the temperature rise effect in the RCP test of permeable concrete [35], the electrical resistivity of the specimens are dropped and the total charge passed through them are strongly increased. On the other hand, an electricity current with low amperage is used in the surface
+
+Table 3
+
+Chloride ion permeability classes according to RCP and surface resistivity test.
+
+| Chloride ion permeability | Surface resistivity ( $k\Omega cm$ ) [17] | Rapid chloride permeability (Coulombs) [22] |
+|---------------------------|-------------------------------------------|---------------------------------------------|
+| High                      | <12                                       | >4000                                       |
+| Moderate                  | 12–21                                     | 2000–4000                                   |
+| Low                       | 21–37                                     | 1000–2000                                   |
+| Very low                  | 37–254                                    | 100–1000                                    |
+| Negligible                | >254                                      | <100                                        |
+
+![Bar chart showing Rapid Chloride Permeability (Coulomb) for 28 days and 91 days for various concrete mixtures (P4500 to P3530).](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 3 is a bar chart showing the effect of perlite powder on the rapid chloride ions permeability. The y-axis represents Rapid Chloride Permeability in Coulombs, ranging from 0 to 8000. The x-axis lists nine concrete mixtures: P4500, P4510, P4520, P4530, P3500, P3510, P3520, and P3530. For each mixture, two bars represent the results at 28 days (red) and 91 days (blue). The data is summarized in the table below:
+
+| Mixture | 28 days (Coulomb) | 91 days (Coulomb) |
+|---------|-------------------|-------------------|
+| P4500   | 6769              | 5472              |
+| P4510   | 5796              | 2618              |
+| P4520   | 4374              | 1485              |
+| P4530   | 3129              | 1042              |
+| P3500   | 3922              | 3159              |
+| P3510   | 3750              | 2010              |
+| P3520   | 3078              | 1120              |
+| P3530   | 2692              | 810               |
+
+Bar chart showing Rapid Chloride Permeability (Coulomb) for 28 days and 91 days for various concrete mixtures (P4500 to P3530).
+
+Fig. 3. The effect of perlite powder on the rapid chloride ions permeability.
+
+![Bar chart showing Chloride Migration Coefficient (D_mst) in 10^-12 m^2/s for 28 days and 91 days for various concrete mixtures (P4500 to P3530).](b15e3860e0c96ed16ce77f032da6f107_img.jpg)
+
+Figure 4 is a bar chart showing the effect of perlite powder on the non-steady-state chloride migration coefficient. The y-axis represents the Chloride Migration Coefficient  $D_{mst}$  in  $10^{-12} \text{ m}^2/\text{s}$ , ranging from 0.0 to 30.0. The x-axis lists the same nine concrete mixtures as in Figure 3. For each mixture, two bars represent the results at 28 days (red) and 91 days (blue). The data is summarized in the table below:
+
+| Mixture | 28 days ( $10^{-12} \text{ m}^2/\text{s}$ ) | 91 days ( $10^{-12} \text{ m}^2/\text{s}$ ) |
+|---------|---------------------------------------------|---------------------------------------------|
+| P4500   | 25.6                                        | 18.8                                        |
+| P4510   | 22.6                                        | 11.2                                        |
+| P4520   | 17.9                                        | 8.0                                         |
+| P4530   | 15.0                                        | 4.9                                         |
+| P3500   | 17.1                                        | 10.8                                        |
+| P3510   | 14.4                                        | 6.6                                         |
+| P3520   | 13.9                                        | 5.0                                         |
+| P3530   | 12.4                                        | 3.7                                         |
+
+Bar chart showing Chloride Migration Coefficient (D\_mst) in 10^-12 m^2/s for 28 days and 91 days for various concrete mixtures (P4500 to P3530).
+
+Fig. 4. The effect of perlite powder on the non-steady-state chloride migration coefficient.
+
+![Scatter plot showing the correlation between Surface Resistivity (kΩ.cm) and Rapid Chloride Permeability Test (RCPT) results.](6f1efa91fb9b476380af7a35db4f14bf_img.jpg)
+
+Figure 5 is a scatter plot showing the correlation between the results of the Surface Resistivity (SR) test and the Rapid Chloride Permeability Test (RCPT). The x-axis is Surface Resistivity in  $\text{k}\Omega \cdot \text{cm}$  (0 to 70) and the y-axis is RCPT in Coulombs (0 to 8000). The data points show a strong negative correlation, fitted with a power law equation.
+
+Equation:  $\text{RCPT} = 89912 \text{ SR}^{-1.12}$   
+ $R^2 = 0.98$
+
+Scatter plot showing the correlation between Surface Resistivity (kΩ.cm) and Rapid Chloride Permeability Test (RCPT) results.
+
+Fig. 5. Correlation between results of SR and RCP tests.
+
+![Scatter plot showing the relationship between Surface Resistivity (kΩ.cm) and Chloride Migration Test (RCMT) results.](bc04d002fc79e8a3637b1552ac3361e6_img.jpg)
+
+Figure 6 is a scatter plot showing the relationship between the results of the Surface Resistivity (SR) test and the Chloride Migration Test (RCMT). The x-axis is Surface Resistivity in  $\text{k}\Omega \cdot \text{cm}$  (0 to 70) and the y-axis is RCMT in  $10^{-12} \text{ m}^2/\text{s}$  (0 to 30). The data points show a strong negative correlation, fitted with a power law equation.
+
+Equation:  $\text{RCMT} = 266 \text{ SR}^{-1.01}$   
+ $R^2 = 0.96$
+
+Scatter plot showing the relationship between Surface Resistivity (kΩ.cm) and Chloride Migration Test (RCMT) results.
+
+Fig. 6. Relationship between results of SR and RCM tests.
+
+resistivity test. Therefore, RCP of permeable concretes increases sharply in comparison with its surface resistivity.
+
+Furthermore, Fig. 6 shows a power relationship between surface resistivity and chloride migration coefficient with high correlation coefficient. Generally, concrete resistivity is an indicator of its permeability among concretes produced by the same materials. Indeed, impermeable concretes have higher resistivity because of the lower connectivity among the porous spaces in the microstructure.
+
+However, in highly permeable concretes, conductivity of the pore solution imposes a minimum limitation on the concrete resistivity. Thus, resistivity of these concretes decreases at a lower rate near this extent. On the contrary, the depth of chloride penetration of these concretes in RCMT does not have any restriction. In addition, high resistivity of specimens containing CPP at the age of 91 days might have been caused by the consumption of  $\text{OH}^-$  ions as a result of pozzolanic reaction. This reaction does not necessarily
+
+![Figure 7: A scatter plot showing the relationship between the results of RCP (RCPT in Coulomb) on the x-axis and RCM (RCMT in 10^-12 m^2/s) on the y-axis. The data points show a strong positive linear correlation. The regression equation is RCM = 0.003 RCPT + 1.553 and the coefficient of determination is R^2 = 0.95.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+| RCPT (Coulomb) | RCMT ( $10^{-12} \text{ m}^2/\text{s}$ ) |
+|----------------|------------------------------------------|
+| 1000           | 4.5                                      |
+| 1500           | 8.0                                      |
+| 2000           | 6.5                                      |
+| 2500           | 12.0                                     |
+| 3000           | 10.5                                     |
+| 3500           | 14.5                                     |
+| 4000           | 15.5                                     |
+| 5000           | 19.0                                     |
+| 6000           | 22.5                                     |
+| 6500           | 25.5                                     |
+
+Figure 7: A scatter plot showing the relationship between the results of RCP (RCPT in Coulomb) on the x-axis and RCM (RCMT in 10^-12 m^2/s) on the y-axis. The data points show a strong positive linear correlation. The regression equation is RCM = 0.003 RCPT + 1.553 and the coefficient of determination is R^2 = 0.95.
+
+Fig. 7. Relationship between results of RCP and RCM tests.
+
+affect the concrete resistivity to chloride penetration the same as its resistivity. Consequently, there is a power relationship between these permeability characteristics.
+
+Another strong relationship between RCP and chloride migration coefficient is represented in Fig. 7. In fact, both of these parameters have a strong power relationship with surface resistivity and the diffusion coefficient of concrete [36]. However, the above mentioned correlation was found for the concrete and SCM used in this study, and it cannot be generalized.
+
+## 4. Conclusion
+
+Replacement a part of OPC with SCMs is a convenient choice leading to a reduction in the consumption of the precious natural resources, pollution of the environmental and the cost of the concrete production; simultaneously, these materials typically improve the durability of concrete. This study demonstrates that Calcined Perlite Powder (CPP) can be considered as a suitable Supplementary Cementitious Material (SCM). Furthermore, the main conclusions which could be drawn from this study are as follows:
+
+- CPP decreases the workability of concrete, so it should be used with adequate quantity of HRWRA to have a relatively constant slump.
+- Replacing a part of Ordinary Portland Cement (OPC) with CPP leads to an insignificant reduction in the compressive strength of the concrete. This reduction is between 12% and 8% for the concrete with 30% replacement and at w/b between 0.35 and 0.45.
+- Utilizing CPP as a SCM reduces conductivity of the pore solution by consumption of the lime in the pozzolanic reactions.
+- The main parts of pozzolanic reaction of CPP occurs after 28 days, so the surface resistivity, rapid chloride permeability, and chloride migration coefficient of concrete strongly improved at the age of 91 days in comparison with 28 days.
+- CPP is more effective to improve the properties of the control mixture with w/b of 0.45 rather than w/b of 0.35. Indeed, in the permeable concrete, the influence of SCMs such as CPP over the reduction of the porosity, diameter, and connectivity of pores by producing further C–S–H gel is more remarkable.
+- There is a close power relationship between the surface resistivity and both rapid chloride permeability and chloride migration coefficient of concrete. Therefore, this method as a simple non-destructive test could be used to assess the chloride penetration resistance of concrete containing SCMs.
+
+## References
+
+- [1] Ramezaniapour Ali Akbar. Cement replacement materials: properties, durability, sustainability. Springer London Limited; 2013.
+- [2] Valipour Mahdi, Yekkalär Mina, Shekarchi Mohammad, Panahi Somayeh. Environmental assessment of green concrete containing natural zeolite on the global warming index in marine environments. *J Clean Prod* 2014;65: 418–23.
+- [3] Erdem TK, Meral C, Tokyay M, Erdoğan TY. Use of perlite as a pozzolanic addition in producing blended cements. *Cem Concr Compos* 2007;29(1):13–21.
+- [4] Demirboğa Ramazan, Örüng İbrahim, Gül Rüstem. Effects of expanded perlite aggregate and mineral admixtures on the compressive strength of low-density concretes. *Cem Concr Res* 2001;31(11):1627–32.
+- [5] Singh Manjit, Garg Mridul. Perlite-based building materials—a review of current applications. *Constr Build Mater* 1991;5(2):75–81.
+- [6] Bektaş F, Turanlı L, Monteiro PJM. Use of perlite powder to suppress the alkali–silica reaction. *Cem Concr Res* 2005;35(10):2014–7.
+- [7] ASTM International. Standard specification for coal fly ash and raw or calcined natural pozzolan for use in concrete, in ASTM Standard C618. West Conshohocken: American Society for Testing and Materials; 2012.
+- [8] Yu LH, Ou H, Lee LL. Investigation on pozzolanic effect of perlite powder in concrete. *Cem Concr Res* 2003;33(1):73–6.
+- [9] Megat Johari MA et al. Influence of supplementary cementitious materials on engineering properties of high strength concrete. *Constr Build Mater* 2011;25(5):2639–48.
+- [10] Yu Le Hua, Ou Hui, Zhou SX. Influence of perlite admixture on pore structure of cement paste. *Adv Mater Res* 2010;97:552–5.
+- [11] Lu Xinying, Li Cuiling, Zhang Haixia. Relationship between the free and total chloride diffusivity in concrete. *Cem Concr Res* 2002;32(2):323–6.
+- [12] Thomas MDA, Bamforth PB. Modelling chloride diffusion in concrete: effect of fly ash and slag. *Cem Concr Res* 1999;29(4):487–95.
+- [13] Manera Marco, Vennesland Øystein, Bertolini Luca. Chloride threshold for rebar corrosion in concrete with addition of silica fume. *Corros Sci* 2008;50(2):554–60.
+- [14] Yang CC, Cho SW. An electrochemical method for accelerated chloride migration test of diffusion coefficient in cement-based materials. *Mater Chem Phys* 2003;81(1):116–25.
+- [15] Khan Mohammad Iqbal. Nanostructure and microstructure of cement concrete incorporating multicementitious composites. *Transport Res Rec: J Transport Res Board* 2010;2141(1):21–7.
+- [16] Wenner Frank. A method of measuring earth resistivity. *Bull Bur Stand* 1915;12(12):469–78.
+- [17] FDOT. FM 5-578: Florida method of test for concrete resistivity as an electrical indicator of its permeability. Florida, USA: Florida Department of Transportation; 2004.
+- [18] AASHTO. Standard method of test for surface resistivity indication of concrete's ability to resist chloride ion penetration, in: AASHTO TP095, American Association of State Highway and Transportation Officials Washington DC, USA; 2011.
+- [19] Spragg Robert P, Castro J, Nantung Tommy E, Paredes M, Weiss William J. Variability analysis of the bulk resistivity measured using concrete cylinders, in Final Report No. FHWA/IN/TRP-2011/21; 2011.
+- [20] Ramezaniapour Ali Akbar, Pilvar Amirreza, Mahdikhani Mahdi, Moodi Faramarz. Practical evaluation of relationship between concrete resistivity, water penetration, rapid chloride penetration and compressive strength. *Constr Build Mater* 2011;25(5):2472–9.
+- [21] Whiting David. Rapid determination of the chloride permeability of concrete, in Final Report No. FHWA-RD-81/119, Portland Cement Association, Federal Highway Administration; 1981.
+- [22] AASHTO. Standard method of test for resistance of concrete to chloride ion penetration, in AASHTO T259. American Association of State and Highway Transportation Officials: Washington DC, USA; 2002.
+- [23] ASTM International. Standard test method for electrical indication of concretes ability to resist chloride ion penetration, in ASTM Standard C1202. West Conshohocken: American Society for Testing and Materials; 2012.
+- [24] AASHTO. Standard method of test for electrical indication of concrete's ability to resist chloride ion penetration, in AASHTO T277. American Association of State and Highway Transportation Officials: Washington DC, USA; 2007.
+- [25] Tang Luping, Nilsson Lars-Olof. Rapid determination of the chloride diffusivity in concrete by applying an electric field. *ACI Mater J* 1993;89(1).
+- [26] Bagheri Ali Reza, Zanganeh Hamed. Comparison of rapid tests for evaluation of chloride resistance of concretes with supplementary cementitious materials. *J Mater Civ Eng* 2012;24(9):1175–82.
+- [27] Stanish Kyle, Hooton R Doug, Thomas Michael DA. The rapid migration test for HPC. HPC Bridge Views. Portland Cement Association, Federal Highway Administration, National Concrete Bridge Council; 2005 (37).
+- [28] Stanish KD, Hooton RD, Thomas MDA. Prediction of chloride penetration in concrete, in FHWA-RD-00-142. Washington, DC: US Department of Transportation, Federal Highway Administration; 2001.
+- [29] AASHTO. Standard method of test for predicting chloride penetration of hydraulic cement concrete by the rapid migration procedure, in AASHTO TP064. American Association of State and Highway Transportation Officials: Washington DC, USA; 2003.
+
+- [30] NORDTEST. Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments, in NT BUILD 492 Approved 1999–11.
+- [31] Wild S, Khatib JM, Jones A. Relative strength, pozzolanic activity and cement hydration in superplasticised metakaolin concrete. *Cem Concr Res* 1996;26(10):1537–44.
+- [32] Ramezanianpour Ali Akbar, Kazemian Ali, Sarvari Morteza, Ahmadi Babak. Use of natural zeolite to produce Self-consolidating concrete with low Portland cement content and high durability. *J Mater Civ Eng* 2012;25(5):589–96.
+- [33] Valipour Mahdi, Shekarchi Mohammad, Ghods Pouria. Comparative studies of experimental and numerical techniques in measurement of corrosion rate and time-to-corrosion-initiation of rebar in concrete in marine environments. *Cem Concr Compos* 2014;48:98–107.
+- [34] Shi Caijun, Stegemann Julia A, Caldwell Robert J. Effect of supplementary cementing materials on the specific conductivity of pore solution and its implications on the rapid chloride permeability test (AASHTO T277 and ASTM C1202) results. *ACI Mater J* 1998;95(4).
+- [35] Julio-Betancourt GA, Hooton RD. Study of the Joule effect on rapid chloride permeability values and evaluation of related electrical properties of concretes. *Cem Concr Res* 2004;34(6):1007–15.
+- [36] Alexander MG, Bertron A, De Belie N. Performance of cement-based materials in aggressive aqueous environments, vol. 10. Springer; 2013.

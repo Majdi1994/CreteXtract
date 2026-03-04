@@ -1,0 +1,509 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Journal of Cleaner Production cover image showing a mountain landscape.](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Journal of Cleaner Production cover image showing a mountain landscape.
+
+# The properties of the self-compacting concrete with fly ash and ground granulated blast furnace slag mineral admixtures
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+Hui Zhao <sup>a,\*</sup>, Wei Sun <sup>a</sup>, Xiaoming Wu <sup>b</sup>, Bo Gao <sup>b</sup>
+
+<sup>a</sup> School of Materials Science and Engineering, Southeast University, Nanjing, Jiangsu, 210012, China
+
+<sup>b</sup> Jiangsu Transportation Research Institute, Nanjing, Jiangsu, 211112, China
+
+## ARTICLE INFO
+
+### Article history:
+
+Received 28 April 2014
+
+Received in revised form
+
+6 February 2015
+
+Accepted 18 February 2015
+
+Available online 25 February 2015
+
+### Keywords:
+
+Fly ash
+
+Ground granulated blast furnace slag
+
+Self-compacting concrete
+
+Properties
+
+## ABSTRACT
+
+Nowadays, the industrial by-products, i.e. Fly ash (FA), Ground granulated blast furnace slag (GGBFS), as mineral admixtures for the production of the self-compacting concrete (SCC) had been increasingly widespread. In this study, the SCC with FA, GGBFS of 20%, 30%, 40% were prepared, the fresh, mechanical, durability properties and porosity of the SCC were evaluated. The presence of FA, GGBFS increased the initial slump flow and reduced the slump flow loss rate, wet density of the SCC and prolonged the setting times of cement paste, the use of FA, GGBFS in the SCC had not obvious affect on the flowability and stability of the SCC. Also, the replacement of cement with FA, GGBFS in the SCC lowered the mechanical properties and increased the water porosity at the early stage, the differences of the mechanical properties and water porosity of the control SCC, FA, GGBFS SCC were insignificant at the later curing period. Although the FA, GGBFS series SCC exhibited a higher carbonation depth than the control SCC, but, utilizing FA GGBF in the SCC were more effective on resistance the chloride ion migration and drying shrinkage.
+
+© 2015 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+In the late 1980, the self-compacting concrete (SCC) was first introduced to the construction industry in Japan (Ozawa et al., 1989). The SCC is a special kind of the high performance concrete with excellent the rheological properties and higher segregation resistance. The SCC can spread to a long distance under its own weight and can fill in the complicated formwork, congested reinforced structural, hard to reach areas without the need of internal or external vibrations. Besides, the SCC can maintain its stability enough to be handled without segregation or bleeding during casting. As a result, the use of SCC can not only reduce construction period and labor cost, but also provide a better working environment by eliminating the vibration and noise in the producing process of the SCC (Okamura and Ouchi, 2003; Brouwers and Radix, 2005). For these advantages of using SCC, the SCC has been widely applied in the tall buildings, bridges, tunnels and off-shore structures (Ouchi, 2001).
+
+In order to provide high fluidity to SCC and to avoid the segregation and the bleeding during transportation and placing, a large
+
+amount of the Ordinary Portland cement (OPC) (450–600 kg/m<sup>3</sup>) demand to use in the SCC, the total material costs of the SCC are the remarkably higher than the traditional vibrated concrete. In addition to uneconomical, the excessive use of the OPC in the SCC has some negative effect on the environmental aspects. The production of the OPC leads to the release of a significant amount of CO<sub>2</sub>, which the amounts account for about 7% of the global CO<sub>2</sub> emissions in 2007, with the world-wide increase in the demand for the OPC, the emissions of CO<sub>2</sub> in the production of the OPC may represent nearly 10% of total CO<sub>2</sub> emissions in the near future (Habert et al., 2011). Moreover, the OPC manufacturing process also brings many millions of t of the kiln dust each year, these kiln dusts spreading in the atmosphere can induce respiratory disease and physical health problems of people (Huntzinger and Eatmon, 2009; Yang et al., 2014).
+
+One alternative to solve these problems is to use the industrial by-products as mineral admixtures to replace the OPC in the SCC. Fly ash (FA), Ground granulated blast furnace slag (GGBFS) are two types of mineral admixtures frequently using in the SCC. FA is a fine grained residue of coal combustion in coal-fired power plant, GGBFS is a ground glassy granular material formed when molten blast furnace slag is quickly cooled. It is reported that the annual worldwide production amounts of FA, GGBFS are 450 million t and
+
+\* Corresponding author. Tel.: +86 18913806637.  
+E-mail address: [njzhaohui@163.com](mailto:njzhaohui@163.com) (H. Zhao).
+
+530 million t, every year, about 50 million t of FA and 60 million t of GGBFS are generated in China. FA, GGBFS mineral admixtures as partial replacement of the OPC using in the SCC are becoming increasingly common in civil engineering structures.
+
+Utilizing FA, GGBFS for the production of the SCC can not only reduce total material costs of the SCC, but also result in considerable benefits to the environment (Ondova et al., 2011). In addition, the use of FA, GGBFS in the SCC has a unique and distinctive effect on the properties of the SCC.
+
+A number of previous studies have been conducted to investigate the effect of FA, GGBFS on the properties of the SCC, it was found that the incorporation of FA, GGBFS improved the rheological properties, appreciably lessened the formwork lateral pressure of the SCC, greatly prolonged the setting times of cement pastes (Ponikiewski and Golaszewski, 2014; Kim et al., 2010; Erhan et al., 2009). The introduction of FA, GGBFS to the SCC lowered mechanical properties of the SCC at the early curing period, however, the reductions in the mechanical properties of the SCC could be overcome after the curing period of 28 days (Mucteba and Mansur, 2011; Beycioglu and Aruntas, 2014). Moreover, the FA, GGBFS-blended SCC had a lower resistance to carbonation than the pure OPC-blended SCC, this effect appeared to be more pronounced with increase in the replacement level of FA, GGBFS (Sulapha et al., 2003). Utilizing FA, GGBFS in the SCC also enhanced the drying shrinkage, chloride ion penetration and sulfate attack resistance of the SCC (Erhan et al., 2010; Mucteba et al., 2012; Siad et al., 2010).
+
+Up to now, although some research results about the effect of FA, GGBFS on the properties of the SCC have been established, however, the main attention of these researches is paid to the fresh properties and mechanical properties of the SCC. There are still problems existing on the certain specific properties of the SCC with FA, GGBFS. For instance, the few study focus on the effect of FA, GGBFS on the chloride ion penetration of the SCC, especially the use of FA, GGBFS at a low replacement level (less than 50%). The information about the effect of FA, GGBFS on the water porosity of SCC are very limited. Therefore, the more studies need to carry out in these aspects.
+
+In this study, the total binder material content of the SCC mixtures was kept at 460 kg/m<sup>3</sup>. FA, GGBFS mineral admixtures replaced the OPC in the SCC at the levels of 20%, 30%, 40%, the water-to-binder material ratio is 0.35. The fresh properties of SCC, including the initial slump flow, the slump flow loss, the blocking ratio, the segregation ratio, the wet density, the setting times of cement pastes, were tested. The compressive strength, tensile splitting strength and static modulus of elasticity of the SCC were measured. Furthermore, the water porosity, carbonation depth, chloride ion diffusion coefficient and drying shrinkage of the SCC were evaluated.
+
+## 2. Methodology
+
+### 2.1. Materials
+
+#### 2.1.1. Cement
+
+In this study, Ordinary Portland cement (OPC) was obtained from China Cement Plant. The chemical compositions determined according to BS EN 197 (2000) and physical properties of the OPC are presented in Table 1.
+
+#### 2.1.2. Mineral admixtures
+
+FA, GGBFS were used as mineral admixtures in this study. The chemical compositions and physical properties of FA, GGBFS are given in Table 1.
+
+**Table 1**  
+Chemical compositions and physical properties of OPC and FA, GGBFS<sup>a</sup>.
+
+| Chemical composition (%)              | Cement (OPC) | Fly ash (FA) | Ground granulated blast furnace slag (GGBFS) |
+|---------------------------------------|--------------|--------------|----------------------------------------------|
+| CaO                                   | 56.07        | <3           | 37.73                                        |
+| SiO <sub>2</sub>                      | 25.69        | 56.79        | 34.62                                        |
+| Al <sub>2</sub> O <sub>3</sub>        | 6.73         | 28.21        | 11.82                                        |
+| Fe <sub>2</sub> O <sub>3</sub>        | 3.16         | 5.31         | 2.73                                         |
+| MgO                                   | 1.75         | 5.21         | 9.43                                         |
+| Na <sub>2</sub> O <sub>eq</sub>       | 0.26         | 0.45         | 0.35                                         |
+| K <sub>2</sub> O                      | 0.83         | 1.34         | 0.50                                         |
+| SO <sub>3</sub>                       | 1.78         | 0.68         | 1.42                                         |
+| Loss on ignition                      | 2.97         | 3.90         | 1.20                                         |
+| Physical properties                   |              |              |                                              |
+| Specific gravity (g/cm <sup>3</sup> ) | 3.01         | 2.31         | 2.91                                         |
+| Blaine fineness (cm <sup>2</sup> /g)  | 3520         | 3960         | 4500                                         |
+
+<sup>a</sup> Abbreviations: Na<sub>2</sub>O<sub>eq</sub> = Na<sub>2</sub>O + 0.658K<sub>2</sub>O.
+
+#### 2.1.3. Superplasticizer
+
+The polycarboxylate-based (PCA) polymer with a long comb-type side chain was used as SP.
+
+#### 2.1.4. Aggregates
+
+The river sand (<5 mm) and natural crushed stone with a continuous gradation (5–25 mm) were used as fine and coarse aggregates. The particle size distributions and physical properties of fine and coarse aggregates are given in Table 2.
+
+### 2.2. Mix proportions
+
+In this study, a total of seven SCC mixtures were used, including one control SCC mixture and six SCC mixtures with FA, GGBFS of 20%, 30%, 40%. The SCC mixtures were prepared with a fixed binder material content of 460 kg/m<sup>3</sup>. The water-to-binder material (W/B) ratio is 0.35. The amounts of total aggregates were maintained at 1780 kg/m<sup>3</sup>. The weight ratio of fine aggregate to total aggregates is 0.39. The details of the mix proportions of the SCC are shown in Table 3.
+
+### 2.3. Sample preparation and curing conditions
+
+First, OPC and FA or GGBFS were premixed with fine and coarse aggregate for 1 min. Then, the entire amount of mixing water with
+
+**Table 2**  
+The particle size distributions and physical properties of fine and coarse aggregates<sup>a</sup>.
+
+| Sieve size (mm)                                | Cumulative pass amount (%) |                  |
+|------------------------------------------------|----------------------------|------------------|
+|                                                | Fine aggregate             | Coarse aggregate |
+| 25                                             | —                          | 100              |
+| 20                                             | —                          | 75.76            |
+| 15                                             | —                          | 42.3             |
+| 10                                             | —                          | 5.26             |
+| 5                                              | 100                        | 0.6              |
+| 4.75                                           | 95.4                       | —                |
+| 2.36                                           | 82.8                       | —                |
+| 1.18                                           | 72.2                       | —                |
+| 0.6                                            | 52.2                       | —                |
+| 0.3                                            | 31                         | —                |
+| 0.15                                           | 3.2                        | —                |
+| Fineness modulus                               | 2.46                       | —                |
+| Physical properties                            |                            |                  |
+| Density-OD (kg/m <sup>3</sup> ) <sub>eq</sub>  | 2580                       | 1635             |
+| Density-SSD (kg/m <sup>3</sup> ) <sub>eq</sub> | 2620                       | 1680             |
+| Water absorption (%)                           | 0.80                       | 1.2              |
+
+<sup>a</sup> Abbreviations: OD-Density at absolutely dry condition, SSD-Density at saturated surface dry condition.
+
+**Table 3**  
+Mix proportions of the SCC.
+
+| Mix          | Binder materials (kg/m <sup>3</sup> ) |     |       | Fine aggregate (kg/m <sup>3</sup> ) | Coarse aggregate (kg/m <sup>3</sup> ) | The dosage of PCA SP (%) | Water (kg/m <sup>3</sup> ) |
+|--------------|---------------------------------------|-----|-------|-------------------------------------|---------------------------------------|--------------------------|----------------------------|
+|              | OPC                                   | FA  | GGBFS |                                     |                                       |                          |                            |
+| Control      | 460                                   | 0   | 0     | 693.81                              | 1085.2                                | 0.24                     | 161                        |
+| FA series    |                                       |     |       |                                     |                                       |                          |                            |
+| FA20         | 368                                   | 92  | 0     | 693.81                              | 1085.2                                | 0.24                     | 161                        |
+| FA30         | 322                                   | 138 | 0     | 693.81                              | 1085.2                                | 0.24                     | 161                        |
+| FA40         | 276                                   | 184 | 0     | 693.81                              | 1085.2                                | 0.24                     | 161                        |
+| GGBFS series |                                       |     |       |                                     |                                       |                          |                            |
+| GGBFS20      | 368                                   | 0   | 92    | 693.81                              | 1085.2                                | 0.24                     | 161                        |
+| GGBFS30      | 322                                   | 0   | 138   | 693.81                              | 1085.2                                | 0.24                     | 161                        |
+| GGBFS40      | 276                                   | 0   | 184   | 693.81                              | 1085.2                                | 0.24                     | 161                        |
+
+dissolved PCA SP was added and mixed for 5 min. Before casting, a variety of tests were used to determine the fresh properties of the SCC. Finally, the SCC samples were cast and cured at 23 °C for 24 h according to [GOST 10180 \(1990\)](#). After 1 day, the SCC samples were removed from the mold and transferred to a humidity room at a temperature of 20 °C with a relative humidity of 90 ± 5% until the age of testing.
+
+### 2.4. Test methods
+
+#### 2.4.1. Fresh properties
+
+**2.4.1.1. Workability.** The workability of the SCC was indicated by the initial slump flow according to [BS EN 12350 Part 2 \(2000a\)](#), the initial slump flow value of the fresh SCC was represented by the mean diameter of the SCC after lifting the standard slump cone.
+
+The slump flow preservation of the SCC was measured by the slump flow variations of the SCC with elapsed time. The slump flow value of the SCC was checked on 30, 60, 90, 120 min after the first test.
+
+**2.4.1.2. L-box.** The L-box test was performed in accordance with [FNARC standard \(2002\)](#) was used to assess the segregation resistance of the fresh SCC. The method consisted of taking 10 L of the SCC and allowing the SCC to stand for 15 min in the bucket. Then, the half of the SCC mixture was poured onto 5 mm sieve of 350 mm diameter. After 2 min, the mass of the mortar passed through the sieve was tested and expressed as a percentage of the weight of the original sample on the sieve.
+
+**2.4.1.4. Wet density.** The wet density of the fresh SCC was determined using [BS EN 12350 Part 6 \(2000b\)](#) test method. First, the three molds of 100 mm cubes were prepared. Then, the fresh SCC mixture filled the mold, the surplus fresh SCC was removed from the top of the mold. Finally, the weight of the mold with its content was recorded. The wet density of the fresh SCC was calculated according to equation (1):
+
+$$M = \frac{(m_2 - m_1)}{V} \quad (1)$$
+
+Where: *M* is the wet density of the fresh SCC, in kg/m<sup>3</sup>; *m*<sub>2</sub> is the weight of the mold completely filled with the SCC, in kg; *m*<sub>1</sub> is the weight of the empty mold, in kg; *V* is the volume of the mold, in m<sup>3</sup>.
+
+**2.4.1.5. Setting times of cement pastes.** The setting times of cement pastes were tested according to [BS EN 196 Part 3 \(2005\)](#).
+
+#### 2.4.2. Mechanical properties
+
+**2.4.2.1. Compressive strength.** The three SCC specimens of 100 mm cubes were prepared, the compressive strength test was carried out at the ages of 3, 7, 28, 90 days according to [BS EN 12390 Part 3 \(2000a\)](#).
+
+**2.4.2.2. Tensile splitting strength.** The tensile splitting strength of the SCC was determined according to the method described in [BS EN 12390 Part 6 \(2000b\)](#) on the three 100 mm × 200 mm samples at the curing periods of 3, 7, 28, 90 days.
+
+**2.4.2.3. Static modulus of elasticity.** The static modulus of elasticity of the SCC were determined using [ASTM C469-02 \(2002\)](#) test method on the three 100 mm × 200 mm cylinder samples at the curing periods of 28, 90 days. All the SCC samples for the static modulus of elasticity test were subjected to identical initial loading. The initial cycles of loading and unloading were repeated at least twice. The test in the static modulus of elasticity was done by loading to a maximum stress equal to one-third of the maximum compressive strength.
+
+#### 2.4.3. Water porosity
+
+The water porosity test was carried out according to the vacuum saturation method ([Khan et al., 2000](#)), the three cylinder samples of 50 mm × 100 mm were cured in a humidity room at a temperature of 20 °C with a relative humidity of 90 ± 5%, the water porosity test was conducted at the curing periods of 3, 7, 28, 90 days. On the scheduled day, the samples were prepared by cutting cylinder samples into two halves and cutting 40 ± 2 mm thick slice, the cylinder samples of 50 mm × 40 mm were dried at a temperature of 100 ± 5 °C until constant weight. Then, the samples were placed in desiccators under vacuum pressure of 1 bar for 3 h. After that, de-aired water was introduced to submerge sample and maintaining the negative pressure for a further 3 h. Finally, the pressure was released to atmospheric level and the SCC samples were left submerged overnight to ensure full saturation. The water porosity of the sample was calculated using Eq. (2).
+
+$$P = \frac{(W_{\text{sat}} - W_{\text{dry}})}{(W_{\text{sat}} - W_{\text{wat}})} \times 100 \quad (2)$$
+
+Where: *P* is the water porosity (%); *W*<sub>sat</sub> is the weight of the saturated sample in air, in kg; *W*<sub>dry</sub> is the oven-dried weight of the sample at 100 ± 5 °C, in kg; *W*<sub>wat</sub> is the weight of the saturated sample in water, in kg.
+
+#### 2.4.4. Durability properties
+
+**2.4.4.1. Accelerated carbonation.** The three 100 mm × 100 mm × 300 mm prismatic samples of the SCC curing 26 days were dried 48 h at a temperature of 60 °C according to [GBJ 82-85 standard \(1985\)](#). After that, the SCC samples were placed in an accelerated carbonation chamber with a CO<sub>2</sub> concentration = 20 ± 3%, RH = 70 ± 5%, T = 20 ± 3 °C. The half face of the SCC samples was sealed by heating the paraffin, leaving the other face exposed to carbonation. The accelerated carbonation test was carried out at 3, 7, 14, 28 day exposure durations.
+
+**2.4.4.2. Rapid chloride migration (RCM).** The three 100 mm × 200 mm cylinder samples of the SCC were used for rapid chloride migration (RCM) test according to [NT BUILD 492 \(1999\)](#). In front of test, the SCC samples were cured for 21 days,
+
+the samples were prepared by first cutting the cylinder sample into two halves and cutting  $50 \pm 2$  mm thick slice. After that, the samples of  $50 \pm 2$  mm thick slice were immersed in the water to cure 7 days. In the test day, the samples were measured by the voltage presented at 30 V for 24 h or 48 h, the SCC sample of slice was split and 0.1 N  $\text{AgNO}_3$  was sprayed. The mean penetration depth of chloride ion was obtained. The formula (3) was used to calculate the chloride ion diffusion coefficient ( $D_{\text{RCM}0}$ ).
+
+$$D_{\text{RCM}0} = 2.872 \times 10^{-6} \frac{Th(x_d - a\sqrt{x_d})}{t} \quad (3)$$
+
+$$a = 3.338 \times 10^{-3} \sqrt{T}$$
+
+Where:  $D_{\text{RCM}0}$  is the chloride diffusion coefficient of the SCC, in  $\text{m}^2/\text{s}$ ;  $T$  is the average value of the initial and final temperatures in the analyst solution, in K;  $h$  is the thickness of the specimen, in m;  $x_d$  is the average penetration depth of chloride ion, in m;  $T$  is the test duration, in s;  $a$  is the faraday constant.
+
+**2.4.4.3. Drying shrinkage.** The modified ASTM C157 (1997) standard method was used for the drying shrinkage test of the SCC. First, the three  $70 \text{ mm} \times 70 \text{ mm} \times 285 \text{ mm}$  prism samples were cured in the laboratory for 24 h and the initial lengths of specimens were recorded. Then, the samples were exposed to the drying chamber with a temperature of  $20\text{--}25^\circ\text{C}$  and a relative humidity of  $50\text{--}55\%$  until further measurements at 1, 4, 7, 28, 56, 90, 112 days. Before each measurement was taken, the samples were removed from the drying chamber and the length of each sample was measured after 15 min. Finally, the SCC samples were delivered back to the drying chamber for the subsequent drying process.
+
+## 3. Results and discussion
+
+### 3.1. The effect of the replacement level of FA, GGBFS on the properties of the fresh SCC
+
+#### 3.1.1. Initial slump flow and slump flow loss rate
+
+Fig. 1 shows that, at a given W/B ratio of 0.35, the initial slump flow values of the SCC with FA, GGBFS of 20%, 30%, 40% were 724 mm, 746 mm, 759 mm and 716 mm, 730 mm, 745 mm, an increase of 4.17%, 7.34%, 9.21% and 3.02%, 5.04%, 7.19%, in comparison to the control SCC. The presence of FA, GGBFS in the SCC improved initial slump flow of the SCC. It may due to this fact that, FA, GGBFS of the spherical shape used to replace the OPC increased the paste volume, which it reduced the friction at the fine aggregate–paste interface (Islam and Sudip, 2008). Moreover, at a given replacement level, the FA series SCC had a higher initial slump flow than the GGBFS series SCC.
+
+It can be seen from Fig. 2 that, FA, GGBFS replaced the OPC of 0%, 20% in the SCC, the slump flow values of the control SCC, the FA, GGBFS-blended SCC changed from 695 mm, 724 mm, 716 mm, at the initial time, to 416 mm, 549 mm, 510 mm, after 2 h. With the further increase in the replacement level, the 30%, 40% FA, GGBFS-blended SCC had a lower slump flow loss rate for 20.11%, 16.47% and 24.66%, 21.07%. It indicates that FA, GGBFS mineral admixtures were used to replace the OPC at a higher proportion, the slump flow loss rate of the SCC could be reduced to a lower value. Moreover, the slump loss rates of the SCC samples prepared by FA were lower than those with GGBFS.
+
+#### 3.1.2. L-box test, segregation ratio and wet density
+
+The blocking ratio and segregation ratio of the SCC were used to assess the flowability and stability of the fresh SCC. It can be seen from Table 4, although the increase in the replacement level of FA,
+
+GGBFS caused a higher blocking ratio of the SCC, however, the blocking ratio of all the SCC mixtures were between 0.92 and 0.98, which it met the minimum acceptance value of 0.80 as per EFNARC standard. In addition, the segregation ratio of the SCC mixture was in the range of 9.2–9.8%. The use of FA, GGBFS in the SCC had not negatively affect on the flowability and stability of the SCC.
+
+Table 4 also gives that the wet density of the SCC with FA, GGBFS of 20%, 30%, 40% were  $2302.8 \text{ kg/m}^3$ ,  $2285.6 \text{ kg/m}^3$ ,  $2267.6 \text{ kg/m}^3$  and  $2345.4 \text{ kg/m}^3$ ,  $2336.7 \text{ kg/m}^3$ ,  $2317.9 \text{ kg/m}^3$ , a reduction of 2.65%, 3.38%, 4.14% and 0.85%, 1.22%, 2.01%, comparing with the control SCC. This behavior could be related to a lower specific gravity of FA, GGBFS (FA, GGBFS:  $2.31 \text{ g/cm}^3$ ,  $2.91 \text{ g/cm}^3$ ) than the OPC ( $3.01 \text{ g/cm}^3$ ). In addition, the GGBFS series SCC showed a higher wet density than the FA series SCC.
+
+#### 3.1.3. Setting times of cement pastes
+
+As shown in Fig. 3, when the OPC of 20%, 30% in the SCC were replaced by FA, GGBFS, the initial setting times of cement pastes were prolonged by 70 min, 145 min and 63 min, 130 min, in comparison to the initial setting time of the control cement paste, the final setting times of cement pastes increased from a time of 298 min, for the control cement paste, to 378 min, 437 min and 366 min, 419 min. The replacement level of FA, GGBFS in the SCC was up to 30%, the setting times of cement pastes with FA, GGBFS increased very slowly. It is because that the OPC replaced by FA, GGBFS decreased the amount of the OPC in the SCC, which it resulted in a reduction in the volume of the hydration products, the cement pastes with FA, GGBFS needed to take a longer time to set (Brooks et al., 2000). In addition, at the same replacement level, the effect of FA on the setting times of cement pastes was more significantly than GGBFS.
+
+### 3.2. The effect of the replacement level of FA, GGBFS on the mechanical properties of the SCC
+
+#### 3.2.1. Compressive strength development
+
+Fig. 4 gives that the compressive strength of the control SCC, FA, GGBFS series SCC were in the range of  $46.2\text{--}26.8 \text{ MPa}$ ,  $60.9\text{--}44.6 \text{ MPa}$ ,  $68.3\text{--}56.3 \text{ MPa}$ ,  $77.6\text{--}73.6 \text{ MPa}$  and  $46.2\text{--}28.4 \text{ MPa}$ ,  $60.9\text{--}45.4 \text{ MPa}$ ,  $68.3\text{--}58.7 \text{ MPa}$ ,  $77.6\text{--}75.8 \text{ MPa}$  at the curing periods of 3, 7, 28, 90 days. The compressive strength of all the SCC mixtures showed an increase with the change of the curing period, the FA, GGBFS-blended SCC had a lower compressive strength than the control SCC. Moreover, the increase in the replacement level of FA, GGBFS resulted in a reduction in the compressive strength of the SCC. At the curing period of 3 days, the compressive strength of the SCC with FA, GGBFS of 20%, 30%, 40% reduced by 14.07%, 28.35%, 41.99% and 13.10%, 20.35%, 38.53%, in comparison to the control SCC. With the increase of the curing period, the reduction in the compressive strength of the SCC was overcome by prolonging the curing period. At the curing period of 90 days, a reduction of 1.55%, 3.61%, 5.15% and 0.64%, 1.55%, 2.32% in the compressive strength could be found in the SCC samples prepared by FA, GGBFS of 20%, 30%, 40%. It might due to this fact that, at the early curing period, FA, GGBFS had a low pozzolanic reaction activity, at the later curing period, the calcium hydroxide (CH) resulting from the primary cement hydration reacted with FA, GGBFS to produce a secondary hydration (Vanyo et al., 1996). Moreover, the SCC samples containing GGBFS had a higher compressive strength than the FA series SCC at the curing periods of 3, 7, 28, 90 days.
+
+#### 3.2.2. Tensile splitting strength development
+
+Fig. 5 presents that, in the control SCC, FA, GGBFS series SCC, the tensile splitting strength of the SCC were growing at the curing
+
+![Figure 1: Slump flow evolution curves of the SCC incorporating FA, GGBFS at different replacement levels with elapsed time. (a) FA series (b) GGBFS series.](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 1 consists of two line graphs, (a) and (b), showing the slump flow (mm) of Self-Compacting Concrete (SCC) over an elapsed time (min) from 0 to 120 minutes. The y-axis represents slump flow in mm, ranging from 300 to 800. The x-axis represents elapsed time in minutes, ranging from 0 to 120.
+
+Graph (a) shows the FA series with four data series: Control (solid line with square markers), FA20 (solid line with circle markers), FA30 (solid line with triangle markers), and FA40 (solid line with inverted triangle markers). All series start at approximately 750 mm at 0 minutes and decrease over time. The Control series shows the most significant reduction, reaching approximately 410 mm at 120 minutes. The FA series show progressively less reduction as the replacement level increases.
+
+Graph (b) shows the GGBFS series with four data series: Control (solid line with square markers), GGBFS20 (solid line with circle markers), GGBFS30 (solid line with triangle markers), and GGBFS40 (solid line with inverted triangle markers). All series start at approximately 750 mm at 0 minutes and decrease over time. The Control series shows the most significant reduction, reaching approximately 410 mm at 120 minutes. The GGBFS series show progressively less reduction as the replacement level increases.
+
+Figure 1: Slump flow evolution curves of the SCC incorporating FA, GGBFS at different replacement levels with elapsed time. (a) FA series (b) GGBFS series.
+
+Fig. 1. Slump flow evolution curves of the SCC incorporating FA, GGBFS at different replacement levels with elapsed time. (a) FA series (b) GGBFS series.
+
+periods of 3, 7, 28, 90 days. The increase in the replacement level of FA, GGBFS resulted in a reduction in the tensile splitting strength of the SCC. The 3-days tensile splitting strength of the 20%, 30%, 40% FA, GGBFS-blended SCC were 2.26 MPa, 2.04 MPa, 1.42 MPa and 2.28 MPa, 2.16 MPa, 1.54 MPa, a reduction of 12.40%, 20.93%, 44.96% and 11.63%, 16.28%, 40.31%, in comparison to the control SCC. The tendency of the tensile splitting strength of the SCC to reduce with the increase in the replacement level of FA, GGBFS could also be found at the curing periods of 7, 28 days. At the curing period of 90 days, the difference of the tensile splitting strength of the control SCC, FA, GGBFS SCC samples was insignificant. Also, the contribution of GGBFS to the splitting strength of the SCC was the higher than that of FA.
+
+#### 3.2.3. Static modulus of elasticity development
+
+Fig. 6 illustrates that the static modulus of elasticity of the FA, GGBFS-blended SCC were lower than the control SCC at the curing periods of 28, 90 days, the more FA, GGBFS incorporating into the SCC, the lower the static modulus of elasticity of the SCC. In addition, the effect of the replacement level of FA, GGBFS on the static modulus of elasticity was not very sensitive as the compressive strength. At the same curing period and the replacement level, the GGBFS series SCC had a higher static modulus of elasticity than the FA series SCC.
+
+![Figure 2: The slump flow loss rates of the SCC with FA, GGBFS at different replacement levels.](3ef2266eb61ae3929cdae1742c1f526e_img.jpg)
+
+Figure 2 is a line graph showing the slump flow loss rate (%) of Self-Compacting Concrete (SCC) as a function of the replacement level of FA, GGBFS (%). The y-axis represents the slump flow loss rate in %, ranging from 0 to 50. The x-axis represents the replacement level of FA, GGBFS in %, with categories: Control, 20, 30, and 40.
+
+Two data series are plotted: FA series (solid line with square markers) and GGBFS series (solid line with circle markers). Both series start at approximately 40% loss rate for the Control mix. As the replacement level increases, the loss rate decreases for both series. The GGBFS series consistently shows a lower loss rate than the FA series at the same replacement level.
+
+Figure 2: The slump flow loss rates of the SCC with FA, GGBFS at different replacement levels.
+
+Fig. 2. The slump flow loss rates of the SCC with FA, GGBFS at different replacement levels.
+
+### 3.3. The effect of the replacement level of FA, GGBFS on the water porosity of the SCC
+
+It can be observed from Fig. 7 that the use of FA, GGBFS in the SCC exhibited the higher water porosity than the control SCC. Meanwhile, as expected, the water porosity of the SCC reduced with the increase of the curing periods. However, at the different curing periods, the water porosities of the SCC with FA, GGBFS presented a different reduction rate. At the curing period of 7 days, the 20%, 30%, 40% FA, GGBFS-blended SCC had the higher water porosities (14.17%, 14.53%, 14.72% and 13.94%, 14.37%, 14.53%) than the control SCC (13.54%). At the curing period of 90 days, the similar water porosity to the control SCC could be found in the SCC prepared by FA, GGBFS. Comparing Fig. 7 (a) and (b), it was found that the GGBFS series SCC seemed to be more effective in reducing water porosity than the FA series SCC.
+
+### 3.4. The effect of the replacement level of FA, GGBFS on the durability properties of the SCC
+
+#### 3.4.1. 1. Carbonation depth
+
+Fig. 8 shows that the carbonation depths of all the SCC mixtures increased rapidly at the early stage of accelerated carbonation. As carbonation proceeded in the hardened SCC, the carbonation rate of the SCC reduced. Moreover, at the same test age, the presence of FA, GGBFS in the SCC enhanced the carbonation depth of the SCC. This is because that CH content and porosity of the SCC are two key factors controlling carbonation depth of the SCC, the use of FA, GGBFS in the SCC lowered the CH content and increased the porosity of the hardened SCC (Cengiz, 2004; Pala et al., 2003). In
+
+Table 4
+
+Fresh properties of the SCC with FA, GGBFS at different replacement levels.
+
+| Mix     | L-box test |          | Segregation ratio (%) | Wet density (kg/m <sup>3</sup> ) |
+|---------|------------|----------|-----------------------|----------------------------------|
+|         | Ratio (%)  | Time (s) |                       |                                  |
+| Control | 0.92       | 18.6     | 9.2                   | 2365.5                           |
+| FA20    | 0.95       | 18.3     | 9.4                   | 2302.8                           |
+| FA30    | 0.96       | 18.0     | 9.7                   | 2285.6                           |
+| FA40    | 0.98       | 17.8     | 9.8                   | 2267.6                           |
+| GGBFS20 | 0.93       | 18.4     | 9.3                   | 2345.4                           |
+| GGBFS30 | 0.95       | 18.2     | 9.5                   | 2336.7                           |
+| GGBFS40 | 0.96       | 18.0     | 9.7                   | 2317.9                           |
+
+![Figure 3: Setting times of cement pastes with FA, GGBFS at different replacement levels. (a) Initial setting time (b) Final setting time.](55d2bfe1c3d04e86df8d7a104d802172_img.jpg)
+
+Figure 3 consists of two bar charts, (a) and (b), showing the setting times of cement pastes with different mineral admixtures. The x-axis represents the 'Type of mineral admixtures' (FA and GGBFS) and the y-axis represents the setting time in minutes. The legend indicates four levels: Control (white), 20% (diagonal lines), 30% (cross-hatch), and 40% (horizontal lines).
+
+| Setting Type               | Admixture | Control | 20% | 30% | 40% |
+|----------------------------|-----------|---------|-----|-----|-----|
+| Initial setting time (min) | FA        | 180     | 240 | 320 | 380 |
+|                            | GGBFS     | 180     | 240 | 320 | 380 |
+| Final setting time (min)   | FA        | 280     | 350 | 420 | 450 |
+|                            | GGBFS     | 280     | 350 | 420 | 450 |
+
+Figure 3: Setting times of cement pastes with FA, GGBFS at different replacement levels. (a) Initial setting time (b) Final setting time.
+
+Fig. 3. The setting times of cement pastes with FA, GGBFS at different replacement levels. (a) Initial setting time (b) Final setting time.
+
+![Figure 4: Compressive strength development of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.](ac99eff233b8fe51d30f499e7413c345_img.jpg)
+
+Figure 4 consists of two bar charts, (a) and (b), showing the compressive strength development of Self-Compacting Concrete (SCC) with different mineral admixtures. The x-axis represents the 'Curing time (days)' (3, 7, 28, 90) and the y-axis represents the compressive strength in MPa. The legend indicates four levels: Control (white), 20% (diagonal lines), 30% (cross-hatch), and 40% (horizontal lines).
+
+| Series           | Curing Time (days) | Control | 20% | 30% | 40% |
+|------------------|--------------------|---------|-----|-----|-----|
+| FA series (a)    | 3                  | 45      | 38  | 32  | 25  |
+|                  | 7                  | 60      | 52  | 45  | 42  |
+|                  | 28                 | 68      | 62  | 58  | 55  |
+|                  | 90                 | 75      | 72  | 70  | 68  |
+| GGBFS series (b) | 3                  | 45      | 38  | 32  | 25  |
+|                  | 7                  | 60      | 55  | 50  | 45  |
+|                  | 28                 | 68      | 65  | 60  | 58  |
+|                  | 90                 | 75      | 75  | 75  | 75  |
+
+Figure 4: Compressive strength development of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+Fig. 4. The compressive strength development of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+![Figure 5: Tensile splitting strength development of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.](e1dda754c2c88a8ad0b968aea4fc0786_img.jpg)
+
+Figure 5 consists of two bar charts, (a) and (b), showing the tensile splitting strength development of Self-Compacting Concrete (SCC) with different mineral admixtures. The x-axis represents the 'Curing time (days)' (3, 7, 28, 90) and the y-axis represents the tensile splitting strength in MPa. The legend indicates four levels: Control (white), 20% (diagonal lines), 30% (cross-hatch), and 40% (horizontal lines).
+
+| Series           | Curing Time (days) | Control | 20% | 30% | 40% |
+|------------------|--------------------|---------|-----|-----|-----|
+| FA series (a)    | 3                  | 2.5     | 2.2 | 1.8 | 1.5 |
+|                  | 7                  | 3.5     | 3.3 | 3.1 | 3.0 |
+|                  | 28                 | 4.8     | 4.6 | 4.4 | 4.3 |
+|                  | 90                 | 7.5     | 7.4 | 7.3 | 7.2 |
+| GGBFS series (b) | 3                  | 2.5     | 2.2 | 1.8 | 1.5 |
+|                  | 7                  | 3.5     | 3.3 | 3.1 | 3.0 |
+|                  | 28                 | 4.8     | 4.6 | 4.4 | 4.3 |
+|                  | 90                 | 7.5     | 7.4 | 7.3 | 7.2 |
+
+Figure 5: Tensile splitting strength development of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+Fig. 5. The tensile splitting strength development of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+addition, when the carbonation depths of the FA series SCC were compared with those of the GGBFS series SCC, it was found that the SCC samples with GGBFS had the lower carbonation depth than the SCC with FA at the same replacement level.
+
+#### 3.4.2. Chloride ion diffusion coefficient
+
+As shown in Fig. 9, the chloride ion diffusion coefficient of the SCC with FA, GGBFS of 20%, 30%, 40% after curing for 28 days were  $3.61 \times 10^{-12} \text{ m}^2/\text{s}$ ,  $2.57 \times 10^{-12} \text{ m}^2/\text{s}$ ,  $4.75 \times 10^{-12} \text{ m}^2/\text{s}$  and  $3.08 \times 10^{-12} \text{ m}^2/\text{s}$ ,  $2.20 \times 10^{-12} \text{ m}^2/\text{s}$ ,  $1.42 \times 10^{-12} \text{ m}^2/\text{s}$ . The
+
+incorporation of FA, GGBFS into the SCC resulted in a lower chloride ion diffusion coefficient than the control SCC. Moreover, with the change in the replacement level of FA, GGBFS from 0% to 30%, the chloride ion diffusion coefficient of the SCC was drastically decreasing. The replacement level of FA, GGBFS increased up to 40%, the chloride ion diffusion coefficient of the FA-blended SCC began to increase, while the SCC with 40% GGBFS had a lowest chloride ion diffusion coefficient in all the GGBFS series SCC. It indicates that the presence of FA, GGBFS can more efficient in preventing chloride ion from migrating into the SCC (Tetsuya et al.,
+
+![Figure 6: Bar charts showing the 28-days and 90-days static modulus of elasticity (GPa) for SCC with FA and GGBFS at different replacement levels. (a) FA series: Control, 20%, 30%, 40%. (b) GGBFS series: Control, 20%, 30%, 40%. The y-axis ranges from 20 to 35 GPa. The 90-day values are generally higher than the 28-day values.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+| Series | Replacement Level (%) | 28 days (GPa) | 90 days (GPa) |
+|--------|-----------------------|---------------|---------------|
+| FA     | Control               | 30.2          | 33.2          |
+|        | 20                    | 29.2          | 33.0          |
+|        | 30                    | 27.8          | 32.8          |
+|        | 40                    | 26.8          | 32.2          |
+| GGBFS  | Control               | 30.2          | 33.2          |
+|        | 20                    | 29.2          | 33.0          |
+|        | 30                    | 28.2          | 33.0          |
+|        | 40                    | 27.8          | 32.8          |
+
+Figure 6: Bar charts showing the 28-days and 90-days static modulus of elasticity (GPa) for SCC with FA and GGBFS at different replacement levels. (a) FA series: Control, 20%, 30%, 40%. (b) GGBFS series: Control, 20%, 30%, 40%. The y-axis ranges from 20 to 35 GPa. The 90-day values are generally higher than the 28-day values.
+
+Fig. 6. The 28-days, 90-days static modulus of elasticity of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+![Figure 7: Bar charts showing the water porosity (%) development of SCC with FA and GGBFS at different replacement levels over time (3, 7, 28, 90 days). (a) FA series: Control, FA20, FA30, FA40. (b) GGBFS series: Control, GGBFS20, GGBFS30, GGBFS40. The y-axis ranges from 0 to 18%. Water porosity generally decreases over time.](c64e9e9f3b0b828a5f6ac70441877764_img.jpg)
+
+| Series | Replacement Level (%) | 3 days (%) | 7 days (%) | 28 days (%) | 90 days (%) |
+|--------|-----------------------|------------|------------|-------------|-------------|
+| FA     | Control               | 14.8       | 13.8       | 12.8        | 12.2        |
+|        | FA20                  | 15.2       | 14.2       | 13.2        | 12.2        |
+|        | FA30                  | 15.8       | 14.8       | 13.8        | 12.2        |
+|        | FA40                  | 16.2       | 15.2       | 14.2        | 12.2        |
+| GGBFS  | Control               | 14.8       | 13.8       | 12.8        | 12.2        |
+|        | GGBFS20               | 15.2       | 14.2       | 13.2        | 12.2        |
+|        | GGBFS30               | 15.8       | 14.8       | 13.8        | 12.2        |
+|        | GGBFS40               | 16.2       | 15.2       | 14.2        | 12.2        |
+
+Figure 7: Bar charts showing the water porosity (%) development of SCC with FA and GGBFS at different replacement levels over time (3, 7, 28, 90 days). (a) FA series: Control, FA20, FA30, FA40. (b) GGBFS series: Control, GGBFS20, GGBFS30, GGBFS40. The y-axis ranges from 0 to 18%. Water porosity generally decreases over time.
+
+Fig. 7. The water porosity development of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+2008; Roman et al., 2010). Moreover, at a given replacement level, the SCC samples with GGBFS had a lower chloride ion diffusion coefficient than those with FA.
+
+#### 3.4.3. Drying shrinkage
+
+The drying shrinkage values of the SCC sample measured as a function of time up to 112 days are shown in Fig. 10. During the first 4 days of the drying shrinkage, the difference of the drying
+
+shrinkage of all the SCC samples was insignificant, a clear distinction in the drying shrinkage could be observed between the SCC mixtures after the drying shrinkage period of 10 days. At the drying period of 56 days, the 20%, 30%, 40% FA, GGBFS-blended SCC had the drying shrinkage for 0.0424%, 0.0403%, 0.0377% and 0.0441%, 0.0416%, 0.0394%, the drying shrinkage values of the all SCC mixture samples were within the limit of 0.075%, as required by Australian Standard AS 3600 (2004). Moreover, the SCC samples
+
+![Figure 8: Line graphs showing the carbonation depths (mm) of SCC with FA and GGBFS at different replacement levels over time (7, 14, 21, 28 days). (a) FA series: Control, FA20, FA30, FA40. (b) GGBFS series: Control, GGBFS20, GGBFS30, GGBFS40. The y-axis ranges from 0 to 8 mm. Carbonation depth increases over time, with higher replacement levels generally showing lower carbonation depths.](112f3fc5dde002caf1c91da443844204_img.jpg)
+
+| Series | Replacement Level (%) | 7 days (mm) | 14 days (mm) | 21 days (mm) | 28 days (mm) |
+|--------|-----------------------|-------------|--------------|--------------|--------------|
+| FA     | Control               | 0.5         | 1.0          | 1.2          | 1.5          |
+|        | FA20                  | 2.8         | 3.4          | 3.8          | 4.2          |
+|        | FA30                  | 4.2         | 5.4          | 5.8          | 6.2          |
+|        | FA40                  | 5.2         | 6.8          | 7.2          | 7.6          |
+| GGBFS  | Control               | 0.5         | 1.0          | 1.2          | 1.5          |
+|        | GGBFS20               | 2.8         | 3.4          | 3.8          | 4.2          |
+|        | GGBFS30               | 3.8         | 4.8          | 5.2          | 5.6          |
+|        | GGBFS40               | 4.2         | 5.4          | 5.8          | 6.2          |
+
+Figure 8: Line graphs showing the carbonation depths (mm) of SCC with FA and GGBFS at different replacement levels over time (7, 14, 21, 28 days). (a) FA series: Control, FA20, FA30, FA40. (b) GGBFS series: Control, GGBFS20, GGBFS30, GGBFS40. The y-axis ranges from 0 to 8 mm. Carbonation depth increases over time, with higher replacement levels generally showing lower carbonation depths.
+
+Fig. 8. The carbonation depths of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+![Figure 9: Bar charts showing the chloride ion diffusion coefficient of SCC with different replacement levels of FA and GGBFS. (a) FA series: Control (5.0), 20% (3.5), 30% (2.5), 40% (4.5). (b) GGBFS series: Control (5.0), 20% (3.0), 30% (2.2), 40% (1.5). The y-axis is 'The chloride ion diffusion coefficient × 10⁻¹² (m²/s)'.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+| Replacement Level | FA Series (Chloride Ion Diffusion Coefficient $\times 10^{-12} \text{ (m}^2/\text{s)}$ ) | GGBFS Series (Chloride Ion Diffusion Coefficient $\times 10^{-12} \text{ (m}^2/\text{s)}$ ) |
+|-------------------|------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| Control           | 5.0                                                                                      | 5.0                                                                                         |
+| 20%               | 3.5                                                                                      | 3.0                                                                                         |
+| 30%               | 2.5                                                                                      | 2.2                                                                                         |
+| 40%               | 4.5                                                                                      | 1.5                                                                                         |
+
+Figure 9: Bar charts showing the chloride ion diffusion coefficient of SCC with different replacement levels of FA and GGBFS. (a) FA series: Control (5.0), 20% (3.5), 30% (2.5), 40% (4.5). (b) GGBFS series: Control (5.0), 20% (3.0), 30% (2.2), 40% (1.5). The y-axis is 'The chloride ion diffusion coefficient × 10⁻¹² (m²/s)'.
+
+Fig. 9. The chloride ion diffusion coefficient of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+![Figure 10: Drying shrinkage curves of SCC with different replacement levels of FA and GGBFS. (a) FA series: Control, FA20, FA30, FA40. (b) GGBFS series: Control, GGBFS20, GGBFS30, GGBFS40. The y-axis is 'Drying shrinkage (× 10⁻⁶)' and the x-axis is 'Drying time (days)'.](ecb25d766719ce041cf4cc390791a098_img.jpg)
+
+| Drying Time (days) | FA Series (Drying Shrinkage $\times 10^{-6}$ ) | GGBFS Series (Drying Shrinkage $\times 10^{-6}$ )      |
+|--------------------|------------------------------------------------|--------------------------------------------------------|
+| 0                  | Control: 0, FA20: 0, FA30: 0, FA40: 0          | Control: 0, GGBFS20: 0, GGBFS30: 0, GGBFS40: 0         |
+| 10                 | Control: 280, FA20: 250, FA30: 220, FA40: 200  | Control: 280, GGBFS20: 250, GGBFS30: 220, GGBFS40: 200 |
+| 30                 | Control: 350, FA20: 320, FA30: 290, FA40: 270  | Control: 350, GGBFS20: 320, GGBFS30: 290, GGBFS40: 270 |
+| 60                 | Control: 450, FA20: 420, FA30: 390, FA40: 370  | Control: 450, GGBFS20: 420, GGBFS30: 390, GGBFS40: 370 |
+| 120                | Control: 500, FA20: 480, FA30: 460, FA40: 440  | Control: 500, GGBFS20: 480, GGBFS30: 460, GGBFS40: 440 |
+
+Figure 10: Drying shrinkage curves of SCC with different replacement levels of FA and GGBFS. (a) FA series: Control, FA20, FA30, FA40. (b) GGBFS series: Control, GGBFS20, GGBFS30, GGBFS40. The y-axis is 'Drying shrinkage (× 10⁻⁶)' and the x-axis is 'Drying time (days)'.
+
+Fig. 10. The drying shrinkage curves of the SCC with FA, GGBFS at different replacement levels. (a) FA series (b) GGBFS series.
+
+prepared by FA, GGBFS exhibited a lower drying shrinkage than the control SCC, the higher replacement level of FA, GGBFS, the lower drying shrinkage value of the SCC. This could be attributed to this fact that, the use of FA, GGBFS in the SCC lowered the cement hydration rate and increased the porosity of the SCC (Chen Brouwers, 2012). In addition, utilizing FA into the SCC could more mitigate the drying shrinkage than GGBFS incorporating into the SCC.
+
+## 4. Conclusions
+
+Nowadays, the industrial by-products, i.e. FA, GGBFS, used as mineral admixtures to partial replace cement for the production of the self-compacting concrete (SCC) is becoming increasingly widespread. It not only reduces  $\text{CO}_2$  emissions from the cement plant and offers an environmental friendly disposal way for the industrial by-products, but also effectively lowers the total material costs of the SCC. In this study, FA, GGBFS were used to replace the OPC of 20%, 30%, 40% in the SCC. The fresh, mechanical, durability properties and porosity of the SCC with FA, GGBFS at various replacement levels were investigated. The test results are as follows:
+
+- ◆ The presence of FA, GGBFS increased the initial slump flow and reduced the slump flow loss rate, wet density of the SCC
+
+and prolonged the setting times of cement paste. The increase in the replacement level of FA, GGBFS caused a higher blocking ratio and segregation ratio of the SCC, which they remained in target range value for each test. Utilizing FA, GGBFS in the SCC had not obvious negatively affect on the flowability and stability of the fresh SCC.
+
+- ◆ Replacement of cement with FA, GGBFS showed the worse results with respect to mechanical properties and water porosity of the SCC at the early curing period. At the curing period of 7 days, in the FA, GGBFS series SCC, the compressive strength and the tensile splitting strength of the SCC had a reduction of 9.43 %–26.7 %, 5.63 %–14.21 % and 7.22 %–25.45 %, 4.02 %–13.40 %, the water porosities of the SCC had an increase of 4.65 %–7.31 %, 2.95 %–6.13 %, comparing with the control SCC. At the later curing period (90 days), the differences of the mechanical properties and water porosity of the control SCC, FA, GGBFS SCC samples were insignificant.
+- ◆ According to the accelerated carbonation test results, the higher amounts of FA, GGBFS used in the SCC resulted in a higher carbonation depth. Moreover, the incorporation of FA, GGBFS into the SCC are more effective on resistance the chloride ion migration and drying shrinkage. The chloride ion diffusion coefficient of the SCC mixtures with FA, GGBFS were lower than the control SCC. At the drying period of 56
+
+- days, the drying shrinkage values of the all SCC mixture samples were within the limit of 0.075%, as required by Australian Standard AS 3600.
+- ◆ Although the FA-blended SCC exhibited a better initial slump flow, slump flow preservation, drying shrinkage resistance and longer setting times of cement pastes than the GGBFS-blended SCC. However, the utilization of FA in the SCC resulted in a lower wet density, mechanical properties and a higher water porosity, carbonation depth and chloride ion diffusion coefficient than the SCC with GGBFS.
+
+## Acknowledgments
+
+This project was supported by western traffic science and technology projects (Chinese, No. 2006ZB01-2). Jiangsu Bote New Materials Co, Ltd provided PCA SP. The authors would like to thank Wei Sun Professor of Southeast University in China. His sponsorship and support made this study possible.
+
+## References
+
+- AS 3600, 2004. Concrete Structures-Incorporating AMD 1. May 2002 and AMD 2. Australian Standard Institution, Sydney, AS.
+- ASTM C 157, 1997. Standard Test Method for Length Change of Hardened Hydraulic Cement Mortar and Concrete. American Society of Testing Materials.
+- ASTM C 469–02, 2002. Standard Test Method for Static Modulus of Elasticity and Poisson's Ratio of Concrete in Compression. American Society of Testing Materials.
+- Beycioglu, A., Aruntas, Y.H., 2014. Workability and mechanical properties of self-compacting concretes containing LLFA, GGBFS and MC. Constr. Build. Mater. 73 (30), 626–635.
+- Brooks, J.J., Megat, M., Johari, A., Mazloom, M., 2000. Effect of admixtures on the setting times of high-strength concrete. Cem. Concr. Compos. 22 (4), 293–301.
+- Brouwers, H.J.H., Radix, J.H., 2005. Self-compacting concrete: theoretical and experimental study. Cem. Concr. Res. 35 (11), 2116–2136.
+- BS EN 12350 Part 2, 2000a. Testing Fresh Concrete. Slump Test. British Standards Institution.
+- BS EN 12350 Part 6, 2000b. Testing Fresh Concrete. Density. British Standards Institution.
+- BS EN 12390 Part 3, 2000a. Testing Hardened Concrete. Method of Determination of Compressive Strength of Concrete Cubes. British Standards Institution.
+- BS EN 12390 Part 6, 2000b. Testing Hardened Concrete. Method of Determination of Tensile Splitting Strength of Concrete Cubes. British Standards Institution.
+- BS EN 196 Part 3, 2005. Methods of Testing Cement. Determination of Setting Time and Soundness. British Standards Institution.
+- BS EN 197 Part 1, 2000. Cement. Composition, Specifications and Conformity Criteria for Common Cements. British Standards Institution.
+- Cengiz, D.A., 2004. Carbonation-porosity-strength model for fly ash Concrete. J. Mater. Civ. Eng. 16 (1), 91–94.
+- Chen, W.H., Brouwers, J.H., 2012. Hydration of mineral shrinkage-compensating admixture for concrete: an experimental and numerical study. Constr. Build. Mater. 26 (1), 670–676.
+- EFNARC, 2002. Specification and Guidelines for Self-compacting Concrete. European Federation for Specialist Construction Chemicals and Concrete Systems (EFNARC).
+- Erhan, G., Mehmet, G., Erdogan, O., 2009. Evaluating and forecasting the initial and final setting times of self-compacting concretes containing mineral admixtures by neural network. Mater. Struct. 42 (4), 469–484.
+- Erhan, G., Mehmet, G., Erdogan, O., 2010. Strength and drying shrinkage properties of self-compacting concrete incorporating multi-system blended mineral admixtures. Constr.Build. Mater. 24 (10), 1878–1887.
+- GBJ 82–85, 1985. Testing Methods for Long-term and Long-lasting Performance of Ordinary Concrete. Chinese Standard Institution.
+- GOST 10180, 1990. Concretes: Methods for Strength Determination Using Reference Specimens. Gosudarstvennye Standarty State Standard GOST (Russian).
+- Habert, G., Lacaille, de, E.D.J.B., Roussel, N., 2011. An environmental evaluation of geopolymer based concrete production reviewing current research trends. J. Clean. Prod. 19 (11), 1229–1238.
+- Huntzinger, D.N., Eatmon, T.D., 2009. A life-cycle assessment of Portland cement manufacturing: comparing the traditional process with alternative Technologies. J. Clean. Prod. 17 (7), 668–675.
+- Islam, A.L., Sudip, T., 2008. Rheological behavior of high performance concrete with mineral admixtures and their blending. Constr. Build. Mater. 22 (12), 2345–2354.
+- Khan, M.I., Lysdale, C.J., Waldron, P., 2000. Porosity and strength of PFA/SF/OPC ternary blended paste. Cem. Concr. Res. 30 (8), 1225–1229.
+- Kim, H.J., Beacraft, M., Shah, S.P., 2010. Effect of mineral admixtures on framework pressure of self-consolidating concrete. Cem. Concr. Compos. 32 (9), 665–671.
+- Mucteba, U., Mansur, S., 2011. Performance of self-compacting concrete containing different mineral admixtures. Constr. Build. Mater. 25 (11), 4112–4120.
+- Mucteba, U., Kemalettin, Y., Metin, I., 2012. The effect of mineral admixtures on mechanical properties, chloride ion permeability and impermeability of self-compacting concrete. Constr. Build. Mater. 27 (1), 263–270.
+- NT BUILD 492, 1999. Concrete, Mortar and Cement Based Repair Materials: Chloride Migration Coefficient from Non-steady-state Migration Experiments. Nordtest Standards Institution.
+- Okamura, H., Ouchi, M., 2003. Self-compacting concrete. J. Adv. Concr. Technol. 1 (1), 5–15.
+- Onova, M., Stevulova, N., Zelenakova, E., 2011. Energy savings and environmental benefits of fly ash utilization as partial cement replacement in the process of pavement building. Chem. Eng. Trans. 25, 297–302.
+- Ouchi, M., 2001. Current conditions of self-compacting concrete in Japan. In: Proceedings of the 2nd International Symposium on Self-compacting Concrete. Tokyo, Japan, pp. 63–68.
+- Ozawa, K., Maekawa, K., Kunishima, M., Okamura, H., 1989. Performance of concrete based on the durability design of concrete structures. In: Proceedings of the Second East Asia-Pacific Conference on Structural Engineering and Construction, Chiang Mai, Thailand, pp. 1346–2354.
+- Pala, S.C., Mukherjee, A., Pathak, S.R., 2003. Investigation of hydraulic activity of ground granulated blast furnace slag in concrete. Cem. Concr. Res. 33 (9), 1481–1486.
+- Ponikiewski, T., Golaszewski, J., 2014. The influence of high-calcium fly ash on the properties of fresh and hardened self-compacting concrete and high performance self-compacting concrete. J. Clean. Prod. 72 (1), 212–221.
+- Roman, L., Barbara, L., Andreas, L., Martin, T., 2010. Chloride resistance of concrete and its binding capacity-Comparison between experimental results and thermodynamic modeling. Cem. Concr. Compos. 32 (1), 34–42.
+- Siad, H., Mesbah, A.H., Khelafi, H., Bernard, K., S.Mouli, M., 2010. Effect of mineral admixture on resistance to sulphuric and hydrochloric acid attacks in self-compacting concrete. Can. J. Civ. Eng. 37 (3), 441–449.
+- Sulapha, P., Wong, F.S., Wee, H.T., Swaddiwudhipong, S., 2003. Carbonation of Concrete containing mineral admixtures. J. Mater. Civil. Eng. 15 (2), 134–143.
+- Tetsuya, I., Shigeyoshi, M., Tsuyoshi, M., 2008. Chloride binding capacity of mortar made with various portland cement and mineral admixtures. J. Adv. Concr. Technol. 6 (2), 287–301.
+- Vanyo, S., Petar, A., Vili, L., Victoria, V., 1996. Effect of the “Pozzolit” active mineral admixture on the properties of cement mortars and concrete. Part 1: physical and mechanical properties. Cem. Concr. Res. 26 (7), 1065–1071.
+- Yang, K.H., Jung, Y.B., Cho, M.S., Tae, S.H., 2014. Effect of supplementary cementitious materials on reduction of CO<sub>2</sub> emissions from concrete. J. Clean. Prod. 2014.03.018 <http://dx.doi.org/10.1016/j.jclepro>.

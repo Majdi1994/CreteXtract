@@ -1,0 +1,803 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+# Structural concrete with simultaneous incorporation of fine and coarse recycled concrete aggregates: Mechanical, durability and long-term properties
+
+![CrossMark logo](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+CrossMark logo
+
+D. Pedro<sup>a</sup>, J. de Brito<sup>a,\*</sup>, L. Evangelista<sup>b</sup>
+
+<sup>a</sup>CERIS-ICIST, Instituto Superior Técnico, Universidade de Lisboa, Av. Rovisco Pais, 1049-001 Lisboa, Portugal
+
+<sup>b</sup>CERIS-ICIST, University of Stavanger, Postboks 8600, 4036 Stavanger, Norway
+
+## HIGHLIGHTS
+
+- Structural concrete with fine and coarse recycled concrete aggregates (RCA) was studied.
+- RCA of different origins were used: from real waste and produced in laboratory.
+- The mechanical, durability and long-term performance of concrete with RCA was analysed.
+- Similar performances using different RCA can be achieved.
+- Total incorporation of RCA in the production of structural concrete is deemed possible.
+
+## ARTICLE INFO
+
+### Article history:
+
+Received 3 May 2017
+
+Received in revised form 19 July 2017
+
+Accepted 29 July 2017
+
+Available online 5 August 2017
+
+### Keywords:
+
+Source concrete
+
+Recycled aggregates
+
+Structural concrete
+
+Mechanical performance
+
+Durability
+
+Long-term properties
+
+## ABSTRACT
+
+This investigation intends to analyse the effects of the variation of different types of recycled concrete aggregates (RCA) on structural concrete. For this purpose, two source concrete (SC) mixes, one produced in the laboratory and another in a precasting plant, were considered. The experimental campaign included mechanical, durability and long-term tests: compressive strength in cubes; splitting tensile strength; modulus of elasticity; abrasion resistance; water absorption by immersion and by capillarity; resistance to carbonation; resistance to chloride ion penetration; shrinkage and creep. The recycled aggregate concrete (RAC) mixes were compared with a reference concrete (RC) produced solely with natural aggregates (NA). Concerning the replacement percentages for fine and coarse recycled concrete aggregates (FRCA/CRCA%), the following were considered: 25/25; 50/50; 100/0; 0/100 and 100/100%. The results show that it is possible to achieve similar performances using RCA from different SC but with similar compressive strengths. In fact, RAC mixes achieved results comparable to RC in several properties.
+
+© 2017 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+The properties of recycled concrete aggregates (RCA) and the effects of their incorporation in concrete received the attention of several researchers [1–4]. This material, despite the obvious environmental advantages, presents distinct properties from those of natural aggregates (NA), which have prevented their use on a regular basis [5–6].
+
+The major difference between RCA and NA, in physical terms, is the mortar that adheres to its surface, which is one of the main reasons for quality losses [2,3,6,7]. In particular, the presence of
+
+adhered mortar is responsible for reducing the density and significantly increasing the water absorption of recycled concrete aggregates.
+
+Concerning the various types of recycled aggregates (RCA – recycled concrete aggregates, RMA – recycled masonry aggregates, MRA – mixed recycled aggregates), several countries have implemented new specifications or additions to existing ones. Although the practical use of the coarse recycled fraction (CRA) in concrete production is already visible in some countries, the use of the fine fraction (FRA) remains very restricted or even banned. According to Evangelista et al. [8], in the case of the German specification [9–10], in which it was possible to use FRA, there is even a reversal of that trend, that is to say, from 2004 onwards, the abovementioned standard revoked the permission to use fine recycled aggregates in structural concrete elements.
+
+\* Corresponding author.
+
+E-mail addresses: [diogo.pedro@tecnico.ulisboa.pt](mailto:diogo.pedro@tecnico.ulisboa.pt) (D. Pedro), [jb@civilist.utl.pt](mailto:jb@civilist.utl.pt) (J. de Brito), [dluis.m.evangelista@uis.no](mailto:dluis.m.evangelista@uis.no) (L. Evangelista).
+
+The restrictive nature of the standards has been criticized by some authors [1,6] and favoured the development of research in which the properties of the recycled aggregates (RA) were related to the performance of the resulting concrete.
+
+For example, Kikuchi et al. [1] obtained satisfactory correlations between water absorption of recycled aggregates and concrete properties. The authors observed that the concrete performance decreased with increasing water absorption of the aggregates.
+
+The survey carried out by de Brito and Robles [11] and de Brito and Alves [12] made a similar comparison but between the density and various properties of the concrete. The authors found that the aggregate combinations with lower density gave rise to mixes with worse performances.
+
+Dhir and Paine [13] investigated the possibility of using an alternative method for RA classification that could overcome the current barriers and concerns. The authors proposed different classes of aggregates based on their saturated density with dry surface, water absorption, abrasion resistance and also with drying shrinkage values.
+
+More recently, Silva et al. [6], following this line of thought and through an exhaustive survey of the literature, proposed a similar approach for the classification of RA. The authors observed that RMA may reach a class that is identical or even superior to RCA, suggesting that recycled aggregates should be classified mainly through their physical properties. The analysis carried out allowed observing that the coarse fraction of the recycled concrete aggregates (CRCA) presents the highest probability of belonging to class A (class to which the best-quality NA belong), being very unlikely to belong to a class inferior to B. For fine recycled concrete aggregates (FRCA), there is a high probability of falling into classes B or C. In turn, the coarse fraction of RMA is very likely to be included in classes C or D, and the authors recommended that this type of aggregate should only be considered in low-grade applications.
+
+In view of the aforementioned literature, RCA are the RA type with the greatest potential to be incorporated in structural concrete. However, their characteristics can be significantly affected by their recycling process, quality of the source concrete (SC) and dimension.
+
+Regarding the influence of the recycling process, the number of processing stages is an aspect to be taken into account, since the density of RCA depends on the amount of adhered mortar. Nagataki and Lida [14] concluded that the more recycling phases there were, the greater the density of the CRCA, resulting from the accumulated loss of adhered mortar. The authors concluded that further processing, while minimizing the amount of old mortar, led to lower rates of recovery of the coarse fraction. They observed that, using jaw crushers and impact crushers, the rate of recovery of coarse aggregates was 60%, decreasing to 35% for further processing (material crushed twice with the mechanical equipment).
+
+In the same study, the authors also analysed the effects of using CRCA from source concrete with different compressive strengths (28.3 MPa, 49.0 MPa and 60.7 MPa) but subjected to the same recycling process. They observed that the density values of the recycled aggregates increased with the increase of SC strength, with differences not exceeding 3%. However, the water absorption was significantly affected. The water absorption of the CRCA from the SC with 28.3 MPa was about 30% higher than the CRCA of the SC with 60.7 MPa. Gonzalez and Etxeberria [15] performed a similar analysis, using source concrete mixes with 40 MPa, 60 MPa and 100 MPa. The results showed similar trends. For density, the maximum variations were about 7% among the CRCA. On the other hand, the water absorption of the CRCA originating from the SC with 40 MPa presented values about 58% higher than the CRCA from the OC with 100 MPa.
+
+Regarding the influence of the CRCA dimension, Juan and Gutiérrez [3] concluded that the amount of mortar adhered
+
+increases with the reduction of particle size. The greater amount of mortar adhered to the fine particles can be explained by the recycling processes used, where the use of several processing steps, despite reducing the amount of mortar adhered in the coarse aggregates, increases the amount of paste accumulated in the fine fraction [14,16]. Thus, FRCA is expected to have lower density and higher water absorption than CRCA.
+
+Considering the aforementioned, the objective of the present investigation was to understand the viability of producing structural concrete without incorporating natural aggregates. Thus, it was sought to use quality recycled aggregates, i.e. belonging at least to class B of the RA classification system proposed by Silva et al. [6].
+
+In this sense, only source concrete mixes with average compressive strengths of 75 MPa and subjected to a primary plus secondary crushing process (jaw crusher and hammer mill) were considered. At the same time, SC produced in the laboratory and from precast elements were also considered, in order to try to perceive the associated differences.
+
+It should be noted that the study carried out is part of a research project, and the criteria adopted for the SC are derived from earlier published results [4,17].
+
+In Pedro et al. [4] coarse recycled concrete aggregates from concrete of various strength ranges (15–25, 35–45 and 65–75 MPa) were considered. The results showed that the CRCA of the SC with 65–75 MPa was able to easily fulfil the necessary requirements to be included in class B of Silva et al. [6]. In addition, the RAC produced with them achieved performances comparable to that of the corresponding reference concrete.
+
+In turn, in Pedro et al. [17] the influence of the crushing process of coarse recycled concrete aggregates on the properties of RAC was evaluated exhaustively. For this purpose, two types of CRCA were analysed: one subjected only to primary grinding (jaw crusher), while the other was subjected to primary plus secondary grinding (jaw crusher and hammer mill). The second process allowed obtaining more rounded CRCA and with a smaller amount of mortar adhered to their surface. The concrete produced with these aggregates presented improvements in strength between 7% and 15%, compared to the mixes produced with CRCA subjected to primary grinding only.
+
+In view of the above results, it is now intended to simultaneously incorporate FRCA and CRCA into structural concrete and not to limit its application only to the construction of sub-bases for roads [18]. In the literature, there are some studies on this subject. For example, Corinaldesi and Moriconi [19] also made an attempt to incorporate fine and coarse recycled aggregates in concrete. However, the recycled aggregates presented a varied/mixed composition (70% concrete, 27% ceramic, 3% other constituents), i.e. their source was not exclusively form concrete waste products. For compressive strength values of 30 MPa, the authors found that RAC could achieve results comparable to those of RC by means of using fly ash and superplasticizers (allowing reducing the water/cement ratio of the recycled mixes).
+
+Ajdukiewicz and Kliszczewicz [20] studied the effects of the incorporation of fine and coarse recycled aggregates from medium/high strength (35–70 MPa) demolished concrete on the performance of high-performance concrete (HPC). The authors found that the use of this type of aggregates could be feasible.
+
+Tu et al. [21] also assessed the consequences of the incorporation of FRCA and CRCA in HPC production. The results showed that it is necessary to increase the design strength whenever recycled aggregates were used in the production of high-performance concrete.
+
+Thomas et al. [22] used fine and coarse recycled aggregates from crushed concrete test specimens (existing in/from laboratories). Two types of RCA were considered: with and without the
+
+presence of sulphur. The presence of sulphur resulted from the fact that it is generally necessary to level the ends of the cylindrical specimens to be used in compression tests. According to the authors, these aggregates can be used in structural concrete. However, they do not recommend the use of the fine fraction for applications in which the concrete is exposed to temperatures above 100 °C (due to the presence of sulphur). In this context, the present study intends to show the feasibility of the incorporation of RCA in high degree applications and to contribute to a paradigm shift in the existing regulation. The authors consider that it is of the utmost importance to emphasize that the use of recycled concrete aggregates must be adapted to each situation according to their properties (low quality aggregates for low grade concrete and high quality aggregates for high grade concrete). Although there is already much work on the subject of recycled aggregates, the review of the literature recently done by Silva et al. [6] shows that RA continue to be used without criterion, i.e. without considering their quality. Thus, it becomes essential to change this reality in future investigations.
+
+## 2. Experimental programme
+
+### 2.1. Materials
+
+The fine natural aggregates (FNA) used in the production of the mixes result from siliceous sands. The coarse natural aggregates (CNA) are from limestone. Both FNA and CNA have met the requirements established in EN 12620 [23].
+
+The recycled aggregates resulted from concrete produced on laboratory (of controlled origin) and from crushed precast concrete elements with mean compressive strengths of 73.2 MPa (at 28 days) and 74.5 MPa (unknown age but more than 28 days), respectively.
+
+The mixes of controlled source were produced and cast in laboratory, with outdoors curing and storage in order to simulate real application conditions. As for the selection of precast concrete wastes, it was defined that the values of compressive strength should be identical to those of the previous concrete. With the application of this criterion, the authors tried to evaluate the performance variations associated to the use of (fine and coarse) recycled aggregates from different SC but with similar strength between them. In addition, it was intended to understand whether the results obtained with RCA prepared in the laboratory could be extrapolated to RCA obtained from “real” mixes. It should also be noted that the two types of SC were produced with sands of siliceous and calcareous nature, similar to those used in the manufacture of recycled and reference concrete.
+
+**Table 1**  
+Properties of the aggregates.
+
+| Aggregates | Name    | Oven-dried density (g/cm <sup>3</sup> ) | Water absorption (%) | Los Angeles wear (% g/g) |
+|------------|---------|-----------------------------------------|----------------------|--------------------------|
+| Natural    | FNA     | 2.7                                     | 0.2                  | –                        |
+|            | CNA     | 2.6                                     | 1.3                  | 28.4                     |
+| Recycled   | FRCA-LC | 2.3                                     | 6.1                  | –                        |
+|            | FRCA-RW | 2.3                                     | 6.1                  | –                        |
+|            | CRCA-LC | 2.3                                     | 3.6                  | 32.3                     |
+|            | CRCA-RW | 2.4                                     | 3.9                  | 33.0                     |
+
+**Table 2**  
+Composition of the mixes tested (/m<sup>3</sup>).
+
+| Concrete mix | FNA (kg) | CNA (kg) | FRCA (kg) | CRCA (kg) | Cement CEM I 42.5R (kg) | Water (l) | Total w/c ratio | Effective w/c ratio | Superplasticizer (kg) | Slump (mm) |
+|--------------|----------|----------|-----------|-----------|-------------------------|-----------|-----------------|---------------------|-----------------------|------------|
+| RC           | 859      | 1027     | 0         | 0         | 350                     | 150.5     | 0.43            | 0.43                | 3.5                   | 135        |
+| C25F25C-LC   | 644      | 770      | 209       | 236       | 350                     | 153.2     | 0.44            | 0.43                | 3.5                   | 132        |
+| C25F25C-RW   | 641      | 766      | 206       | 245       | 350                     | 156.6     | 0.45            | 0.44                | 3.5                   | 138        |
+| C50F50C-LC   | 427      | 511      | 416       | 469       | 350                     | 158.1     | 0.45            | 0.44                | 3.5                   | 135        |
+| C50F50C-RW   | 427      | 511      | 413       | 490       | 350                     | 158.1     | 0.45            | 0.44                | 3.5                   | 136        |
+| C100F100C-LC | 0        | 0        | 828       | 934       | 350                     | 177.1     | 0.51            | 0.45                | 3.5                   | 128        |
+| C100F100C-RW | 0        | 0        | 821       | 975       | 350                     | 180.2     | 0.51            | 0.45                | 3.5                   | 130        |
+| C100F-LC     | 0        | 1017     | 828       | 0         | 350                     | 173.1     | 0.49            | 0.45                | 3.5                   | 127        |
+| C100F-RW     | 0        | 1017     | 821       | 0         | 350                     | 176.6     | 0.50            | 0.45                | 3.5                   | 137        |
+| C100C-LC     | 859      | 0        | 0         | 943       | 350                     | 153.8     | 0.44            | 0.43                | 3.5                   | 132        |
+| C100C-RW     | 859      | 0        | 0         | 985       | 350                     | 154.7     | 0.44            | 0.43                | 3.5                   | 134        |
+
+The RCA crushing process involved the use of jaw crushers and hammer mills (primary plus secondary crushing), with the resulting aggregates (FRCA and CRCA) being transported by roller conveyors. This is an industrial process identical to that used in NA production.
+
+The results obtained for the aggregates (Table 1) show that the RCA exhibit inferior performances to that of NA, which can be explained by the presence of adhered mortar [24–26]. On the other hand, the different types of RCA exhibit similar performances between them. This may be related to the fact that the recycled aggregates result from SC with similar compressive strengths.
+
+Furthermore, in terms of density, the recycled aggregates show values comparable to those of the natural aggregates. However, the opposite occurs for water absorption since the differences between RCA and NA are quite significant. The fine recycled aggregates exhibit water absorption values of about 6%, whereas their natural counterparts (FNA) reach values below 1%. In the coarse fraction, the water absorption values registered for CNA and CRCA are circa 1% and 4%, respectively. The best performances of CRCA versus FRCA can be explained by the lower amount of cement paste that accumulates in this fraction [27]. In the Los Angeles wear test, CRCA show a loss of performance, relatively to CNA, of approximately 15%. This is due to the lower strength of the adhered mortar.
+
+Finally, considering the classification system proposed by Silva et al. [6] it is found that one of the objectives of the research has been achieved, i.e. both the FRCA and CRCA belong to class B. The fact that source concrete with high compressive strengths (average strength values measured in cubes higher than 70 MPa) has been selected may have contributed to the registered performance.
+
+In addition to the aggregates (natural and recycled), cement and superplasticizer were also used, conforming to the EN 197-1 [28] and EN 934 [29] standards, respectively.
+
+### 2.2. Composition of concrete mixes
+
+In the experimental campaign, 11 different concrete mixes were produced (Table 2). In addition to the reference concrete (RC), two distinct families of RAC were considered: RW and LC. RW mixes used recycled aggregates from real concrete wastes, while LC mixes used RCA from controlled (laboratory-produced) concrete mixes. The replacement percentages of fine and coarse recycled concrete aggregates (FRCA/CRCA%) were the following: 25/25; 50/50; 100/0; 0/100 and 100/100%. For ease of language, the ratios of 25/25%, 50/50% and 100/100% may also be referred to, in this paper, as 25%, 50% and 100%, respectively.
+
+The compositions were defined according to the methodology proposed by Faury [30], with slump values (measured by the Abrams cone test) corresponding to  $125 \pm 15$  mm. The aggregates (natural and recycled) were sieved and separated according to the reference curve (Fig. 1), allowing the production of mixes with similar and optimized compositions. Thus, the replacement of NA with CRA was made, in volume, sieve by sieve, and it was not necessary to use the particle size curves of the aggregates in the determination of the composition of the mixes.
+
+The compositions were initially tested in concrete produced solely with natural aggregates and only then adapted to concrete with recycled aggregates. For the latter, the effective water/cement ratios ( $w/c_{ef}$ ) of RAC had to be corrected (Table 2), due to the greater roughness of the CRCA that causes a higher friction in the cement paste [1,31] and the presence of ultrafine particles in the RA [32]. In this investigation, although the  $w/c_{ef}$  is always used to evaluate the concrete performance, it is important to distinguish it from the total water/cement ratio ( $w/c_{total}$ ), whose values are also shown in Table 2. The main difference between the two concepts lies fundamentally in the fact that the  $w/c_{ef}$  ratio, contrary to what happens with the  $w/c_{total}$  ratio, does not take into account the water that will be absorbed by the aggregates during the process of concrete production. Thus, the  $w/c_{ef}$  ratio considers only the amount of water available for the hydration of the cement at the moment of mixing the materials, from which the future performance of the concrete results. The water absorbed by the FRCA and CRCA was calculated and added to the mix according to the water compensation method [33].
+
+![Figure 1: Faury's reference curve. A line graph showing the relationship between Sieves (mm) on the x-axis and Material passed (%) on the y-axis. The x-axis is logarithmic, ranging from 0.0065 to 125 mm. The y-axis is linear, ranging from 0 to 100%. The curve is a straight line on the semi-log plot, indicating a power-law relationship between sieve size and material passing percentage.](7fb5215fd72210a2e4cce6df55550c89_img.jpg)
+
+Figure 1: Faury's reference curve. A line graph showing the relationship between Sieves (mm) on the x-axis and Material passed (%) on the y-axis. The x-axis is logarithmic, ranging from 0.0065 to 125 mm. The y-axis is linear, ranging from 0 to 100%. The curve is a straight line on the semi-log plot, indicating a power-law relationship between sieve size and material passing percentage.
+
+Fig. 1. Faury's reference curve.
+
+The cement (CEM I 42.5R) content remained constant at  $350 \text{ kg/m}^3$  and the superplasticizer, which was based on a combination of modified polycarboxylates, was added at 1% of the cement mass.
+
+In summary, the mixing procedure used by the authors consists of initially placing the natural and recycled aggregates with a quantity of water corresponding to  $2/3$  of the total plus the extra water to be absorbed by the RA (determined prior to the concrete production). After six minutes, the cement and the remaining  $1/3$  of the mixing water are then placed with the superplasticizer.
+
+### 2.3. Tests
+
+The experimental campaign developed included mechanical, durability and long-term tests. Regarding the mechanical properties, compressive strength on cubes [34], splitting tensile strength [35], modulus of elasticity [36] and abrasion resistance [37] were determined. In order to evaluate the durability of the concrete mixes, water absorption by immersion [38], water absorption by capillarity [39], carbonation resistance [40] and resistance to chloride ion penetration [41] were evaluated. Finally, regarding long-term tests, shrinkage and creep were determined according to specifications LNEC E-398 [42] and LNEC E-399 [43], respectively.
+
+## 3. Discussion of the results
+
+### 3.1. Compressive strength
+
+In Table 3, the average values of the compressive strength of concrete cubes ( $f_{cm}$ ) obtained at 7 (3 specimens per mix), 28 (5 specimens per mix) and 56 days (3 specimens per mix) and the variations due to incorporation of RCA ( $\Delta_{RCA}$ ) are presented.
+
+In terms of variation of strength values of RAC when compared to the reference concrete, there are decreases of 3–9%, 7–10% and 13–15% in the LC family for the replacements of 25%, 50% and
+
+100% respectively. In the case of RW RAC, the variations tend to be slightly higher (3–10%, 10–17%, 13–19%).
+
+The obtained losses can be justified by the mortar fraction in the RCA. In particular, it is responsible for increasing the effective w/c ratio of the mixes and worsening the load transfer characteristics, causing a reduction in strength [44].
+
+Despite this, the observed decreases were lower than those documented in most of the literature, where only the incorporation of FRCA tends to cause greater losses [45]. This can be explained by the use of good quality recycled aggregates, which can be classified in the second higher class of performance according to Silva et al. [6]. The previous explanation agrees with the study carried out by Ajdukiewicz and Kliszczewicz [20], where recycled aggregates (from SC with high compressive strengths) caused losses of only 5–20%. Also comparing the strength losses obtained with those of Pedro et al. [4], it was found that they are close to those registered by the recycled concrete with the target strength of 20 MPa, where only the lower quality CRCA were used. Thus, it seems to be confirmed that the use of high performance RCA tends to create a stronger bond between the matrix and the aggregate, a situation also observed by Poon et al. [7] by means of microscopic analysis. Through Table 3, it can be concluded that the size of the recycled aggregate influences the concrete performance. For the different ages, the reduction of the compressive strength of RCA with 100% FRCA was higher than that registered by RCA with 100% CRCA. For instance, at 28 days, mixes C100F-LC and C100C-LC show strength reductions of 5.4% and 9.9%, respectively. In the RW mixes the variations are 7.9% and 15.3%. The differences found are again
+
+Table 3
+
+Compressive strength in cubes at 7, 28 and 56 days.
+
+| Concrete mix | 7 days         |                    | 28 days        |                    | 56 days        |                    |
+|--------------|----------------|--------------------|----------------|--------------------|----------------|--------------------|
+|              | $f_{cm}$ (MPa) | $\Delta_{RCA}$ (%) | $f_{cm}$ (MPa) | $\Delta_{RCA}$ (%) | $f_{cm}$ (MPa) | $\Delta_{RCA}$ (%) |
+| RC           | $65.4 \pm 1.6$ | 0.0                | $72.6 \pm 1.7$ | 0.0                | $74.3 \pm 0.4$ | 0.0                |
+| C25F25C-LC   | $59.8 \pm 1.8$ | -8.6               | $68.2 \pm 1.2$ | -6.1               | $72.1 \pm 2.0$ | -3.0               |
+| C25F25C-RW   | $58.7 \pm 1.8$ | -10.2              | $68.9 \pm 2.1$ | -5.1               | $72.3 \pm 4.2$ | -2.7               |
+| C50F50C-LC   | $58.8 \pm 1.4$ | -10.1              | $66.5 \pm 0.3$ | -8.4               | $69.0 \pm 2.4$ | -7.1               |
+| C50F50C-RW   | $54.0 \pm 1.4$ | -17.4              | $63.8 \pm 1.5$ | -12.1              | $67.2 \pm 1.3$ | -9.6               |
+| C100F100C-LC | $55.5 \pm 1.3$ | -15.1              | $61.8 \pm 1.2$ | -14.9              | $64.3 \pm 1.1$ | -13.5              |
+| C100F100C-RW | $52.9 \pm 3.6$ | -19.2              | $61.0 \pm 0.5$ | -16.0              | $64.7 \pm 1.0$ | -12.9              |
+| C100F-LC     | $53.9 \pm 1.2$ | -17.6              | $65.4 \pm 2.2$ | -9.9               | $68.3 \pm 0.7$ | -8.1               |
+| C100F-RW     | $50.9 \pm 0.6$ | -22.2              | $61.5 \pm 1.7$ | -15.3              | $64.8 \pm 1.6$ | -12.8              |
+| C100C-LC     | $59.3 \pm 2.0$ | -9.3               | $68.7 \pm 1.6$ | -5.4               | $71.8 \pm 1.0$ | -3.4               |
+| C100C-RW     | $58.9 \pm 1.0$ | -9.9               | $66.9 \pm 1.9$ | -7.9               | $70.0 \pm 3.0$ | -5.8               |
+
+associated with the effective w/c ratio, and it is found that the fine recycled concrete aggregates require more water (Table 2). Thus, the incorporation of FRCA appears to be more detrimental to the performance of concrete made with them [5,46].
+
+The evolution of compressive strength over time for the different mixes produced seem to indicate that the higher the concrete age, the higher the strength. This characteristic appears to be more pronounced in the RAC than in the reference concrete, i.e. it is possible to observe that the compressive strength of the RAC continues to increase, after 28 days, more significantly than in the RC.
+
+### 3.2. Splitting tensile strength
+
+In Table 4, the results of splitting tensile strength (average of 2 specimens per mix) and the variations due to the incorporation of RCA ( $\Delta_{RCA}$ ) are presented. In absolute terms, at 28 days, the reference concrete has a splitting tensile strength of 4.56 MPa. For concrete with LC and RW recycled aggregates, the values vary between 2.96 MPa and 3.93 MPa and between 2.82 MPa and 3.78 MPa, respectively.
+
+Fig. 2 shows the splitting tensile strength variations with the simultaneous incorporation of FRCA and CRCA, depicting a decrease in the values with the increase of the replacement ratio. The use of recycled laboratory aggregates or from real waste does not lead to significant differences, showing maximum losses of 35–38% in relation to the RC.
+
+The tensile strength losses are due to the more porous structure of the recycled aggregates, which have less strength [47]. The amplitude of the losses is in agreement with the study of Khoshkenari et al. [48], where a decrease of 26–32% was observed, when natural aggregates (fine and coarse) were replaced with recycled aggregates. In that research, it was found, as in the present work, that the splitting tensile strength decrease was more pronounced than that for compressive strength.
+
+From Table 4 it is also possible to perceive the greater influence of FRCA on the performance of RAC mixes. Decreases of 13–17% and 28–36% are observed if the integral replacement occurs in CNA or FNA, respectively, when compared to the RC. Regarding the replacement of fine natural aggregates with FRCA, the results are in agreement with those of Evangelista and de Brito [47]. The authors found reductions of approximately 30% for an incorporation of 100%. In turn, for the incorporation of CRCA, the obtained values can be validated through Yang et al. [49], who obtained decreases around 14%.
+
+### 3.3. Modulus of elasticity
+
+The mean values (2 specimens per mix) obtained for the modulus of elasticity ( $E_{cm}$ ) at 28 days and the variations due to the incorporation of recycled concrete aggregates ( $\Delta_{RCA}$ ) are presented in Table 4. Analysing the results, a decrease of the modulus of elasticity with the incorporation of recycled aggregates is found. The
+
+**Table 4**  
+Results of splitting tensile strength, modulus of elasticity, abrasion wear and water absorption by immersion.
+
+| Concrete mix | Splitting tensile strength |                    | Modulus of elasticity |                    | Abrasion wear   |                    | Water absorption by immersion |                    |
+|--------------|----------------------------|--------------------|-----------------------|--------------------|-----------------|--------------------|-------------------------------|--------------------|
+|              | $f_{ctm}$ (MPa)            | $\Delta_{RCA}$ (%) | $E_{cm}$ (GPa)        | $\Delta_{RCA}$ (%) | $\Delta l$ (mm) | $\Delta_{RCA}$ (%) | $W_i$ (% g/g)                 | $\Delta_{RCA}$ (%) |
+| RC           | $4.56 \pm 0.10$            | 0.0                | $44.5 \pm 0.1$        | 0.0                | $3.37 \pm 0.08$ | 0.0                | $11.94 \pm 0.13$              | 0.0                |
+| C25F25C-LC   | $3.88 \pm 0.02$            | -14.9              | $42.1 \pm 1.4$        | -5.4               | $3.40 \pm 0.08$ | 0.9                | $13.26 \pm 0.20$              | 11.1               |
+| C25F25C-RW   | $3.71 \pm 0.20$            | -18.6              | $37.7 \pm 0.8$        | -15.3              | $3.38 \pm 0.11$ | 0.3                | $14.37 \pm 0.53$              | 20.4               |
+| C50F50C-LC   | $3.62 \pm 0.10$            | -20.6              | $38.3 \pm 2.2$        | -13.9              | $3.69 \pm 0.14$ | 9.5                | $14.47 \pm 0.13$              | 21.2               |
+| C50F50C-RW   | $3.46 \pm 0.01$            | -24.1              | $35.6 \pm 1.4$        | -20.0              | $3.79 \pm 0.19$ | 12.5               | $15.64 \pm 0.47$              | 31.0               |
+| C100F100C-LC | $2.96 \pm 0.09$            | -35.1              | $35.4 \pm 0.6$        | -20.4              | $4.49 \pm 0.18$ | 33.2               | $18.96 \pm 0.37$              | 58.8               |
+| C100F100C-RW | $2.82 \pm 0.33$            | -38.2              | $31.9 \pm 1.4$        | -28.3              | $4.67 \pm 0.15$ | 38.6               | $20.38 \pm 0.37$              | 70.7               |
+| C100F-LC     | $3.27 \pm 0.30$            | -28.3              | $38.3 \pm 2.0$        | -13.9              | $4.73 \pm 0.19$ | 40.4               | $15.90 \pm 0.39$              | 33.2               |
+| C100F-RW     | $2.92 \pm 0.30$            | -36.0              | $33.0 \pm 1.0$        | -25.8              | $4.95 \pm 0.15$ | 46.9               | $17.09 \pm 0.43$              | 43.1               |
+| C100C-LC     | $3.93 \pm 0.20$            | -13.8              | $40.4 \pm 1.2$        | -9.2               | $2.90 \pm 0.20$ | -13.9              | $14.55 \pm 0.46$              | 21.9               |
+| C100C-RW     | $3.78 \pm 0.20$            | -17.1              | $40.7 \pm 0.5$        | -8.5               | $3.18 \pm 0.13$ | -5.6               | $16.32 \pm 0.51$              | 36.7               |
+
+![Figure 2: A line graph showing the average values of splitting tensile strength at 28 days (MPa) versus the replacement ratio (%). The x-axis represents the replacement ratio from 0 to 100%. The y-axis represents the splitting tensile strength from 0.0 to 5.0 MPa. Two data series are plotted: RAC-LC (represented by blue diamonds and a solid line) and RAC-RW (represented by blue squares and a dashed line). Both series show a decreasing trend in strength as the replacement ratio increases. The RAC-LC series starts at approximately 4.56 MPa at 0% replacement and ends at approximately 2.96 MPa at 100% replacement. The RAC-RW series starts at approximately 4.56 MPa at 0% replacement and ends at approximately 2.82 MPa at 100% replacement. Two linear regression equations are provided: y = -0.0191x + 4.56 for RAC-LC (R² = 0.88) and y = -0.0171x + 4.56 for RAC-RW (R² = 0.94).](d6226b6d22b1babc1eeeb93e07cc9cc4_img.jpg)
+
+Figure 2: A line graph showing the average values of splitting tensile strength at 28 days (MPa) versus the replacement ratio (%). The x-axis represents the replacement ratio from 0 to 100%. The y-axis represents the splitting tensile strength from 0.0 to 5.0 MPa. Two data series are plotted: RAC-LC (represented by blue diamonds and a solid line) and RAC-RW (represented by blue squares and a dashed line). Both series show a decreasing trend in strength as the replacement ratio increases. The RAC-LC series starts at approximately 4.56 MPa at 0% replacement and ends at approximately 2.96 MPa at 100% replacement. The RAC-RW series starts at approximately 4.56 MPa at 0% replacement and ends at approximately 2.82 MPa at 100% replacement. Two linear regression equations are provided: y = -0.0191x + 4.56 for RAC-LC (R² = 0.88) and y = -0.0171x + 4.56 for RAC-RW (R² = 0.94).
+
+**Fig. 2.** Average values of splitting tensile strength versus replacement ratio.
+
+reference concrete reaches a value of 44.5 GPa, while concrete with laboratory and with crushed precast concrete RCA display values of 35.4–42.1 GPa and 31.9–40.7 GPa, respectively.
+
+This property seems to present an almost linear trend with the increase of the replacement percentage (determination coefficients  $R^2_{LC} = 0.95$  and  $R^2_{RW} = 0.80$ ), and it is found that the maximum reductions occur in the mix produced with recycled aggregates only (Fig. 3).
+
+For LC concrete with 25%, 50% and 100% replacement ratios, reductions of approximately 5%, 14% and 21%, respectively, are registered when compared to the RC. In RW mixes, for the same percentages of incorporation, the decreases are 15%, 20% and 28%. These variations are below the lower limit of those registered by the Building Contractors Society of Japan [50], which indicated losses of RAC (with FRCA and CRCA), relatively to the RC, of 25–40%. This can be justified by the quality of the RCA used in our work, evidencing the importance of the SC.
+
+The poor performance of the RAC mixes may be associated with the fact that the modulus of elasticity depends both on the stiffness of the paste and that of the aggregates. Hence, the higher propensity for deformation of RCA when compared to NA, as they have a lower modulus of elasticity, contributes decisively to the worse performance of the RA mixes [51,52].
+
+The results also show that the fine fraction of RA appears to lead to larger decreases in this property (Table 4). In concrete where only CNA were replaced with recycled aggregates, reductions of 8.5–9.2% were observed in relation to the RC, whereas in concrete produced with 100% FRCA the decreases were 13.9–25.8%. This is mainly justified by the fact that the incorporation of FRCA leads to a more porous paste (due to the higher w/c ratios). The greater irregularity of FRCA may also be a detrimental factor [53]. The differences observed between LC and RW families may be associated with this fact. The inferior performance of FRCA in relation to CRCA is also corroborated by other research works [54–56].
+
+### 3.4. Resistance to abrasion
+
+The resistance to abrasion was determined at 91 days using the Böhme disc. In Table 4, the average loss of thickness ( $\Delta l$ ) and the variations due to the incorporation of recycled concrete aggregates ( $\Delta_{RCA}$ ) are presented (for each mix, 3 specimens and 9 measuring locations were considered). In absolute terms, there is an increase
+
+in thickness loss with the increase of the simultaneous incorporation of FRCA and CRCA. The RC registers a value of 3.37 mm, whereas the RAC mixes reach values of 3.38–3.40, 3.69–3.79 and 4.49–4.67 mm, for the replacements of 25%, 50% and 100%, respectively (Fig. 4).
+
+The differences between the mixes using recycled laboratory aggregates or real waste are small. It is possible to observe that concrete using LC RCA presents, for replacement ratios of 25%, 50% and 100%, performance decreases of approximately 1%, 10% and 33%, respectively. In turn, RAC with RW RCA exhibit reductions of about 0.5%, 12% and 38%.
+
+The abrasion thickness loss appears to vary linearly with the replacement ratio (of FNA and CNA with FCRA and CRCA), leading, for LC and RW mixes, to determination coefficients ( $R^2$ ) of 0.88 and 0.89, respectively. However, this correlation seems to be more noticeable only above the replacement ratio of 25%.
+
+The lower abrasion resistance of these RAC (C50F50C and C100F100C) appears to be associated with their higher w/c ratio [57,58]. In fact, recycled aggregates concrete mixes with w/c ratios identical to RC (C25F25C; C100C) exhibit identical or even higher performances.
+
+The latter situation is visible in the mixes with 100% CRCA (C100C), in which the resistance increases between 5% and 14%. Besides the mentioned reason, the greater roughness of the coarse recycled aggregates can allow a better connection between these and the cementitious matrix, reducing the wear depth caused by abrasion. The justification appears to be valid, since mixes in which all the sand was replaced with FRCA (C100F) presented worse performances than those in which natural aggregates (fine and coarse) were totally replaced with RCA. Fonseca et al. [59] also obtained better results with the use of coarse recycled aggregates, with a 100% replacement leading to a decrease in abrasion wear depth between 4.1% and 15.5% when compared to RC. In contrast to CRCA, FRCA registered, in the present study, decreases of 40–47%. Pereira et al. [60], in mixes with 100% FRCA and with similar compressive strengths, also reached identical losses (of about 50%).
+
+### 3.5. Water absorption by immersion
+
+The water absorption by immersion was determined at 28 days and allowed the evaluation of the open porosity of concrete. In Table 4, the average values (4 specimens per mix) of the water
+
+![Figure 3: A line graph showing the Modulus of elasticity at 28 days (GPa) versus Replacement ratio (%). The x-axis ranges from 0 to 100% in increments of 25. The y-axis ranges from 0 to 50 GPa in increments of 5. Two data series are plotted: RAC-LC (represented by blue diamonds and a solid line) and RAC-RW (represented by blue squares and a dashed line). Both series show a linear decrease in modulus of elasticity as the replacement ratio increases. The RAC-RW series shows a steeper decline than the RAC-LC series. Regression equations and R-squared values are provided for both series.](4e082c2115caa030a9d5b38f91bfd015_img.jpg)
+
+| Replacement ratio (%) | RAC-LC Modulus (GPa) | RAC-RW Modulus (GPa) |
+|-----------------------|----------------------|----------------------|
+| 0                     | 44.5                 | 44.5                 |
+| 25                    | 42.1                 | 38.6                 |
+| 50                    | 40.7                 | 35.4                 |
+| 100                   | 35.4                 | 31.9                 |
+
+Figure 3: A line graph showing the Modulus of elasticity at 28 days (GPa) versus Replacement ratio (%). The x-axis ranges from 0 to 100% in increments of 25. The y-axis ranges from 0 to 50 GPa in increments of 5. Two data series are plotted: RAC-LC (represented by blue diamonds and a solid line) and RAC-RW (represented by blue squares and a dashed line). Both series show a linear decrease in modulus of elasticity as the replacement ratio increases. The RAC-RW series shows a steeper decline than the RAC-LC series. Regression equations and R-squared values are provided for both series.
+
+Fig. 3. Average values of modulus of elasticity versus replacement ratio.
+
+![Figure 4: Average values of abrasion wear versus replacement ratio. The graph shows two data series: RAC-LC (represented by open diamonds) and RAC-RW (represented by open squares). Both series show a positive linear trend. The RAC-RW series has a higher slope and higher y-intercept than the RAC-LC series. Regression equations and R-squared values are provided for both series.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+| Replacement ratio (%) | RAC-LC Abrasion wear (mm) | RAC-RW Abrasion wear (mm) |
+|-----------------------|---------------------------|---------------------------|
+| 0                     | 3.3                       | 3.4                       |
+| 25                    | 3.4                       | 3.4                       |
+| 50                    | 3.7                       | 3.9                       |
+| 100                   | 4.4                       | 4.7                       |
+
+Figure 4: Average values of abrasion wear versus replacement ratio. The graph shows two data series: RAC-LC (represented by open diamonds) and RAC-RW (represented by open squares). Both series show a positive linear trend. The RAC-RW series has a higher slope and higher y-intercept than the RAC-LC series. Regression equations and R-squared values are provided for both series.
+
+Fig. 4. Average values of abrasion wear versus replacement ratio.
+
+absorption ( $W_i$ ) as well as the variations due to the incorporation of RCA ( $\Delta_{RCA}$ ) are presented.
+
+Overall, the water absorption by immersion ranges from 11.94%, for the reference concrete, to 18.96–20.38% for concrete mixes with total replacement of natural aggregates with recycled aggregates. For intermediate replacement percentages of 25% and 50%, RAC mixes with LC and RW RCA presented values of 13.26–14.37% and 14.47–15.64%, respectively (Fig. 5).
+
+Hence, the simultaneous incorporation of FRCA and CRCA from laboratory origin leads to increases in absorption, with respect to RC, of approximately 11%, 21% and 59%, respectively. Regarding the introduction of aggregates from real waste, the increases are somewhat higher, of about 20%, 31% and 71%. Fig. 5 shows that this variation of  $W_i$  with the replacement ratio presents an approximately linear trend, with determination coefficients ( $R^2$ ) of 0.97–0.99.
+
+The decrease in performance shown by RAC is justified by the incorporation of RCA, which present a more porous structure, due to the presence of adhered mortar [61,62]. The higher w/c ratio of these mixes, necessary to maintain a similar workability to that
+
+of RC, is another important factor for the increase in water absorption, since it causes greater porosity [63–65].
+
+Table 4 shows that this property appears to be more sensitive to the incorporation of fine recycled concrete aggregates. Mixes in which the FNA was replaced with 100% FRCA (C100F) show increases in absorption, relative to RC, of about 33.2–43.1%. Evangelista and de Brito [66] also obtained high increases, of about 46%. On the other hand, mixes with CNA replaced with 100% CRCA (C100C) displayed lower increases, between 22% and 37%. These variations are in line with those of Matias et al. [62], Soares et al. [65], Rao et al. [67] and Amorim et al. [68], which reported increases of around 25%, 27%, 30% and 32%, respectively. The increase of water absorption by immersion as the size of the replaced aggregates decreases can be attributed to the higher absorption of the FRCA and the higher w/c ratio of the mixes incorporating them.
+
+### 3.6. Water absorption by capillarity
+
+Fig. 6 shows the average capillary absorption curves for LC and RW concrete families (3 specimens per mix were used). Generally,
+
+![Figure 5: Average values of water absorption by immersion versus replacement ratio. The graph shows two data series: RAC-LC (represented by open diamonds) and RAC-RW (represented by open squares). Both series show a positive linear trend. The RAC-RW series has a higher slope and higher y-intercept than the RAC-LC series. Regression equations and R-squared values are provided for both series.](f6c63daa87b1f2bde4b871f3d540e85b_img.jpg)
+
+| Replacement ratio (%) | RAC-LC Water absorption by immersion (%) | RAC-RW Water absorption by immersion (%) |
+|-----------------------|------------------------------------------|------------------------------------------|
+| 0                     | 11.94                                    | 11.94                                    |
+| 25                    | 13.26                                    | 14.47                                    |
+| 50                    | 14.37                                    | 15.64                                    |
+| 100                   | 18.96                                    | 20.38                                    |
+
+Figure 5: Average values of water absorption by immersion versus replacement ratio. The graph shows two data series: RAC-LC (represented by open diamonds) and RAC-RW (represented by open squares). Both series show a positive linear trend. The RAC-RW series has a higher slope and higher y-intercept than the RAC-LC series. Regression equations and R-squared values are provided for both series.
+
+Fig. 5. Average values of water absorption by immersion versus replacement ratio.
+
+![Figure 6: Average values of water absorption by capillarity. The graph plots water absorption by capillarity (g/mm²) on the y-axis (0.0E+00 to 5.0E-03) against time in hours on the x-axis (0 to 72). The legend includes: RC (blue solid line with diamond), C100F100C-LC (purple solid line with circle), C25F25C-LC (red solid line with square), C100F-LC (cyan solid line with square), C50F50C-LC (green solid line with triangle), C100C-LC (orange solid line with square), C25F25C-RW (red dashed line with square), C50F50C-RW (green dashed line with triangle), C100F-RW (cyan dashed line with square), and C100C-RW (orange dashed line with square). All series show an increasing trend over time, with the LC family generally exhibiting higher absorption than the RW family.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 6: Average values of water absorption by capillarity. The graph plots water absorption by capillarity (g/mm²) on the y-axis (0.0E+00 to 5.0E-03) against time in hours on the x-axis (0 to 72). The legend includes: RC (blue solid line with diamond), C100F100C-LC (purple solid line with circle), C25F25C-LC (red solid line with square), C100F-LC (cyan solid line with square), C50F50C-LC (green solid line with triangle), C100C-LC (orange solid line with square), C25F25C-RW (red dashed line with square), C50F50C-RW (green dashed line with triangle), C100F-RW (cyan dashed line with square), and C100C-RW (orange dashed line with square). All series show an increasing trend over time, with the LC family generally exhibiting higher absorption than the RW family.
+
+Fig. 6. Average values of water absorption by capillarity.
+
+the water absorption by capillarity at 72 h of RAC mixes is between 2.47 and  $4.27 \times 10^{-3}$  g/mm<sup>2</sup> for the LC family and from 2.66 to  $4.65 \times 10^{-3}$  g/mm<sup>2</sup> for the RW family. RC has a value of  $1.84 \times 10^{-3}$  g/mm<sup>2</sup>.
+
+It is possible to observe an approximately linear trend with the simultaneous incorporation of FRCA and CRCA, a trend also evident for earlier test times (Fig. 7).
+
+Table 5 shows the capillary absorption coefficients (S) calculated by the following equation, which states that the capillary absorption ( $W_c$ ) is proportional to the square root of time (t).
+
+$$W_c = S\sqrt{t} \quad (1)$$
+
+In this table, the coefficients of determination ( $R^2$ ) and the percentage variations of the RAC mixes with respect to the RC are also presented.
+
+The results show a reliability that is considered adequate, with  $R^2$  values higher than 0.70, demonstrating that the general law of capillary absorption remains valid for RAC. As can be seen, the cap-
+
+illary absorption coefficient of RC reaches 0.032 mg/mm<sup>2</sup> min<sup>0.5</sup>, whereas values for RAC vary between 0.045 and 0.075 mg/mm<sup>2</sup> min<sup>0.5</sup> for the LC family and between 0.047 and 0.081 mg/mm<sup>2</sup> min<sup>0.5</sup> for the RW family. Analysing the variation of the capillary absorption coefficient with the simultaneous incorporation of FRCA and CRCA, it is found that for replacements of 25%, 50% and 100%, it increases, compared to RC, in 40.6–46.9%, 59.4–71.9% and 134.4–153.1%, respectively.
+
+This is because recycled concrete aggregates are more porous and lead to mixes with higher w/c ratios, in order to achieve a constant workability. Table 5 also shows that the size of the aggregates replaced has a strong influence on the performance of this property, since mixes incorporating FRCA only have higher absorption values than those with CRCA only. It is noted that mixes C100F-LC and C100F-RW show increases in absorption of 106% and 118%, respectively. Evangelista and de Brito [66] also obtained high increases in the capillarity coefficient, although the values did not exceed 71%. In turn, mixes C100C-LC and C100C-RW exhibited
+
+![Figure 7: Average values of water absorption by capillarity versus replacement ratio. The graph plots water absorption by capillarity (x10^-3 g/mm²) on the y-axis (0 to 5) against replacement ratio (%) on the x-axis (0 to 100). The legend includes: 3h-LC (blue solid line with diamond), 6h-LC (red solid line with square), 24h-LC (green solid line with triangle), 72h-LC (purple solid line with cross), 3h-RW (blue dashed line with square), 6h-RW (red dashed line with circle), 24h-RW (green dashed line with plus), and 72h-RW (purple dashed line with cross). All series show an increasing trend with replacement ratio, with the LC family generally exhibiting higher absorption than the RW family.](68aa26525c9346e4590a15c75d394e9d_img.jpg)
+
+Figure 7: Average values of water absorption by capillarity versus replacement ratio. The graph plots water absorption by capillarity (x10^-3 g/mm²) on the y-axis (0 to 5) against replacement ratio (%) on the x-axis (0 to 100). The legend includes: 3h-LC (blue solid line with diamond), 6h-LC (red solid line with square), 24h-LC (green solid line with triangle), 72h-LC (purple solid line with cross), 3h-RW (blue dashed line with square), 6h-RW (red dashed line with circle), 24h-RW (green dashed line with plus), and 72h-RW (purple dashed line with cross). All series show an increasing trend with replacement ratio, with the LC family generally exhibiting higher absorption than the RW family.
+
+Fig. 7. Average values of water absorption by capillarity versus replacement ratio.
+
+**Table 5**  
+Capillary absorption coefficients ( $\text{mg}/\text{mm}^2 \text{ min}^{0.5}$ ).
+
+| Concrete mix | S ( $\text{mg}/\text{mm}^2 \text{ min}^{0.5}$ ) | R <sup>2</sup> | $\Delta_{\text{RCA}}$ (%) |
+|--------------|-------------------------------------------------|----------------|---------------------------|
+| RC           | 0.032                                           | 0.82           | 0.0                       |
+| C25F25C-LC   | 0.045                                           | 0.73           | 40.6                      |
+| C25F25C-RW   | 0.047                                           | 0.8            | 46.9                      |
+| C50F50C-LC   | 0.051                                           | 0.75           | 59.4                      |
+| C50F50C-RW   | 0.055                                           | 0.72           | 71.9                      |
+| C100F100C-LC | 0.075                                           | 0.84           | 134.4                     |
+| C100F100C-RW | 0.081                                           | 0.84           | 153.1                     |
+| C100F-LC     | 0.066                                           | 0.83           | 106.3                     |
+| C100F-RW     | 0.070                                           | 0.87           | 118.8                     |
+| C100C-LC     | 0.047                                           | 0.8            | 46.9                      |
+| C100C-RW     | 0.051                                           | 0.74           | 59.4                      |
+
+increases of approximately 47% and 59%, respectively, within the range of that obtained by Gonçalves et al. [69]. The lower performances of the mixes with FRCA is associated with the worse characteristics of these aggregates (higher adsorption and porosity), which aggravate the increases in w/c ratio. Despite the high percentage variations, considering the performance evaluation criterion proposed by Browne [70], which is based on the absolute values of the capillary absorption coefficient, it is concluded that all concrete mixes can be classified as being of high quality. According to the author, the quality of a concrete is low if the value
+
+of the absorption coefficient is higher than  $0.2 \text{ mg}/\text{mm}^2 \text{ min}^{0.5}$ , medium if the coefficient is between 0.2 and  $0.1 \text{ mg}/\text{mm}^2 \text{ min}^{0.5}$  and high if the coefficient is lower than  $0.1 \text{ mg}/\text{mm}^2 \text{ min}^{0.5}$ .
+
+### 3.7. Resistance to carbonation
+
+This test was carried out in an accelerated regime, where the specimens remained in the carbonation chamber ( $5 \pm 1\% \text{ CO}_2$ ,  $20^\circ\text{C}$ ) for 7, 28, 56 and 91 days. In Table 6, the average depths of carbonation (d) are presented (3 specimens per mix, with 8 readings per specimen).
+
+Generally, the carbonation depths of the recycled concrete mixes are higher than that of the reference concrete. At 28 days, the carbonation depth of the RC is 1.5 mm, whereas those of the RAC mixes vary between 1.9–2.1 mm and 2.6–3.9 mm. At 91 days, the RC registers a value of 5.0 mm and the RAC mixes reach values within the range between 6.2 mm and 10.6 mm.
+
+Fig. 8 shows that there is an apparent tendency for the carbonation depth to increase approximately linearly with the simultaneous introduction of FRCA and CRCA, especially for longer exposure times. The regression functions have coefficients of determination (R<sup>2</sup>) of 0.70–0.95 and 0.90–0.99, for the laboratory and precast concrete elements families, respectively.
+
+However, at 91 days, the differences between the mixes with 100% NA and 100% RCA do not exceed 3 mm and 6 mm, when recycled aggregates produced in the laboratory and from precast concrete elements, respectively, are used. Differences between the use of RCA of different origins can be attributed to the fact that the aggregates have slightly different physical properties.
+
+In Table 7, the evaluation of the performance through the carbonation coefficients is also made, based on Fick's first law (2):
+
+$$d = K_c \sqrt{t} \quad (2)$$
+
+where d is the carbonation depth (mm),  $K_c$  is the carbonation coefficient and t is the time (years). In the same table, the R<sup>2</sup> values of the models and the relative variations due to RCA incorporation are also presented.
+
+The results show that the concrete mixes of different families have coefficients of determination (R<sup>2</sup>) higher than 0.86, suggesting that Eq. (2) remains valid for RAC with fine and coarse recycled aggregates. Concerning the simultaneous incorporation of these
+
+**Table 6**  
+Carbonation depth at 7, 28, 56 and 91 days.
+
+| Concrete mix | 7 days<br>d (mm) | 28 days<br>d (mm) | 56 days<br>d (mm) | 91 days<br>d (mm) |
+|--------------|------------------|-------------------|-------------------|-------------------|
+| RC           | $0.4 \pm 0.1$    | $1.5 \pm 0.3$     | $3.1 \pm 0.3$     | $5.0 \pm 0.2$     |
+| C25F25C-LC   | $0.5 \pm 0.1$    | $1.9 \pm 0.3$     | $4.5 \pm 0.2$     | $6.8 \pm 0.4$     |
+| C25F25C-RW   | $0.9 \pm 0.2$    | $2.3 \pm 0.3$     | $4.5 \pm 0.4$     | $7.7 \pm 0.5$     |
+| C50F50C-LC   | $0.5 \pm 0.2$    | $2.2 \pm 0.2$     | $4.5 \pm 0.2$     | $7.3 \pm 0.4$     |
+| C50F50C-RW   | $1.2 \pm 0.1$    | $2.5 \pm 0.5$     | $5.1 \pm 0.5$     | $8.1 \pm 0.5$     |
+| C100F100C-LC | $0.8 \pm 0.3$    | $2.6 \pm 0.5$     | $5.7 \pm 0.2$     | $7.9 \pm 0.6$     |
+| C100F100C-RW | $1.8 \pm 0.1$    | $3.9 \pm 0.5$     | $7.3 \pm 0.5$     | $10.6 \pm 0.5$    |
+| C100F-LC     | $0.7 \pm 0.1$    | $2.4 \pm 0.2$     | $4.9 \pm 0.3$     | $7.4 \pm 0.6$     |
+| C100F-RW     | $1.5 \pm 0.2$    | $3.0 \pm 0.4$     | $6.3 \pm 0.5$     | $10.1 \pm 0.4$    |
+| C100C-LC     | $0.6 \pm 0.1$    | $2.1 \pm 0.2$     | $4.1 \pm 0.4$     | $6.3 \pm 0.8$     |
+| C100C-RW     | $1.2 \pm 0.1$    | $2.1 \pm 0.4$     | $4.2 \pm 0.3$     | $6.2 \pm 0.3$     |
+
+![Figure 8: A line graph showing Carbonation depth (mm) versus Replacement ratio (%). The x-axis represents the Replacement ratio (%) from 0 to 100. The y-axis represents Carbonation depth (mm) from 0 to 12. The graph displays eight regression lines for different concrete mixes at four time points: 7 days (LC and RW), 28 days (LC and RW), 56 days (LC and RW), and 91 days (LC and RW). The lines show a positive linear trend, with carbonation depth increasing as the replacement ratio increases. The regression equations and R-squared values are provided for each line.](f6b83f264f21adb217b59bebc91ae17b_img.jpg)
+
+Figure 8 shows the average values of carbonation depth versus replacement ratio for various concrete mixes. The graph plots Carbonation depth (mm) on the y-axis (0 to 12) against Replacement ratio (%) on the x-axis (0 to 100). The legend indicates the following series:
+
+- 7 days-LC (blue diamond)
+- 7 days-RW (blue square)
+- 28 days-LC (red square)
+- 28 days-RW (red circle)
+- 56 days-LC (green triangle)
+- 56 days-RW (green plus)
+- 91 days-LC (purple cross)
+- 91 days-RW (purple dashed line)
+
+The regression equations and R-squared values for each series are as follows:
+
+- 7 days-LC:  $y = 0.0036x + 0.4$ ,  $R^2 = 0.91$
+- 7 days-RW:  $y = 0.0147x + 0.4$ ,  $R^2 = 0.97$
+- 28 days-LC:  $y = 0.0118x + 1.5$ ,  $R^2 = 0.95$
+- 28 days-RW:  $y = 0.0236x + 1.5$ ,  $R^2 = 0.97$
+- 56 days-LC:  $y = 0.0278x + 3.1$ ,  $R^2 = 0.84$
+- 56 days-RW:  $y = 0.0423x + 3.1$ ,  $R^2 = 0.99$
+- 91 days-LC:  $y = 0.0343x + 5$ ,  $R^2 = 0.70$
+- 91 days-RW:  $y = 0.0596x + 5$ ,  $R^2 = 0.90$
+
+Figure 8: A line graph showing Carbonation depth (mm) versus Replacement ratio (%). The x-axis represents the Replacement ratio (%) from 0 to 100. The y-axis represents Carbonation depth (mm) from 0 to 12. The graph displays eight regression lines for different concrete mixes at four time points: 7 days (LC and RW), 28 days (LC and RW), 56 days (LC and RW), and 91 days (LC and RW). The lines show a positive linear trend, with carbonation depth increasing as the replacement ratio increases. The regression equations and R-squared values are provided for each line.
+
+**Fig. 8.** Average values of carbonation depth versus replacement ratio.
+
+**Table 7**  
+Carbonation coefficient.
+
+| Concrete mix | $K_c$ (mm/year <sup>0.5</sup> ) | $R^2$ | $\Delta_{RCA}$ (%) |
+|--------------|---------------------------------|-------|--------------------|
+| RC           | 8.41                            | 0.88  | 0.00               |
+| C25F25C-LC   | 11.49                           | 0.87  | 36.62              |
+| C25F25C-RW   | 12.81                           | 0.89  | 52.32              |
+| C50F50C-LC   | 12.16                           | 0.88  | 44.59              |
+| C50F50C-RW   | 13.75                           | 0.90  | 63.50              |
+| C100F100C-LC | 14.02                           | 0.92  | 66.71              |
+| C100F100C-RW | 19.08                           | 0.95  | 126.87             |
+| C100F-LC     | 12.73                           | 0.91  | 51.37              |
+| C100F-RW     | 17.15                           | 0.91  | 103.92             |
+| C100C-LC     | 10.85                           | 0.91  | 29.01              |
+| C100C-RW     | 10.99                           | 0.93  | 30.68              |
+
+RCA, it is found that the  $K_c$  values tend to increase approximately linearly with the increase in the replacement ratio. However, this increase is more pronounced in the precast concrete elements family.
+
+For 25%, 50% and 100% replacement ratios, RW mixes exhibit increases of the carbonation coefficient, relative to the RC, of about 52%, 63% and 127%, respectively. On the other hand, for the same replacement percentages, LC mixes recorded smaller increases, of approximately 37%, 45% and 67%. This can be attributed to the differences between the RCA used, which seem to be especially noticeable when the fine recycled fraction is used. It is possible to observe that, when all the coarse natural aggregates (maintaining the sand) are replaced, there is a close proximity between the C100C-LC and C100C-RW mixes, with residual variations of about 1%. However, when the entire fine fraction is replaced (maintaining the coarse natural fraction), the differences between mixes C100F-LC and C100F-RW exceed 36%. Thus, it seems natural that, when simultaneous incorporation of CRCA and FRCA is made, the dispersion between values of LC and RW values increases with the replacement percentage (due to the fine recycled aggregates).
+
+The fact that RAC have lower performances than that of RC is related to the higher porosity of recycled aggregates, which is more evident in the case of FRCA. Moreover, the higher w/c ratios needed to ensure the desired workability of this type of concrete also appear to have a significant influence on its behaviour [71].
+
+The results obtained in this investigation are within those presented by other authors, showing that the fine recycled aggregates seem to condition decisively the behaviour of the concrete mixes. In their work on FRCA, Evangelista and de Brito [66] found that, at 91 days, the carbonation depth increased from 6 mm to 10.2 mm, when the replacement percentage changed from 0% to 100%, resulting in an increase of about 70%. On the other hand, Soares et al. [65], at 91 days, using 100% high-grade CRCA, registered variations not greater than 1.2 mm.
+
+### 3.8. Resistance to chloride ion penetration
+
+In Table 8, the average values (3 specimens per mix, with 14 readings per specimen) of the non-stationary diffusion coefficient ( $D_{nssm}$ ) obtained at 28 and 91 days and the variations due to the incorporation of RCA ( $\Delta_{RCA}$ ) are presented. It is found that, at 28 days, the RC has a chloride ion diffusion coefficient of  $9.2 \times 10^{-12} \text{ m}^2/\text{s}$ . For the same age, RAC with recycled laboratory aggregates present values of  $9.8\text{--}11.3 \times 10^{-12} \text{ m}^2/\text{s}$ , whereas RAC with RCA from precast concrete elements reached values of  $9.4\text{--}12.6 \times 10^{-12} \text{ m}^2/\text{s}$ . At 91 days, the RC registers a value of  $7.8 \times 10^{-12} \text{ m}^2/\text{s}$  and the RAC mixes present values of  $8.0\text{--}9.0$  and  $7.7\text{--}10.8 \times 10^{-12} \text{ m}^2/\text{s}$ , for the LC and RW families, respectively.
+
+The results show an increase in the diffusion coefficients with the increase of the simultaneous incorporation of FRCA and CRCA.
+
+**Table 8**  
+Chloride diffusion results at 28 and 91 days.
+
+| Concrete mix | 28 days                                                  |                    | 91 days                                                  |                    |
+|--------------|----------------------------------------------------------|--------------------|----------------------------------------------------------|--------------------|
+|              | $D_{nssm}$<br>( $\times 10^{-12} \text{ m}^2/\text{s}$ ) | $\Delta_{RCA}$ (%) | $D_{nssm}$<br>( $\times 10^{-12} \text{ m}^2/\text{s}$ ) | $\Delta_{RCA}$ (%) |
+| RC           | $9.2 \pm 1.0$                                            | 0.0                | $7.8 \pm 0.6$                                            | 0.0                |
+| C25F25C-LC   | $9.8 \pm 0.7$                                            | 6.5                | $8.0 \pm 0.9$                                            | 2.6                |
+| C25F25C-RW   | $9.4 \pm 0.2$                                            | 2.2                | $8.8 \pm 0.4$                                            | 12.8               |
+| C50F50C-LC   | $10.4 \pm 1.5$                                           | 13.0               | $8.7 \pm 0.7$                                            | 11.5               |
+| C50F50C-RW   | $10.3 \pm 0.3$                                           | 12.0               | $9.0 \pm 0.5$                                            | 15.4               |
+| C100F100C-LC | $11.3 \pm 0.2$                                           | 22.8               | $9.0 \pm 0.7$                                            | 15.4               |
+| C100F100C-RW | $12.6 \pm 1.0$                                           | 37.0               | $10.8 \pm 0.5$                                           | 38.5               |
+| C100F-LC     | $10.7 \pm 1.5$                                           | 16.3               | $8.9 \pm 1.0$                                            | 14.1               |
+| C100F-RW     | $11.2 \pm 1.5$                                           | 21.7               | $9.9 \pm 0.5$                                            | 26.9               |
+| C100C-LC     | $10.2 \pm 0.1$                                           | 10.9               | $8.1 \pm 1.1$                                            | 3.8                |
+| C100C-RW     | $9.6 \pm 0.5$                                            | 4.3                | $7.7 \pm 0.6$                                            | -1.3               |
+
+Thus at 28 days, LC mixes exhibit for 25%, 50% and 100% replacement ratios, increases in the coefficients of about 7%, 13% and 23%, respectively. For RW mixes, the increases are 2%, 12% and 37%. At 91 days, similar trends are observed, and the results may be justified not only by the more permeable nature of the RCA but also by the higher effective w/c ratios of these RAC.
+
+As seen before, the reductions in the resistance to chloride ion penetration appear to be essentially due to the incorporation of the fine recycled fraction, implying increases in the effective w/c ratio of the RAC. On the other hand, the small variations associated with the use of different types of RCA appear to be related to the variation of the quality of the adhered mortar.
+
+Despite the losses observed, it is found that the mixes with the lowest performances, produced with recycled aggregates only, present, in absolute terms, a maximum increase of chlorides diffusion of only  $3 \times 10^{-12} \text{ m}^2/\text{s}$ , when compared to RC. Thus, it can be concluded that mixes with RCA of medium/high quality can exhibit a similar behaviour to that of RC, incorporating not only coarse recycled [4] but also fine recycled aggregates. In addition, using the limits proposed by Tang [72], it is found that all concrete mixes are within the limit between moderate and good quality classifications.
+
+Regarding the age influence, decreases in the coefficient values are observed, when going from 28 to 91 days, between 12% and 20%, for the laboratory and precast concrete elements families. This can be explained by the longer curing time of the specimens, responsible for a higher cement hydration and thus leading to a lower volume of voids.
+
+### 3.9. Shrinkage
+
+In Figs. 9 and 10, the values of deformation due to shrinkage ( $\epsilon_{cs}$ ), starting 24 h after casting, are presented for both LC and RW concrete families. As can be seen, the deformation increases over time in a non-linear manner. This increase occurs mainly in the early ages, tending to stabilize afterwards.
+
+The results also show that shrinkage is affected by the incorporation of RCA, which can be justified by their lower modulus of elasticity when compared to NA [44,73]. The lower stiffness of the RCA will thus reduce the overall stiffness of the RAC and, consequently, reduce the obstacle to deformation of these mixes. With the exception of the C25F25C mix, a high proximity between the results yielded by the RW and LC families is observed, implying that this property does not vary significantly with the origin of the RCA (with slightly different physical properties).
+
+In Table 9, the values of total deformation are presented at 7 and 91 days, where it can be observed that the shrinkage increases in the RAC mixes are higher for old ages than for early ages. At 7 days, RAC with LC RCA presented shrinkage increases, compared
+
+![Figure 9: A line graph showing shrinkage deformation (µm/m) over time (days) for the LC family. The y-axis ranges from 0 to -600 µm/m, and the x-axis ranges from 0 to 91 days. Six series are plotted: RC (blue), C25F25C-LC (red), C50F50C-LC (green), C100F-LC (cyan), C100F100C-LC (purple), and C100C-LC (orange). All series start at 0 at day 0 and decrease over time. The RC series shows the least shrinkage, reaching approximately -250 µm/m at 91 days. The C100F100C-LC series shows the most significant shrinkage, reaching approximately -550 µm/m at 91 days.](10c82dcc5f2c237961329dd29d65859c_img.jpg)
+
+Figure 9: A line graph showing shrinkage deformation (µm/m) over time (days) for the LC family. The y-axis ranges from 0 to -600 µm/m, and the x-axis ranges from 0 to 91 days. Six series are plotted: RC (blue), C25F25C-LC (red), C50F50C-LC (green), C100F-LC (cyan), C100F100C-LC (purple), and C100C-LC (orange). All series start at 0 at day 0 and decrease over time. The RC series shows the least shrinkage, reaching approximately -250 µm/m at 91 days. The C100F100C-LC series shows the most significant shrinkage, reaching approximately -550 µm/m at 91 days.
+
+Fig. 9. Shrinkage deformation over time of the LC's family.
+
+![Figure 10: A line graph showing shrinkage deformation (µm/m) over time (days) for the RW family. The y-axis ranges from 0 to -600 µm/m, and the x-axis ranges from 0 to 91 days. Six series are plotted: RC (blue), C25F25C-RW (red), C50F50C-RW (green), C100F-RW (cyan), C100F100C-RW (purple), and C100C-RW (orange). All series start at 0 at day 0 and decrease over time. The RC series shows the least shrinkage, reaching approximately -250 µm/m at 91 days. The C100F100C-RW series shows the most significant shrinkage, reaching approximately -550 µm/m at 91 days.](86089bb74e9c313a8c62cd0cb41c3e66_img.jpg)
+
+Figure 10: A line graph showing shrinkage deformation (µm/m) over time (days) for the RW family. The y-axis ranges from 0 to -600 µm/m, and the x-axis ranges from 0 to 91 days. Six series are plotted: RC (blue), C25F25C-RW (red), C50F50C-RW (green), C100F-RW (cyan), C100F100C-RW (purple), and C100C-RW (orange). All series start at 0 at day 0 and decrease over time. The RC series shows the least shrinkage, reaching approximately -250 µm/m at 91 days. The C100F100C-RW series shows the most significant shrinkage, reaching approximately -550 µm/m at 91 days.
+
+Fig. 10. Shrinkage deformation over time of the RW's family.
+
+**Table 9**  
+Shrinkage deformation at 7 and 91 days.
+
+| Concrete mix | 7 days                    |                    | 91 days                   |                    |
+|--------------|---------------------------|--------------------|---------------------------|--------------------|
+|              | $\varepsilon_{cs}$ (µm/m) | $\Delta_{RCA}$ (%) | $\varepsilon_{cs}$ (µm/m) | $\Delta_{RCA}$ (%) |
+| RC           | -115.0                    | 0.0                | -262.5                    | 0.0                |
+| C25F25C-LC   | -121.3                    | 5.4                | -303.8                    | 15.7               |
+| C25F25C-RW   | -156.3                    | 35.9               | -420.0                    | 60.0               |
+| C50F50C-LC   | -120.0                    | 4.3                | -390.0                    | 48.6               |
+| C50F50C-RW   | -143.8                    | 25.0               | -432.5                    | 64.8               |
+| C100F100C-LC | -163.8                    | 42.4               | -531.3                    | 102.4              |
+| C100F100C-RW | -141.3                    | 22.8               | -541.3                    | 106.2              |
+| C100F-LC     | -130.0                    | 13.0               | -405.0                    | 54.3               |
+| C100F-RW     | -157.5                    | 37.0               | -456.3                    | 73.8               |
+| C100C-LC     | -151.3                    | 31.5               | -405.0                    | 54.3               |
+| C100C-RW     | -133.8                    | 16.3               | -451.3                    | 71.9               |
+
+to RC, between 4% and 42%, whereas at 91 days, these increases varied between 15% and 102%. Regarding the mixes with RW, there were increases of 16.3–35.9% at 7 days and increases of 60.0–106% at 91 days.
+
+The highest variations at 91 days are justified by the internal curing phenomenon triggered by RCA, which, at early ages (7 days), allow the compensation of the evaporated water by the water present in the recycled aggregates. This allows reducing the autogenous shrinkage which, together with drying shrinkage, is one of the main components of concrete shrinkage [74]. The results obtained are in agreement with those of Maruyama and Sato [75], who show that these aggregates can work as internal water reservoirs, thus controlling the autogenous shrinkage.
+
+Finally, it can also be concluded that, unlike other properties, the use of FRCA provides similar results of shrinkage to those obtained with the use of CRCA (Table 9). At 91 days, the C100C-LC, C100C-RW, C100F-LC and C100F-RW mixes exhibit values between 405 µm/m and 456 µm/m. This can be supported by the fact that the CRCA volume represents about 40% of the total aggregates in the C100F mixes, whereas in the C100G mixes the CRCA exhibit a higher percentage, of approximately 60%. Hence, it is to be expected that the lower stiffness of the fine recycled fraction will moderately affect the shrinkage results.
+
+The worst performance of the RW family may also be associated with the fact that it presented the greatest variations between the C100F and C100C mixes in that mechanical property.
+
+The maximum shrinkage increase registered in this study (around 106%) due to the total incorporation of recycled aggregates is in line with that obtained in other studies. Hasaba et al. [76], Coquillat [77] and Ravindrarajah et al. [78] obtained increases between 70% and about 100% for older ages.
+
+In order to predict the total shrinkage at 365 days, a non-linear regression (3) was considered, based on the ACI model 209.2R [74]. The regression presented by Eq. (3) contains only one degree of freedom (a). In the ACI model, parameter (a) is related to the maximum extent of possible shrinkage, but in our study it was chosen not to restrict it, given the differences between theoretical and experimental values. Thus, a more reliable model adapted to the use of RCA was obtained.
+
+$$\varepsilon_{cs} = \frac{t - t_0}{36 + (t - t_0)} \times a \quad (3)$$
+
+The results show that the model has a reliability which can be considered high, with determination coefficients between 0.80 and 0.99 (Table 10). In Table 10, the shrinkage predictions are displayed at 365 days based on the models of ACI 209.2R [79], Eurocode 2 [80] and also according to the previous regression (3).
+
+The values provided by the ACI and Eurocode 2 (EC2) models tend to overestimate the shrinkage of the reference concrete. Silva
+
+et al. [81] obtained similar conclusions, arguing that the models were most likely calibrated or based on the RILEM database [82], which includes data from 1953. The authors suggest that it is possible that the models have been calibrated with materials exhibiting shrinkage behaviours worse than those studied nowadays.
+
+In the case of RAC mixes, Eurocode 2 provides estimates that are closer to the measured values. However, for some mixes, the theoretical values obtained by this model tend to be lower than the values of Eq. (3), which was based on the experimental results of the present work. This is only evident in mixes in which only RCA were used, where the shrinkage is underestimated by about 5%. The ACI model is still very conservative for the RAC mixes, and its estimates may exceed the values in Eq. (3) by up to 90% (C25F25C-LC). This model seems to be more accurate for C100F100C mixes, with variations of 8–12%, when compared to the proposed regression.
+
+Considering that the values of regression (3) were never exceeded by the ACI estimates (used for conventional concrete), it can be stated that, accounting only for the shrinkage behaviour of the concrete mixes, the possibility of using only recycled aggregates in structural concrete is deemed possible. It should be noted that, although Eurocode 2 presented lower estimates, the size of the difference does not appear to be an obstacle to the aforementioned, even more so when its use is intended for estimation purposes.
+
+### 3.10. Creep
+
+In Figs. 11 and 12, the values of total creep deformation ( $\varepsilon_{cc}$ ) are presented, considering a constant tension of 10 MPa (applied 28 days after casting) during 91 days. There is an initial instantaneous deformation ( $\varepsilon_{ci}$ ), which increases progressively with time and subsequently tends to stabilize ( $\varepsilon_{cc}$ ). Considering a phenomenon similar to that of shrinkage, this behaviour can be attributed to the release of water by the C–S–H, being conditioned, among other factors, by the level, duration and age of application of the stress in the concrete [83].
+
+However, the research carried out by Vandamme and Ulm [84], through statistical nano-indentation tests, has shown that creep associated with C–S–H may be due to sliding of nano-particles. Thus, the hyperbolic tendency of the creep deformation may be associated with the increase of the precipitation of hydration products into the capillary pores, responsible for preventing this slippage.
+
+**Table 10**  
+Shrinkage deformation forecasts at 365 days.
+
+| Concrete mix | Model - Eq. (3) |                |                                      | ACI 209 | EC2  |
+|--------------|-----------------|----------------|--------------------------------------|---------|------|
+|              | a               | R <sup>2</sup> | 365-day<br>$\varepsilon_{cs}$ (µm/m) |         |      |
+| RC           | -384.6          | 0.80           | -350                                 | -781    | -612 |
+| C25F25C-LC   | -446.8          | 0.87           | -407                                 |         | -633 |
+| C25F25C-RW   | -638.8          | 0.95           | -581                                 |         | -629 |
+| C50F50C-LC   | -569.6          | 0.98           | -518                                 |         | -639 |
+| C50F50C-RW   | -650.2          | 0.96           | -592                                 |         | -651 |
+| C100F100C-LC | -788.4          | 0.98           | -718                                 |         | -665 |
+| C100F100C-RW | -761.6          | 0.99           | -693                                 |         | -665 |
+| C100F-LC     | -590.1          | 0.96           | -537                                 |         | -664 |
+| C100F-RW     | -694.1          | 0.95           | -632                                 |         | -664 |
+| C100C-LC     | -594.1          | 0.95           | -541                                 |         | -632 |
+| C100C-RW     | -665.2          | 0.98           | -605                                 |         | -639 |
+
+![Figure 11: Creep deformation over time of the LC's family. The graph plots Creep deformation (µm/m) on the y-axis (from 0 to -1000) against Time (days) on the x-axis (from 0 to 91). Six data series are shown: RC (blue), C25F25C-LC (red), C50F50C-LC (green), C100F100C-LC (purple), C100F-LC (cyan), and C100C-LC (orange). All series show a rapid initial decrease in deformation, followed by a slower, more linear decrease over time. The RC series shows the highest initial deformation and the slowest rate of decrease, while the C100F100C-LC series shows the lowest initial deformation and the fastest rate of decrease.](3cf1fdbc92504e192221f74e0cf43622_img.jpg)
+
+Figure 11: Creep deformation over time of the LC's family. The graph plots Creep deformation (µm/m) on the y-axis (from 0 to -1000) against Time (days) on the x-axis (from 0 to 91). Six data series are shown: RC (blue), C25F25C-LC (red), C50F50C-LC (green), C100F100C-LC (purple), C100F-LC (cyan), and C100C-LC (orange). All series show a rapid initial decrease in deformation, followed by a slower, more linear decrease over time. The RC series shows the highest initial deformation and the slowest rate of decrease, while the C100F100C-LC series shows the lowest initial deformation and the fastest rate of decrease.
+
+**Fig. 11.** Creep deformation over time of the LC's family.
+
+![Figure 12: A line graph showing Creep deformation (µm/m) on the y-axis (ranging from 0 to -1000) versus Time (days) on the x-axis (ranging from 0 to 91). Six data series are plotted: RC (blue line), C25F25C-RW (red line), C50F50C-RW (green line), C100F100C-RW (purple line), C100F-RW (cyan line), and C100C-RW (orange line). All series show a decrease in deformation over time, with the RC series starting at approximately -250 µm/m and the others starting between -350 and -450 µm/m. The RC series shows the least decrease, while the C100F100C-RW series shows the most significant decrease, reaching approximately -900 µm/m by 91 days.](b05a8a3551db31147979064952179990_img.jpg)
+
+Figure 12: A line graph showing Creep deformation (µm/m) on the y-axis (ranging from 0 to -1000) versus Time (days) on the x-axis (ranging from 0 to 91). Six data series are plotted: RC (blue line), C25F25C-RW (red line), C50F50C-RW (green line), C100F100C-RW (purple line), C100F-RW (cyan line), and C100C-RW (orange line). All series show a decrease in deformation over time, with the RC series starting at approximately -250 µm/m and the others starting between -350 and -450 µm/m. The RC series shows the least decrease, while the C100F100C-RW series shows the most significant decrease, reaching approximately -900 µm/m by 91 days.
+
+Fig. 12. Creep deformation over time of the RW's family.
+
+Regarding the incorporation of recycled aggregates, it is found that the concrete performance is affected by their presence. At 91 days, RAC with laboratory and precast concrete elements RCA exhibit values of creep of 567–773 µm/m and 585–883 µm/m, respectively. The lowest value, about 418 µm/m, is presented by the RC. The results may be justified by the lower stiffness of the RCA and, consequently, by their lower capacity to oppose the creep phenomenon. On the other hand, the increase of the water amount for this type of mixes in order to maintain the same workability may have contributed to the performance losses.
+
+Although they exhibit a similar trend, concrete mixes produced with recycled aggregates from precast concrete elements present a more pronounced performance reduction than concrete mixes with laboratory-produced aggregates. The differences between the two families do not exceed 15%.
+
+In Table 11, this property is analysed in terms of creep coefficient at 91 days, calculated by the following expression:
+
+$$\varphi(t, t_0) = \frac{\varepsilon_{cc}(t, t_0)}{\varepsilon_{ci}(t_0)} \quad (4)$$
+
+The reference concrete exhibits a value of 0.9, whereas the recycled aggregates mixes have values between 1.2 and 1.8. For replacements of 25%, 50% and 100%, there are performance losses, with regard to RC, of 33.3–77.8%, 44.4–55.6% and 88.9–100%, respectively. The results exhibited both by the LC and RW families are similar, with the exception of mixes corresponding to 25%
+
+replacement, noting that the C25F25C-LC mix has a higher value. This may be explained by the fact that this concrete exhibited a low initial deformation (consequence of its higher modulus of elasticity) and subsequently exhibited a total creep deformation similar to its C25F25C-RW counterpart concrete. In terms of the creep coefficient, it is found that the use of FRCA leads to similar results to those associated with the use of CRCA. The variations due to the incorporation of fine and coarse RA were 55.6–66.7% and 44.4–55.6%, respectively. Concerning the introduction of CRCA, Silva et al. [83] proposed a correction factor for the creep coefficient of 1.80, which, although conservative, seems to be adequate to the results obtained.
+
+In order to obtain a long-term prediction, a nonlinear regression with two degrees of freedom (a and b) was performed using the experimental results and considering the following expression:
+
+$$\varphi(t, t_0) = \frac{t - t_0}{a + (t - t_0)} \times b \quad (5)$$
+
+Thus, (a) and (b) are two parameters that were not fixed and which seek to include phenomena related to age, geometry, relative humidity and compressive strength of the specimens.
+
+The results show that the model presents coefficients of determination between 0.92 and 1, thus exhibiting a high reliability (Table 12). Hence, based on the model, the predicted creep coefficients at 365 days, which are presented in Table 12, together with those obtained by EC2, were calculated.
+
+Table 12
+
+Creep coefficient forecasts at 365 days.
+
+| Concrete mix | Model - Eq. (5) |     |                | EC2               |                   |
+|--------------|-----------------|-----|----------------|-------------------|-------------------|
+|              | a               | b   | R <sup>2</sup> | 365-day $\varphi$ | 365-day $\varphi$ |
+| RC           | 70.9            | 1.5 | 0.97           | 1.3               | 1.6               |
+| C25F25C-LC   | 8.1             | 1.6 | 0.97           | 1.6               | 1.7               |
+| C25F25C-RW   | 6.3             | 1.2 | 0.98           | 1.2               | 1.7               |
+| C50F50C-LC   | 5.3             | 1.4 | 0.98           | 1.4               | 1.7               |
+| C50F50C-RW   | 6.1             | 1.3 | 0.97           | 1.3               | 1.8               |
+| C100F100C-LC | 5.0             | 1.7 | 0.94           | 1.7               | 1.9               |
+| C100F100C-RW | 10.1            | 1.8 | 0.92           | 1.8               | 1.9               |
+| C100F-LC     | 4.6             | 1.5 | 0.95           | 1.5               | 1.8               |
+| C100F-RW     | 5.8             | 1.4 | 0.94           | 1.4               | 1.8               |
+| C100C-LC     | 5.9             | 1.3 | 0.95           | 1.3               | 1.7               |
+| C100C-RW     | 7.1             | 1.4 | 0.96           | 1.4               | 1.7               |
+
+Table 11
+
+Creep coefficient at 91 days.
+
+| Concrete mix | Creep coefficient | $\Delta_{RCA}$ (%) |
+|--------------|-------------------|--------------------|
+| RC           | 0.9               | 0.0                |
+| C25F25C-LC   | 1.6               | 77.8               |
+| C25F25C-RW   | 1.2               | 33.3               |
+| C50F50C-LC   | 1.4               | 55.6               |
+| C50F50C-RW   | 1.3               | 44.4               |
+| C100F100C-LC | 1.7               | 88.9               |
+| C100F100C-RW | 1.8               | 100.0              |
+| C100F-LC     | 1.5               | 66.7               |
+| C100F-RW     | 1.4               | 55.6               |
+| C100C-LC     | 1.3               | 44.4               |
+| C100C-RW     | 1.4               | 55.6               |
+
+**Table 13**  
+Creep deformation forecasts at 365 days.
+
+| Concrete mix | 365-day $\varepsilon_{cc}$ |        |
+|--------------|----------------------------|--------|
+|              | Model - Eq. (5)            | EC2    |
+| RC           | -507.0                     | -584.5 |
+| C25F25C-LC   | -609.3                     | -643.3 |
+| C25F25C-RW   | -578.2                     | -712.8 |
+| C50F50C-LC   | -621.4                     | -716.1 |
+| C50F50C-RW   | -640.1                     | -789.8 |
+| C100F100C-LC | -756.2                     | -817.2 |
+| C100F100C-RW | -862.5                     | -907.6 |
+| C100F-LC     | -647.9                     | -753.9 |
+| C100F-RW     | -720.6                     | -877.2 |
+| C100C-LC     | -564.2                     | -669.5 |
+| C100C-RW     | -583.1                     | -673.9 |
+
+The predictions regarding RAC (5) are identical to the experimental values obtained by these mixes at 91 days (Table 12). Thus, for older ages, the proposed model seems to consider that there is a stabilization of the creep coefficient in concrete with recycled aggregates. In the case of the reference concrete, there is an increase in the coefficient from 0.9 to 1.3.
+
+In the Eurocode 2 model, the values of the various mixes appear to evolve more rapidly over time, i.e. at 356 days, the EC2 estimates are more conservative than those of the proposed model. With regard to RAC, variations between models achieve, in absolute terms, differences between 0.1 and 0.4. Concerning RC, these variations are of 0.3. Attending to the estimates of the creep coefficients, the total deformation ( $\varepsilon_{cc}$ ) was also determined, through Eq. (6).
+
+$$\varepsilon_{cc}(t, t_0) = [1 + \varphi(t, t_0)] \times \varepsilon_{ci}(t_0) \quad (6)$$
+
+Table 13 shows the results obtained. It is found that the maximum deformation is obtained for the mixes produced with RCA only, with values between 756  $\mu\text{m}/\text{m}$  and 863  $\mu\text{m}/\text{m}$ , according to the model of Eq. (5). For the same mixes, EC2 provides values of 817–908  $\mu\text{m}/\text{m}$ , which correspond to differences of 61.0  $\mu\text{m}/\text{m}$  for the laboratory family and of 45.1  $\mu\text{m}/\text{m}$  for the RW family.
+
+Considering the results, and attending to the fact that the conservative values estimated by Eurocode 2 are close to those obtained by the model of Eq. (5), it seems likely that it is possible to incorporate recycled aggregates in structural concrete, in terms of creep. It is observed that the values of the RAC will, in the long term, be similar to those of conventional concrete mixes with similar mechanical properties. It should be noted, however, that these conclusions consider only estimates.
+
+## 4. Conclusions
+
+The present research analysed the effects of the simultaneous incorporation of fine and coarse recycled aggregates, from two different sources, in structural concrete. From the results obtained it was possible to conclude the following aspects:
+
+- The strength requirements established for the source concretes allowed obtaining recycled aggregates (FRCA and CRCA) belonging to the second highest class of performance of the classification system developed by Silva et al. [6]; Therefore, there are no recycled aggregates of classes C and D, to prove that their use in high grade applications is possible;
+- Regarding mechanical properties, a decrease in the performance of RAC was observed, relative to the RC. However, it is important to highlight the very satisfactory values obtained. For instance, in the 28-day compressive strength (determined in cubic specimens), it was found that even RAC produced with recycled aggregates only were able to reach more than enough strength, about 60 MPa, in order to be used in the majority of
+
+structural elements (the highest value was yielded by the reference concrete, about 72 MPa). An analogous situation was observed for the modulus of elasticity and splitting tensile strength where RAC with 100% RCA presented values of 31–35 GPa and 2.9–3.0 MPa, respectively. The abrasion resistance was also not affected by the use of RCA, with thickness losses of approximately 3.5 mm and 4.5 mm for RC and C100F100C, respectively.
+
+- In terms of durability, it was also concluded that the incorporation of recycled aggregates was responsible for worse results but did not compromise their use in structural concrete. In the case of water absorption, and taking into account the absolute values of the capillary absorption coefficient, it was found that, according to Browne [70], all concrete mixes could be classified as being of high quality. Regarding resistance to carbonation, it was observed that, at 91 days, the differences in carbonation depths between RC and RAC with 100% RCA did not exceed 6 mm. Finally, it was also found that the variation of chloride ion diffusion was not significant, although it increased with the replacement ratio. At 91 days, for the reference and 100% RCA concrete mixes, values of about 8 and  $11 \times 10^{-12} \text{ m}^2/\text{s}$ , respectively, were observed.
+- Regarding the long-term properties, it is observed that shrinkage and creep were the properties most affected by the incorporation of recycled aggregates. However, in spite of the performance losses, the 365-day EC2 estimates show that it is possible for RAC to display values identical to those estimated by this normative document for conventional concrete mixes with the same mechanical properties.
+- Regarding the source of the recycled aggregates (produced in the laboratory and with origin from precast concrete elements), it is found that this parameter was not responsible for significant variations of performance, although the fine fraction led to greater dispersions.
+- In sum, the results showed that it is possible to produce structural concrete incorporating high quantities of both fine and coarse recycled aggregates (as long as their quality is ensured), since the resulting concrete achieves results comparable to those of the reference concrete.
+
+## Acknowledgements
+
+The authors gratefully acknowledge the support of the CERIS Research Institute, Instituto Superior Técnico from University of Lisbon, and FCT (Foundation for Science and Technology) through the project PTDC/ECM/118372/2010 “Performance evaluation of high-performance concrete mixes made with recycled aggregates from prefabrication industry” (EXCELlentSUSTainableCONCrete) and through the doctoral fellowship SFRH/BD/97178/2013.
+
+## References
+
+- [1] M. Kikuchi, Y. Dosho, T. Miura, M. Narikawa, Application of recycled aggregate concrete for structural concrete: Part 1 – experimental study on the quality of recycled aggregate and recycled aggregate concrete, in: R.K. Dhir, N.A. Henderson, M.C. Limbachiya (Eds.), International Symposium on Sustainable Construction: Use of Recycled Concrete Aggregate, Thomas Telford, London (UK), 1998, pp. 55–68.
+- [2] V. Tam, X. Gao, C. Tam, Microstructural analysis of recycled aggregate concrete produced from two-stage mixing approach, *Cem. Concr. Res.* 35 (6) (2005) 1195–1203.
+- [3] M. Juan, P. Gutiérrez, Study on the influence of attached mortar content on properties of recycled concrete aggregate, *Constr. Build. Mater.* 23 (2) (2009) 872–877.
+- [4] D. Pedro, J. de Brito, L. Evangelista, Influence of the use of recycled concrete aggregates from different source on structural concrete, *Constr. Build. Mater.* 71 (2014) 141–151.
+- [5] T. Hansen, Recycling of demolished concrete and masonry. Rilem Report 6. London; 1992. 305 p.
+
+- [6] R. Silva, J. de Brito, R. Dhir, Properties and composition of recycled aggregates from construction and demolition waste suitable for concrete production, *Constr. Build. Mater.* 65 (2014) 201–217.
+- [7] C. Poon, Z. Shui, L. Lam, Effect of microstructure of ITZ on compressive strength of concrete prepared with recycled aggregates, *Constr. Build. Mater.* 18 (6) (2004) 461–468.
+- [8] L. Evangelista, J. de Brito, Concrete with fine recycled aggregates: a review, *Eur. J. Environ. Civ. Eng.* 18 (2) (2014) 129–172.
+- [9] DAFstb-Richtlinie, Beton mit rezykliertem Zuschlag - Deutscher Ausschuss für Stahlbeton (DAFstb) [Concrete with recycled aggregate - German Committee for Reinforced Concrete] (in German), Berlin: Deutsches Institut für Normung; 1998.
+- [10] DAFstb-Richtlinie, Beton nach DIN EN 206-1 und DIN 1045-2 mit rezyklierten Gesteinkörnungen [Concrete with recycled aggregates according to DIN EN 206-1 and DIN 1045-2] (in German), Berlin: Deutsches Institut für Normung; 2004.
+- [11] J. de Brito, R. Robles, Methodology for the prediction of concrete with recycled aggregates properties. In: M.C. Limbachiya, H.Y. Kew (eds.), *Excellence in Concrete Construction Through Innovation*, 2009, pp. 477–488.
+- [12] J. de Brito, F. Alves, Concrete with recycled aggregates: the Portuguese experimental research, *Mater. Struct.* 43 (2010) 35–51.
+- [13] R. Dhir, K. Paine, Performance related approach to the use of recycled aggregates. Waste and Resources Action Programme (WRAP). Aggregates Research Programme, 2007, 77 p.
+- [14] S. Nagataki, K. Lida, Recycling of demolished concrete, in: V.M. Malhotra (Ed.), *Fifth CANMET/ACI international conference on recent advances in concrete technology*, Singapore, Canada Centre for Mineral and Energy Technology (CANMET) of Natural Resources Canada, American Concrete Institute, 2001, pp. 1–20.
+- [15] A. Gonzalez, M. Etxeberria, Experimental analysis of properties of high performance recycled aggregate concrete, *Constr. Build. Mater.* 52 (2014) 227–235.
+- [16] A. Gokce, S. Nagataki, B. Saeki, M. Hisada, Identification of frost-susceptible recycled concrete aggregates for durability of concrete, *Constr. Build. Mater.* 25 (5) (2011) 2426–2431.
+- [17] D. Pedro, J. de Brito, L. Evangelista, Performance of concrete made with aggregates recycled from precasting industry waste: influence of the crushing process, *Mater. Struct.* 48 (12) (2015) 3965–3978.
+- [18] A. Barbudo, F. Agrela, J. Ayuso, J. Jiménez, C. Poon, Statistical analysis of recycled aggregates derived from different sources for sub-base applications, *Constr. Build. Mater.* 28 (2012) 129–138.
+- [19] V. Coronadesi, G. Moriconi, Influence of mineral additions on the performance of 100% recycled aggregate concrete, *Constr. Build. Mater.* 23 (2009) 2869–2876.
+- [20] A. Ajdukiewicz, A. Kliszczewicz, Influence of recycled aggregates on mechanical properties of HS/HP, *Cem. Concr. Compos.* 24 (2002) 269–279.
+- [21] T. Tu, Y. Chen, C. Hwang, Properties of HPC with recycled aggregates, *Cem. Concr. Res.* 36 (5) (2006) 943–950.
+- [22] C. Thomas, A. Cimentada, J. Polanco, J. Setién, D. Méndez, J. Rico, Influence of recycled aggregates containing sulphur on properties of recycled aggregate mortar and concrete, *Compos. Part B Eng.* 45 (1) (2013) 474–485.
+- [23] EN 12620. Aggregates for concrete. CEN, Brussels; 2002.
+- [24] A. Padmini, K. Ramamurthy, M. Mathews, Influence of parent concrete on the properties of recycled aggregate concrete, *Constr. Build. Mater.* 23 (2009) 829–836.
+- [25] S. Kou, C. Poon, Properties of concrete prepared with PVA-impregnated recycled concrete aggregates, *Cem. Concr. Compos.* 32 (8) (2010) 649–654.
+- [26] V. Tam, C. Tam, Assessment of durability of recycled aggregate concrete produced by two-stage mixing approach, *J. Mater. Sci.* 42 (10) (2007) 3592–3602.
+- [27] A. Katz, Treatments for the improvement of recycled aggregate, *J. Mater. Civ. Eng.* 16 (6) (2004) 597–603.
+- [28] EN 197-1, Cement - Part 1: composition, specifications and conformity criteria for common cements, CEN, Brussels, 2011.
+- [29] EN 934-2, Admixtures for concrete, mortar and grout - Part 2: concrete admixtures - definitions, requirements, conformity, marking and labelling, CEN, Brussels, 2009.
+- [30] Faury J. Le, béton, 3rd ed., Dunod, Paris, 1958.
+- [31] T. Hansen, H. Narud, Strength of recycled concrete made from crushed concrete coarse aggregate, *Concr. Int.* 5 (1) (1983) 79–83.
+- [32] P. Quiroga, D. Fowler, The effects of aggregates characteristics on the performance of Portland cement concrete, *Research Report ICAR - 104-1F, International Center for Aggregates Research*, USA, 2004, 358 p.
+- [33] L. Ferreira, J. de Brito, M. Barra, Influence of the pre-saturation of recycled coarse aggregate on concrete properties, *Mag. Concr. Res.* 63 (8) (2011) 617–627.
+- [34] EN 12390-3, Testing hardened concrete. Part 3: compressive strength of test specimens, CEN, Brussels, 2011.
+- [35] EN 12390-6, Testing hardened concrete. Part 6: tensile splitting strength of test specimens, CEN, Brussels, 2011.
+- [36] LNEC E-397, Hardened concrete: determination of the modulus of elasticity in compression (in Portuguese), LNEC, Portugal, 1993.
+- [37] DIN 52108, Wear testing of inorganic, nonmetallic materials using the Böhme abrasive wheel, Deutsches Institut für Normung, Germany, 2002, 5.
+- [38] LNEC E-394, Concrete: determination of the absorption of water by immersion (in Portuguese), LNEC, Portugal, 1993.
+- [39] LNEC E-393, Concrete: determination of the absorption of water through capillarity (in Portuguese), LNEC, Portugal, 1993.
+- [40] LNEC E-391, Concrete: determination of accelerated carbonation resistance (in Portuguese), LNEC, Portugal, 1993.
+- [41] LNEC E-463, Concrete: determination of chloride diffusion coefficient by non-steady state migration test (in Portuguese), LNEC, Portugal, 2004.
+- [42] LNEC E-398, Concrete: determination of drying shrinkage and expansion (in Portuguese), LNEC, Portugal, 1993.
+- [43] LNEC E-399, Concrete: determination of creep in compression (in Portuguese), LNEC, Portugal, 1993.
+- [44] K. Sague-Crentsil, T. Brown, A. Taylor, Performance of concrete made with commercially produced coarse recycled concrete aggregate, *Cem. Concr. Res.* 31 (2001) 707–712.
+- [45] K. Yang, H. Chung, A. Ashour, Influence of type and replacement level of recycled aggregates on concrete properties, *ACI Mater. J.* 105 (2008) 289–296.
+- [46] P. Mehta, Concrete structures properties and materials, Prentice Hall Inc, 1986, 231–233.
+- [47] L. Evangelista, J. de Brito, Mechanical behavior of concrete made with fine recycled concrete aggregates, *Cem. Concr. Compos.* 29 (5) (2007) 397–401.
+- [48] A. Khoshkenari, P. Shafagh, M. Moghimi, H. Mahmud, The role of 0–2 mm fine recycled concrete aggregate on the compressive and splitting tensile strengths of recycled concrete aggregate concrete, *Mater. Des.* 64 (2014) 345–354.
+- [49] J. Yang, Q. Du, Y. Bao, Concrete with recycled concrete aggregate and crushed clay bricks, *Constr. Build. Mater.* 25 (2011) 1935–1945.
+- [50] BCSJ. Study on recycled aggregate and recycled aggregate concrete. *Building Contractors Society of Japan. Committee on Disposal and Reuse of Concrete Construction Waste. Summary in Concrete Journal* 1978; 16(7): 18–31.
+- [51] S. Frondistou-Yannas, Waste concrete as aggregate for new concrete, *ACI Mater. J.* 74 (8) (1977) 373–376.
+- [52] J. Xiao, J. Li, C. Zhang, Mechanical properties of recycled aggregate concrete under uniaxial loading, *Cem. Concr. Res.* 35 (2005) 1187–1194.
+- [53] M. Solymar, Classification of recycled sands and their applications as fine aggregates for concrete and bituminous mixtures, Universität Kassel, 2005. 194.
+- [54] K. Teranishi, Y. Dosho, M. Narikawa, M. Kikuchi, Application of recycled aggregate concrete for structural concrete. Part 3 - Production of recycled aggregate by real-scale plant and quality of recycled aggregate concrete, in: R. K. Dhir, N.A. Henderson, M.C. Limbachiya (Eds.), *International Symposium on Sustainable Construction: Use of Recycled Concrete Aggregate*, Thomas Telford, London (UK), 1998, pp. 143–156.
+- [55] S. Kenai, F. Debieb, L. Azzouz, Mechanical properties and durability of concrete made with coarse and fine recycled aggregates, in: R.K. Dhir, T.D. Dyer, J.E. Halliday (Eds.), *International Symposium on Sustainable Concrete Construction*, Thomas Telford, UK, 2002, pp. 383–392.
+- [56] B. Huang, X. Shu, E. Burdette, Mechanical properties of concrete containing recycled asphalt pavements, *Mag. Concr. Res.* 58 (2006) 313–320.
+- [57] T. Liu, Abrasion resistance of concrete, *ACI Mater. J.* 78 (5) (1981) 341–350.
+- [58] R. Dhir, P. Hewlett, Y. Chan, Near-surface characteristics of concrete: abrasion resistance, *Mater. Struct.* 24 (2) (1991) 122–128.
+- [59] N. Fonseca, J. de Brito, L. Evangelista, The influence of curing conditions on the mechanical performance of concrete made with recycled concrete waste, *Cem. Concr. Compos.* 33 (6) (2011) 637–643.
+- [60] P. Pereira, L. Evangelista, J. de Brito, The effect of superplasticizers on the mechanical performance of concrete made with fine recycled concrete aggregates, *Cem. Concr. Compos.* 34 (2012) 1044–1052.
+- [61] C. Zega, A. Di Maio, Use of recycled fine aggregate in concretes with durable requirements, *Waste Manage.* 23 (5) (2011) 2336–2340.
+- [62] D. Matias, J. de Brito, A. Rosa, D. Pedro, Durability of concrete with recycled coarse aggregates: influence of superplasticizers, *J. Mater. Civ. Eng.* 26 (7) (2014).
+- [63] K. Pann, T. Yen, C. Tang, T. Lin, A new strength model based on water-cement ratio and capillary porosity, *ACI Mater. J.* 100 (4) (2003) 311–318.
+- [64] C. Thomas, J. Setién, J. Polanco, P. Alaejos, M. Sánchez, Durability of recycled aggregate concrete, *Constr. Build. Mater.* 40 (2013) 1054–1065.
+- [65] D. Soares, J. de Brito, J. Ferreira, J. Pacheco, Use of coarse recycled aggregates from precast concrete rejects: mechanical and durability performance, *Constr. Build. Mater.* 71 (2014) 263–272.
+- [66] L. Evangelista, J. de Brito, Durability performance of concrete made with fine recycled concrete aggregates, *Cem Concr Compos* 32 (1) (2010) 9–14.
+- [67] M. Rao, S. Bhattacharyya, S. Barai, Influence of field recycled coarse aggregate on properties of concrete, *Mater. Struct.* 44 (2011) 205–220.
+- [68] P. Amorim, J. de Brito, L. Evangelista, Concrete made with coarse concrete aggregate: influence of curing on durability, *ACI Mater. J.* 109 (2012) 195–204.
+- [69] A. Gonçalves, A. Esteves, M. Vieira, Influence of recycled concrete aggregates on concrete durability. RILEM Proceedings PRO 40: use of recycled materials in buildings and structures, 2004.
+- [70] R. Browne, Field investigations. Site & laboratory tests; maintenance, repair and rehabilitation of concrete structures, CEEC, Portugal, 1991.
+- [71] T. Fumoto, M. Yamada, Durability of concrete with recycled fine aggregate, *ACI Special Publication* 234 (2006) 457–472.
+- [72] L. Tang, Chloride transport in concrete: measurement and prediction, Chalmers University of Technology, 1996. 200.
+- [73] S. Manzi, C. Mazzotti, M. Bignozzi, Short and long-term behavior of structural concrete with recycled concrete aggregate, *Cem. Concr. Compos.* 37 (2013) 312–318.
+- [74] A. Neville, Properties of concrete, Pitman, UK, 1981.
+
+- [75] Maruyama I, Sato R. A trial of reducing autogenous shrinkage by recycled aggregate. in: B. Persson, D. Bentz, L. Nilsson (eds.), Proceedings of Self-Desiccation and its Importance in Concrete Technology, USA, 2005, p. 236–243.
+- [76] S. Hasaba, M. Kawamura, K. Toriik, K. Takemoto, Drying shrinkage and durability of concrete made of recycled concrete aggregates, *Trans. Japan Concr. Inst.* 3 (1981) 55–60.
+- [77] G. Coquillat, Recyclage de matériaux de démolition dans la confection de béton, Saint Remy les Chevreuse, 1982.
+- [78] R. Ravindrarajah, Y. Loo, C. Tam, Recycled concrete as fine and coarse aggregates in concrete, *Mag. Concr. Res.* 39 (141) (1987) 214–220.
+- [79] ACI, Guide for modeling and calculating shrinkage and creep in hardened concrete, ACI 209.2R, USA, 2008, 45 p.
+- [80] NP EN-1992-1-1. Eurocode 2 – design of concrete structures, Part 1–1: General rules and rules for buildings, IPQ, Portugal, 2010, 259 p.
+- [81] R. Silva, J. de Brito, R. Neves, R. Dhir, Prediction of the shrinkage behavior of recycled aggregate concrete: a review, *Constr. Build. Mater.* 77 (2015) 327–339.
+- [82] RILEM-TC-107, Guidelines for characterizing concrete creep and shrinkage in structural design codes or recommendations, *Mater. Struct.* 28 (1) (1995) 52–55.
+- [83] R. Silva, J. de Brito, R. Dhir, Comparative analysis of existing prediction models on the creep behaviour of recycled aggregate concrete, *Eng. Struct.* 100 (2015) 31–42.
+- [84] M. Vandamme, F.J. Ulm, Nanogranular origin of concrete creep, *Proc. Natl. Acad. Sci.* 106 (2009) 10552–10557.

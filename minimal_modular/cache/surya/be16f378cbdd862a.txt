@@ -1,0 +1,363 @@
+
+
+![Cover image of the Journal of Structural Integrity and Maintenance, featuring a blue gradient and the journal title.](2dfa6ac3edfe874f68aa0cbccaa42322_img.jpg)
+
+Cover image of the Journal of Structural Integrity and Maintenance, featuring a blue gradient and the journal title.
+
+# Mechanical performance and chloride ion penetration of polyolefin fiber reinforced concrete designed for shotcreting at marine environment
+
+Hyunwook Kim, Chang-Joon Lee, Chang-Seon Shon, Hoon Moon & Chul-Woo Chung
+
+**To cite this article:** Hyunwook Kim, Chang-Joon Lee, Chang-Seon Shon, Hoon Moon & Chul-Woo Chung (2020) Mechanical performance and chloride ion penetration of polyolefin fiber reinforced concrete designed for shotcreting at marine environment, *Journal of Structural Integrity and Maintenance*, 5:1, 8-17, DOI: [10.1080/24705314.2019.1692164](https://doi.org/10.1080/24705314.2019.1692164)
+
+**To link to this article:** <https://doi.org/10.1080/24705314.2019.1692164>
+
+![Calendar icon](17413706fd4997a1a4bdf85c6864eee1_img.jpg) Published online: 06 Feb 2020.
+
+![Pencil icon](faf942dc3e59ce8eb64b4ac481eca7e0_img.jpg) Submit your article to this journal [↗](#)
+
+![Bar chart icon](cf531ed27e91483460120fcc057b3901_img.jpg) Article views: 324
+
+![Magnifying glass icon](d3102649f02e825ddb76dc3de0190154_img.jpg) View related articles [↗](#)
+
+![Crossmark logo](4b7a79268f6ba26c1471d4232fffa85a_img.jpg) View Crossmark data [↗](#)
+
+![Citing articles icon](95b425611cbd2b8716a140cf67c81822_img.jpg) Citing articles: 4 View citing articles [↗](#)
+
+![Check for updates button](317e0525ef1b2458976c246876f4a948_img.jpg)
+
+Check for updates button
+
+# Mechanical performance and chloride ion penetration of polyolefin fiber reinforced concrete designed for shotcreting at marine environment
+
+Hyunwook Kim<sup>a</sup>, Chang-Joon Lee<sup>b</sup>, Chang-Seon Shon<sup>c</sup>, Hoon Moon<sup>d</sup> and Chul-Woo Chung<sup>d</sup>
+
+<sup>a</sup>R&D Center, POSCO E&C, Inchon, Korea; <sup>b</sup>Department of Architectural Engineering, Chungbuk National University, Cheongju, Korea;
+
+<sup>c</sup>Department of Civil and Environmental Engineering, Nazarbayev University, Astana, Kazakhstan; <sup>d</sup>Department of Architectural Engineering, Pukyong National University, Busan, Korea
+
+## ABSTRACT
+
+This work investigates the mechanical performance and chloride ion penetration of base concrete for shotcrete that was reinforced with non-corroding polyolefin fibers for marine structure application. Test parameters included polyolefin fiber and conventional steel fiber, use of ground granulated blast furnace slag (GGBFS), and two different methods to evaluate chloride ion penetration property (ASTM C 1202 and NT-BUILD 492). Test results show that concrete containing polyolefin fiber had lower compressive strength, flexural strength, and toughness than those with steel fiber, but still met mechanical property criteria of shotcrete. While charge passed value of the concrete with polyolefin fiber was lower than that with steel fiber, the chloride ion diffusion coefficient of the concrete with polyolefin fiber was slightly higher than that with steel fiber. Concrete replaced with 40% GGBFS by mass of cement led to better mechanical performance and chloride ion penetration resistance than that without GGBFS regardless of both ASTM C 1202 and NT-BUILD 492 methods. Based on the test results, the use of polyolefin fibers has benefit as reinforcement of shotcrete used for marine structure application.
+
+## KEYWORDS
+
+Shotcrete; polyolefin fiber; flexural toughness; chloride ion penetration; marine structure
+
+## Introduction
+
+Shotcrete is a well-known construction material that can be sprayed onto the surface of an object or structural member because it rapidly sets to provide desired mechanical properties during short period of time (Beaupre, 1994; Cengiz & Turanli, 2004; Malmgren, Nordlund, & Rolund, 2005). Similar to other types of concrete applications, shotcretes are also exposed to the early age volume instability issues (plastic and drying shrinkages) that could cause potential crack evolution on the surface that may affect structural performance as well as long-term durability. In order to minimize these potential problems, short fibers have been used as reinforcement of shotcrete application (Adjad, Bouafia, Kachi, & Ghazi, 2016; Bischoff, 2003; Malhotra, Carette, & Bilodeau, 1994; Morgan, 1991; Song & Hwang, 2004).
+
+Steel fiber is one of commonly used candidates for shotcrete reinforcement because of its superior mechanical performances as well as its market availability compared to the other polymeric fibers (Nataraja, Dhang, & Gupta, 1999; Zollo, 1997). However, when steel fiber is used in the concrete exposed to marine environment, corrosion can be a potential problem. Considering increasing needs for underwater tunnel construction where the shotcrete is exposed to the seawater, the use of steel fiber as reinforcement of shotcrete might need to be reconsidered. It is because steel fiber within the concrete can eventually exposed to the pitting corrosion regardless of how dense the initial microstructure of shotcrete is. Denser shotcrete microstructure just delays the initiation of the first corrosion in such a harsh environment.
+
+For marine concrete structure application that has high potential for corrosion, non-corroding polymeric fibers can be considered instead of steel fibers for reinforcement of
+
+shotcrete. As much as steel fibers, the polymeric fibers such as polypropylene fiber and polyolefin fiber have also been used to control shrinkage and cracks of concrete (Banthia & Gupta, 2006; Grzybowski & Shah, 1990; Sargaphuti, Shah, & Vinson, 1993; Soroushian, Mirza, & Alhozajiny, 1993). In general, the mechanical performance of these polymeric fibers was known to be less than that of steel fiber. However, the use of polymeric fibers in the concrete reduces the production cost and the weight when used for concrete. The recent advancement on technology for production of polymeric fibers gradually obtains attentions from the public for the use of such polymers for concrete infrastructure.
+
+The mechanical performance of concrete reinforced with such polymeric fibers depends on the mechanical property of fiber itself, degree of dispersion including fiber orientation, aspect ratio of the fiber, and bond strength between cement matrix and fibers that determines pull-out behavior of the fibers within concrete. These parameters can also affect the durability of concrete such as the ingress of chloride ion when exposed to marine environment (Behfarnia & Behravan, 2014). For example, the hydrophobic characteristic of polymeric fibers may lead to more porous contact areas between cement paste and polymeric fibers due to less bonding strength (Chan & Li, 1997). As a result, the joint and/or contact area with relatively higher porosity may be produced, which can play a critical role as an ingress pathway for chloride ions.
+
+When the chloride ion penetrability of fiber reinforced concrete is examined, a base concrete without containing fiber is typically used because of the easiness of the testing procedure that allows rapid evaluation. The calculated chloride ion diffusion coefficient is used to estimate the service life of the fiber reinforced concrete. It is mainly because of the
+
+easiness of the testing procedure that allows rapid evaluation. However, as mentioned above, for more accurate evaluation on chloride ion penetrability of fiber reinforced concrete, it is necessary to directly measure the chloride ion penetration from concrete containing fibers. The combined results on fracture behavior and chloride ion penetration of fiber reinforced concrete can provide a complete package information for determining the applicability of such concrete for marine environment.
+
+In this work, performance of polyolefin fiber reinforced concrete, whether this type of concrete is suitable for the use in marine environment or not, was evaluated mainly focusing on the mechanical toughness (an indicator for cracking resistance due to volume instability) and chloride ion penetration resistance. Base concrete which has the same mix design (including fibers) as shotcrete was prepared with water to binder ratio of 0.338. Since ground granulated blast furnace slag (GGBFS) is well known to increase strength as well as resistance against chloride ion penetration, concrete with 40% replacement of GGBFS was additionally prepared. For comparison of the results, steel fiber reinforced base concrete was also prepared. The 28-day compressive strength, flexural strength, and flexural toughness of fiber reinforced base concrete were obtained. Two different types of rapid test procedure for chloride ion penetration, ASTM C 1202 test procedure (American Society for Testing and Materials [ASTM], 2017) and Nordest NT-BUILD 492 test procedures (Build, 1999), were performed in order to obtain more accurate chloride ion penetration results of polyolefin fiber reinforced concrete since the C 1202 can create misleading results largely due to the chemical composition of pore solution for the concrete containing supplementary cementitious materials (SCMs) such as GGBFS, rather than from the actual permeability.
+
+## Experimental procedures
+
+### Materials
+
+Ordinary ASTM type I Portland cement was used for this work. To investigate the effect of GGBFS on mechanical properties and chloride ion penetration, 40% of the cement was replaced with GGBFS. The chemical compositions of cement and GGBFS are listed in Table 1. The mineralogy of both cement and GGBFS were analyzed using Rigaku Ultima IV X-ray diffractometer, Japan, equipped with Cu-K $\alpha$  radiation, and shown in Figure 1. While the cement showed a typical XRD pattern of ordinary type I Portland cement, the GGBFS was composed of amorphous calcium silicates with a bit of crystalline calcium sulfate anhydrite (CaSO<sub>4</sub>). The purpose of anhydrite is for activation of GGBFS in order to increase early age strength development of concrete.
+
+The volume fraction of steel and polyolefin fibers was set to 0.54 vol. %. It is to achieve the required rheological behavior to prevent agglomeration of the fibers during shotcreting action. The densities of polyolefin and steel fiber were 0.92 and 7.85 kg/m<sup>3</sup>, so the actual weights of polyolefin and steel
+
+fiber that were used for concrete were 4.9 and 42.35 kg/m<sup>3</sup>, respectively. The shapes of both fibers are shown in Figure 2, and their mechanical properties are provided in Table 2. Steel fiber has a hooked end shape with diameter of 0.6 mm and length of 35 mm. Polyolefin fiber has a rough textured prismatic shape consisting of multiple individual fibers that were twisted and combined to act as a single fiber. The size of polyolefin fiber was 1.05  $\times$  0.55  $\times$  50 mm.
+
+Fine aggregate used for this work was crushed sand. The coarse aggregate used for this work was crushed stone. The maximum size of the coarse aggregate was 10 mm and the sand to total aggregate ratio was 0.6. Smaller size and higher portion of fine aggregate is a typical characteristic of shotcrete mixture because smaller-sized aggregates facilitate spraying of the shotcrete without blocking the nozzle during shotcreting action. The mix proportions of the base concrete are shown in Table 3.
+
+### Mixing and curing
+
+Standard type pan mixer was used for preparation of the fiber reinforced base concrete. All the dry ingredients including the cement, GGBFS, fine and coarse aggregates, and fibers, were added to the pan mixer and mixed together for a minute. Then water was added to the dry ingredients and mixed for 30 seconds. Mixer was stopped for a minute in order to scrape down the attached materials on the side, bottom, and corner of the mixer. The mixing was begun again, and a poly-carboxylate-based superplasticizer was added. The amount of poly-carboxylate-based superplasticizer used for experiment was also shown in Table 2.
+
+As soon as mixing was finished, the fiber reinforced base concrete was cast in 100 mm $\times$ 200 mm cylindrical mold (for compressive strength) and 150 mm $\times$ 150 mm $\times$ 550 mm prism mold (for flexural strength and toughness). Concrete was poured to fill 1/3 of the mold, rodded with steel bar, vibrated using rubber hammer. This process was repeated until the molds were completely filled with the base concrete. After casting was done, the top of the mold was covered with plastic wrap to prevent the moisture evaporation. The mold was removed after a day, and the base concrete was immersed into the 23°C saturated lime solution for 27 days, providing total of 28-day curing time.
+
+### Compressive strength
+
+The 28-day cured 100 mm  $\times$  200 mm cylindrical concrete specimens with fibers were used for the test. Test was performed following ASTM C39/C39M Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens (ASTM 2018). The concrete was placed in the plate of the compression testing machine, S1-1471D, S1 Industry Co., Korea, and loaded by maintaining the loading rate of 0.2 MPa/sec.
+
+### Flexural strength and toughness
+
+For determination of 28-day flexural strength and toughness, ASTM C1609/C1609M Standard Test Method for Flexural Performance of Fiber-Reinforced Concrete (using Beam with third-point loading) was utilized (ASTM 2012). A schematic diagram and photographic image describing the test configuration are shown in
+
+**Table 1.** Chemical compositions of type I Portland cement and ground granulated blast furnace slag (GGBFS).
+
+|        | CaO  | SiO <sub>2</sub> | Al <sub>2</sub> O <sub>3</sub> | Fe <sub>2</sub> O <sub>3</sub> | MgO | SO <sub>3</sub> | LOI |
+|--------|------|------------------|--------------------------------|--------------------------------|-----|-----------------|-----|
+| Cement | 62.5 | 22.1             | 5.4                            | 3.2                            | 2.1 | 2.2             | 0.9 |
+| GGBFS  | 44.7 | 31.9             | 12.2                           | 0.47                           | 4.5 | 4.04            | -   |
+
+![Figure 1: XRD patterns of ordinary type I Portland cement and blast furnace slag. The graph plots X-ray intensity (a.u.) on the y-axis against the diffraction angle (2θ) on the x-axis, ranging from 5 to 70 degrees. Two patterns are shown: 'ordinary portland cement' (top) and 'blast furnace slag' (bottom). The cement pattern shows several sharp peaks, with a legend identifying them: tricalcium silicate (square), dicalcium silicate (triangle), tricalcium aluminate (diamond), tricalcium aluminoferrite (inverted triangle), periclase (pentagon), and anhydrite (hexagon). The slag pattern is relatively flat with only two small peaks at approximately 28 and 33 degrees 2θ.](e94f3bbb6f7501b9a1344dd0210e5dd8_img.jpg)
+
+Figure 1: XRD patterns of ordinary type I Portland cement and blast furnace slag. The graph plots X-ray intensity (a.u.) on the y-axis against the diffraction angle (2θ) on the x-axis, ranging from 5 to 70 degrees. Two patterns are shown: 'ordinary portland cement' (top) and 'blast furnace slag' (bottom). The cement pattern shows several sharp peaks, with a legend identifying them: tricalcium silicate (square), dicalcium silicate (triangle), tricalcium aluminate (diamond), tricalcium aluminoferrite (inverted triangle), periclase (pentagon), and anhydrite (hexagon). The slag pattern is relatively flat with only two small peaks at approximately 28 and 33 degrees 2θ.
+
+Figure 1. XRD patterns of ordinary type I Portland cement and blast furnace slag.
+
+![Figure 2: Photographic images of (a) polyolefin fiber and (b) steel fiber. Image (a) shows a bundle of long, thin, light-colored fibers. Image (b) shows a bundle of long, thin, dark-colored fibers.](16d86083b7ebdc40c0647a1d3d46ace7_img.jpg)
+
+Figure 2: Photographic images of (a) polyolefin fiber and (b) steel fiber. Image (a) shows a bundle of long, thin, light-colored fibers. Image (b) shows a bundle of long, thin, dark-colored fibers.
+
+Figure 2. Photographic images of (a) polyolefin fiber and (b) steel fiber.
+
+Table 2. Mechanical properties of fibers used for the experiment.
+
+|                  | Length (mm) | Diameter (mm) | Density (g/cm <sup>3</sup> ) | Tensile strength (MPa) | Elasticity modulus (GPa) |
+|------------------|-------------|---------------|------------------------------|------------------------|--------------------------|
+| Steel fiber      | 35          | 0.55          | 7.85                         | 1,200                  | 200                      |
+| Polyolefin fiber | 50          | 1.00          | 0.91                         | 640                    | 12                       |
+
+Figure 3. The specimen was placed on rollers of the bottom jig made of steel, whose span length was set at 450 mm. The rollers on upper part of the jig were placed at the 1/3 and 2/3 of the span (150 mm and 300 mm) of specimen, which was to create the equal amount of maximum moment within the middle part of the specimen. The two guide bars for supporting LVDT measurements were placed at the centerline on both sides of the specimen. The LVDT was located at the mid-span on both sides of guide bars.
+
+The loading with the rate of 0.15 mm/min was applied using MTS 244.41 Actuator System, USA, and the mid-span deflection of the specimen was measured by averaging the data from two LVDTs. The test was terminated when the mid-span deflection reached 3 mm, which was 1/150 of the span length. The flexural strength of the concrete was calculated using following equation.
+
+$$Modulus\ of\ Rupture\ (flexural\ strength) = \frac{PL}{bh^2} \quad (1)$$
+
+where  $P$  is the maximum load at load-deflection curve,  $L$  is the span of the specimen (450 mm),  $b$  and  $h$  are the width (150 mm) and the height (150 mm) of the specimen, respectively. The flexural toughness was calculated by using the area under the load-deflection curve until 3 mm deformation was achieved (following  $L/150$  deformation requirement specified in ASTM C 1609).
+
+**Table 3.** Mix design of base concrete for shotcrete application.
+
+| Water to binder ratio (w/b) | Sand to Aggregate ratio (S/A) | Mix proportions (kg/m <sup>3</sup> ) |        |      |      |                |                  |
+|-----------------------------|-------------------------------|--------------------------------------|--------|------|------|----------------|------------------|
+|                             |                               | Water                                | Cement | Slag | Sand | Crushed gravel | Superplasticizer |
+| 0.338                       | 0.6                           | 186                                  | 550    |      | 956  | 650            | 1.2              |
+|                             |                               |                                      | 330    | 220  | 934  | 630            | 1.0              |
+
+![Figure 3: ASTM C1609/C1609M test setup. (a) Schematic diagram showing a concrete specimen (100x100x50 mm) with an LVDT (Linear Variable Differential Transformer) positioned vertically over the center. The specimen is placed on a base with dimensions 150, 150, 150 mm and a total width of 550 mm. (b) Actual testing setup using an actuator, showing the LVDT and specimen in a laboratory environment.](17a042ee648d9fdaddb609aead503980_img.jpg)
+
+Figure 3: ASTM C1609/C1609M test setup. (a) Schematic diagram showing a concrete specimen (100x100x50 mm) with an LVDT (Linear Variable Differential Transformer) positioned vertically over the center. The specimen is placed on a base with dimensions 150, 150, 150 mm and a total width of 550 mm. (b) Actual testing setup using an actuator, showing the LVDT and specimen in a laboratory environment.
+
+**Figure 3.** ASTM C1609/C1609M test setup: (a) a schematic diagram and (b) actual testing setup using actuator (Unit: mm).
+
+### Chloride ion penetration
+
+The chloride ion penetration was evaluated using two different methods, ASTM C1202 Standard Test Method for Electrical Indication of Concrete's Ability to Resist Chloride Ion Penetration and Nordest NT-Build 492 Chloride Migration Coefficient from Non-Steady-State Migration Experiments. The ASTM C1202 test was performed using Perma<sup>TM</sup> from Giatec Scientific. The 100 × 200 mm cylindrical concrete specimens containing fibers were cut into two pieces using steel saw to make the required size of 100 (diameter) × 50 (thickness) mm. The 100 × 50 mm specimen was placed on a measurement cell, tightened, and greased to prevent any leakage of solutions that were used for the measurements. The 3% NaCl solution was placed in cathode cell, and 0.3N NaOH solution was placed on anodic cell, respectively. The 60V of voltage differences were maintained during the 6-hour measurement time. The current passing through the specimen was recorded and used to calculate the total amount of charge passed. The measurement setup for the C1202 test procedure is presented in Figure 4.
+
+As previously stated, the ASTM C1202 test procedure may not be suitable for the concrete that contains electrically conductive material and SCMs. It is because the presence of conductive material in concrete, in case of steel fiber, can
+
+allow more current to pass through the specimen although the microstructure of the material is in dense condition. In such case, the evaluation of chloride ion penetration using the C1202 method can cause incorrect interpretation of the test results. Moreover, the concrete containing SCMs may produce misleading results due to the chemical composition of pore solution rather than from the actual permeability. Therefore, NT-BUILD 492 test method was also utilized.
+
+The NT-BUILD 492 test was performed using "Proove'It" from German Instrument. The same size of the specimen was used for the measurement. The specimen was placed in a plastic tube, sealed to prevent the leakage of the solution. The 300 ml of 0.3N NaOH solution was placed on the upper part of the plastic tube, which served as an anodic cell. The bottom part of the specimen was immersed in 12 l of 10% NaCl solution. The 30 V of voltage was applied to the cell, and the initial current was measured. The voltage was adjusted following the recommended value based on the initial current, which were 20 V and 30 V, for plain concrete and concrete with 40% blast furnace slag, respectively. The test was performed for 24 hours. The test configuration for the NT-BUILD 492 is also presented in Figure 4.
+
+After the test is finished, the depth of chloride ion penetration was measured. Using compression testing machine,
+
+![Figure 4: Test configuration for chloride ion penetration. (a) ASTM C1202 test procedure: A schematic showing a specimen (100x100x50 mm) placed in a cell. The top cell contains 0.3N NaOH and the bottom cell contains 3% NaCl. A DC 60V, 6 hour power supply is connected to the cells. (b) NT-BUILD 492 test procedure: A schematic showing a specimen (100x100x50 mm) placed in a plastic tube. The top part of the tube contains 0.3N NaOH and the bottom part contains 10% NaCl. A Potential (DC) is applied across the specimen.](e6751f2eb226d6663ce80a2cb1603dec_img.jpg)
+
+Figure 4: Test configuration for chloride ion penetration. (a) ASTM C1202 test procedure: A schematic showing a specimen (100x100x50 mm) placed in a cell. The top cell contains 0.3N NaOH and the bottom cell contains 3% NaCl. A DC 60V, 6 hour power supply is connected to the cells. (b) NT-BUILD 492 test procedure: A schematic showing a specimen (100x100x50 mm) placed in a plastic tube. The top part of the tube contains 0.3N NaOH and the bottom part contains 10% NaCl. A Potential (DC) is applied across the specimen.
+
+**Figure 4.** Test configuration for chloride ion penetration: (a) ASTM C1202 test procedure and (b) NT-BUILD 492 test procedure.
+
+the specimen was split into two pieces. The 0.1M AgNO<sub>3</sub> solution was splayed into the broken surface of the specimen. As the free chloride on the surface of the concrete reacted with silver nitrates solution, the silver chloride was precipitated and the color of the surface was changed to the silver. The 10 mm distance from each side of the specimen was not counted for the depth measurement. The depth of the chloride ion penetration was measured with 10 mm interval across the specimen. Total of 7 measurements were done and averaged. The depth of chloride ion penetration can be used to obtain chloride ion diffusivity using following equation.
+
+$$D_{nssm} = \frac{0.0239(273 + T)L}{(U - 2)t} \left[ x_d - 0.0238\sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right] \quad (2)$$
+
+where  $D_{nssm}$  is non-steady-state migration coefficient ( $\times 10^{-12} \text{ m}^2/\text{s}$ ),  $U$  is absolute value of applied voltage (V),  $T$  is average value of initial and final temperatures in the anolyte solution (°C),  $L$  is the thickness of the specimen (mm),  $x_d$  is average value of the penetration depths (mm), and  $t$  is the test duration (hour).
+
+## Test results
+
+### Compressive strength
+
+Figure 5 shows 28-day compressive strength of concrete reinforced with polyolefin and steel fibers. The compressive strength of plain concrete containing polyolefin fiber was 40.19 MPa. With 40% of GGBFS replacement, the compressive strength increased to 48.21 MPa. The 28-day compressive strength of plain concrete and 40% GGBFS concrete with steel fiber was 54.79 MPa and 58.28 MPa, respectively. It is clear that the addition of GGBFS increased 28-day compressive strength of fiber reinforced concrete regardless of type of fiber. However, the compressive strengths of concrete with polyolefin fiber were always lower than those with steel fiber, when the volume fraction of the fiber was set to 0.54 vol. %.
+
+It is understood that a uniaxial compressive failure of plain concrete specimen is due to an excessive lateral deformation (perpendicular to the loading axis, i.e. Poisson's effect). This lateral deformation initiates longitudinal cracks, and finally
+
+causes failure of the specimen. With such viewpoint, the role of fibers in compressive strength test is restraining the lateral deformation (fiber bridging effect). The steel fibers with higher stiffness and strength (Table 2) can restrain the lateral deformation more effectively than polyolefin fibers. Therefore, concrete with steel fibers can have a higher strength in uniaxial compressive test.
+
+### Flexural strength and toughness
+
+Figure 6 shows the typical flexural load versus deflection curve of concrete with polyolefin and steel fibers. With the same volume fraction of fibers, it is clear that concretes with steel fiber showed higher peak load than those with polyolefin fiber. In addition, concretes with steel fiber showed post peak behavior at much higher load compared to those with polyolefin fiber. The concrete with steel fiber did not also show abrupt drop after the peak load.
+
+With steel fiber, concrete with 40% GGBFS showed rapid drop after the first peak load. Concrete with 40% GGBFS started to bear more load (but not higher than the first peak load) for a while until the second peak load was observed at about 0.7 mm deformation. The second peak load was smaller than the first peak load. The plain concrete showed opposite behavior. The maximum load was observed at second peak load, not at the first peak load. The results indicate that the replacement of cement with GGBFS increases the maximum load, but leads to more brittle failure.
+
+It should be mentioned that the load drop was caused by initiation and propagation of cracks. The load increase after the 1st peak load was mainly caused by the effective fiber bridging across the cracks due to the hooked-end shape of the steel fibers. The fiber bridging makes the FRC sustain certain level of load after its 1st peak (case of concrete with 40% GGBFS), or sometimes even promotes a load increase (the case of plain concrete).
+
+With polyolefin fiber, concrete with 40% GGBFS also increased peak load compared to plain concrete. However, the maximum load was observed from the first peak load. Unlike the concretes with steel fiber, there was no recovery in load bearing capability, and thus no second peak load was
+
+![Bar chart showing 28-day compressive strength (MPa) for concrete with polyolefin (P) and steel (S) fibers, comparing plain concrete and 40% GGBFS replacement. The y-axis ranges from 0 to 70 MPa. For P-338, plain concrete is ~40.2 MPa and 40% GGBFS is ~48.2 MPa. For S-338, plain concrete is ~54.8 MPa and 40% GGBFS is ~58.3 MPa. Error bars are shown for all data points.](6a412ce0ee3ac6bd290d214edd54c1da_img.jpg)
+
+| Concrete Type | Fiber Type     | Water to Binder Ratio | Compressive Strength (MPa) |
+|---------------|----------------|-----------------------|----------------------------|
+| Plain         | Polyolefin (P) | 338                   | 40.19                      |
+|               |                |                       | 48.21                      |
+| Plain         | Steel (S)      | 338                   | 54.79                      |
+|               |                |                       | 58.28                      |
+
+(P: Polyolefin fiber, S: Steel Fiber, 338: water to binder ratio of 0.338)
+
+Bar chart showing 28-day compressive strength (MPa) for concrete with polyolefin (P) and steel (S) fibers, comparing plain concrete and 40% GGBFS replacement. The y-axis ranges from 0 to 70 MPa. For P-338, plain concrete is ~40.2 MPa and 40% GGBFS is ~48.2 MPa. For S-338, plain concrete is ~54.8 MPa and 40% GGBFS is ~58.3 MPa. Error bars are shown for all data points.
+
+Figure 5. The 28-day compressive strengths of concrete containing polyolefin and steel fibers.
+
+![Figure 6: Flexural load deflection curve of 28-day cured concrete. The graph plots Load (kN) on the y-axis (0 to 70) against Displacement (mm) on the x-axis (0 to 3). Four curves are shown: 'Concrete with GGBFS 40%, steel fiber' (red solid line), 'Plain concrete, steel fiber' (red dashed line), 'Concrete with GGBFS 40%, polyolefin fiber' (orange solid line), and 'Plain concrete, polyolefin fiber' (black solid line). The steel fiber reinforced concretes show higher peak loads and more ductile post-peak behavior compared to the polyolefin fiber reinforced concretes.](73c3e4508cae529acf4e6c7fa70b361a_img.jpg)
+
+Figure 6: Flexural load deflection curve of 28-day cured concrete. The graph plots Load (kN) on the y-axis (0 to 70) against Displacement (mm) on the x-axis (0 to 3). Four curves are shown: 'Concrete with GGBFS 40%, steel fiber' (red solid line), 'Plain concrete, steel fiber' (red dashed line), 'Concrete with GGBFS 40%, polyolefin fiber' (orange solid line), and 'Plain concrete, polyolefin fiber' (black solid line). The steel fiber reinforced concretes show higher peak loads and more ductile post-peak behavior compared to the polyolefin fiber reinforced concretes.
+
+Figure 6. Flexural load deflection curve of 28-day cured concrete containing polyolefin and steel fiber.
+
+observed. Just like the case of steel fiber, a continuous load sustaining of concrete with polyolefin fiber after 1st peak was associated with fiber bridging effect, but the only difference was that polyolefin fibers showed less effective in fiber bridging than the hooked-end steel fibers. It is interesting to notice that the post peak behavior of plain concrete with polyolefin fiber was almost exactly identical to that with 40% replacement of GGBFS. The effect of the slag reinforcement with polyolefin fiber just increased maximum load, but did not affect the post peak behavior at all.
+
+Figure 7 shows the fracture surfaces of concrete with polyolefin and steel fiber. As noted from the shape of fibers after the failure, the polyolefin fiber was split into a few smaller fibers which was originally twisted to make a single fiber. This may indicate that polyolefin fiber is not strong enough to withstand the load during pullout behavior of the fiber that occurred after the first peak. However, most of the polyolefin fiber seemed to be in good condition. It should be noted that most of steel fiber was bent with some amount of plastic deformation which was caused by the pullout behavior. The results indicate that the bond strength of concrete with steel fiber, at the interface between fiber and cement paste, was superior to that of concrete with polyolefin fiber. It is because if bond strength between cement paste and fiber gets greater, the more energy needs to be consumed during pullout behavior of the fiber, thereby making
+
+fibers to bear higher load beyond its elastic capability. It is also noticed that the fracture surface of concrete with polyolefin fiber was smoother than that with steel fiber. This means that the failure mode of the concrete with polyolefin fiber was also more brittle than that with steel fiber.
+
+Figure 8 shows 28-day flexural strength of fiber reinforced concrete. For concrete with polyolefin fiber, plain concrete showed flexural strength of 5.00 MPa while the concrete containing 40% GGBFS had 6.84 MPa. The plain concrete with steel fiber was 7.65 MPa, and it increased to 8.43 MPa with 40% replacement of GGBFS. It is clear that adding GGBFS caused positive effect on flexural strength. In addition, concrete with steel fiber showed higher flexural strength. The result indicates that the steel fiber is more efficient in controlling the crack initiation and growth than polyolefin fiber.
+
+Figure 9 shows 28-day flexural toughness of fiber reinforced concrete. For plain concrete with polyolefin fiber, the flexural toughness was 43 kN-mm. The 40% replacement of GGBFS increased the flexural toughness to 48.72 kN-mm. However, the difference was not as significant compared to the value of flexural strength. Considering the standard deviation of the data presented in the Figure 9 and post-peak behavior shown in Figure 6, the increase in flexural toughness of concrete with polyolefin fiber was definitely associated with the increase in the flexural strength, not related to the post-peak behavior at all.
+
+(a)
+
+![Figure 7(a): Fracture surface of base concrete reinforced with polyolefin fiber. The image shows a relatively smooth, light-colored concrete surface with several small, dark, and mostly straight fiber fragments embedded within the matrix.](48d61f7cf40bacce4d63f9e98ea225fb_img.jpg)
+
+Figure 7(a): Fracture surface of base concrete reinforced with polyolefin fiber. The image shows a relatively smooth, light-colored concrete surface with several small, dark, and mostly straight fiber fragments embedded within the matrix.
+
+(b)
+
+![Figure 7(b): Fracture surface of base concrete reinforced with steel fiber. The image shows a rougher, more jagged concrete surface with numerous dark, hooked, and bent steel fiber fragments protruding from the matrix.](b241be04490fd12c763d098c5213e7c2_img.jpg)
+
+Figure 7(b): Fracture surface of base concrete reinforced with steel fiber. The image shows a rougher, more jagged concrete surface with numerous dark, hooked, and bent steel fiber fragments protruding from the matrix.
+
+Figure 7. Fracture surface of base concrete reinforced with (a) polyolefin fiber and (b) steel fiber.
+
+![Bar chart showing 28-day flexural strengths of concrete with polyolefin and steel fibers, comparing plain and 40% GGBFS replacement.](3121afa7ca030b22ee0345864ca6f38b_img.jpg)
+
+Figure 8 is a bar chart showing the 28-day flexural strengths of concrete. The y-axis represents Flexural Strength in MPa, ranging from 0 to 10. The x-axis shows two groups: P-338 (Polyolefin fiber, water to binder ratio of 0.338) and S-338 (Steel Fiber, water to binder ratio of 0.338). Each group has two bars: Plain (hatched) and GGBFS 40% (solid dark gray). Error bars are included for each data point.
+
+| Group | Plain (MPa) | GGBFS 40% (MPa) |
+|-------|-------------|-----------------|
+| P-338 | ~5.0        | ~6.8            |
+| S-338 | ~7.7        | ~8.4            |
+
+(P: Polyolefin fiber, S: Steel Fiber, 338: water to binder ratio of 0.338)
+
+Bar chart showing 28-day flexural strengths of concrete with polyolefin and steel fibers, comparing plain and 40% GGBFS replacement.
+
+Figure 8. The 28-day flexural strengths of concrete containing polyolefin and steel fibers.
+
+![Bar chart showing flexural toughness of 28-day-old concrete with polyolefin and steel fibers, comparing plain and 40% GGBFS replacement.](d864789b0d8384da1d22fd6a5d76bbdf_img.jpg)
+
+Figure 9 is a bar chart showing the flexural toughness of 28-day-old concrete. The y-axis represents Flexural Toughness in kN·mm, ranging from 0 to 160. The x-axis shows two groups: P-338 (Polyolefin fiber, water to binder ratio of 0.338) and S-338 (Steel Fiber, water to binder ratio of 0.338). Each group has two bars: Plain (hatched) and GGBFS 40% (solid dark gray). Error bars are included for each data point.
+
+| Group | Plain (kN·mm) | GGBFS 40% (kN·mm) |
+|-------|---------------|-------------------|
+| P-338 | ~43           | ~48               |
+| S-338 | ~119          | ~108              |
+
+(P: Polyolefin fiber, S: Steel Fiber, 338: water to binder ratio of 0.338)
+
+Bar chart showing flexural toughness of 28-day-old concrete with polyolefin and steel fibers, comparing plain and 40% GGBFS replacement.
+
+Figure 9. Flexural toughness of 28-day-old concrete containing polyolefin and steel fibers. Note that fracture toughness was calculated using the area under the load-deflection curve until 3 mm deformation.
+
+The flexural toughness of steel fiber reinforced plain concrete was 118.59 kN·mm. With replacement of 40% cement with GGBFS, the flexural toughness decreased to 114.11 kN·mm. Decrease in flexural toughness was mainly associated with more brittle post-peak behavior of concrete with GGBFS. However, similar to the case of concrete with polyolefin fiber, the difference was also minimal. Considering the standard deviation of the data, the addition of GGBFS did not affect the flexural toughness of the concrete with steel fiber.
+
+The presence of polyolefin fiber definitely showed some level of load bearing capability during post peak behavior, and test was continued until the concrete showed 3 mm of flexural deformation. However, the post peak behavior was not as great as steel fiber, as evidenced by the increase in flexural strength and toughness with steel fiber.
+
+### Chloride ion penetration
+
+#### Charge passed
+
+Figure 10 shows the total amount of charge passed that occurred during ASTM C1202 test procedure. The charge passed value of plain concrete with polyolefin fiber was 8500 coulomb, and it was significantly reduced to 2814 coulomb with 40% replacement of GGBFS. It should be noted that charge passed value of plain concrete with steel fiber was unable to be measured due to the overflowing current, which was associated with the presence of steel fiber. However, for concrete with 40% GGBFS and steel fiber, the charge passed value was determined to 5500 coulomb. It is definitely clear that the addition of GGBFS showed significant impact on chloride ion penetration within fiber reinforced concrete.
+
+The charge passed value of plain concrete used in this work showed relatively higher value. It was because this
+
+![Bar chart showing Charge Passed (Coulombs) for 28-day cured concretes with polyolefin and steel fibers. The y-axis ranges from 0 to 10,000. The x-axis shows two groups: P-338 and S-338. For P-338, Plain concrete has a charge passed of approximately 8,500 Coulombs, and GGBFS 40% has approximately 2,800 Coulombs. For S-338, Plain concrete is marked as 'unable to be measured', and GGBFS 40% has approximately 5,500 Coulombs. A legend indicates Plain concrete with a cross-hatch pattern and GGBFS 40% with a solid dark gray pattern.](b93cbfb52e37619e688175a6aad9edd9_img.jpg)
+
+| Group | Concrete Type | Charge Passed (Coulombs) |
+|-------|---------------|--------------------------|
+| P-338 | Plain         | ~8,500                   |
+|       | GGBFS 40%     | ~2,800                   |
+| S-338 | Plain         | unable to be measured    |
+|       | GGBFS 40%     | ~5,500                   |
+
+(P: Polyolefin fiber, S: Steel Fiber, 338: water to binder ratio of 0.338)
+
+Bar chart showing Charge Passed (Coulombs) for 28-day cured concretes with polyolefin and steel fibers. The y-axis ranges from 0 to 10,000. The x-axis shows two groups: P-338 and S-338. For P-338, Plain concrete has a charge passed of approximately 8,500 Coulombs, and GGBFS 40% has approximately 2,800 Coulombs. For S-338, Plain concrete is marked as 'unable to be measured', and GGBFS 40% has approximately 5,500 Coulombs. A legend indicates Plain concrete with a cross-hatch pattern and GGBFS 40% with a solid dark gray pattern.
+
+Figure 10. Charge passed values of 28-day cured concretes with polyolefin and steel fibers. Data obtained from ASTM C1202 test.
+
+concrete was designed to be used for shotcreting purposes, and thus used smaller-size aggregate with higher sand to aggregate ratio. Such concrete has evenly distributed smaller-sized aggregates with interconnected interfacial transition zone, which has higher porosity than other area. Therefore, it is possible for concrete to pass more current. This result matched with the previous work that the charge passed of mortars with smaller-size sand is much higher than those with larger-sized sand and the smaller sand was less effective to block the electrical diffusion of chloride (Niu & Li, 2009). Contrarily, the presence of large-sized aggregate causes similar effect to locate a big-size electrical insulator in the middle of concrete to prevent the electrical current to pass through. Therefore, although concrete with larger-sized aggregate has relatively bigger-sized interfacial transition zone, it would eventually show lower charge passed value when tested by the ASTM C1202 test procedure. It should be noted that the total volume of aggregate is also an important factor for
+
+charge passed measurement. Other factors may also affect the charge passed value of concrete, so ASTM C1202 test procedure should be better standardized to accommodate all these factors. For this reason, this work only utilized the C1202 test procedure to evaluate the effect of GGBFS incorporation into the fiber reinforced concrete.
+
+### Chloride ion diffusivity
+
+Figure 11 shows chloride ion diffusivity of concrete containing polyolefin and steel fibers. While plain concrete with polyolefin fiber showed chloride ion diffusion coefficient of  $13.84 \times 10^{-12} \text{ m}^2/\text{sec}$ , the concrete containing 40% GGBFS had  $4.07 \times 10^{-12} \text{ m}^2/\text{sec}$ . The chloride ion diffusivity of plain concrete with steel fiber was  $10.25 \times 10^{-12} \text{ m}^2/\text{sec}$ , and it was reduced to  $2.83 \times 10^{-12} \text{ m}^2/\text{sec}$  with 40% replacement of GGBFS. Again, it was confirmed that the replacement of GGBFS showed the reduction in chloride ion penetration into the fiber reinforced concrete. However, unlike the results
+
+![Bar chart showing Chloride Ion Diffusivity (x 10^-12 m^2/sec) for 28-day cured concretes with polyolefin and steel fibers. The y-axis ranges from 0 to 16. The x-axis shows two groups: P-338 and S-338. For P-338, Plain concrete has a diffusivity of approximately 13.84, and GGBFS 40% has approximately 4.07. For S-338, Plain concrete has a diffusivity of approximately 10.25, and GGBFS 40% has approximately 2.83. A legend indicates Plain concrete with a cross-hatch pattern and GGBFS 40% with a solid dark gray pattern.](e8ff6e66c77a8e96203c9f8db8f0986f_img.jpg)
+
+| Group | Concrete Type | Chloride Ion Diffusivity ( $\times 10^{-12} \text{ m}^2/\text{sec}$ ) |
+|-------|---------------|-----------------------------------------------------------------------|
+| P-338 | Plain         | ~13.84                                                                |
+|       | GGBFS 40%     | ~4.07                                                                 |
+| S-338 | Plain         | ~10.25                                                                |
+|       | GGBFS 40%     | ~2.83                                                                 |
+
+(P: Polyolefin fiber, S: Steel Fiber, 338: water to binder ratio of 0.338)
+
+Bar chart showing Chloride Ion Diffusivity (x 10^-12 m^2/sec) for 28-day cured concretes with polyolefin and steel fibers. The y-axis ranges from 0 to 16. The x-axis shows two groups: P-338 and S-338. For P-338, Plain concrete has a diffusivity of approximately 13.84, and GGBFS 40% has approximately 4.07. For S-338, Plain concrete has a diffusivity of approximately 10.25, and GGBFS 40% has approximately 2.83. A legend indicates Plain concrete with a cross-hatch pattern and GGBFS 40% with a solid dark gray pattern.
+
+Figure 11. Chloride ion diffusivity of 28-day cured concretes with polyolefin and steel fiber. Data obtained from NT-BUILD 492 test.
+
+of charge passed measurement, plain concrete with steel fiber showed better resistance against chloride ion penetration than concrete with polyolefin fiber. Considering the fact that the base concrete uses the same mix design and occupies the same volume fraction of the fiber, the higher chloride ion diffusivity of concrete with polyolefin fiber might have been driven by the relatively less dense microstructure in between fiber and the cement paste.
+
+## Discussion
+
+This work utilized both steel and polyolefin fibers for reinforcement of base concrete that will be used for shotcreting purposes of marine underwater tunnel. It should be noted that it is the common procedure to make base concrete that has the same mix proportions as shotcrete (except for the presence of accelerator) and to predict the performance of the shotcrete because shotcreting in the laboratory does not usually provide reproducible results. However, since use of accelerator and shotcreting parameters (pressure, speed and the amount of spraying, etc.) greatly affect the properties of real shotcrete, interpretation of the results from the base concrete should be very careful when predicting the performance of shotcrete.
+
+It was found that the mechanical properties of concrete with polyolefin fiber, including compressive strength and flexural performance, were not as great as concrete with steel fiber concrete, but still met mechanical property criteria of shotcrete. The chloride ion diffusivity of concrete with polyolefin fiber was slightly higher than that with steel fiber. However, the difference between them was minimal and this property can be overcome with the incorporation of GGBFS. For instance, the concrete containing 40% GGBFS with the same fixed polyolefin fiber content exhibited approximately 70.6% lower diffusion coefficient values for plain concrete. The lower diffusion rate in GGBFS concrete may be attributed to the barrier provided by the enhanced dense microstructure between fiber and the cement paste due to pozzolanic reaction of GGBFS against chloride ion ingress. This barrier effect restricts the formation of micro- and macro-cracks and leads to blocking the chloride ion passage within the hardened concrete matrix (Abbas, Soliman, & Nehdiu, 2014; Chung, Shon, & Kim, 2010). Therefore, the combined use of polyolefin fiber and GGBFS in marine environment can still be a very strong candidate because polyolefin fiber has two distinct advantages over steel fiber, which are (1) lower density ( $0.98 \text{ g/cm}^3$  instead of  $7.85 \text{ g/cm}^3$  for steel) and (2) non-corroding material.
+
+According to the data obtained from this work, slightly higher chloride ion diffusion coefficient of concrete with polyolefin fiber is most likely to be associated with the lack of bonding at the interface between fiber and cement paste. This could have been caused by the relatively higher porosity at the interface between polyolefin fiber and cement paste. Considering the fact that most of the hydrocarbon polymers are usually hydrophobic, unless strongly functionalized with hydrophilic groups, this material originally does not have a good contact with cement paste contrary to the case of steel fiber. It is well known that both cement and steel are strongly hydrophilic materials. It should be noted that this work only tested a fixed amount of volume fraction to evaluate mechanical performance of concrete. The weaker mechanical performance of concrete was therefore
+
+somewhat expected. Without further testing with various volume fractions of fibers, degree of dispersion including fiber orientation, aspect and ratio of the fiber, a firm conclusion is difficult to be drawn.
+
+It is still necessary to consider the use of polyolefin fiber considering the ultimate durability of shotcrete at marine underwater tunnel. It is because as long as steel fibers are present in concrete, it is impossible to avoid the corrosion. It eventually comes without matter of how dense the microstructure of concrete is. Thus, the use of the polyolefin fiber under marine environment is inevitable since it is a non-corroding material. Moreover, the shortcomings of polyolefin fiber such as relatively weak mechanical property and high chloride diffusion coefficient compared to steel fiber can easily overcome when SCMs-like GGBFS are used together. It is recommended for future testing to evaluate the applicability of polyolefin fiber for potential use in marine environment considering following parameters: (1) the surface treatment of polyolefin fiber to have a good contact with cement paste, (2) proper length, shape, and structure of fiber to have similar mechanical performance as steel fiber in concrete, and (3) optimum amount of incorporation.
+
+## Conclusions
+
+According to the results provided in this work, following conclusions can be drawn.
+
+- (1) Replacement of 40% blast furnace slag into fiber reinforced concrete showed increase in compressive strength, flexural strength, and the resistance against the chloride ion penetration.
+- (2) At the same volume fraction (0.54 vol. %) of fibers, steel fiber showed higher compressive strength, flexural strength, and flexural toughness than those of polyolefin fiber.
+- (3) Results from chloride ion penetration showed that concrete with steel fiber showed slightly lower chloride ion penetration compared to that with polyolefin fiber. However, considering other advantages, polyolefin fiber can be a strong candidate for fiber reinforcement of shotcrete that can be used in marine environmental application.
+
+## Disclosure statement
+
+No potential conflict of interest was reported by the authors.
+
+## Funding
+
+This research was supported by the Korea Agency for Infrastructure Technology Advancement under the Ministry of Land, Infrastructure and Transport of the Korean government. [Project Number: 13 Construction Research T01].
+
+## References
+
+- Abbas, S., Soliman, A. M., & Nehdiu, M. L. (2014). Chloride ion penetration in reinforced concrete and steel fiber-reinforced concrete precast tunnel lining segments. *ACI Materials Journal*, 111(6), 613–622.
+- Adjrad, A., Bouafia, Y., Kachi, M. S., & Ghazi, F. (2016). Prediction of the rupture of circular sections of reinforced concrete and fiber reinforced concrete. *International Journal of Concrete Structures and Materials*, 10(3), 373–381.
+
+- American Society for Testing and Materials (ASTM C1202). (2017). *Standard test method for electrical indication of concrete's ability to resist chloride ion penetration*. West Conshohocken, PA: Author.
+- American Society for Testing and Materials (ASTM C1609/C1609M). (2012). *Standard test method for flexural performance of fiber-reinforced concrete (using beam with third-point loading)*. PA, United States: ASTM International.
+- American Society for Testing and Materials (ASTM C39/C39M). (2018). *Standard test method for compressive strength of cylindrical concrete specimens*. West Conshohocken, PA: ASTM International.
+- Banthia, N., & Gupta, R. (2006). Influence of polypropylene fiber geometry on plastic shrinkage cracking in concrete. *Cement and Concrete Research*, 36(7), 1263–1267.
+- Beaupre, D. (1994). *Rheology of high performance shotcrete* (Doctoral dissertation). Vancouver: University of British Columbia.
+- Behfarnia, K., & Behravan, A. (2014). Application of high performance polypropylene fibers in concrete lining of water tunnels. *Materials & Design*, 55, 274–279.
+- Bischoff, P. H. (2003). Tension stiffening and cracking of steel fiber-reinforced concrete. *Journal of Materials in Civil Engineering*, 15(2), 174–182.
+- Cengiz, O., & Turanli, L. (2004). Comparative evaluation of steel mesh, steel fibre and high-performance polypropylene fibre reinforced shotcrete in panel test. *Cement and Concrete Research*, 34(8), 1357–1364.
+- Chan, Y.-W., & Li, V. (1997). Effects of transition zone densification on fiber/cement paste bond strength improvement. *Advanced Cement Based Materials*, 5(1), 8–17.
+- Chung, C.-W., Shon, C.-S., & Kim, Y.-S. (2010). Chloride ion diffusivity of fly ash and silica fume concretes exposed to freeze–Thaw cycles. *Construction and Building Materials*, 24, 1739–1745.
+- Grzybowski, M., & Shah, S. P. (1990). Shrinkage cracking of fiber reinforced concrete. *ACI Materials Journal*, 87(2), 138–148.
+- Malhotra, V. M., Carette, G. G., & Bilodeau, A. (1994). Mechanical properties and durability of polypropylene fiber reinforced high-volume fly ash concrete for shotcrete applications. *ACI Materials Journal*, 91(5), 478–486.
+- Malmgren, L., Nordlund, E., & Rolund, S. (2005). Adhesion strength and shrinkage of shotcrete. *Tunnelling and Underground Space Technology*, 20(1), 33–48.
+- Morgan, D. R. (1991). Steel fiber reinforced shotcrete for support of underground openings in Canada. *Concrete International*, 13(11), 56–64.
+- Nataraja, M. C., Dhang, N., & Gupta, A. P. (1999). Stress–Strain curves for steel-fiber reinforced concrete under compression. *Cement and Concrete Composites*, 21(5–6), 383–390.
+- Niu, Q.-L., & Li, C.-Z. (2009). Effect of aggregate volume fraction on the charge passed of mortar and concrete. *Key Engineering Materials*, 405–406, 283–288.
+- Nordtest Method (NT-BUILD 492). (1999). *Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments*. Taastrup: Author.
+- Sargaphuti, M., Shah, S. P., & Vinson, K. D. (1993). Shrinkage cracking and durability characteristics of cellulose fiber reinforced concrete. *ACI Materials Journal*, 90(4), 309–318.
+- Song, P. S., & Hwang, S. (2004). Mechanical properties of high-strength steel fiber-reinforced concrete. *Construction and Building Materials*, 18 (9), 669–673.
+- Soroushian, P., Mirza, F., & Alhozajiny, A. (1993). Plastic shrinkage cracking of polypropylene fiber reinforced concrete. *ACI Materials Journal*, 92 (5), 553–560.
+- Zollo, R. F. (1997). Fiber-reinforced concrete: An overview after 30 years of development. *Cement and Concrete Composites*, 19(2), 107–122.

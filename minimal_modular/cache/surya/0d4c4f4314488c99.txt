@@ -1,0 +1,487 @@
+
+
+# Resistance of concrete with blast-furnace slag against chlorides, investigated by comparing chloride profiles after migration and diffusion
+
+Mathias Maes · Elke Gruyaert · Nele De Belie
+
+Received: 18 April 2011 / Accepted: 11 June 2012 / Published online: 3 July 2012  
+© RILEM 2012
+
+**Abstract** The effect of partial replacement of ordinary Portland cement (OPC) by blast-furnace slag (BFS) on concrete's resistance to chlorides was examined by comparing chloride profiles and colour change boundaries after non-steady state migration and natural diffusion tests, cfr. NT Build 492 and NT Build 443, respectively. Chloride profiles were obtained by means of potentiometric titration and the colour change boundaries by spraying 0.1 M AgNO<sub>3</sub>-solution. One OPC mixture and three BFS mixtures, with cement replacement levels of 50, 70 and 85 %, were tested. It was found that, compared to OPC concrete, migration coefficients of 50 and 70 % BFS concrete are decreased with 32 and 57 %, respectively. Diffusion coefficients are reduced by 66 and 50 %, respectively. Nevertheless, the chloride binding capacity of BFS concrete, determined from the difference between total and free chlorides, was lower than for OPC concrete. The results for 85 % BFS concrete differ from the results for 50 and 70 % BFS concrete, since higher migration and diffusion coefficients are found. Besides, free chloride
+
+concentrations at the colour change boundary (ccb), obtained after spraying with AgNO<sub>3</sub>-solution, amounted to 0.30 mol/l on average. There was no clear relation between the free chloride content at ccb and the BFS content.
+
+**Keywords** Concrete · Blast-furnace slag · Chlorides · Migration · Diffusion · Chloride profiles
+
+## 1 Introduction
+
+The production of cement is one of the primary sources of CO<sub>2</sub> emissions [16]. It is commonly known that the production of 1 tonne ordinary Portland cement (OPC) involves the emission of 1 tonne CO<sub>2</sub>. Additionally, a lot of energy is consumed [28] and the concrete industry is the largest consumer of natural resources in the world [17]. To make the concrete industry more environmentally friendly, it is appropriate to search for cement replacing products. One of those replacement products is blast-furnace slag (BFS), a by-product of the steel industry. By adding BFS to concrete as partial replacement of OPC, the durability properties of concrete will change. In the current research, the resistance of BFS concrete to chloride attack is investigated since deterioration of concrete by chlorides is a common problem in reinforced concrete. Chlorides penetrate into the
+
+M. Maes · E. Gruyaert · N. De Belie (✉)  
+Magnel Laboratory for Concrete Research, Department  
+of Structural Engineering, Faculty of Engineering  
+and Architecture, Ghent University,  
+Technologiepark-Zwijnaarde 904, 9052 Ghent, Belgium  
+e-mail: Nele.DeBelie@UGent.be
+
+M. Maes  
+e-mail: Mathias.Maes@UGent.be
+
+concrete when it is in contact with de-icing salts, sea water, brackish water or chloride solutions and contribute to corrosion of the reinforcement steel.
+
+There are different ways in which chlorides can penetrate into the concrete: diffusion when the concrete is saturated, capillary sorption when the surface is dehydrated, electrical migration, thermal migration or under the influence of a hydrostatic gradient [27, 29]. In this research, accelerated test methods are applied, namely an accelerated diffusion test by increasing the chloride concentration of the test solution and an electrical migration test where the chlorides are forced into the concrete under the action of an electrical field.
+
+Diffusion of ions (in this case  $\text{Cl}^-$ -ions) is described by Fick's laws. Fick's first law (Eq. 1) counts for steady-state conditions, which means there is no change in flow.
+
+$$J = -D \frac{dc}{dx} \quad (1)$$
+
+Fick's second law (Eq. 2) counts for non-steady-state conditions, i.e. conditions where the flow of ions is not constant. This means that the ion concentration will change in time. However, the diffusion coefficient is assumed to be constant.
+
+$$\frac{\partial c}{\partial t} = \frac{\partial}{\partial x} \left( D \frac{\partial c}{\partial x} \right) = D \frac{\partial^2 c}{\partial x^2} \quad (2)$$
+
+Here,  $J$  is the flux ( $\text{mol}/\text{m}^2\text{s}$ ),  $D$  is the diffusion coefficient ( $\text{m}^2/\text{s}$ ),  $x$  the depth (m),  $t$  the time (s) and  $c$  the ion concentration ( $\text{mol}/\text{m}^3$ ).
+
+Solving the second law (Eq. 2) using the boundary conditions  $c = c_0$  ( $x = 0$ ,  $t > 0$ ) and  $c = 0$  ( $x > 0$ ,  $t = 0$ ), results in the classical error function solution (Eq. 3).
+
+$$c(x, t) = c_0 \left[ 1 - \text{erf} \left( \frac{x}{2\sqrt{Dt}} \right) \right] \quad (3)$$
+
+When an external electrical field exists (e.g. migration test to accelerate chloride ingress),  $\text{Cl}^-$ -ions move fast towards the positive electrode, this is described by a part of the Nernst–Planck equation (Eq. 4), namely without the advection term [4].
+
+$$J(x) = -D \left[ \frac{\partial c(x)}{\partial x} + \frac{ZFE}{RT} c \right] \quad (4)$$
+
+Here,  $R$  is the universal gas constant ( $8.314 \text{ J}/(\text{mol K})$ ),  $T$  the temperature (K),  $F$  Faraday's constant
+
+( $9.648 \times 10^4 \text{ J}/(\text{V mol})$ ),  $Z$  the valence of the ion ( $-1$  for  $\text{Cl}^-$ ) and  $E$  the electrical field (V/m),  $D$  is time-independent.
+
+Before chloride initiated corrosion would take place, the current resistance has to be low. This resistance decreases when the moisture content of the pore structure increases and when there are more continuous pores. Another condition is related to the minimum concentration of chlorides to start depassivation. Furthermore, the presence of oxygen stimulates corrosion. This limit is called the chloride threshold. In most standards and scientific literature the total chloride content (relative to the mass of cement, binder or concrete) is being limited. However, the free chloride content (relative to the mass of cement, binder or concrete) is actually more relevant. After all, corrosion will only be initiated by the free chlorides and not by the fraction that is chemically bound to the cement hydrates or physically adsorbed at the pore walls. In this paper, critical chloride concentrations will be linked to the measured free chloride profiles of the different mixtures, to obtain the depth where the critical chloride concentration has reached. This depth will be used as a parameter to describe the resistance against chloride penetration.
+
+Chloride binding is a significant factor related to reinforced concrete durability for three reasons [11]: reduction of the free chloride concentration in the vicinity of the reinforcing steel will reduce the risk of corrosion; chloride binding will delay the chloride penetration; formation of Friedel's salt results in a less porous structure and slows down the transport of  $\text{Cl}^-$ -ions. Friedel's salt ( $3\text{CaO}\cdot\text{Al}_2\text{O}_3\cdot\text{CaCl}_2\cdot 10\text{H}_2\text{O}$ ) is the result of chemical binding between chlorides and  $\text{C}_3\text{A}$ . Chemical binding can also occur between chlorides and  $\text{C}_4\text{AF}$ . Besides, physical binding occurs due to interaction with CSH.
+
+Profiles which characterise a high rate of binding are more block-shaped (chloride profiles show a chloride front with a large decrease over a short distance), compared to a gradually graded profile when the binding rate is lower [29]. Factors influencing binding are [10, 12, 29, 30]: chloride concentration, cement type, cement replacement, cation, alkalinity, temperature, electrical field, water-binder factor, etc.
+
+Despite the fact that the slags used in different research projects described in literature can differ in composition and reactivity, depending on the source,
+
+cement replacement by BFS seems to have a positive influence on the resistance against chlorides. The publication of standards and guidelines to identify slags and to set boundaries for their properties, e.g. NBN EN 15167-2 (2007), is helpful to limit the variability of slag for use in concrete applications. In general, it is assumed that BFS concrete is able to bind more chlorides. Luo et al. [14] concluded that especially chemical binding increases considerably in the presence of BFS. This increased binding capacity is attributed to increased Friedel's salt formation. Results indicate that a replacement of 70 % of the cement by BFS is most suitable in view of chloride binding. On the other hand, research of Yuan [30] shows no higher chloride binding capacity of BFS concrete compared to OPC concrete. Besides, BFS concrete possesses a finer pore structure resulting in a limited penetration depth of free chlorides and consequently a reduced risk for chloride initiated corrosion in comparison with OPC concrete. The chloride diffusion coefficient of BFS concrete reaches lower values than the coefficient of OPC concrete [6, 26]. Bleszynski et al. [7] mention that concrete with 50 % BFS has the lowest diffusion coefficient and also the lowest surface concentration compared to OPC and 35 % BFS concrete. The slag they used had an  $\text{Al}_2\text{O}_3$  content of 9.71 % and a  $\text{Fe}_2\text{O}_3$  content of 0.56 %. Leng et al. [13] conclude also that this mixture has the lowest diffusion coefficient. However, they compared with OPC concrete, 20 and 40 % BFS concrete. Here the  $\text{Al}_2\text{O}_3$  content amounted to 11.40 % and the  $\text{Fe}_2\text{O}_3$  content to 0.33 %. In general it is also assumed that the diffusion coefficient of BFS concrete decreases faster with age than that of OPC concrete [24]. Nevertheless, none of them has investigated slag contents higher than 50 % of the binder content.
+
+In literature there is no clear agreement on the influence of BFS as cement replacing material regarding the chloride resistance. Especially results on chloride binding are contradictory. This paper tries to contribute to this discussion, by comparing chloride profiles of OPC and BFS concrete with high cement replacement levels obtained from accelerated tests based on NT Build 492 [23] and NT Build 443 [22]. Furthermore, the chloride concentrations at colour change boundaries, visualised by  $\text{AgNO}_3$  (0.1 M), were investigated. NT Build 492 [23] and Tang [29] prescribe a simplified formula to calculate non-steady-state migration coefficients for OPC concrete, using a
+
+chloride concentration at the colour change boundary (ccb) of 0.07 N. It was investigated whether this formula is also valid for BFS concrete. In this paper, the simplified formula as well as the basic formula was used to calculate migration coefficients, using chloride concentrations at ccb derived from the chloride profiles.
+
+## 2 Materials and methods
+
+### 2.1 Materials
+
+To determine the resistance to chlorides, four different concrete mixtures were prepared: one OPC mixture and three BFS mixtures with cement replacement levels of 50 % (BFS 50), 70 % (BFS 70) and 85 % (BFS 85). Table 1 gives an overview of the compositions. The total binder content (cement + slag) was maintained at  $350 \text{ kg/m}^3$  and the water-to-binder factor (W/B) at 0.5.
+
+For all mixtures CEM I 52.5 N was used. In Table 2 the chemical composition of this cement and the slag is given, determined in accordance with [18] and using Wavelength Dispersive X-ray Spectroscopy (WD-XRF). Blaine's fineness, water content and density of the cement and slag are shown as well. The slag meets all the requirements mentioned in NBN EN 15167-2 [21] and in the Belgian guidelines for a technical approval for BFS.
+
+For each mixture, the total mixing time was 3 min. Firstly sand, aggregates, cement (and slag) were mixed dry for 1 min, after which water was added and mixing continued for 2 min. The characteristics of the fresh concrete are tabulated in Table 3. The slump was measured according to NBN EN 12350-2 [19]
+
+**Table 1** Concrete mixtures
+
+|                                    | OPC | BFS 50 | BFS 70 | BFS 85 |
+|------------------------------------|-----|--------|--------|--------|
+| Sand 0/4 ( $\text{kg/m}^3$ )       | 791 | 788    | 787    | 785    |
+| Aggregate 2/8 ( $\text{kg/m}^3$ )  | 425 | 423    | 423    | 422    |
+| Aggregate 8/16 ( $\text{kg/m}^3$ ) | 618 | 616    | 615    | 614    |
+| CEM I 52.5 N ( $\text{kg/m}^3$ )   | 350 | 174    | 104    | 52     |
+| Water ( $\text{kg/m}^3$ )          | 175 | 174    | 174    | 174    |
+| Slag ( $\text{kg/m}^3$ )           | 0   | 174    | 244    | 295    |
+| W/B-factor                         | 0.5 | 0.5    | 0.5    | 0.5    |
+| Slag/B-factor                      | 0   | 0.5    | 0.7    | 0.85   |
+
+**Table 2** Chemical composition, Blaine fineness, water content and density of the cement and blast-furnace slag
+
+| Content (%)                          | CEM<br>I 52.2 N | BFS   |
+|--------------------------------------|-----------------|-------|
+| CaO                                  | 63.37           | 41.24 |
+| SiO <sub>2</sub>                     | 18.90           | 36.37 |
+| Al <sub>2</sub> O <sub>3</sub>       | 5.74            | 9.83  |
+| Fe <sub>2</sub> O <sub>3</sub>       | 4.31            | 0.26  |
+| SO <sub>3</sub>                      | 3.34            | 1.62  |
+| MgO                                  | 0.89            | 7.41  |
+| K <sub>2</sub> O                     | 0.73            | 0.41  |
+| CO <sub>2</sub>                      | 0.50            | 0.90  |
+| Na <sub>2</sub> O                    | 0.47            | 0.28  |
+| Cl <sup>−</sup>                      | –               | 0.02  |
+| Sulphide content                     | –               | 0.79  |
+| Insoluble residue                    | 0.41            | 0.43  |
+| Loss on ignition                     | 1.51            | 1.30  |
+| Blaine fineness (m <sup>2</sup> /kg) | 353             | 394   |
+| Water content (%)                    | –               | 0.57  |
+| Density (kg/m <sup>3</sup> )         | 3122            | 2830  |
+
+**Table 3** Fresh concrete characteristics (slump according to NBN EN 12350-2)
+
+|        | Slump | Air content (%) | Density (kg/m <sup>3</sup> ) |
+|--------|-------|-----------------|------------------------------|
+| OPC    | S1    | 3.8             | 2331                         |
+| BFS 50 | S1    | 3.0             | 2350                         |
+| BFS 70 | S1    | 2.7             | 2344                         |
+| BFS 85 | S1    | 2.6             | 2350                         |
+
+with indication of the consistency class and air content according to NBN EN 12350-7 [20]. Cubes with 150 mm side were cast and cured at 20 °C and a relative humidity (RH) higher than 95 %. They were demoulded after 24 h and cured under the same conditions until the age of testing. Then a cylinder with diameter 100 mm was drilled from each cube and this cylinder was cut in three specimens with a thickness of 50 mm.
+
+### 2.2 Methods
+
+To determine the resistance against chloride penetration, a non-steady state migration test and a natural diffusion test were used. After these tests, colour change boundaries, which give an indication of the chloride penetration depths, were determined using a
+
+0.1 M AgNO<sub>3</sub>-spray. Chloride profiles were obtained by means of potentiometric titration. The cylindrical specimens were tested at the age of 26 weeks.
+
+#### 2.2.1 Migration test
+
+For migration the CTH test was used, as described in NT Build 492 [23] and by [29]. For OPC and BFS 50, two series were tested, while for BFS 70 and BFS 85 only one series was tested. Because the samples are saturated before the test, the chloride ions will move along the liquid-filled pores. Figure 1 shows the set-up for the CTH test. The cathode was in contact with a 10 % NaCl-solution and the anode with a 0.3 M NaOH-solution. Test duration was in these cases always 24 h. The applied voltage during the test differs for every measurement, since the penetration front should be smaller than the specimen height. The applied voltage is based on the initial current through the specimen at a voltage of 30 V. The higher this current, the lower the applied voltage. Table 4 gives an overview of the set-up parameters.
+
+#### 2.2.2 Diffusion test
+
+The diffusion test was similar to the method described in [22]. This method is based on Fick's second law (Eq. 2). Specimens were saturated and coated, except for the moulding surface. However NT Build 443 [22] prescribes to remove the outermost 10 mm of the moulding surface, this is not performed in this research. Also in contrast is the exposure method, the coated specimens were not placed directly in a chloride solution, but they were placed in a rubber sleeve, in which a 150 ml NaCl-solution was poured, to prevent chloride penetration at the other surfaces, see Fig. 2. The chloride solution was equal to the one described in NT Build 443, namely 165 ± 1 g NaCl per dm<sup>3</sup> solution. The test took place at 20 °C and the period of immersion lasted for 30 days.
+
+#### 2.2.3 Colour change boundary
+
+The ccb was determined in accordance with the method described in NT Build 492 [23]. Spraying a 0.1 M AgNO<sub>3</sub> solution onto both halves of the split specimens results in a visible white deposit of AgCl<sub>2</sub>, where free chlorides have penetrated into the concrete. For each half specimen the penetration depth was
+
+**Fig. 1** Schematic arrangement and photo of migration set-up [23]![Figure 1: Schematic arrangement and photo of migration set-up. The schematic shows a cross-section of a cell with a rubber sleeve (a) containing an anolyte (b), a specimen (d), and a catholyte (e). A cathode (f) is placed on the specimen. Labels g and h point to the plastic support and plastic box respectively. A potential (DC) is applied. The photo shows the actual experimental setup with a power supply, a large plastic container, and various cables.](17a042ee648d9fdaddb609aead503980_img.jpg)
+
+Figure 1: Schematic arrangement and photo of migration set-up. The schematic shows a cross-section of a cell with a rubber sleeve (a) containing an anolyte (b), a specimen (d), and a catholyte (e). A cathode (f) is placed on the specimen. Labels g and h point to the plastic support and plastic box respectively. A potential (DC) is applied. The photo shows the actual experimental setup with a power supply, a large plastic container, and various cables.
+
+**Table 4** Migration—set-up parameters according to NT Build 492
+
+|            | Applied voltage (V) | Initial current (mA) | Test duration (h) |
+|------------|---------------------|----------------------|-------------------|
+| OPC (1)    | 30                  | 60                   | 24                |
+| OPC (2)    | 25                  | 57                   | 24                |
+| BFS 50 (1) | 30                  | 40                   | 24                |
+| BFS 50 (2) | 40                  | 27                   | 24                |
+| BFS 70     | 40                  | 33                   | 24                |
+| BFS 85     | 60                  | 23                   | 24                |
+
+![Figure 2: Diffusion-coated specimen in rubber sleeve. The image shows three views of a cylindrical concrete specimen coated with a yellowish diffusion layer, placed inside a black rubber sleeve with a metal band.](0fd25e7fd1bbb3a7e2e304fc28a8496b_img.jpg)
+
+Figure 2: Diffusion-coated specimen in rubber sleeve. The image shows three views of a cylindrical concrete specimen coated with a yellowish diffusion layer, placed inside a black rubber sleeve with a metal band.
+
+**Fig. 2** Diffusion-coated specimen in rubber sleeve
+
+measured at 6–9 places with an interval of 10 mm and an accuracy of 1 mm. Finally, the average, minimal and maximal depth of the ccb was calculated. Notwithstanding the fact that this colourimetric measuring technique is described for a migration test it was also used to visualize the ccb after the diffusion test.
+
+#### 2.2.4 Chloride profiles
+
+To obtain a chloride profile, chloride concentrations had to be measured at different depths. For optimal comparison between the chloride profile and the ccb,
+
+these measurements should be carried out on the same specimen. However, since this was not possible for practical reasons, both were determined on different specimens from the same batch.
+
+Powder was collected from the cylindrical specimens up to a depth of 35 mm, using a profile grinder. Layers of 1 mm thickness were ground for the first 5 mm, layers of 2 mm thickness for the next 10 mm and layers of 4 mm thickness for the last 20 mm. This makes a total of 15 layers. The extraction of chlorides from the powder was based on the method described by [30].
+
+*Extraction of acid-soluble chlorides:* the total chloride content was determined by acid-extraction. 35 ml distilled water and 5 ml 0.3 mol/l  $\text{HNO}_3$  was added to a beaker in which 2 g of the dry powder, sieved on a 0.16 mm sieve, was poured. The solution was stirred manually for 1 min and placed on a hot plate until boiling. After cooling down until room temperature, the solution was poured over a filter paper into a volumetric flask. The beaker was rinsed with distilled water, which was poured over the filter paper as well. The solution in the flask was filled up with distilled water to 100 ml and 10 ml was pipetted. 10 ml distilled water and 40 ml 0.3 mol/l  $\text{HNO}_3$  were added to the 10 ml extracted liquid. This solution was used for analysis. The method partially differs from the method described in the RILEM recommendation for the analysis of total chloride content in concrete [1]. In the RILEM recommendation 0.05 M  $\text{AgNO}_3$  is added to the filtrate and the titration is performed with 0.05 M  $\text{NH}_4\text{SCN}$ .
+
+*Extraction of water-soluble chlorides:* firstly, 2.5 g dry powder, sieved on a 0.16 mm sieve, was poured in a plastic cup. Then, 10 ml distilled water was added and manually shaken for about 2 min. The solution was stored for 24 h at 20 °C. After 24 h, the solution was shaken and poured over a filter paper; 1 ml of the
+
+extraction solution was pipetted; 19 ml distilled water and 40 ml 0.3 mol/l  $\text{HNO}_3$  were added. This liquid was used for analysis.
+
+In the RILEM recommendation for the analysis of water-soluble chloride content in concrete [2], a contact time of 3 min between the sample and the extraction solution is proposed to minimize the extraction of bound chlorides. According to the tests carried out by the Technical Committee RILEM TC 178-TMC [8] and the AFREM group [9], the determination of the water-soluble chloride content is complicated since the ratio of the bound-to-free chlorides evolves with time and temperature. However, Pavlik [25] investigated some influencing factors as well and found that the quantity of the chlorides extracted within 24 h with the addition of low amount of water was only slightly higher than the amount of free chlorides. Nevertheless, repeatability of the used method in this paper was checked by [30]. Triplicate tests were conducted on homogenized samples. The results indicate that the used water extraction method is quite repeatable, since the coefficient of variation ranged from 0.8 to 3.4 %.
+
+For the analysis, a potentiometric titration, with 0.01 mol/l  $\text{AgNO}_3$ -solution was performed. A Metrohm MET 702 automatic titrator was used. Before measuring chloride profiles, the titrator was calibrated to determine the exact concentration of the titration solution ( $\sim 0.01$  mol/l  $\text{AgNO}_3$ ). The calibration solution was based on a total volume of 60 ml consisting of 40 ml 0.3 mol/l  $\text{HNO}_3$ . The remaining 20 ml contained 5 ml of 0.01 mol/l  $\text{NaCl}$  supplemented with 15 ml distilled water.
+
+Chloride contents (mass% concrete) were calculated using Eqs. 5 and 6 ( $c_t$  = total chloride content,  $c_w$  = water-soluble chloride content).
+
+$$c_t(\%) = \frac{10 \times 100 \times 35.45 \times 0.01 \times \text{Vol. AgNO}_3 \text{ (ml)}}{1000 \times 2} \quad (5)$$
+
+$$c_w(\%) = \frac{10 \times 100 \times 35.45 \times 0.01 \times \text{Vol. AgNO}_3 \text{ (ml)}}{1000 \times 2.5} \quad (6)$$
+
+Where 10 represents the dilution factor, 35.45 is the atomic mass of chlorides (g/mol), 0.01 is the concentration of the titration solution (mol/l), and 2 (or 2.5 for water-soluble chloride content) is the mass of the
+
+concrete powder in the extraction solution. 0.01 mol/l can be replaced by the exact concentration of the  $\text{AgNO}_3$ -solution, resulting from the calibration.
+
+The water-soluble chloride concentration gives an indication of the free chloride content in the concrete. In this research, the free chloride content  $c_f$  is assumed to be 80 % of the water-soluble chloride content, in accordance with the findings of Yuan [30]. He compared the water-soluble chloride content and the free chloride content which was measured by means of a pore solution extraction. Furthermore the bound chloride content is the difference between total and free chloride content.
+
+To convert the measured chloride contents from mass% concrete to mol/l, Eq. 7 was used.
+
+$$c \left( \text{mol/l} \right) = \frac{\rho_{\text{dr}} \times c(\%) }{35.45 \times \varphi} \quad (7)$$
+
+Here,  $c$  (%) represents the total or water-soluble chloride content relative to the mass of the concrete and  $\rho_{\text{dr}}$  is the density of dry concrete ( $\text{kg/m}^3$ ) (Table 3) and  $\varphi$  is the open porosity (vol%).
+
+The open porosity is obtained by means of a vacuum saturation test and is calculated as follows:
+
+$$\varphi = \frac{W_a - W_d}{W_a - W_w} \quad (8)$$
+
+Where  $W_a$  is the weight of the saturated sample,  $W_w$  is the weight of the saturated sample measured under water and  $W_d$  is the dry weight of the sample.
+
+#### 2.2.5 Migration- and diffusion coefficient
+
+For specimens from the CTH migration test, the non-steady-state migration coefficient was calculated from the measured  $c_{\text{cb}}$  by means of Eq. 9 [23, 29].
+
+$$D_{\text{nssm}} = \frac{RT}{zFE} \cdot \frac{x_d - \alpha \sqrt{x_d}}{t} \quad \text{with } E = \frac{U - 2}{L} \quad \text{and} \\ \alpha = 2 \sqrt{\frac{RT}{zFE}} \cdot \text{erf}^{-1} \left( 1 - \frac{2c_d}{c_0} \right) \quad (9)$$
+
+Where  $D_{\text{nssm}}$  is the non-steady-state migration coefficient ( $\text{m}^2/\text{s}$ ),  $z$  is the absolute valence of the ion (1 for chlorides),  $F$  is Faraday's constant ( $9.648 \times 10^4 \text{ J/V mol}$ ),  $U$  the voltage (V),  $R$  the gas constant ( $8.315 \text{ J/(K mol)}$ ),  $T$  the average temperature during
+
+the test in the NaOH-solution (K),  $L$  the thickness of the specimen (m),  $x_d$  the average ccb (m),  $t$  the test duration (s),  $c_d$  the chloride concentration at ccb (mol/l) and  $c_0$  the chloride concentration of the NaCl-solution (2 N).
+
+Tang [29] has given a simplified (standardized) formula (Eq. 10), also included in NT Build 492 [23], to calculate non-steady-state migration coefficients for OPC concrete by proposing 0.07 N (in this case  $N = \text{mol/l}$ ) as chloride concentration at the ccb.
+
+$$D_{\text{nssm}} = \frac{0.0239(273 + T)L}{(U - 2)t} \times \left( x_d - 0.0238 \sqrt{\frac{(273 + T)Lx_d}{U - 2}} \right) \quad (10)$$
+
+In Eq. 10 units are different from the units in Eq. 9.  $D_{\text{nssm}}$  is expressed in  $10^{-12} \text{ m}^2/\text{s}$ ,  $T$  in  $^{\circ}\text{C}$ ,  $L$  as well as  $x_d$  in mm and  $t$  in h.
+
+To evaluate this simplified formula (Eq. 10) for BFS concrete, the basic formulas (Eq. 9) were used as well to determine the non-steady-state migration coefficient, using the experimental chloride concentrations at the ccb.
+
+For specimens that underwent the diffusion test, the diffusion coefficient was calculated in accordance to the method described in NT Build 443 [22]. The values for surface concentration and non-steady-state diffusion coefficient are calculated by adapting Eq. 11 to the measured chloride profiles by applying a nonlinear regression analysis in accordance with the least squares method.
+
+$$c(x, t) = c_s - (c_s - c_i) \text{erf} \left( \frac{x}{\sqrt{4D_{\text{nssd}}t}} \right) \quad (11)$$
+
+Where  $c(x, t)$  is the chloride concentration at depth  $x$  and time  $t$  (mass% concrete),  $c_i$  the initial chloride concentration (mass% concrete),  $c_s$  the chloride concentration at the surface (mass% concrete),  $D_{\text{nssd}}$  the non-steady-state diffusion coefficient ( $\text{m}^2/\text{s}$ ),  $x$  the distance from the surface until the middle of the considered layer (m) and  $t$  the exposure time (s).
+
+Compared to the mass of concrete, it is reasonable to assume that the initial chloride concentration  $c_i$  in Eq. 11 equalled 0 %. According to NT Build 443 [22], this calculation procedure should only be applied to the total chloride profile. In this research, the error function (Eq. 11) was also fitted to the free chloride profile.
+
+## 3 Results
+
+### 3.1 Migration
+
+Ccb's after migration, measured with a 0.1 M  $\text{AgNO}_3$ -spray, are given in Table 5. Actually, comparing ccb's after migration is not obvious since the boundary conditions (e.g. applied voltage) can change in every CTH migration test, see Table 4.
+
+Figure 3 shows the chloride profiles after CTH tests. In the figures, measured total chloride profiles are shown as well as the free chloride profiles, derived from the water-soluble chloride profiles, and the proposed relation between water-soluble and free chlorides. Also an indication of the bound chloride content is given, namely the difference between the total and free chloride profile. In general, at a depth of 35 mm, total as well as water-soluble chloride concentrations were quite constant or zero. At last the ccb's are indicated, which allows to estimate the free chloride concentration at that depth. These values are also given in Table 5.
+
+However, to compare the free chloride concentration at ccb's in mol/l, the open porosity has to be taken into account (Table 5). The free chloride concentration at ccb for OPC is 0.079 mass% concrete. While both test results of OPC are identical, the two measurement of BFS 50 do not show exactly the same values, namely 0.078 mass% concrete and 0.074 mass% concrete. The free chloride concentration of BFS 70 has the highest value, 0.120 mass%
+
+**Table 5** Migration—ccb after CTH for 0.1 M  $\text{AgNO}_3$ -solution (mean and standard error) and free chloride concentration at ccb ( $c_f = 0.8 \times c_w$ ) obtained by means of potentiometric titrations. To convert chloride concentration from mass% concrete to mol/l the open porosity  $\phi$  is needed
+
+|               | Ccb (mm)         | $c_f$<br>(mass%<br>concrete) | $\phi$ (vol%)    | $c_f$<br>(mol/l) |
+|---------------|------------------|------------------------------|------------------|------------------|
+| OPC (1)       | $20.21 \pm 0.35$ | 0.079                        | $12.13 \pm 0.18$ | 0.428            |
+| OPC (2)       | $17.86 \pm 0.48$ | 0.079                        | $12.13 \pm 0.18$ | 0.428            |
+| BFS 50<br>(1) | $17.00 \pm 0.59$ | 0.078                        | $15.62 \pm 0.22$ | 0.331            |
+| BFS 50<br>(2) | $15.97 \pm 0.73$ | 0.074                        | $15.62 \pm 0.22$ | 0.314            |
+| BFS 70        | $12.36 \pm 0.51$ | 0.120                        | $16.29 \pm 0.14$ | 0.487            |
+| BFS 85        | $23.69 \pm 0.60$ | 0.066                        | $17.96 \pm 0.15$ | 0.244            |
+
+![Six chloride migration profiles for different concrete types (OPC, BFS 50, BFS 70, BFS 85) at 26 weeks, showing total, free, and bound chloride content versus depth, with ccb boundaries.](a71911ad87414271aeb190e0eebcb989_img.jpg)
+
+Figure 3 displays six chloride migration profiles for different concrete types (OPC (1), OPC (2), BFS 50 (1), BFS 50 (2), BFS 70, and BFS 85) after a CTH at an age of 26 weeks. The profiles show the chloride content [m% concrete] versus Depth [mm]. The legend indicates the following data series:
+
+- Total chloride (solid line with solid circles)
+- Free chloride (solid line with open circles)
+- Mean ccb (solid line)
+- Min. ccb (dashed line)
+- Max. ccb (dashed line)
+
+The profiles are arranged in a 3x2 grid:
+
+- Top Left: OPC (1) 26 weeks. Shows a peak in bound chloride around 4 mm depth.
+- Top Right: OPC (2) 26 weeks. Shows a sharp peak in total chloride at 2 mm depth.
+- Middle Left: BFS 50 (1) 26 weeks. Shows a gradual decrease in chloride content with depth.
+- Middle Right: BFS 50 (2) 26 weeks. Shows a sharp peak in total chloride at 2 mm depth.
+- Bottom Left: BFS 70: 26 weeks. Shows a peak in bound chloride around 4 mm depth.
+- Bottom Right: BFS 85: 26 weeks. Shows a very sharp peak in total chloride at 2 mm depth.
+
+Vertical dashed lines indicate the mean, minimum, and maximum chloride content boundaries (ccb) for each profile.
+
+Six chloride migration profiles for different concrete types (OPC, BFS 50, BFS 70, BFS 85) at 26 weeks, showing total, free, and bound chloride content versus depth, with ccb boundaries.
+
+**Fig. 3** Migration—chloride profiles of OPC (1), OPC (2) BFS 50 (1), BFS 50 (2), BFS 70 and BFS 85 after a CTH at an age of 26 weeks, with indication of the ccb (mean, minimum and maximum) for 0.1 M  $\text{AgNO}_3$ -solution
+
+concrete, whereas BFS 85 shows the lowest free chloride concentration of them all, 0.066 mass% concrete. The values of OPC and BFS 50 do not differ that much. But when the porosity is taken into account, the difference is bigger since the open porosity increases when the slag content increases. When the free chloride concentrations are converted in mol/l, the values range from 0.244 to 0.487.
+
+Using the data from Table 5 and Figure 3, migration coefficients are calculated. Once with the simplified formula (Eq. 10) from NT Build 492 [23] and Tang [29], using the predetermined chloride concentration at ccb of 0.07 N, and once with the basic formula (Eq. 9), using the experimentally determined chloride concentration at ccb derived from Figure 3 and given in Table 5. Results are shown in Table 6.
+
+### 3.2 Diffusion
+
+Ccb's after diffusion, measured with a 0.1 M AgNO<sub>3</sub>-spray, are given in Table 7. Comparing ccb's after diffusion is possible since the boundary conditions during the diffusion test are constant for every measurement.
+
+As can be seen in Fig. 4, chloride profiles obtained after diffusion tests show an increasing chloride concentration in the first layers when the cement replacement level increases, but when moving to the interior of the concrete samples, the Cl<sup>-</sup>-concentration decreases more rapidly than after migration. The differences between total and free chloride content are very low for BFS concrete. The free chloride
+
+**Table 6** Migration—non-steady-state migration coefficients  $D_{nssm}$  obtained with basic formula (Eq. 9) and simplified formula (Eq. 10). Also an indication of the difference between both results is given
+
+|            | $D_{nssm}$ (10 <sup>-12</sup> m <sup>2</sup> /s) |        | Difference (%) |
+|------------|--------------------------------------------------|--------|----------------|
+|            | Eq. 9                                            | Eq. 10 |                |
+| OPC (1)    | 9.665                                            | 8.981  | 7.09           |
+| OPC (2)    | 10.190                                           | 9.342  | 8.32           |
+| BFS 50 (1) | 7.917                                            | 7.405  | 6.47           |
+| BFS 50 (2) | 5.488                                            | 5.198  | 5.28           |
+| BFS 70     | 4.296                                            | 3.934  | 8.43           |
+| BFS 85     | 5.384                                            | 5.231  | 2.84           |
+
+**Table 7** Diffusion—ccb after 30 days immersion in a 165 g/l NaCl-solution, for 0.1 M AgNO<sub>3</sub>-solution (mean and standard error) and free chloride concentration at ccb ( $c_f = 0.8 \times c_w$ ) obtained by means of potentiometric titrations. To convert chloride concentration from mass% concrete to mol/l the open porosity  $\varphi$  is needed
+
+|        | Ccb (mm)         | $c_f$<br>(mass%<br>concrete) | $\varphi$ (vol%) | $c_f$<br>(mol/l) |
+|--------|------------------|------------------------------|------------------|------------------|
+| OPC    | 10.47 $\pm$ 0.42 | 0.035                        | 12.13 $\pm$ 0.18 | 0.190            |
+| BFS 50 | 8.43 $\pm$ 0.34  | 0.030                        | 15.62 $\pm$ 0.22 | 0.127            |
+| BFS 70 | 7.28 $\pm$ 0.39  | 0.110                        | 16.29 $\pm$ 0.14 | 0.446            |
+| BFS 85 | 12.14 $\pm$ 0.44 | 0.068                        | 17.96 $\pm$ 0.15 | 0.251            |
+
+concentrations at the average ccb (Table 7) amount to 0.035 mass% concrete for OPC; 0,030 mass% concrete for BFS 50; 0.110 mass% concrete for BFS 70 and 0.068 mass% concrete for BFS 85. When the concentration of the pore solution is calculated by taking the open porosity into account (Table 7), the values range from 0.127 to 0.446 mol/l.
+
+Diffusion coefficients and surface chloride concentrations are obtained by fitting the chloride profiles. Results are shown in Table 8.
+
+## 4 Discussion
+
+### 4.1 Migration
+
+#### 4.1.1 Chloride profile shape
+
+The shape of the BFS 85 profile is different from the other profiles. This one is more block-shaped with a high chloride concentration in the first layer which decreases very fast until the chloride concentration stays quite stable without approaching zero. Over the first 3 mm the chloride concentration decreases with 60 % (from 0.45 to 0.18 mass% concrete), while the next 60 % decrease (from 0.18 to 0.07 mass% concrete) takes place over 30 mm. The concentration at a depth of 35 mm is higher than in the profiles of the other mixtures. The profiles of the other mixtures also show a more constant decrease in concentration between two layers.
+
+Tang [29] describes block-shaped chloride profiles after migration tests as typical for CTH tests.
+
+![Figure 4: Diffusion-chloride profiles for OPC, BFS 50, BFS 70, and BFS 85 concrete after 30 days exposure to 165 g/l NaCl-solution at 26 weeks age. The figure consists of four subplots showing chloride content [m% concrete] vs. Depth [mm]. Each plot includes data for Total chloride (solid line with dots), Free chloride (open circles), Mean ccb (solid line), Min. ccb (dashed line), and Max. ccb (dash-dot line). Vertical dashed lines indicate the ccb depth for each concrete type.](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 4: Diffusion-chloride profiles for OPC, BFS 50, BFS 70, and BFS 85 concrete after 30 days exposure to 165 g/l NaCl-solution at 26 weeks age. The figure consists of four subplots showing chloride content [m% concrete] vs. Depth [mm]. Each plot includes data for Total chloride (solid line with dots), Free chloride (open circles), Mean ccb (solid line), Min. ccb (dashed line), and Max. ccb (dash-dot line). Vertical dashed lines indicate the ccb depth for each concrete type.
+
+**Fig. 4** Diffusion—chloride profiles of OPC, BFS 50, BFS 70 and BFS 85 after 30 days exposed to a 165 g/l NaCl-solution at an age of 26 weeks, with indication of the ccb (mean, minimum and maximum) for 0.1 M AgNO<sub>3</sub>-solution
+
+**Table 8** Diffusion—non-steady-state diffusion coefficients  $D_{\text{nssd}}$  and surface concentration  $C_s$  obtained by fitting total and free chloride profiles
+
+|        | $D_{\text{nssd}}$ ( $10^{-12}$ m <sup>2</sup> /s) |                       | $c_s$ (mass% concrete) |                       |
+|--------|---------------------------------------------------|-----------------------|------------------------|-----------------------|
+|        | Total chloride profile                            | Free chloride profile | Total chloride profile | Free chloride profile |
+| OPC    | 13.203                                            | 9.511                 | 0.470                  | 0.298                 |
+| BFS 50 | 4.597                                             | 3.265                 | 0.703                  | 0.593                 |
+| BFS 70 | 5.916                                             | 4.775                 | 0.792                  | 0.717                 |
+| BFS 85 | 11.455                                            | 10.500                | 0.776                  | 0.649                 |
+
+Considering the measured profiles, this assumption is only valid for BFS 85. Looking at the set-up parameters for the CTH test, it is clear that the applied
+
+voltage is the highest for BFS 85. A possible explanation could be that higher voltages result in more block-shaped profiles. However, the chloride profile after diffusion for BFS 85 is also block-shaped and here is no electrical field applied. [29] relates the shape of the profile to the binding rate. By his assumptions, BFS 85 should have a higher binding rate than the other concrete mixtures.
+
+Besides, from a certain depth, the chloride concentrations for BFS 85 are higher than for OPC, BFS 50 and BFS 70. A clear explanation for this phenomenon is not found, although porosity measurements show that BFS 85 concrete has the highest open porosity (Table 5), namely 17.96 % relative to the volume of concrete. This is an increase in porosity of 48 % compared to OPC. Since the pore structure is more open (continuous), the chlorides will penetrate deeper into the concrete without reaching high concentrations.
+
+#### 4.1.2 Chloride concentration at ccb
+
+The free chloride concentration at ccb, expressed in mass% concrete, slightly decreases for BFS 50 and BFS 85 compared to OPC, but increases for BFS 70. Probably the measured value for BFS 70 is an exception. Because of the fact that only one specimen was used to measure the chloride profile, this is not confirmed. Nevertheless, one would expect this value to be equal for all mixes since the colour of 0.1 M AgNO<sub>3</sub> changes at a certain free chloride concentration. Moreover, when the values are converted to mol/l pore solution, the differences are even bigger due to the increasing open porosity when the slag content increases. Despite this, no relationship was found between the BFS content and chloride concentration at ccb.
+
+In the work of Tang, it is concluded that chloride concentrations at ccb which are 2 till 2.5 times larger than 0.07 N, show no significant deviation (a few percent) on the value of the migration coefficients. This rule is only valid for ccb's larger than 5 mm [29]. However, in present work the concentrations at ccb are up to 6.5 times larger than 0.07 N. The value for OPC itself is almost 6 times the proposed value. The average chloride concentration at ccb after CTH for OPC and BFS concrete is 0.372 mol/l with a standard error of 0.037. This average value can also be calculated without taking BFS 70 into account, since this probably is a deviating value. In this way, the average chloride concentration at ccb amounts to 0.349 mol/l with a standard error of 0.035. Nevertheless, the findings correspond with the results from other researchers, who also found that the free chloride concentrations at ccb deviate from the proposed value, regardless the concrete type. Meck and Sirivivatnanon [15] measured a soluble chloride concentration at ccb of 0.12 % relative to the mass of concrete. This equals the highest value measured in this research, see Table 5. Their average water-soluble chloride concentration at ccb is up to 8 times higher than 0.07 N. [5] found a total chloride concentration at the ccb of 0.18 % relative to the mass of concrete. Looking at Figure 3, it is clear that this value is even higher than the total chloride concentrations at ccb measured in this research. [30] obtained an average value of ~0.300 mol/l for different concrete mixtures (including slag and fly-ash mixtures), this is in accordance with the value obtained in this research. Comparing
+
+the obtained results to the results found in literature, it seems that the predetermined chloride concentration at ccb of 0.07 N is quite low.
+
+#### 4.1.3 Migration coefficients
+
+The only way to compare the resistance of concrete against migration of chlorides is by calculating the migration coefficients, since the ccb and the chloride profile are influenced by the set-up parameters.
+
+In current research the divergences between the migration coefficients calculated in two ways, once with Eq. 10 and a chloride concentration at ccb which equals to 0.07 N and once with Eq. 9 and the chloride concentration at ccb obtained from the chloride profiles, are limited to ~8 % (Table 6) in spite of the big differences in used chloride concentrations. The biggest difference is found for BFS 70. This could be explained by the small ccb and high free chloride concentration at ccb.
+
+So these results show a deviation between the basic formula and the simplified formula similar to results of [29], namely an increased deviation if ccb decreases.
+
+Nevertheless, the trends derived from the non-steady-state migration coefficients of different mixtures are equal, regardless the used formula. Comparison of both calculations, shows that the simplified formula (Eq. 10), as given in NT Build 492 [23] and Tang [29], could also be used for calculating  $D_{\text{nssm}}$  of BFS concrete. Although it should be remembered that this formula slightly underestimates the migration coefficient.
+
+In general the migration coefficients of slag concretes are lower than the one of OPC concrete. This means that the migration of chlorides occurs slower when the slag content increases. Although, the migration coefficient decreases only when the slag content increases until 70 % of the binder content. BFS 85 shows a coefficient quite equal to the one of BFS 50.
+
+#### 4.1.4 Critical chloride concentration depth
+
+Several researchers [3, 6] give a review of the limited literature available on critical chloride values. The most common values are ranged between 0.40 and 2.50 % compared to the mass of the binder or 0.06–0.37 % compared to the mass of concrete. Based on the chloride profiles, it is possible to derive the
+
+critical chloride concentration depth. According to the free chloride profiles, the critical chloride concentrations are observed at the lowest depth for BFS 50 and BFS 70. This means, when concerning concrete mixtures are used in constructions with equal concrete cover, the reinforcement in BFS 50 and BFS 70 will have the lowest risk on corrosion due to chloride penetration. Critical chloride concentrations are those concentrations where corrosion initiation starts.
+
+### 4.2 Diffusion
+
+#### 4.2.1 Chloride profile shape
+
+Again, the mixtures with 85 % slag show a different profile compared to the other ones, although it is not that explicit as after migration. In general, it is clear that the chloride concentration in the first layer is much higher, after which it decreases fast. In all chloride profiles obtained after diffusion, zero is reached at lower depths than after migration. So the diffusion profiles are steeper than the migration profiles. However, for the BFS 85 profile, the chloride concentration decreases very slowly from a certain depth and reaches zero at remarkably bigger depth than in the other diffusion profiles.
+
+#### 4.2.2 Chloride concentration at ccb
+
+Firstly the ccb's after diffusion are compared, since here the ccb can give an indication of the resistance against chloride penetration. On the one hand, it is clear that the ccb decreases for increasing cement replacement levels until 70 %. On the other hand, the ccb for BFS 85 is bigger than for other BFS concretes and even bigger compared to OPC concrete. In literature no values are found for concrete with 85 % cement replacement, but it is generally assumed that an increase in slag content is associated with an increase in chloride diffusion resistance [6, 7, 13, 24, 26].
+
+Looking at the free chloride concentrations at ccb, a high variability is noticed. Likewise, no relationship can be found between the chloride concentration and the slag content. This could be due to some experimental uncertainties: firstly, the two types of tests are performed at different samples and although these samples come from the same batch, concrete remains a heterogeneous material and secondly, only one chloride profile is determined for each mixture.
+
+Nevertheless an average chloride concentration at ccb is calculated. This average concentration amounts 0.253 mol/l with a standard error of 0.069. This value is lower than the average value after migration but it is still 3.5 times bigger than the predetermined value.
+
+#### 4.2.3 Diffusion coefficients
+
+In NT Build 443 [22] fitting based on the total chloride profile is premised. In this paper, little differences between fitting both profiles, total and free, are noticed. They have in common that BFS concrete has lower diffusion coefficients than OPC concrete. One exception is that the diffusion coefficient of BFS 85 based on fitting of the free chloride profile is higher than that of OPC. In general, BFS 50 gives the best results after the diffusion test, since this mixture has the lowest diffusion coefficient. BFS 70 has a higher value than BFS 50. Nevertheless, it still possesses a remarkably improved diffusion resistance compared to OPC concrete. The values obtained in present work confirm the results from [13]. It should also be kept in mind that the diffusion coefficient of BFS concrete decreases faster in time than the one of OPC concrete.
+
+Looking at the calculated surface concentrations, it can be stated that these for BFS concrete are higher than these from OPC concrete. This is also noticeable from the chloride profiles, where the highest concentrations are found in the surface layers of BFS concrete. So, increasing the slag content results in increasing surface chloride concentration which is inversely proportional to the diffusion coefficient. Pack et al. [24] and Yuan [30] conclude this also. A possible explanation is that a more open surface structure is formed by BFS concrete, since BFS concrete is more influenced by the curing conditions than OPC concrete. According to Pack et al. [24] the increasing surface concentration for BFS concrete with increasing slag content is attributed to different levels of chloride binding. They say BFS may impose higher chloride binding capacity, hence in BFS concrete more chlorides are bound at the surface at a given content of free chlorides compared to OPC concrete leading to a higher chloride content in the surface layers.
+
+#### 4.2.4 Critical chloride concentration depth
+
+Just like after migration, critical chloride concentrations of 0.06–0.37 mass% concrete are linked to the
+
+measured free chloride profiles for the different concrete mixtures. After diffusion it is also observed that the critical chloride concentrations are found at the lowest depth for BFS 50 and BFS 70. This is positive concerning the durability of reinforced concrete structures.
+
+### 4.3 Binding behavior
+
+The difference between the total chloride content and free chloride content (Figs. 3, 4), gives an indication of the bound chloride content. The binding capacity can also be plotted as binding isotherms. Figure 5 shows the bound chloride content in function of the free chloride content using a Freundlich binding isotherm (Eq. 12). The Freundlich binding isotherm is used because it describes the binding at high concentrations better than the Langmuir binding isotherm.
+
+$$c_b = \alpha c^\beta \quad (12)$$
+
+Where  $\alpha$  and  $\beta$  are empirical constants,  $c_b$  bound chloride content (mg/g binder) and  $c$  free chloride content (mol/l). To change the unit of the bound chloride content from mass% concrete to mg/g binder, the bound chloride concentration obtained by reducing total chloride content with free chloride content expressed in mass% concrete has to be multiplied with 1000 and with the inverse of the binder content. The binder content is equal to the sum of the cement, the supplementary cementing materials and non-evaporable water content [30].
+
+$$\text{Binder \%} = \frac{w_c + w_w - \rho_{\text{dry}} \cdot \omega_m \%}{\rho_{\text{dry}} \cdot 1} \quad (13)$$
+
+Where  $w_c$  is the weight of cementing materials for 1 m<sup>3</sup> concrete (kg),  $w_w$  is the weight of mixing water for 1 m<sup>3</sup> concrete (kg),  $\rho_{\text{dry}}$  is the density of dry concrete (kg/m<sup>3</sup>) (Table 3) and  $\omega_m \%$  is the evaporable water content relative to the mass of dry concrete (calculated with Eq. 14 and the data from the vacuum saturation test, cfr. Sect. 2.2).
+
+$$\omega_m = \frac{W_a - W_d}{W_d} \quad (14)$$
+
+The regression parameters are summarized in Table 9. As can be seen,  $R^2$  shows values above 0.900 for three concrete mixtures subjected to the migration test and two mixtures after diffusion. This means that the Freundlich binding isotherms are fitted well.
+
+It should be mentioned that the binding mechanism during a migration test is different than during a diffusion test. During a migration test, the contact time between the chloride ions and the cement hydration products is short compared to the contact time during a diffusion test. On the other hand, chloride binding occurs fast. Besides, the electrical field may have an influence on the binding mechanism.
+
+According to the Freundlich binding isotherms after migration, the influence of BFS on chloride binding is not clear. After diffusion, the binding capacity decreases when BFS is added as cement replacement. BFS 50 and BFS 70 clearly show lower binding capacity compared to OPC. On the other hand it is
+
+![Figure 5: Two graphs showing Freundlich binding isotherms. The left graph is for 'Migration' and the right graph is for 'Diffusion'. Both graphs plot 'Bound chloride [mg/g binder]' on the y-axis (0 to 14) against 'Free chloride [mol/l]' on the x-axis. Four mixtures are shown: OPC (solid line), BFS 50 (dashed line), BFS 70 (dash-dot line), and BFS 85 (dotted line). In the migration graph, the x-axis ranges from 0.0 to 1.6 mol/l. In the diffusion graph, the x-axis ranges from 0.0 to 2.5 mol/l. The curves show that bound chloride increases with free chloride concentration, and the binding capacity generally decreases as BFS content increases.](19dc4519f3a029516b99ee8b7ddab4f0_img.jpg)
+
+Figure 5: Two graphs showing Freundlich binding isotherms. The left graph is for 'Migration' and the right graph is for 'Diffusion'. Both graphs plot 'Bound chloride [mg/g binder]' on the y-axis (0 to 14) against 'Free chloride [mol/l]' on the x-axis. Four mixtures are shown: OPC (solid line), BFS 50 (dashed line), BFS 70 (dash-dot line), and BFS 85 (dotted line). In the migration graph, the x-axis ranges from 0.0 to 1.6 mol/l. In the diffusion graph, the x-axis ranges from 0.0 to 2.5 mol/l. The curves show that bound chloride increases with free chloride concentration, and the binding capacity generally decreases as BFS content increases.
+
+Fig. 5 Freundlich binding isotherms showing binding capacity after migration and diffusion
+
+**Table 9** Regression parameters of Freundlich binding isotherms
+
+| Mix       | $\alpha$ | $\beta$ | $R^2$ |
+|-----------|----------|---------|-------|
+| Migration |          |         |       |
+| OPC       | 7.1322   | 0.6853  | 0.980 |
+| BFS 50    | 8.528    | 0.676   | 0.986 |
+| BFS 70    | 5.396    | 0.989   | 0.891 |
+| BFS 85    | 8.380    | 1.135   | 0.970 |
+| Diffusion |          |         |       |
+| OPC       | 7.968    | 0.489   | 0.969 |
+| BFS 50    | 6.149    | 0.373   | 0.908 |
+| BFS 70    | 4.536    | 0.427   | 0.737 |
+| BFS 85    | 6.815    | 0.544   | 0.877 |
+
+not clear, whether the binding capacity decreases with increasing BFS content since the BFS 85 isotherm is different. In general, BFS 70 has the lowest binding capacity. This is in contrast with literature, where is concluded that chloride binding increases with increasing BFS content [14]. This is explained by the high amounts of  $\text{Al}_2\text{O}_3$  in BFS resulting in the formation of Friedel's salt. Nevertheless, chemical chloride binding is not only related to the  $\text{Al}_2\text{O}_3$  content in cement and slag, but also to the  $\text{Fe}_2\text{O}_3$  content. As can be seen from Table 2, the  $\text{Al}_2\text{O}_3$  content for the BFS used in this study is higher than for OPC, but the total amount of  $\text{Al}_2\text{O}_3$  and  $\text{Fe}_2\text{O}_3$  is about the same ( $\sim 10.05$  mass%). Other researchers note bigger differences in the  $\text{Al}_2\text{O}_3 + \text{Fe}_2\text{O}_3$  content between the used OPC and BFS, e.g. [7] (7.40 % for OPC – 10.27 % for BFS), [13] (9.03 % for OPC – 11.73 % for BFS) and [14] (10.31 % for OPC – 17.36 % for BFS). Furthermore, it is possible that BFS concrete releases more bound chlorides than OPC concrete when water-extraction is used, which results in an overestimation of free chloride content [30], since the relationship between water-soluble chloride content and free chloride content is assumed to be constant for OPC and BFS concrete. As a consequence, the bound chloride content can be underestimated. This means the factor to convert water-soluble chloride content to free chloride content should be investigated for different concrete types separately, e.g. by means of the pore-pressing technique. Higher binding capacity is a commonly used argument to explain the decrease in diffusion coefficient. Although a lower or equal
+
+binding capacity is measured in present work, diffusion coefficients still decrease for BFS concrete compared to OPC concrete.
+
+## 5 Conclusions
+
+- For concrete with an age of 26 weeks, resistance against chloride migration increases when BFS content increases until 70 %. The migration coefficient as well as chloride concentrations at equal depths show the best results for this mixture.
+- Resistance of 26 weeks old concrete against chlorides after 4 weeks diffusion is the most optimal for concrete in which 50 % of the cement is replaced by BFS. Slag contents of 70 % result in a lower diffusion coefficient compared to OPC but not compared to 50 % slag mixtures, although concrete with 70 % BFS has the lowest ccb.
+- Binding behavior is in contrast with migration and diffusion coefficients. According to the results, concrete with 70 % BFS as cement replacement has the lowest binding capacity.
+- 85 % BFS as OPC replacement in concrete does not provide an increased resistance against chlorides compared to the other BFS concrete mixtures and the OPC concrete mixture with a binder content of  $350 \text{ kg/m}^3$  and a water/binder ratio of 0.5.
+- No relationship was found between the chloride concentration at ccb and the slag content.
+- For all tested concrete types, higher chloride concentrations at the ccb are derived from the chloride profiles than the predetermined value of 0.07 N [23, 29]. The average free chloride concentration at the ccb, after migration and diffusion, obtained from this research is  $0.305 \pm 0.038 \text{ mol/l}$  (standard error), which is more than 4 times bigger than the predetermined concentration.
+- Notwithstanding, the simplified formula (Eq. 10) as given in NT Build 492, to calculate migration coefficients for OPC concrete with a predetermined chloride concentration at the ccb of 0.07 N, can also be used for BFS concrete instead of the basic formula (Eq. 9). The difference between migration coefficients from both formulas varies from about 3 to 8 %.
+
+**Acknowledgments** Research funded by a Ph.D. grant of the Agency for Innovation by Science and Technology (IWT). The authors would like to thank Philip Van den Heede for critically reading the manuscript.
+
+## References
+
+1. 178-TMC RT (2002) Analysis of total chloride content in concrete. Mater Struct 35(November):583–585
+2. 178-TMC RT (2002) Analysis of water soluble chloride content in concrete. Mater Struct 35(November):586–588
+3. Alonso MC, Sanchez M (2009) Analysis of the variability of chloride threshold values in the literature. Mater Corros 60(8):631–637. doi:10.1002/maco.200905296
+4. Andrade C (1993) Calculation of chloride diffusion-coefficients in concrete from ionic migration measurements. Cem Concr Res 23(3):724–742
+5. Andrade C, Castellote M, Alonso C, Gonzalez C (1999) Relation between colourimetric chloride penetration depth and charge passed in migration tests of the type of standard ASTM C1202-91. Cem Concr Res 29(3):417–421
+6. Angst U, Elsener B, Larsen CK, Vennesland O (2009) Critical chloride content in reinforced concrete—a review. Cem Concr Res 39(12):1122–1138. doi:10.1016/j.cemconres.2009.08.006
+7. Bleszynski R, Hooton RD, Thomas MDA, Rogers CA (2002) Durability of ternary blend concretes with silica fume and blast-furnace slag: laboratory and outdoor exposure site studies. ACI Mater J 99(5):499–508
+8. Castellote M, Andrade C (2001) Round-Robin test on chloride analysis in concrete—part II: analysis of water soluble chloride content. Mater Struct 34(December): 589–598
+9. Chaussadent T, Arliguie G (1999) AFREM test procedures concerning chlorides on concrete: extraction and titration methods. Mater Struct 32(April):230–234
+10. Delagrave A, Marchand J, Ollivier JP, Julien S, Hazrati K (1997) Chloride binding capacity of various hydrated cement paste systems. Adv Cem Based Mater 6(1):28–35
+11. Glasser FP, Marchand J, Samson E (2008) Durability of concrete—degradation phenomena involving detrimental chemical reactions. Cem Concr Res 38(2):226–246. doi:10.1016/j.cemconres.2007.09.015
+12. Izquierdo D, Alonso C, Andrade C, Castellote M (2004) Potentiostatic determination of chloride threshold values for rebar depassivation—experimental and statistical study. Electrochim Acta 49(17–18):2731–2739. doi:10.1016/j.electacta.2004.01.034
+13. Leng FG, Feng NQ, Lu XY (2000) An experimental study on the properties of resistance to diffusion of chloride ions of fly ash and blast furnace slag concrete. Cem Concr Res 30(6):989–992
+14. Luo R, Cai YB, Wang CY, Huang XM (2003) Study of chloride binding and diffusion in GGBS concrete. Cem Concr Res 33(1):1–7
+15. Meck E, Sirivivatnanon V (2003) Field indicator of chloride penetration depth. Cem Concr Res 33(8):1113–1117. doi:10.1016/S0008-8846(03)00012-7
+16. Mehta PK (1999) Concrete technology for sustainable development. Concr Int 21(11):47–53
+17. Mehta PK (2002) Greening of the concrete industry for sustainable development. Concr Int 24(7):23–28
+18. NBN EN 196-2 (2005) Chemical analysis of cement. Methods of testing cement. European Committee for Standardization, Brussels
+19. NBN EN 12350-2 (2009) Slump-test. Testing fresh concrete. European Committee for Standardization, Brussels
+20. NBN EN 12350-7 (2009) Air content—pressure methods. Testing fresh concrete. European Committee for Standardization, Brussels
+21. NBN EN 15167-2 (2007) Ground granulated blast furnace slag for use in concrete, mortar and grout. Part 2: conformity evaluation. European Committee for Standardization, Brussels
+22. NT Build 443 (1995) Accelerated chloride penetration. Concrete hardened. NordTest, Espoo
+23. NT Build 492 (1999) Concrete, mortar and cement-based repair materials: chloride migration coefficient from non-steady-state migration experiments, vol 492. NordTest, Espoo
+24. Pack SW, Jung MS, Song HW, Kim SH, Ann KY (2010) Prediction of time dependent chloride transport in concrete structures exposed to a marine environment. Cem Concr Res 40(2):302–312. doi:10.1016/j.cemconres.2009.09.023
+25. Pavlik V (2000) Water extraction of chloride, hydroxide and other ions from hardened cement pastes. Cem Concr Res 30(6):895–906
+26. Rajamane NP, Peter JA, Dattatreya JK, Neelamegam M, Gopalakrishnan S (2003) Improvement in properties of high performance concrete with partial replacement of cement by ground granulated blast furnace slag. J Inst Eng India Civil Eng Div 84(May):38–42
+27. Shi C, Yuan Q, Deng D, Zheng K (2007) Test methods for the transport of chloride in concrete. J Chin Ceram Soc 35(4):522–530
+28. Swamy RN (2000) Designing concrete and concrete structures for sustainable development. Paper presented at the CANMET/ACI international symposium on concrete technology for sustainable development, Vancouver, BC, Canada, April 19–20, 2000
+29. Tang L (1996) Chloride transport in concrete—measurement and prediction, Doctoral Thesis, Chalmers University of Technology, Göteborg
+30. Yuan Q (2009) Fundamental studies on test methods for the transport of chloride ions in cementitious materials, Doctoral Thesis, Ghent University, Ghent

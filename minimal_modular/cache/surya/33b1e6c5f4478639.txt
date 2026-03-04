@@ -1,0 +1,555 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of the journal Construction and Building Materials](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of the journal Construction and Building Materials
+
+# Combined effect of binder type and target mix-design parameters in delaying corrosion initiation time of concrete
+
+![Check for updates button](4f4b52340aaccb1bcf733468dca9ee03_img.jpg)
+
+Check for updates button
+
+Bayezid Baten, Tanvir Manzur\*, Ishtiaque Ahmed
+
+Department of Civil Engineering, Bangladesh University of Engineering & Technology, Dhaka, Bangladesh
+
+## H I G H L I G H T S
+
+- Combined effect of SCMs and mix design parameters on corrosion initiation.
+- Sixty concrete mixes with different strength and slump ranges were considered.
+- Short and long term effect of SCMs on diffusion coefficient were investigated.
+- Significant positive impact of fly ash in delaying corrosion initiation.
+- Developed generalized graphs can enumerate probable optimum mix parameters.
+
+## A R T I C L E I N F O
+
+### Article history:
+
+Received 23 September 2019  
+Received in revised form 6 December 2019  
+Accepted 2 January 2020  
+Available online 17 January 2020
+
+### Keywords:
+
+Supplementary cementitious materials  
+Chloride ingress  
+Corrosion initiation time  
+Target mix design parameters  
+Marine environment
+
+## A B S T R A C T
+
+Ingress of chloride ions is the prime determinant for inducing corrosion damage to marine Reinforced Concrete (RC) structures and subsequent lowered service life. Being attributable to high inherent permeability of concrete, chloride ions ingress can be hindered by appropriate selection of binder types and mix design parameters as means of safeguarding durability concerns while ensuring desired target strength and workability. Commercially available Portland Composite Cement (PCC) consists of general blends of different Supplementary Cementitious Materials (SCM) without any particular regard for durability and there is no proper guideline available to determine the ideal proportion or type of SCM for different mix design requirements. Hence, a comprehensive study is essential in inferring the ideal type and proportion of SCM for a range of common mix design parameters in marine environment. A study has, thereby, been conducted on local concrete mixes, designed for different strengths, with different proportions of fly-ash or slag as SCM for a wide range of water cement ( $w/c$ ) ratios and target slump values. An overall comparison of both Corrosion Initiation Time (CIT) and compressive strength of each mix has also been evaluated. It has been evident that fly-ash, as SCM, has been significantly effective in enhancing CIT values of concrete mixes, although it affects compressive strength. A considerable effect of target slump range on CIT values has also been observed in the study. Furthermore, generalized graphs have been generated with CIT and strength values for each of the mix parameters with an aim to develop a quantitative guideline to tailor mix designs with ideal SCM selection while maintaining an optimum balance between desired strength, workability and durability concerns in marine environment.
+
+© 2020 Elsevier Ltd. All rights reserved.
+
+## 1. Introduction
+
+Design of concrete mixes in construction industry is predominantly reliant on two target design parameters i.e. compressive strength and slump values, which has formed a vital common aspect in modern global construction norms [1]. In the construction domain prevalent in many regions around the globe like
+
+Bangladesh, choice of binding agents and mix variables is often dependent upon predetermined values of the aforementioned parameters, regardless of the materials used. However, proper concern for adequate durability is usually veiled by the priority of strength consideration in prevalent design procedures. This is further exacerbated in many regions, including Bangladesh, due to limited availability of local codes and guidelines to address durable mix design in harsh conditions like marine environment [2,3]. In these conditions, durability of Reinforced Concrete (RC) structures is highly vulnerable to ingress of chloride ions [4–8] which leads to corrosion of embedded rebars. Such induced loss of reinforcement
+
+\* Corresponding author at: Department of Civil Engineering, Ryerson University, Toronto, Canada.
+
+E-mail addresses: [tmanzur.buet@gmail.com](mailto:tmanzur.buet@gmail.com), [tmanzur@ryerson.ca](mailto:tmanzur@ryerson.ca) (T. Manzur).
+
+constituents attributes to premature decrepitude of structures [6–7,9–10] in terms of performance and service life, regardless of conservative strength assurance.
+
+Intrusion of chloride ions within concrete is dependent upon the permeability characteristics of concrete [6,8–14] which is usually higher as compared to other materials. Hence, it is indispensable to emphasize on exhaustive means to take the ingress of chloride ions into account in mix designs [6,9–14]. Accordingly, it is also essential to select the binder type in concrete mix design prudently to limit chloride ion ingress while also ensuring that adequate target strength is achieved. However, there are limited studies available considering both target mix design parameters (strength and slump values) and concrete durability. Previous studies by the authors [3,15–17] have compared serviceability performance of different types of concrete using both Ordinary Portland Cement (OPC) and Portland Composite Cement (PCC). However, those studies evaluated chloride ion ingress as a measure of serviceability without considering target strength and slump ranges. The outcome signifies a superior implication of PCC in service life enhancement of RC structures in marine environment. Accompanied by lower cost and reduced carbon footprint [18,19], use of Supplementary Cementitious Material (SCM), like fly-ash and slag, thereby offers a profound prospect in enhancing durability of concrete mixes by ensuring better pore refinement [11,20–22]. However, commercially available local composite/blended cement consists of different types and amounts of SCMs without considering any targeted durability requirement in aggressive environment like marine conditions [23]. Hence, it is imperative to evaluate durability of RC structures quantitatively for various proportions of SCMs to identify the ideal type and proportion of SCM in terms of durability, strength and workability requirements.
+
+This research endeavour has been designed to assess the overall performance of different types and proportions of SCM (fly-ash and slag) as binders in an array of local concrete mixes with different target compressive strength and slump ranges. The resistance of different concrete mixes to ingress of chloride ions by various SCMs and mix parameters has been determined by means of chloride diffusion coefficients (D<sub>rcm</sub>) obtained through Rapid Migration Tests. A quantitative performance evaluation of different SCMs on durability of RC structures in marine environment has also been performed in terms of Corrosion Initiation Time, as per fib guideline [24], for a range of concrete cover values. It has been observed that concrete mixes incorporating OPC only, exposes extensive threats of corrosion degradation to RC structures, resulting in minimal corrosion initiation times. This study provides a comprehensive quantitative evaluation of different target parameters including comprehensive strength, slump ranges and Corrosion Initiation Time for different SCM proportions in concrete mixes. The effect of variation in target strength and slump ranges on corrosion initiation times for different binder types can be used to tailor optimum SCM type and proportion for different construction practices. Due to paucity of any quantitative data on service life enhancement of RC structures due to variation in binder types and mix design parameters, this study holds its significance in providing a quantitative basis to design for durability by proper selection of binders and mix parameters. Based on the outcomes of this research endeavour, future studies can also be designed with wide-ranging mix parameters to develop guidelines for ensuring durable concrete design without significantly compromising desired strength or workability requirements.
+
+## 2. Materials and concrete mix design:
+
+The concrete samples in this research work were prepared using Ordinary Portland Cement (OPC), similar to Type-I cement, and various replacement proportions of the same by fly-ash or slag.
+
+The unit weight of used OPC was 1440 kg/m<sup>3</sup>. Based on the standard specifications of ASTM C204 [25], the fineness value of the OPC sample was obtained to be 287.7 m<sup>2</sup>/kg along with 3rd, 7th and 28th day compressive strengths of 24.8 MPa, 33.5 MPa and 43.7 MPa, respectively, as per ASTM C150 [26]. This study involved the use of Class-F fly-ash [27], obtained from power plants, and blast furnace slag as SCM. A detailed analysis of the chemical constituents of different binders was performed by X-Ray Fluorescence test and the results are shown in Table 1.
+
+Concrete mixes, in this study, were prepared with 19 mm downgraded crushed stone chips and Sylhet sand as locally available coarse and fine aggregate, respectively. The basic properties of the aggregates were determined as per corresponding ASTM specifications and are presented in Table 2 along with gradation curves in Fig. 1.
+
+In this study, a total of 60 concrete mixes were designed, as per the ACI Mix Design Manual, to incorporate the effect of different types and proportions of SCM (fly-ash and slag) on durability performance of RC structures. The cement content was varied from 235 kg/m<sup>3</sup> to 640 kg/m<sup>3</sup> for an extensive range of water-cement ratios, from low values of 0.35 to relatively high water content of 0.50, to produce concrete mixes with moderate to moderately high compressive strengths (33 MPa to 47 MPa) commonly used in structural design in this region. The mix design data for mixes corresponding to a particular water-cement ratio (0.45) is being detailed in Table 3.
+
+With an aim to represent different ranges of workable mixes, corresponding to different modes of construction, concrete specimens were prepared for three different target slump ranges of 25–50 mm, 75–100 mm and 150–175 mm in this study. Higher values of slump have been achieved by using higher amount of water, instead of using admixtures. This was done to infer the effect of higher water content on durability of concrete for a particular water-cement ratio. Usage of admixture is outside the purview of this study as mixes are often designed without adding any admixture for higher slump values. A summary of the ranges of different parameters used in this study is presented in Table 4 below.
+
+## 3. Test program
+
+The study involved two distinct modes of characteristics tests on each set of concrete specimens for determination of various mechanical and durability properties. In order to evaluate the mechanical properties of concrete, including workability and compressive strength of concrete mixes, slump tests and compressive strength tests were performed. The second stage involved durability tests, such as Rapid Migration Test and determination
+
+**Table 1**
+
+X-Ray Fluorescence results of chemical constituents of different binders.
+
+| Analyte                        | Mass% |         |       |
+|--------------------------------|-------|---------|-------|
+|                                | OPC   | Fly-Ash | Slag  |
+| CaO                            | 65.59 | 1.44    | 48.59 |
+| SiO <sub>2</sub>               | 19.59 | 62.75   | 32.59 |
+| SO <sub>3</sub>                | 4.01  | 0.26    | 2.18  |
+| Fe <sub>2</sub> O <sub>3</sub> | 3.59  | 6.87    | 0.77  |
+| Al <sub>2</sub> O <sub>3</sub> | 3.3   | 20.97   | 8.4   |
+| MgO                            | 2.36  | 0.62    | 5.91  |
+| K <sub>2</sub> O               | 0.57  | 2.65    | 0.38  |
+| TiO <sub>2</sub>               | 0.41  | 3.16    | 0.79  |
+| Na <sub>2</sub> O              | 0.23  | –       | 0.19  |
+| Cr <sub>2</sub> O <sub>3</sub> | 0.09  | 0.05    | 0.2   |
+| P <sub>2</sub> O <sub>5</sub>  | 0.09  | –       | –     |
+| MnO                            | 0.083 | 0.066   | 0.2   |
+| SrO                            | 0.054 | 0.05    | –     |
+| ZnO                            | 0.027 | 0.019   | –     |
+| Cl                             | 0.014 | –       | –     |
+
+**Table 2**
+
+Basic properties of coarse and fine aggregate used in the study.
+
+| Test Property                          | Relevant Specification                                   | Coarse Aggregate       | Fine Aggregate         |
+|----------------------------------------|----------------------------------------------------------|------------------------|------------------------|
+| Bulk Specific Gravity (Oven-Dry Basis) | ASTM C127 (Coarse Agg.) [28], ASTM C128 (Fine Agg.) [29] | 2.63                   | 2.6                    |
+| Bulk Specific Gravity (SSD Basis)      |                                                          | 2.65                   | 2.62                   |
+| Apparent Specific Gravity              |                                                          | 2.66                   | 2.66                   |
+| Absorption Capacity                    |                                                          | 0.70%                  | 0.80%                  |
+| Unit Weight                            | ASTM C29 [30]                                            | 1500 kg/m <sup>3</sup> | 1570 kg/m <sup>3</sup> |
+| Aggregate Crushing Value               | BS 812–110:1990 [31]                                     | 21                     | –                      |
+| Ten Percent Fines Value                | BS 812–111:1990 [31]                                     | 180 kN                 | –                      |
+| Los Angeles Abrasion value             | ASTM C131 [32]                                           | 30%                    | –                      |
+
+![Figure 1: Combined gradation curves for coarse and fine aggregate used in the study. The graph plots Percent Finer (0 to 100) against Sieve opening in mm (0.1 to 100 on a logarithmic scale). A dashed line represents Sand, and a solid line represents Stone. The Sand curve is relatively flat until 0.625 mm, then rises sharply. The Stone curve is relatively flat until 4.75 mm, then rises sharply.](af191c691aa1282801a350dbb14c7925_img.jpg)
+
+Figure 1: Combined gradation curves for coarse and fine aggregate used in the study. The graph plots Percent Finer (0 to 100) against Sieve opening in mm (0.1 to 100 on a logarithmic scale). A dashed line represents Sand, and a solid line represents Stone. The Sand curve is relatively flat until 0.625 mm, then rises sharply. The Stone curve is relatively flat until 4.75 mm, then rises sharply.
+
+**Fig. 1.** Combined gradation curves for coarse and fine aggregate used in the study.
+
+of Corrosion Initiation Time, for different concrete mixes to infer the resistance against intrusion of chloride ions in marine environment.
+
+### 3.1. Slump test on fresh concrete mix
+
+The slump values of each concrete mix were assessed after each trial mixing during concrete mix design, as per the specifications of ASTM C143 [33], to ensure whether the target slump values have
+
+been achieved or not. The measured slump values would act as indicators of workability of concrete mixes used in the study.
+
+### 3.2. Compressive strength test on concrete specimens
+
+As a part of determining compressive strength as one of the target parameters, compressive strength test was performed on cylindrical specimens as per the specifications of ASTM C39 [34]. Compressive strength of the specimens, with fly-ash or slag proportions, was determined after 28 days and 120 days of curing to infer the short term and long term effect of the associated SCMs on concrete strength, as summarized in Table 5 and Fig. 2.
+
+For each test, three cylindrical concrete specimens with dimensions of 100 mm × 200 mm were taken out of the curing pond immediately prior to compressive strength test to obtain a reliable average value. The average compressive strength values, along with target strength, for each mixes at 28 days and 120 days are being represented in Table 5 where OPC, fly-ash and slag have been denoted as C, FA and S, respectively.
+
+### 3.3. Non-steady state rapid migration test
+
+The durability performance of different proportions of fly-ash and slag addition, as SCM, in concrete mixes was determined by
+
+**Table 3**
+
+Mix design details of mixes for water-cement ratio of 0.45.
+
+| Mix No | Cementitious Materials | Target Slump (mm) | Cement (kg) | Fly-Ash (kg) | Slag (kg) | Coarse Aggregate (kg) | Fine Aggregate (kg) |
+|--------|------------------------|-------------------|-------------|--------------|-----------|-----------------------|---------------------|
+| 25     | Cement                 | 25–50             | 435.90      | 0.00         | 0.00      | 1110                  | 657                 |
+| 29     |                        | 75–100            | 470.50      | 0.00         | 0.00      | 1110                  | 628                 |
+| 33     |                        | 150–175           | 498.17      | 0.00         | 0.00      | 1110                  | 606                 |
+| 27     | Fly-Ash (20%)          | 25–50             | 348.70      | 87.2         | 0.00      | 1110                  | 729                 |
+| 31     |                        | 75–100            | 376.37      | 94.1         | 0.00      | 1110                  | 706                 |
+| 35     |                        | 150–175           | 398.51      | 99.6         | 0.00      | 1110                  | 688                 |
+| 26     | Fly-Ash (40%)          | 25–50             | 261.52      | 174.4        | 0.00      | 1110                  | 693                 |
+| 30     |                        | 75–100            | 282.28      | 188.2        | 0.00      | 1110                  | 667                 |
+| 34     |                        | 150–175           | 298.88      | 199.3        | 0.00      | 1110                  | 647                 |
+| 28     | Slag (20%)             | 25–50             | 348.70      | 0.00         | 87.17     | 1110                  | 729                 |
+| 32     |                        | 75–100            | 376.37      | 0.00         | 94.09     | 1110                  | 706                 |
+| 36     |                        | 150–175           | 398.51      | 0.00         | 99.63     | 1110                  | 688                 |
+| 55     | Slag (40%)             | 25–50             | 261.52      | 0.00         | 174.35    | 1110                  | 693                 |
+| 56     |                        | 75–100            | 282.28      | 0.00         | 188.19    | 1110                  | 667                 |
+| 57     |                        | 150–175           | 298.88      | 0.00         | 199.25    | 1110                  | 647                 |
+
+**Table 4**
+
+Summary of ranges of different mix parameters used in the study.
+
+| Water-Cement Ratios    | Target Slump Ranges                       | Binder Type             | Concrete Cover                   |
+|------------------------|-------------------------------------------|-------------------------|----------------------------------|
+| 0.35, 0.40, 0.45, 0.50 | 25 mm-50 mm, 75 mm-100 mm, 150 mm- 175 mm | Cem (100%)              | 37.5 mm, 50 mm, 62.5 mm, 75.0 mm |
+|                        |                                           | Cem (80%)-Slag (20%)    |                                  |
+|                        |                                           | Cem (60%)-Slag (40%)    |                                  |
+|                        |                                           | Cem (80%)-Fly-Ash (20%) |                                  |
+|                        |                                           | Cem (60%)-Fly-Ash 40%)  |                                  |
+
+**Table 5**  
+Details of mixes including target and observed compressive strength values.
+
+| Mix ID | Binder    | w/c ratio,<br>Slump, mm | Target<br>Strength, Mpa | Strength<br>(28 d/120 d), Mpa | Mix ID | Binder    | w/c ratio,<br>Slump (mm) | Target<br>Strength, Mpa | Strength<br>(28 d/120 d), Mpa |
+|--------|-----------|-------------------------|-------------------------|-------------------------------|--------|-----------|--------------------------|-------------------------|-------------------------------|
+| M1     | C         | 0.35, 25–50             | 47.2                    | 54.4/60.1                     | M31    | C         | 0.45, 25–50              | 37.4                    | 47.9/49.4                     |
+| M2     | C-S (20)  | 0.35, 25–50             | 47.2                    | 56.2/61.4                     | M32    | C-S (20)  | 0.45, 25–50              | 37.4                    | 43.0/46.9                     |
+| M3     | C-S (40)  | 0.35, 25–50             | 47.2                    | 50.9/54.1                     | M33    | C-S (40)  | 0.45, 25–50              | 37.4                    | 41.1/44.7                     |
+| M4     | C-FA (20) | 0.35, 25–50             | 47.2                    | 53.5/58.9                     | M34    | C-FA (20) | 0.45, 25–50              | 37.4                    | 42.9/45.0                     |
+| M5     | C-FA (40) | 0.35, 25–50             | 47.2                    | 45.7/48.4                     | M35    | C-FA (40) | 0.45, 25–50              | 37.4                    | 40.9/42.1                     |
+| M6     | C         | 0.35, 75–100            | 47.2                    | 53.3/55.8                     | M36    | C         | 0.45, 75–100             | 37.4                    | 42.4/49.0                     |
+| M7     | C-S (20)  | 0.35, 75–100            | 47.2                    | 54.3/55.6                     | M37    | C-S (20)  | 0.45, 75–100             | 37.4                    | 42.6/46.6                     |
+| M8     | C-S (40)  | 0.35, 75–100            | 47.2                    | 47.9/53.9                     | M38    | C-S (40)  | 0.45, 75–100             | 37.4                    | 39.1/43.9                     |
+| M9     | C-FA (20) | 0.35, 75–100            | 47.2                    | 51.0/54.0                     | M39    | C-FA (20) | 0.45, 75–100             | 37.4                    | 38.6/43.1                     |
+| M10    | C-FA (40) | 0.35, 75–100            | 47.2                    | 44.6/51.0                     | M40    | C-FA (40) | 0.45, 75–100             | 37.4                    | 36.0/41.3                     |
+| M11    | C         | 0.35, 150–175           | 47.2                    | 47.4/50.5                     | M41    | C         | 0.45, 150–175            | 37.4                    | 36.5/41.7                     |
+| M12    | C-S (20)  | 0.35, 150–175           | 47.2                    | 49.9/51.1                     | M42    | C-S (20)  | 0.45, 150–175            | 37.4                    | 32.3/38.7                     |
+| M13    | C-S (40)  | 0.35, 150–175           | 47.2                    | 46.2/48.6                     | M43    | C-S (40)  | 0.45, 150–175            | 37.4                    | 35.3/37.1                     |
+| M14    | C-FA (20) | 0.35, 150–175           | 47.2                    | 47.8/48.4                     | M44    | C-FA (20) | 0.45, 150–175            | 37.4                    | 33.4/36.9                     |
+| M15    | C-FA (40) | 0.35, 150–175           | 47.2                    | 44.1/46.2                     | M45    | C-FA (40) | 0.45, 150–175            | 37.4                    | 31.9/34.1                     |
+| M16    | C         | 0.40, 25–50             | 42.3                    | 51.0/55.3                     | M46    | C         | 0.50, 25–50              | 32.9                    | 43.7/46.9                     |
+| M17    | C-S (20)  | 0.40, 25–50             | 42.3                    | 48.1/52.1                     | M47    | C-S (20)  | 0.50, 25–50              | 32.9                    | 39.1/42.7                     |
+| M18    | C-S (40)  | 0.40, 25–50             | 42.3                    | 50.5/51.1                     | M48    | C-S (40)  | 0.50, 25–50              | 32.9                    | 37.1/38.2                     |
+| M19    | C-FA (20) | 0.40, 25–50             | 42.3                    | 47.0/49.2                     | M49    | C-FA (20) | 0.50, 25–50              | 32.9                    | 37.1/39.3                     |
+| M20    | C-FA (40) | 0.40, 25–50             | 42.3                    | 44.9/45.3                     | M50    | C-FA (40) | 0.50, 25–50              | 32.9                    | 30.0/31.3                     |
+| M21    | C         | 0.40, 75–100            | 42.3                    | 45.5/52.0                     | M51    | C         | 0.50, 75–100             | 32.9                    | 37.4/39.0                     |
+| M22    | C-S (20)  | 0.40, 75–100            | 42.3                    | 45.8/49.6                     | M52    | C-S (20)  | 0.50, 75–100             | 32.9                    | 35.2/36.2                     |
+| M23    | C-S (40)  | 0.40, 75–100            | 42.3                    | 43.9/47.4                     | M53    | C-S (40)  | 0.50, 75–100             | 32.9                    | 31.7/32.0                     |
+| M24    | C-FA (20) | 0.40, 75–100            | 42.3                    | 41.0/46.3                     | M54    | C-FA (20) | 0.50, 75–100             | 32.9                    | 32.7/33.7                     |
+| M25    | C-FA (40) | 0.40, 75–100            | 42.3                    | 39.8/42.0                     | M55    | C-FA (40) | 0.50, 75–100             | 32.9                    | 30.5/31.0                     |
+| M26    | C         | 0.40, 150–175           | 42.3                    | 42.1/52.0                     | M56    | C         | 0.50, 150–175            | 32.9                    | 30.0/32.6                     |
+| M27    | C-S (20)  | 0.40, 150–175           | 42.3                    | 48.2/50.2                     | M57    | C-S (20)  | 0.50, 150–175            | 32.9                    | 29.2/30.3                     |
+| M28    | C-S (40)  | 0.40, 150–175           | 42.3                    | 41.2/46.1                     | M58    | C-S (40)  | 0.50, 150–175            | 32.9                    | 18.8/25.3                     |
+| M29    | C-FA (20) | 0.40, 150–175           | 42.3                    | 40.9/47.4                     | M59    | C-FA (20) | 0.50, 150–175            | 32.9                    | 24.9/26.2                     |
+| M30    | C-FA (40) | 0.40, 150–175           | 42.3                    | 38.8/40.7                     | M60    | C-FA (40) | 0.50, 150–175            | 32.9                    | 17.2/19.4                     |
+
+evaluating the resistance to chloride ion ingress through non-steady state rapid migration test. In this test, the chloride migration coefficients were determined for each concrete mix, as a measurement of corrosion degradation, according to the specifications of Nordtest method NT BUILD 492 [35]. The arrangement of the test setup is shown in Fig. 3a and 3b. Concrete discs, with thickness of  $50 \pm 2$  mm, were obtained from  $100 \text{ mm} \times 200 \text{ mm}$  cylindrical specimens by extruding the exterior 25 mm portions and cutting the remaining portion into 3 equal slices of 50 mm thickness. Considering the mid-portions as the test samples, any rough projections and excess water were eliminated before applying black water-repelling paint on the sides. The prepared samples were later preconditioned by submerging in vacuum condition in desiccator. Following preconditioning, the samples were subjected to the migration test for 24 h as per the guidelines of NT BUILD 492 [35]. The ingress of chloride ions through the specimens, owing to an external electric field, was subsequently analysed from average depth of chloride ion penetration (Fig. 3c). Based on an average penetration depth and applied voltage and current readings, the chloride diffusion coefficients were determined for each mix as per NT BUILD 492 [35]. The diffusion coefficients were measured after 45 days and 120 days of curing to analyse the short and long term effects of different SCM additions on durability performance of concrete along with strength parameter.
+
+### 3.4. Determination of corrosion initiation time of concrete mixes
+
+The effect of different types and proportions of SCM used has been assessed in the perspective of safeguarding durability degradation by means of evaluating the time to initiate corrosion, Corrosion Initiation Time (CIT), from the obtained diffusion coefficients [36]. The specifications in fib 34 [24] defines Corrosion Initiation Time as the time required for a chloride ion to reach the surface layer of embedded rebars from the concrete surface [36] and
+
+depassivate the inherent protective layer to initiate the corrosion process [37,38]. Using the guidelines in Duracrete [39] and fib 34 [24], the corrosion initiation times were calculated by using the following equations (Eq. (1) and Eq. (2)). Details of different parameters of Equations 1 and 2 are given in Table 6.
+
+$$C_{crit} = C_0$$
+
+$$+ (C_s, \Delta x - C_0) \left[ 1 - \operatorname{erf} \left( \frac{x - \Delta x}{2 \cdot \sqrt{K_e \cdot K_t \cdot \left(\frac{t_0}{t}\right)^a \cdot D_{rcm}(t_0) \cdot t}} \right) \right] \quad (1)$$
+
+$$\text{Environmental Variable, } K_e = \exp \left[ b_e \left( \frac{1}{T_{ref}} - \frac{1}{T_{real}} \right) \right] \quad (2)$$
+
+Corrosion initiation times were determined for XS2 Exposure Condition, as per fib 34 [24], which represents structures subjected to tidal and splash zones in marine environment. The corrosion initiation times were also determined for a range of different typical concrete cover values (37.5 mm, 50 mm, 62.5 mm and 75 mm) to incorporate commonly practiced code specified design parameters in service life estimation of RC structures.
+
+## 4. Results and discussions
+
+The effect of different types of binders, incorporated in concrete mixes in different proportions, has been analysed with regard to the influence in delaying corrosion initiation while ensuring the extent of attainment of design requirements. Corrosion vulnerability of each mix has been inferred from diffusion coefficient values from Rapid Migration test which has later been compared with different target design parameters such as strength requirement and target slump values for each mix variables. In the first segment below, the comparison between diffusion coefficients and compressive strength readings would enable a user to select the ideal type and optimum proportion of the binder based on these two target parameters. Meanwhile, target slump range would also affect
+
+![Figure 2: Overall comparison between compressive strength at different durations for mixes with w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50. The figure consists of four bar charts labeled (a), (b), (c), and (d). Each chart plots Compressive Strength (MPa) on the y-axis (0 to 70) against Mix No. on the x-axis. For each mix, two bars are shown: a solid blue bar for 28d strength and a hatched bar for 120d strength. A horizontal dashed red line indicates the Target Strength. In all cases, the 120d strength is higher than the 28d strength, and the strength generally decreases as the w/c ratio increases from (a) to (d).](7a3561af571faf036baa93f5f4b1bdb9_img.jpg)
+
+Figure 2: Overall comparison between compressive strength at different durations for mixes with w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50. The figure consists of four bar charts labeled (a), (b), (c), and (d). Each chart plots Compressive Strength (MPa) on the y-axis (0 to 70) against Mix No. on the x-axis. For each mix, two bars are shown: a solid blue bar for 28d strength and a hatched bar for 120d strength. A horizontal dashed red line indicates the Target Strength. In all cases, the 120d strength is higher than the 28d strength, and the strength generally decreases as the w/c ratio increases from (a) to (d).
+
+Fig. 2. Overall comparison between compressive strength at different durations for mixes with w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50.
+
+the aforementioned choice of the binder and hence, the second segment depicts the role of slump ranges on the variation of the two parameters. The following segment shows how the corrosion initiation time is affected due to changes in binder type for various slump ranges. The final section provides generalized graphs which combines all the aspects to aid the users in selecting the optimum binder type and proportion along with other parameters (w/c ratio, slump ranges and concrete cover) in order to attain the target service life for a particular construction.
+
+### 4.1. Effect of different binder types on diffusion coefficients and compressive strength
+
+The influence of different proportions of binder types on corrosion susceptibility of concrete mixes through chloride ion ingress has been depicted graphically in Fig. 4a to 4d for a wide range of commonly used w/c ratios and a particular target slump range of 75–100 mm. The variation of chloride diffusion coefficients has been coherently evaluated with compressive strength patterns of the same mixes. Due to unavailability of any specific guideline in local available codes for determining diffusion coefficients, the tests have been performed at both 45 days and 120 days after casting of the mixes. With an aim towards better perception of the effect of different binder types in ensuring durability and strength concerns, compressive strength values of the mixes have also been evaluated for a standard duration of 28 days and a longer lifespan of 120 days.
+
+Based on the overall variation of diffusion coefficients of concrete mixes with different types and proportions of binders, it is
+
+clearly evident that mixes with OPC only have been exposed to high chloride ion intrusion, as being marked by significantly higher 45-day coefficient values at all w/c ratios. Meanwhile, incorporation of either slag or fly-ash as SCM has improved the corrosion resistance of the mixes with lower diffusion coefficients at any proportions. Despite of minor fluctuations in behavioural pattern, mixes with slag as SCM have yielded lower overall diffusion coefficients as compared to mixes with fly-ash corresponding to most of the water-cement ratios concerned during test period of 45 days. However, the contrast in performance of the binders has been more profound during a longer test period of 120 days. Considering a longer period of binder effect, diffusion coefficients of mixes without any SCM have improved significantly with time, although, still correspond to the highest corrosion proneness as compared to other mixes with SCM. However, there has been a definitive difference in corrosion behaviour of the binders at 120 days, with mixes including fly-ash as SCM yielding much lower diffusion coefficients as compared to mixes with slag at almost all of the w/c ratios considered. Evidently, the coefficient values have been reduced by more than 50% (compared to mixes with no SCM), except in lower water-cement ratios, when 20% of fly-ash has been used as SCM. However, drastic reduction in coefficient values by almost 75%, with respect to mixes with OPC only, has been achieved for a fly-ash replacement proportion of 40%. Meanwhile, inclusion of slag has moderately improved the diffusion coefficients of the mixes at most of the w/c ratios, with 40% of slag content exhibiting a similar performance as mixes with 20% of fly-ash.
+
+While evaluating the effect on compressive strength of the same mixes due to addition of different SCM, a distinct pattern
+
+![Figure 3: (a) Schematic diagram of test arrangement, (b) Rapid Migration Test setup, and (c) Formation of white precipitate of AgCl on concrete surface.](8e592c58b5074d79831ff650c2c636df_img.jpg)
+
+Figure 3 consists of three parts: (a) a schematic diagram of the test arrangement, (b) a photograph of the Rapid Migration Test setup, and (c) a photograph showing the formation of white precipitate of AgCl on the concrete surface.
+
+**(a) Schematic diagram of test arrangement:** This diagram illustrates the setup for the Rapid Migration Test. It shows a glass container filled with a 10% NaCl solution. A concrete sample is placed in the container, supported by a glass support and a steel mesh. An anode (steel rod) and a cathode (steel plate) are inserted into the concrete sample. The anode is surrounded by a rubber (tire) sleeve. The container is connected to a DC power source via connecting wires. The anolyte is a 0.3M NaOH solution, and the catholyte is a 10% NaCl solution.
+
+**(b) Rapid Migration Test setup:** This photograph shows the experimental setup. Several cylindrical concrete samples are placed in a glass container filled with a 10% NaCl solution. The samples are connected to a DC power source. The setup is placed on a laboratory bench.
+
+**(c) Formation of white precipitate of AgCl on concrete surface:** This photograph shows two halves of a concrete sample that have been cut open. The surface of the concrete is covered with a white, crystalline precipitate, which is identified as silver chloride (AgCl).
+
+Figure 3: (a) Schematic diagram of test arrangement, (b) Rapid Migration Test setup, and (c) Formation of white precipitate of AgCl on concrete surface.
+
+Fig. 3. (a) Schematic diagram of test arrangement (b) Rapid Migration Test setup and (c) Formation of white precipitate of AgCl on concrete surface.
+
+**Table 6**  
+Details of different parameters of Eqs. (1) and (2) [24].
+
+| Parameters            | Description                                                                          | Values for XS2                         |
+|-----------------------|--------------------------------------------------------------------------------------|----------------------------------------|
+| $C_{\text{crit}}$     | Critical chloride content [wt.-%/c]                                                  | 0.60                                   |
+| $C_0$                 | Initial chloride content of the concrete [wt.-%/c]                                   | 0.10                                   |
+| $C_{s,\Delta x}$      | Chloride content at a depth $\Delta x$ and a certain point of time $t$ [wt.-%/c]     | 2                                      |
+| $\Delta x$            | Depth of the convection zone [mm]                                                    | 10                                     |
+| $D_{\text{crm}(t_0)}$ | Apparent coefficient of chloride diffusion through concrete [mm <sup>2</sup> /years] | From RMT test as per NT Build 492 [34] |
+| $k_t$                 | Transfer parameter                                                                   | 1                                      |
+| $a$                   | Ageing exponent                                                                      | OPC: 0.30; Fly-Ash: 0.60; Slag: 0.45   |
+| $t_0$                 | Reference point of time [years]                                                      | 0.1233, 0.3288                         |
+| $b_e$                 | Regression variable [K]                                                              | 4800                                   |
+| $T_{\text{ref}}$      | Reference temperature [K]                                                            | 303                                    |
+| $T_{\text{real}}$     | Temperature of structural element or ambient air [K]                                 | 303                                    |
+
+has been prominent in the variation of strength values for different binders at both of the test durations. A general perception of strength values in the aforementioned figures depicts that mixes with no inclusion of SCM have achieved relatively higher
+
+compressive strength values in the mix domain considered. Accompanied by a moderate diffusion coefficient enhancement, mixes with 20% slag content have undergone minimal changes in compressive strength degradation with almost similar strength values as mixes with OPC only, particularly at low w/c ratios. Similar outcome has also been evident in previous studies by Ozyildirim and Halstead [40] and Aldea et al. [41]. Meanwhile, increasing the slag content to 40% has caused the strength values to deteriorate further. However, the maximum decrease in concrete strength has been evident in mixes with 40% of fly-ash at both durations in case of all the w/c ratios considered despite of the maximum improvement to diffusion coefficients. Hence, it signifies that use of fly-ash, instead of slag, enhances the corrosion resistance of concrete by a significant margin at the expense of loss of compressive strength which deteriorates further with an increase in fly-ash proportion. It has also been observed that the differences in compressive strength readings have been minimized at higher w/c ratio of 0.50. This is accountable to higher water content in the mixes which veils the beneficial effect of hydration by OPC clinker, thereby resulting in lower change in strength with time. The degradation in compressive strength has been more prominent with increasing slump ranges of the mixes, as being depicted in the upcoming sections. An overall consideration of both strength and diffusion coefficients for various mix parameters is essential to
+
+![Figure 4: Variation of Diffusion Coefficients and Compressive Strengths for different binder types corresponding to w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50. The figure consists of four subplots (a, b, c, d) showing Diffusion Coefficient (X 10^-12 m^2/s) and Compressive Strength (MPa) versus Binder Type. The legend indicates: Drcm (45 days) - red dashed line with diamond markers; Drcm (120 days) - green dashed line with circle markers; Strength, 28d - blue solid line with triangle markers; Strength, 120d - purple solid line with square markers.](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+**(a) w/c ratio 0.35**
+
+| Binder Type   | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (45d) | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (120d) | Strength, 28d (MPa) | Strength, 120d (MPa) |
+|---------------|---------------------------------------------------------------------|----------------------------------------------------------------------|---------------------|----------------------|
+| M6, C         | 10.5                                                                | 5.5                                                                  | 10.5                | 11.0                 |
+| M7, C-S (20)  | 11.5                                                                | 3.8                                                                  | 11.0                | 11.5                 |
+| M8, C-S (40)  | 10.0                                                                | 2.5                                                                  | 9.5                 | 11.0                 |
+| M9, C-F (20)  | 11.0                                                                | 3.8                                                                  | 10.0                | 11.0                 |
+| M10, C-F (40) | 3.5                                                                 | 1.0                                                                  | 9.0                 | 10.5                 |
+
+**(b) w/c ratio 0.40**
+
+| Binder Type   | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (45d) | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (120d) | Strength, 28d (MPa) | Strength, 120d (MPa) |
+|---------------|---------------------------------------------------------------------|----------------------------------------------------------------------|---------------------|----------------------|
+| M21, C        | 13.0                                                                | 6.5                                                                  | 9.0                 | 10.5                 |
+| M22, C-S (20) | 4.5                                                                 | 2.5                                                                  | 9.5                 | 10.0                 |
+| M23, C-S (40) | 4.5                                                                 | 2.0                                                                  | 9.0                 | 9.5                  |
+| M24, C-F (20) | 5.0                                                                 | 1.5                                                                  | 8.5                 | 9.0                  |
+| M25, C-F (40) | 4.5                                                                 | 1.0                                                                  | 8.0                 | 8.5                  |
+
+**(c) w/c ratio 0.45**
+
+| Binder Type   | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (45d) | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (120d) | Strength, 28d (MPa) | Strength, 120d (MPa) |
+|---------------|---------------------------------------------------------------------|----------------------------------------------------------------------|---------------------|----------------------|
+| M36, C        | 14.0                                                                | 7.0                                                                  | 8.5                 | 9.5                  |
+| M37, C-S (20) | 6.5                                                                 | 4.5                                                                  | 8.5                 | 9.0                  |
+| M38, C-S (40) | 4.5                                                                 | 3.5                                                                  | 7.5                 | 8.5                  |
+| M39, C-F (20) | 6.5                                                                 | 3.5                                                                  | 7.5                 | 8.5                  |
+| M40, C-F (40) | 4.5                                                                 | 1.5                                                                  | 7.0                 | 8.0                  |
+
+**(d) w/c ratio 0.50**
+
+| Binder Type   | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (45d) | Diffusion Coefficient (X 10 <sup>-12</sup> m <sup>2</sup> /s) (120d) | Strength, 28d (MPa) | Strength, 120d (MPa) |
+|---------------|---------------------------------------------------------------------|----------------------------------------------------------------------|---------------------|----------------------|
+| M51, C        | 15.0                                                                | 8.0                                                                  | 7.5                 | 8.0                  |
+| M52, C-S (20) | 6.5                                                                 | 3.0                                                                  | 7.0                 | 7.5                  |
+| M53, C-S (40) | 5.5                                                                 | 2.5                                                                  | 6.5                 | 7.0                  |
+| M54, C-F (20) | 7.5                                                                 | 2.5                                                                  | 6.5                 | 7.0                  |
+| M55, C-F (40) | 4.5                                                                 | 1.5                                                                  | 6.0                 | 6.5                  |
+
+Figure 4: Variation of Diffusion Coefficients and Compressive Strengths for different binder types corresponding to w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50. The figure consists of four subplots (a, b, c, d) showing Diffusion Coefficient (X 10^-12 m^2/s) and Compressive Strength (MPa) versus Binder Type. The legend indicates: Drcm (45 days) - red dashed line with diamond markers; Drcm (120 days) - green dashed line with circle markers; Strength, 28d - blue solid line with triangle markers; Strength, 120d - purple solid line with square markers.
+
+Fig. 4. Variation of Diffusion Coefficients and Compressive Strengths for different binder types corresponding to w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50.
+
+quantify and modify structural designs for strength to account for the compromise of strength in order to enrich serviceability of structures.
+
+The observed patterns in Fig. 4a to 4d depict some key features regarding the behaviour of different binder types on corrosion resistance of different concrete mixes. The decrease in diffusion coefficient values with an increase in SCM addition is accountable to silica content and finer particle sizes of both fly-ash [42] and slag [43–45] which results in enhanced pore refinement as compared to mixes with OPC only. The lower permeability, achieved through pore refinement, ensures a general increase in resistance towards chloride ion ingress and subsequent corrosion [6,22]. Contribution of such SCM in pore refinement and subsequent role in enhancing resistance against ion intrusion has also been previously observed in different researches [46–52]. Inclusion of fly-ash incorporates a significant quantity of silica (62.75%) into the concrete mixes, as obtained from X-Ray Fluorescence, which has resulted in increased long term pore refinement owing to its pozzolanic activity that caused conversion of Calcium Hydroxide (C-H) to Calcium Silicate Hydrate (C-S-H) gel in later age. This phenomenon has also been mentioned in the study by Chindasiriphan et al. [46]. The latter hydration product is usually denser and forms a continuous matrix by replacing the voids in between the cement grains [53]. The long term pore refinement has resulted in much lower diffusion coefficients for mixes with fly-ash at 120 days despite of lower corrosion resistivity as compared to slag at early time span. However, a higher content of CaO (48.59%) in mixes with slag has resulted in higher values of compressive strength of the mixes as compared to mixes with fly-ash as SCM. Due to higher content of CaO, mixes
+
+with slag has also demonstrated strength values which is sometimes equivalent to mixes with OPC only, particularly at lower w/c ratios. Contrarily, fly-ash, as SCM, has imparted an insignificant quantity of CaO in the mixes, thereby resulting in much lower compressive strength despite of higher corrosion resistance. The underlying reasoning behind the differential behaviour between mixes with different SCM is also evident at microscopic level, as obtained from Field Emission Scanning Electron Microscopy (SEM) images of the mixes in Fig. 5a to 5e.
+
+The SEM images conforms to the fact that an increased silica content of mixes with fly-ash has resulted in conversion of more Calcium Hydroxide (C-H) to Calcium Silicate Hydrate (C-S-H) which accounted for enhanced pore refinement and reduced permeability as compared to mixes with OPC or slag [46].
+
+### 4.2. Influence of target slump values on the variation of strength and diffusion coefficients
+
+Concrete mixes are often designed for desired workability which are specific for different construction practices, thereby opting towards different target slump values, generally with least concern for imposed durability concerns. Hence, the role of different types and proportions of binders in enhancing corrosion resistance has been evaluated for concrete mixes with all the target slump ranges within the ACI Mix Design guideline. Simultaneously, performance of each mix has been evaluated with measures of diffusion coefficients (DC) and compressive strength (CS) for different target slump values and w/c ratios, as represented in Fig. 6a to 6d. In this study, water content has been increased, instead of
+
+using admixture, to achieve higher target slump values for each cases of w/c ratio in order to analyse the effect of higher water addition on both strength and diffusion coefficients. Due to lack of any specific duration for determination of diffusion coefficients in design guidelines, the long term coefficient values (120 days) has been used in this analysis based on the distinct trend between performances of both binders.
+
+It is also noticeable that mixes with no SCM and 20% of either fly-ash or slag content have failed to attain corresponding target compressive strengths, particularly at higher w/c ratios, when the highest target slump range (150–175 mm) has been considered for improved workability, as mentioned previously in Table 5. Even though the highest resistance against chloride ion ingress has been achieved by inclusion of 40% of fly-ash, compressive strength achieved for such mixes have failed to reach the design strength at almost all of the slump ranges and w/c ratios considered in Table 5 and Fig. 2. A similar pattern is also prevalent in case of mixes with 40% of slag content for higher ranges of slump values targeted. However, the alarming concern for such compromise in compressive strength is more significant in case of conditions with higher w/c ratio and target slump values, as shown in Table 5 and Fig. 6. Although mixes with OPC only has almost achieved the
+
+target strength, there has been significant effect on strength due to SCM addition at such higher water content. This is being marked by the strength values obtained for mixes with any proportion of SCM which are lower than desired strength when highest slump of 150–175 mm has been considered for higher w/c ratios of 0.45 and 0.50. The considerable loss of strength at higher w/c ratios is attributable to lower proportion of late product C-S-H within the concrete matrix [43]. Meanwhile, there are no specific analyses available to infer quantitatively the associated strength deviation from target values corresponding to different types and proportions of binders and various mix parameters. Hence, the trends in Fig. 6 can be utilized to quantify the extent of compressive strength loss to be anticipated while incorporating reduction in diffusion coefficients through using different binders for particular mix parameters.
+
+### 4.3. Effect of different binder types on time to initiate corrosion for different mixes
+
+The main aim of this research endeavour has been to evaluate the influence of various binder types and proportions on Corrosion Initiation Time (CIT) of various mixes targeted for certain mix
+
+![Figure 5: FESEM images of concrete samples. (a) OPC only, (b) 20% slag, (c) 40% slag, (d) 20% fly-ash, and (e) 40% fly-ash as binder. Each image shows the microstructure with labels for C-S-H and C-H phases.](f01b22e5bb303653828200595aece414_img.jpg)
+
+Figure 5 consists of five FESEM images labeled (a) through (e). Each image shows a different concrete mix at 30,000x magnification. The images are annotated with yellow arrows pointing to specific phases: 'C-S-H' (Calcium Silicate Hydrate) and 'C-H' (Calcium Hydroxide). (a) OPC only shows a relatively uniform distribution of C-S-H and C-H. (b) 20% slag shows a higher proportion of C-S-H. (c) 40% slag shows a very dense and continuous network of C-S-H. (d) 20% fly-ash shows a mix of C-S-H and C-H. (e) 40% fly-ash shows a high proportion of C-S-H, similar to the slag mixes. All images include technical data at the bottom: X 30,000, 5.0kV, SEI, 100nm GCE-BUET, SEM, WD 7.1mm.
+
+Figure 5: FESEM images of concrete samples. (a) OPC only, (b) 20% slag, (c) 40% slag, (d) 20% fly-ash, and (e) 40% fly-ash as binder. Each image shows the microstructure with labels for C-S-H and C-H phases.
+
+Fig. 5. FESEM images of concrete samples made with (a) OPC only, (b) 20% slag, (c) 40% slag, (d) 20% fly-ash and (e) 40% fly-ash as binder.
+
+![Figure 6: Four subplots (a, b, c, d) showing the effect of target slump variation on diffusion coefficients (Drem) and compressive strength for different SCM mixtures. The x-axis represents Slump (25-50mm, 75-100mm, 150-175mm). The left y-axis is Drem (x10^-12 m^2/s) and the right y-axis is Compressive Strength (MPa).](91be14371a97fb5ce9eeb29ae18d07c3_img.jpg)
+
+Figure 6 consists of four subplots (a, b, c, d) showing the effect of target slump variation on diffusion coefficients ( $D_{rem}$ ) and compressive strength for different SCM mixtures. The x-axis represents Slump (25-50mm, 75-100mm, 150-175mm). The left y-axis is  $D_{rem}$  ( $\times 10^{-12} \text{ m}^2/\text{s}$ ) and the right y-axis is Compressive Strength (MPa). The legend identifies the following mixtures:
+
+- C-DC (solid line, circle)
+- C-CS (dashed line, circle)
+- C-FA(20)-DC (solid line, triangle)
+- C-FA(20)-CS (dashed line, triangle)
+- C-FA(40)-DC (solid line, diamond)
+- C-FA(40)-CS (dashed line, diamond)
+- C-S(20)-DC (solid line, plus)
+- C-S(20)-CS (dashed line, plus)
+- C-S(40)-DC (solid line, cross)
+- C-S(40)-CS (dashed line, cross)
+
+In all subplots,  $D_{rem}$  generally decreases and Compressive Strength generally increases as slump increases. The w/c ratio for each subplot is: (a) 0.35, (b) 0.40, (c) 0.45, and (d) 0.50.
+
+Figure 6: Four subplots (a, b, c, d) showing the effect of target slump variation on diffusion coefficients (Drem) and compressive strength for different SCM mixtures. The x-axis represents Slump (25-50mm, 75-100mm, 150-175mm). The left y-axis is Drem (x10^-12 m^2/s) and the right y-axis is Compressive Strength (MPa).
+
+**Fig. 6.** Effect of target slump variation on diffusion coefficients and compressive strength with different SCM corresponding to w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50.
+
+design requirements of strength and workability. Hence, the 120th day diffusion coefficient values for each mixes have been utilized in determining Corrosion Initiation time as a measure of the probable service life before being subjected to corrosion degradation. One of the significant design parameters which affect the CIT values of RC structures is cover values which usually varies around 75 mm for RC structures in extreme weather condition, as per local construction codes [54]. However, lower cover values are quite common due to lack of proper awareness and supervision. Hence, the variation of CIT values for use of different binder types has been analysed for a wide range of commonly used cover values (37.5 mm, 50 mm, 62.5 mm and 75 mm) and is being represented for the minimum (37.5 mm) and maximum (75 mm) cover values in Figs. 7 and 8, respectively. Moreover, the effect on CIT values has been evaluated for entire slump ranges and w/c ratios to include the influence of different mix parameters in the analysis.
+
+A decrease in CIT values with an increase in slump values in most of the mixes reassures the fact that an increase in target slump value results in higher water content for a particular w/c ratio which leads to an increased chloride ion ingress and lower CIT values in RC structures. Considering the effect of different binders in enhancing corrosion resistance, it is evident from both of the aforementioned figures that use of mixes with no SCM would expose the RC structures to alarmingly low service life before initiation of corrosion degradation in marine environment. This is marked by CIT values of lower than 10 years in all of the mixes and as low as 1.7 years in mixes with higher slump values and
+
+w/c ratio at minimum cover value of 37.5 mm. Nevertheless, use of higher cover of 75 mm has also failed to elevate the CIT values of the mixes to beyond 50 years even with minimum slump and w/c ratio. Although, inclusion of 20% slag content has caused the CIT values to increase marginally, value of at least 10 years could still not be attained for use of minimum cover at any mix parameters. The same has been true for 40% of slag content except for mixes with lowest w/c ratio (0.40) and highest slump range (150–175 mm) when CIT values of slightly greater than 10 years have been attained. However, doubling the cover used (75 mm) for mixes with 20% slag content has increased the CIT values to more than 50 years in most of the cases along with values of more than 100 years in case of mixes with lowest w/c ratio. Meanwhile, in case of 40% slag, most of the mixes have been able to attain CIT values of greater than 100 years except while using a higher slump range (150–175 mm) in mixes with w/c ratio of greater than 0.35.
+
+Utilization of fly-ash has resulted in notable enhancement of CIT values at any degree of workability considered. It has been observed that it is possible to restrict the time to induce corrosion degradation by more than 100 years along with 200 years in some cases when fly-ash content of 20% has been used in the mixes. The only alteration to the pattern is prevalent in case of higher w/c ratios and higher slump values in particular, where CIT values have been dropped to below 50 years in case of highest targeted slump range. Meanwhile, the most prominent resistance against corrosion degradation has been evident in case of 40% of fly-ash where the CIT values have undergone prolific increase which signifies
+
+![Figure 7: Four bar charts (a, b, c, d) showing Corrosion Initiation Time (years) on a logarithmic y-axis (1.0 to 10000.0) versus Binder Type (C, C-S(20), C-S(40), C-FA(20), C-FA(40)). Each chart represents a different w/c ratio: (a) 0.35, (b) 0.40, (c) 0.45, and (d) 0.50. The legend indicates three slump ranges: 25-50 mm (diagonal lines), 75-100 mm (horizontal lines), and 150-175 mm (solid grey).](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 7 consists of four subplots (a, b, c, d) showing Corrosion Initiation Time (years) on a logarithmic y-axis (1.0 to 10000.0) versus Binder Type (C, C-S(20), C-S(40), C-FA(20), C-FA(40)). The legend indicates three slump ranges: 25-50 mm (diagonal lines), 75-100 mm (horizontal lines), and 150-175 mm (solid grey). The w/c ratios are (a) 0.35, (b) 0.40, (c) 0.45, and (d) 0.50. The charts show that corrosion initiation time generally increases with higher w/c ratios and decreases with higher binder content of fly ash (FA).
+
+Figure 7: Four bar charts (a, b, c, d) showing Corrosion Initiation Time (years) on a logarithmic y-axis (1.0 to 10000.0) versus Binder Type (C, C-S(20), C-S(40), C-FA(20), C-FA(40)). Each chart represents a different w/c ratio: (a) 0.35, (b) 0.40, (c) 0.45, and (d) 0.50. The legend indicates three slump ranges: 25-50 mm (diagonal lines), 75-100 mm (horizontal lines), and 150-175 mm (solid grey).
+
+**Fig. 7.** Variation of Corrosion Initiation Time with binder types for mixes with various mix parameters including different slump ranges and w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50 for concrete cover of 37.5 mm.
+
+![Figure 8: Four bar charts (a, b, c, d) showing Corrosion Initiation Time (years) on a logarithmic y-axis (1.0 to 1000000.0) versus Binder Type (C, C-S(20), C-S(40), C-FA(20), C-FA(40)). Each chart represents a different w/c ratio: (a) 0.35, (b) 0.40, (c) 0.45, and (d) 0.50. The legend indicates three slump ranges: 25-50 mm (diagonal lines), 75-100 mm (horizontal lines), and 150-175 mm (solid grey).](6b32b7b928d34eeccb15c29cdf9d2cb3_img.jpg)
+
+Figure 8 consists of four subplots (a, b, c, d) showing Corrosion Initiation Time (years) on a logarithmic y-axis (1.0 to 1000000.0) versus Binder Type (C, C-S(20), C-S(40), C-FA(20), C-FA(40)). The legend indicates three slump ranges: 25-50 mm (diagonal lines), 75-100 mm (horizontal lines), and 150-175 mm (solid grey). The w/c ratios are (a) 0.35, (b) 0.40, (c) 0.45, and (d) 0.50. The charts show that corrosion initiation time generally increases with higher w/c ratios and decreases with higher binder content of fly ash (FA), similar to Figure 7 but with a much higher y-axis scale.
+
+Figure 8: Four bar charts (a, b, c, d) showing Corrosion Initiation Time (years) on a logarithmic y-axis (1.0 to 1000000.0) versus Binder Type (C, C-S(20), C-S(40), C-FA(20), C-FA(40)). Each chart represents a different w/c ratio: (a) 0.35, (b) 0.40, (c) 0.45, and (d) 0.50. The legend indicates three slump ranges: 25-50 mm (diagonal lines), 75-100 mm (horizontal lines), and 150-175 mm (solid grey).
+
+**Fig. 8.** Variation of Corrosion Initiation Time with binder types for mixes with various mix parameters including different slump ranges and w/c ratio of (a) 0.35, (b) 0.40, (c) 0.45 and (d) 0.50 for concrete cover of 75 mm.
+
+negligible threat to the marine RC structures towards any chloride induced corrosion damages during their service lives. However, despite the highest level of corrosion resistance, mixes with 40% fly-ash content have shown the maximum decline in compressive strength in previous sections. This urges the necessity of considering both the effects on delaying CIT values and reduction in compressive strength in tandem while selecting appropriate binder type for mixes with particular mix parameters.
+
+### 4.4. Generalized graphs for binder selection based on CIT and design parameters
+
+This study has been oriented towards developing tentative guidelines for practicing engineers to tailor concrete mix designs with appropriate binders and different mix parameters (w/c ratio, target slump value, cover, etc) based on a target corrosion initiation time and compressive strength in marine environment. In this regard, the overall outcomes of the research have been organized in developing generalized graphs, as represented in Fig. 9 to Fig. 12.
+
+Each of the generalized graphs illustrates and quantifies the variation of both Corrosion Initiation Time and compressive strength of concrete for different types and proportions of SCM corresponding to a range of w/c ratios and target slump values. The effect of a wide range of cover values (37.5 mm, 50 mm, 62.5 mm and 75 mm) has also been incorporated for each concrete mix with an aim to aid in selecting the optimum cover value for different binders and mix parameters. Being more stable and representative of an evident distinct pattern, CIT values based on 120th day diffusion coefficients have been used as measures of corrosion susceptibility of concrete mixes. As indicators of strength requirements of the mixes, both 28th day and 120th day compressive strength values have been included in each of the generalized graphs.
+
+Based on evaluation of the developed generalized curves, it is evident that a significant shift in corrosion performance is achievable through change in binder type and concrete cover for a set of selected mix parameters. Meanwhile, it is also of great concern that the strength requirements of the mixes are not compromised which urges towards effective optimization through simultaneous evaluation of both CIT and strength values from the generalized graphs. Evidently, it has been observed that mixes with no SCM has failed to achieve a considerable degree of CIT values even at maximum concrete cover of 75 mm despite of ensuring highest strengths in most of the cases. Similarly, mixes with maximum of fly-ash (40%) as SCM has yielded significantly higher CIT values at the expense of compromising the achieved compressive strength at both of the durations (28 days and 120 days) considered. Meanwhile, use of slag as SCM resulted in a moderate overall performance in terms of both CIT and strength values. It has also been observed that for higher w/c ratios and slump values to ensure higher workable mixes, higher ranges of cover values becomes indispensable to ensure target CIT values of RC structures which is, however, less concerning for lower w/c ratios and slump values for higher contents of SCM. Hence, the developed generalized graphs would be of immense potential in selecting the ideal binder and mix parameters to maintain an optimum balance between the corrosion resistance and strength achieved by a designed concrete mix.
+
+As tentative implication of the generalized graphs, for example, for target strength of 35 MPa and probable corrosion resistance for 100 years, a practicing engineer can optimize the selection of ideal SCM and cover values for each w/c ratio from the developed graphs. For a w/c ratio of 0.50, it can be inferred from Fig. 12 that workability needs to be compromised in order to achieve the target strength as no mixes has been able to achieve 35 MPa at a target slump range of 150–175 mm in Fig. 12 (c). Hence, lower w/c ratios
+
+![Figure 9: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.35. The figure consists of three sub-graphs (a), (b), and (c) showing Compressive Strength (MPa) on the left y-axis (0 to 70) and Corrosion Initiation Time (Years) on the right y-axis (1 to 100) against Binder Type on the x-axis. Sub-graph (a) shows mixes with 25–50 mm cover, (b) shows 75–100 mm cover, and (c) shows 125–150 mm cover. The legend indicates: Comp. Strength (28d) (green line with circles), Comp. Strength (120d) (red line with circles), Cover 37.5 mm (black line with triangles), Cover 50 mm (black line with diamonds), Cover 62.5 mm (black line with crosses), and Cover 75 mm (black line with squares).](0ac183e926716c7de215c87c38e61dbc_img.jpg)
+
+Figure 9: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.35. The figure consists of three sub-graphs (a), (b), and (c) showing Compressive Strength (MPa) on the left y-axis (0 to 70) and Corrosion Initiation Time (Years) on the right y-axis (1 to 100) against Binder Type on the x-axis. Sub-graph (a) shows mixes with 25–50 mm cover, (b) shows 75–100 mm cover, and (c) shows 125–150 mm cover. The legend indicates: Comp. Strength (28d) (green line with circles), Comp. Strength (120d) (red line with circles), Cover 37.5 mm (black line with triangles), Cover 50 mm (black line with diamonds), Cover 62.5 mm (black line with crosses), and Cover 75 mm (black line with squares).
+
+Fig. 9. Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.35; (a) 25–50 mm, (b) 75–100 mm (c) 125–150 mm.
+
+shall be opted in order to achieve higher workability. It is also noted that although mixes with OPC only and 20% slag has been able to achieve the desired target strength, adequate corrosion resistance cannot be achieved for any cover values and slump ranges considered at w/c ratio of 0.50. Similarly, use of 40% of slag has achieved a strength range above 30 MPa at slump values of 25–50 mm (Fig. 12a) and 75–100 mm (Fig. 12b), but has been able to achieve corrosion resistance of 100 years at cover values of 62.5 mm and 75 mm for the slump ranges, respectively. Hence, lower slump ranges shall also be considered in cases of cover restrictions when use of slag is considered as an option. Meanwhile, use of 20% fly-ash as SCM along with 50 mm cover has been
+
+![Figure 10: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.40. The figure consists of three subplots (a), (b), and (c). Each subplot shows Compressive Strength (MPa) on the left y-axis (0 to 60) and Corrosion Initiation Time (Years) on the right y-axis (1 to 100) against Binder Type on the x-axis. The legend indicates: Comp. Strength (28d) (green line with circles), Comp. Strength (120d) (red line with diamonds), Cover 37.5 mm (black line with triangles), Cover 50 mm (black line with diamonds), Cover 62.5 mm (black line with crosses), and Cover 75 mm (black line with squares).](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+Figure 10 consists of three subplots (a), (b), and (c) showing the effect of binder type on compressive strength and corrosion initiation time (CIT) for mixes with a w/c ratio of 0.40. The left y-axis represents Compressive Strength (MPa) from 0 to 60, and the right y-axis represents Corrosion Initiation Time (Years) on a logarithmic scale from 1 to 100. The x-axis represents Binder Type. The legend indicates: Comp. Strength (28d) (green line with circles), Comp. Strength (120d) (red line with diamonds), Cover 37.5 mm (black line with triangles), Cover 50 mm (black line with diamonds), Cover 62.5 mm (black line with crosses), and Cover 75 mm (black line with squares).
+
+Figure 10: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.40. The figure consists of three subplots (a), (b), and (c). Each subplot shows Compressive Strength (MPa) on the left y-axis (0 to 60) and Corrosion Initiation Time (Years) on the right y-axis (1 to 100) against Binder Type on the x-axis. The legend indicates: Comp. Strength (28d) (green line with circles), Comp. Strength (120d) (red line with diamonds), Cover 37.5 mm (black line with triangles), Cover 50 mm (black line with diamonds), Cover 62.5 mm (black line with crosses), and Cover 75 mm (black line with squares).
+
+**Fig. 10.** Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.40; (a) 25–50 mm, (b) 75–100 mm (c) 125–150 mm.
+
+![Figure 11: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.45. The figure consists of three subplots (a), (b), and (c). Each subplot shows Compressive Strength (MPa) on the left y-axis (0 to 60) and Corrosion Initiation Time (Years) on the right y-axis (1 to 100) against Binder Type on the x-axis. The legend is the same as in Figure 10.](252ea48d02dce93965b91746fb376f35_img.jpg)
+
+Figure 11 consists of three subplots (a), (b), and (c) showing the effect of binder type on compressive strength and corrosion initiation time (CIT) for mixes with a w/c ratio of 0.45. The axes and legend are the same as in Figure 10.
+
+Figure 11: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.45. The figure consists of three subplots (a), (b), and (c). Each subplot shows Compressive Strength (MPa) on the left y-axis (0 to 60) and Corrosion Initiation Time (Years) on the right y-axis (1 to 100) against Binder Type on the x-axis. The legend is the same as in Figure 10.
+
+**Fig. 11.** Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.45; (a) 25–50 mm, (b) 75–100 mm (c) 125–150 mm.
+
+able to fulfil both strength and durability considerations at both slump ranges of 75–100 mm and 150–175 mm. However, although 40% of fly-ash has ensured the highest corrosion resistance at any cover value used, it failed to meet the strength requirements at w/c ratio of 0.50. Hence, it also signifies that lower w/c ratio and slump value shall be considered if durability is the major concern over strength requirements in extreme marine environment. Based on an overall evaluation, the developed generalized graphs can be used as general directives to comprehend a quantitative comparison between the performances of different binder types for
+
+different mix design parameters in terms of probable service life. Specifically, for example, any practitioner can opt between various options of convenient w/c ratios and workability range to evaluate the attained balance between required strength and service in order to ensure sustainable design construction. Similar graphs can be developed by performing more rigorous analysis on wider range of concrete mixes, including the effect of chemical admixtures, which can further be incorporated in national codes or guidelines to ensure desired serviceability in marine conditions.
+
+![Figure 12: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.50. The figure consists of three subplots (a), (b), and (c), each showing Compressive Strength (MPa) on the left y-axis and Corrosion Initiation Time (Years) on a logarithmic right y-axis. The x-axis for all plots is Binder Type. A legend at the bottom indicates: Comp. Strength (28d) (green line with circles), Comp. Strength (120d) (red line with diamonds), Cover 50 mm (black dashed line with squares), Cover 62.5 mm (black dashed line with crosses), Cover 75 mm (black dotted line with squares), and Cover 37.5 mm (black solid line with triangles).](b05a8a3551db31147979064952179990_img.jpg)
+
+Figure 12 consists of three subplots (a), (b), and (c) showing the effect of binder type on compressive strength and corrosion initiation time (CIT) for mixes with different target slump and w/c ratio of 0.50. The left y-axis represents Compressive Strength (MPa) and the right y-axis represents Corrosion Initiation Time (Years) on a logarithmic scale. The x-axis represents Binder Type.
+
+**Legend:**
+
+- Comp. Strength (28d): Green line with circles
+- Comp. Strength (120d): Red line with diamonds
+- Cover 50 mm: Black dashed line with squares
+- Cover 62.5 mm: Black dashed line with crosses
+- Cover 75 mm: Black dotted line with squares
+- Cover 37.5 mm: Black solid line with triangles
+
+**(a) 25–50 mm slump:** Binder types M46, C; M47, C-S(20); M48, C-S(40); M49, C-F(20); M50, C-F(40). Compressive strength ranges from 30 to 55 MPa. CIT ranges from 1 to 100 years.
+
+**(b) 75–100 mm slump:** Binder types M51, C; M52, C-S(20); M53, C-S(40); M54, C-F(20); M55, C-F(40). Compressive strength ranges from 30 to 55 MPa. CIT ranges from 1 to 100 years.
+
+**(c) 125–150 mm slump:** Binder types M56, C; M57, C-S(20); M58, C-S(40); M59, C-F(20); M60, C-F(40). Compressive strength ranges from 30 to 55 MPa. CIT ranges from 1 to 100 years.
+
+Figure 12: Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.50. The figure consists of three subplots (a), (b), and (c), each showing Compressive Strength (MPa) on the left y-axis and Corrosion Initiation Time (Years) on a logarithmic right y-axis. The x-axis for all plots is Binder Type. A legend at the bottom indicates: Comp. Strength (28d) (green line with circles), Comp. Strength (120d) (red line with diamonds), Cover 50 mm (black dashed line with squares), Cover 62.5 mm (black dashed line with crosses), Cover 75 mm (black dotted line with squares), and Cover 37.5 mm (black solid line with triangles).
+
+**Fig. 12.** Effect of binder type on Compressive strength and CIT values for mixes with different target slump and w/c ratio of 0.50; (a) 25–50 mm, (b) 75–100 mm (c) 125–150 mm.
+
+## 5. Conclusions
+
+The prime objective of this research work has been to infer the effect of different types and proportions of SCM (fly-ash and slag) addition on corrosion proneness of concrete mixes along with simultaneous evaluation of mix-design targets such as compressive strength and workability in marine environment. The study has also aimed at developing generalized guidelines to act as basis for tentative determination of corrosion proneness and strength achievement corresponding to particular sets of preferred mix
+
+design parameters. Based on the obtained outcomes, the following conclusions can be drawn:
+
+- Based on a comparative evaluation between different binders, concrete mixes with no SCM are subjected to highest corrosion vulnerability with highest chloride diffusion coefficients. However, use of higher quantities of fly-ash has resulted in highest resistance against chloride diffusion among different binders used.
+- The effect of different binders on compressive strength of concrete portrays a contrasting pattern to the effect on corrosion resistance. Despite of highest resistance against chloride ingress, mixes with highest fly-ash content has been accompanied by compressive strength values which are lower than target design strength by as much as 50% in case of high water content.
+- The highest corrosion resistance of mixes with 40% fly-ash content is accountable to pozzolanic reaction of higher silica content as being evident from X-Ray Fluorescence results. This is also evident from relative larger amount of C-S-H formation in SEM images of corresponding samples which has resulted in pore refinement and subsequent lower diffusion coefficients.
+- Choice of target slump value for desired workability has significant effect on binder performance along with the considered w/c ratio. Effect of SCM usage on compressive strength is usually more drastic at high water content, characterized by higher w/c ratios and higher slump values.
+- Despite being a considerable determinant of Corrosion Initiation Time (CIT) values, the effect of increasing concrete cover as means of increasing corrosion resistance becomes less significant at higher w/c ratios and slump ranges. This is clearly evident for mixes with OPC only by CIT values of lower than 25 years in most of the cases regardless of the cover used.
+- A range of generalized graphs has been developed with variation of both CIT and strength values for different types and proportions of binders corresponding to entire range of w/c ratios, slump ranges and cover values considered. The developed graphs would aid practicing engineers to ensure an optimum balance between desired CIT values and strength requirement through proper selection of ideal SCM and mix design parameters.
+
+A major requisite of this research work has been to develop a quantitative basis for selection of optimum binder in concrete mix design with an aim to enhance corrosion resistance by considering CIT and strength values for different mix design parameters. Similar graphs can also be developed for mixes, specific for different construction domains, after incorporating further comprehensive studies and shall be adopted in the national codes and guidelines. This will ensure sustainable infrastructural development in marine environment while safeguarding the durability concerns of RC structures.
+
+## CRediT authorship contribution statement
+
+**Bayezid Baten:** Conceptualization, Methodology, Formal analysis, Investigation, Data curation, Writing - original draft, Visualization. **Tanvir Manzur:** Conceptualization, Methodology, Resources, Writing - review & editing, Visualization, Supervision, Project administration. **Ishtiaque Ahmed:** Writing - review & editing, Supervision.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Acknowledgements
+
+The authors would like to acknowledge the assistance of the staffs from Concrete Laboratory of Department of Civil Engineering, Bangladesh University of Engineering and Technology (BUET) for their cooperation. The authors also acknowledge the support of Department of Glass and Ceramic Engineering, BUET for SEM images used in this study. This work was supported by the Committee for Advanced Studies and Research (CASR), BUET.
+
+## References
+
+- [1] ACI 211, Standard Practice for Selecting Proportions for Normal Heavyweight, and Mass Concrete, American Concrete Institute, Michigan, 1991.
+- [2] S. Afroz, F. Rahman, S. Ifat, T. Manzur, Sorptivity and strength characteristics of commonly used concrete mixes of Bangladesh, International Conference on Recent Innovation in Civil Engineering for Sustainable Development (IICSD), 2015.
+- [3] T. Manzur, B. Baten, M.J. Hasan, H. Akter, A. Tahsin, K.M.A. Hossain, Corrosion behavior of concrete mixes with Masonry chips as coarse aggregate, *Construct. Build. Mater.* 185 (2018) 20–29.
+- [4] Y. Zhou, B. Gencturk, K. Willam, A. Attar, Carbonation-induced and chloride-induced corrosion in reinforced concrete structures, *J. Mater. Civ. Eng.* 27 (9) (2015).
+- [5] P.K. Mehta, B.C. Gerwick, Cracking-corrosion interaction in concrete exposed to marine environment, *Concr. Int.* 4 (10) (1982) 45–51.
+- [6] S. Real, J.A. Bogas, B. Ferrer, Service life of reinforced structural lightweight aggregate concrete under chloride induced corrosion, *Mater. Struc.* 50 (101) (2017) 1–17.
+- [7] S.E. Chidiac, M. Shafikhani, Phenomenological model for quantifying concrete chloride diffusion coefficient, *J. Const. Build. Mater.* 224 (2019) 773–784.
+- [8] Y. Hongfa, T. Yongshan, F. Taotao, Study of temporal change in chloride diffusion coefficient of concrete, *ACI Mater. J.* 116 (1) (2019) 103–112.
+- [9] P. Faustino, C. Chastre, A. Nunes, A. Brás, Lifetime modelling of chloride-induced corrosion in concrete structures with Portland and blended cements, *Struct. Infrastruct. Eng.* (2016).
+- [10] A. Petcherdchoo, Probability-based sensitivity of service life of chloride-attacked concrete structures with multiple cover concrete repairs, *Adv. Civil Eng.* (2018) 1–17, 4525646.
+- [11] M.I. Khan, Permeation of high performance concrete, *J. Mater. Civ. Eng.* 15 (1) (2003) 84–96.
+- [12] A.T.M. Masum, T. Manzur, Delaying time to corrosion initiation in concrete using brick aggregate as internal curing medium under adverse curing conditions, *J. Const. Build. Mater.* 228 (2019) 116772.
+- [13] T. Manzur, M.J. Hasan, B. Baten, T. Torsha, M.F.A. Khan, K.M.A. Hossain, Significance of service life based concrete mix design in marine environment, 7th International Conference on Engineering Mechanics & Materials by CSCE, Laval Greater Montreal) Canada, 2019.
+- [14] T. Manzur, B. Baten, M.J. Hasan, B. Bose, Application of corrosion potential as a tool to assess sustainability of indigenous concrete mixes in Bangladesh, International Conference on Sustainable Infrastructure (ASCE) 2017, New York, USA, 2017.
+- [15] M.J. Hasan, Service Life Prediction for Common Concrete Mixes Using Chloride Diffusion Coefficients M.Sc. Thesis, Department of Civil Engineering, Bangladesh University of Engineering and Technology, Dhaka, 2018.
+- [16] S. Mahmud, Optimum Proportion of Supplementary Cementitious Materials to Produce Blended Cement Under Tannery Wastewater M.Sc. Thesis, Department of Civil Engineering, Bangladesh University of Engineering and Technology, Dhaka, 2018.
+- [17] T. Torsha, F.A. Khan, M.J. Hasan, R. Mutsuddy, T. Manzur, Tentative design life of reinforced concrete structures: bangladesh perspective, Proceedings of International Conference on Disaster Risk Management, Dhaka, Bangladesh, 2019.
+- [18] V.T.H. Chu, What is the advantage of using ggbs as replacement of cement in concrete, A self learning manual – mastering different fields of civil engineering works, 2017.
+- [19] S. Samad, A. Shah, Role of binary cement including Supplementary Cementitious Material (SCM), in production of environmentally sustainable concrete: A critical review, *Int. J. Sustainable Built Environ.* 6 (2017) 663–674.
+- [20] P.V. Sivapullaiah, A.A.B. Moghal, Role of gypsum in the strength development of fly ashes with lime, *J. Mater. Civ. Eng.* 23 (2) (2011) 197–206.
+- [21] S.U. Khan, M.F. Nuruddin, T. Ayub, N. Shafiq, Effects of different mineral admixtures on the properties of fresh concrete, *Sci. World J.* 986567 (2014).
+- [22] V. Elmarkova, P. Spiesz, H.J.J. Brouwers, Determination of the chloride diffusion coefficient in blended cement mortars, *Cem. Concr. Res.* 78 (2015) 190–199.
+- [23] Climate Resilient Concrete Structures in Marine Environment of Bangladesh, Condition Survey Report, Mott MacDonald Ltd., BAN2077A, 2016.
+- [24] F.I.B. Bulletin, 34, model code for service life design, Fib, Lausanne (2006).
+- [25] ASTM C204, Standard Test Methods for Fineness of Hydraulic Cement by Air-Permeability Apparatus, American Society for Testing and Materials, 2018.
+- [26] ASTM C150, Standard Specification for Portland cement, American Society for Testing and Materials, 2009.
+- [27] P.K. Mehta, SP 079: Fly Ash, Silica Fume, Slag and Other Mineral By-Products in Concrete, American Concrete Institute, Detroit, 1983, pp. 1–35.
+- [28] ASTM C127, Standard test method for Density, Relative Density (Specific Gravity) and Absorption of Coarse Aggregate, American Society for Testing and Materials, 2007.
+- [29] ASTM C128, Standard test method for Density, Relative Density (Specific Gravity) and Absorption of Fine Aggregate, American Society for Testing and Materials, 2009.
+- [30] ASTM C29, Standard Test Method for Bulk Density (“Unit Weight”) and Voids in Aggregate, American Society for Testing and Materials, 2009.
+- [31] Park Street, 812–110, Testing aggregates: Methods for determination of aggregate crushing value (ACV), British Standards Institutions, London W1A 2BS, 1990.
+- [32] ASTM C131, Standard Test Method for Resistance to Degradation of Small-Size Coarse Aggregate by Abrasion and Impact in the Los Angeles Machine, American Society for Testing and Materials, 2003.
+- [33] ASTM C.143/C143M, Standard Test Method for Slump of Hydraulic-Cement Concrete, American Society for Testing and Materials, 2015.
+- [34] ASTM C39 – 14a, Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens, American Society for Testing and Materials, 2014.
+- [35] NT BUILD 492, Concrete, Mortar and Cement Based Repair Materials: Chloride Migration Coefficient from Non-Steady State Migration Experiments.” NORDTEST, Finland, 1999.
+- [36] X. Wang, M. Nguyen, M. G. Stewart, M. Syme, A. Leitch, Analysis of Climate Change Impacts on the Deterioration of Concrete Infrastructure – Part 1: Mechanisms, Practices, Modelling and Simulations – A review. CSIRO, 2010, Canberra.
+- [37] S. Mindess, J.R. Young, D. Darwin, Concrete, Pearson Prentice Hall, New Jersey, 2003, p. 495.
+- [38] M. Moreno, W. Morris, M.G. Alvarez, G.S. Duffo, Corrosion of reinforcing steel in simulated concrete pore solutions—Effect of carbonation and chloride content, *Corros. Sci.* 46 (11) (2004) 2681–2699.
+- [39] DuraCrete, Modelling of Degradation, DuraCrete – Probabilistic Performance based Durability Design of Concrete Structures, EU – BriteEuRam III, Contract BRPR-CT95-0132, Project BE95-1347/R4-5,1998.
+- [40] C. Ozyildirim, W. Halstead, Resistance to chloride ion penetration of concrete containing fly ash, silica fume, or slag, Permeability Concr. ACI SP 108-3 (1988) 35–61.
+- [41] C.M. Aldeaa, F.Y. Youngb, K. Wang, S.P. Saha, Effects of curing conditions on properties of concrete using slag replacement, *Cem. Concr. Res.* 30 (2000) 465–472.
+- [42] J.B. Newman, Advanced Concrete Technology: Constituent Materials, Butterworth-Heinemann, 2003.
+- [43] P. Duan, Z. Shui, W. Chen, C. Shen, Effects of metakaolin, silica fume and slag on pore structure, interfacial transition zone and compressive strength of concrete, *J. Const. Build. Mater.* 44 (2013) 1–6.
+- [44] R.D. Hooton, Canadian use of ground granulated blast-furnace slag as a supplementary cementing material for enhanced performance of concrete, *Can. J. Civ. Eng.* 27 (4) (2000) 754–760.
+- [45] E. Ozbay, M. Erdemir, H.I. Durmus, Utilization and Efficiency of ground granulated blast furnace slag on concrete properties- A Review, *J. Const. Build. Mater.* 105 (2016) 423–434.
+- [46] P. Chindasiriphan, H. Yokota, P. Pimpikan, Effect of fly ash and superabsorbent polymer on concrete self-healing ability, *J. Const. Build. Mater.* 233 (2020) 116975.
+- [47] P. Termkhajornkit, T. Nawa, Y. Yamashiro, T. Saito, Self Healing ability of fly ash-cement systems, *Cem. Concr. Res.* 77 (2015) 26–35.
+- [48] M. Thomas, Optimizing the Use of Fly Ash in Concrete, in Portl, Cem. Assoc. (2007).
+- [49] M.D.A. Thomas, The effect of curing on the hydration and pore structure of hardened cement paste containing pulverized-fuel ash, *Adv. Cement Res.* 2 (8) (1989) 181–188.
+- [50] M.D.A. Thomas, M.L. Wilson, Supplementary Cementing Materials for Use in Concrete, CD038, PCA, Skokie, IL, 2002.
+- [51] B.K. Marsh, R.L. Day, D.G. Bonner, Pore structure characteristics affecting the permeability of cement paste containing fly ash, *Cem. Concr. Res.* 15 (1985) 1027–1038.
+- [52] S. Chandrakumar, Bendapudi, P. Saha, Contribution of fly ash to the properties of mortar and concrete, *Int. J. Earth Sci. Eng.* 04 (06 SPL) (2011) 1017–1023. ISSN 0974-5904.
+- [53] P.K. Meht, P.J.M. Monteiro, Concrete: Microstructure, Properties and Materials, third ed., McGraw Hill, New York, 2006.
+- [54] BNBC-Part 6, Chapter 8, Section 8.1, Bangladesh National Building Code: Detailing of Reinforced Concrete Structures, Housing and Building, Research Institute, Bangladesh, 2006.

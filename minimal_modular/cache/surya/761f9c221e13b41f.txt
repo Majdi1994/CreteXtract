@@ -1,0 +1,315 @@
+
+
+# Optimization of ternary concrete made using slag and fly ash in ultra-fine form using desirability function approach
+
+Vinay Mohan Agrawal<sup>a,\*</sup>, Purnanand P. Savoikar<sup>b</sup>
+
+<sup>a</sup> National Institute of Construction Management and Research, Hyderabad, India
+
+<sup>b</sup> Goa College of Engineering, Farmagudi, India
+
+## ARTICLE INFO
+
+### Keywords:
+
+Cement  
+Ultra-fine slag  
+Ultra-fine fly ash  
+Optimization  
+Durability  
+Mechanical strength
+
+## ABSTRACT
+
+In the study that is being given, ultra-fine fly ash and ultra-fine slag, are used to create ternary concrete, and its mechanical and durability qualities are examined. Fly ash and slag have been used in concrete for many years, but the usage of their finer forms has only lately been studied. Fly ash is utilised as the major replacement, and to create ternary concrete, Ultra Fine Slag (UFS) or Ultra Fine Fly Ash (UFFA) are combined with Fly Ash (FA). Ordinary Portland Cement (OPC) serves as the primary binding substance and is substituted with 20% and 30% FA by weight. To create four ternary combinations, 15% of UFFA/UFS is added to replace OPC. Investigations were conducted on the mixtures' compressive strength, tensile strength, volume of permeable voids, water permeability, chloride migration coefficients, and sorptivity. According to the results, adding UFFA or UFS to concrete may improve its technical qualities. The optimum alternative combination is found using the optimization technique known as the Desirability Function Approach (DFA). Chloride migration, water permeability, and sorptivity of a mix consisting of 55% OPC, 30% FA, and 15% UFS, respectively, significantly improved by 94%, 92%, and 61%. Comparing the compressive strength and volume of permeable voids of the same combination to OPC concrete alone, similar improvements of 36% and 29% were found. According to the experimental findings, UFS should be chosen over UFFA in ternary concrete compositions for the mechanical and durability attributes that were under investigation.
+
+## 1. Introduction
+
+For every construction activity, producing concrete is a vital and crucial process that consumes significant amounts of cement. Researchers have discovered a variety of strategies to use less cement by employing substitute materials that may efficiently replace cement without significantly affecting the long-term qualities of concrete. In the past, cement has been replaced with waste goods or industrial by-products like fly ash and furnace slag. By using these wastes, concrete's engineering characteristics have been somewhat improved. Concrete that is sustainable and environmentally benign might be made by substituting fly ash and slag for OPC [1–4]. It has been discovered that adding supplemental cementitious materials (SCM) to concrete improves its engineering qualities [5–8]. The hydraulic and/or pozzolanic characteristics of these SCMs are primarily responsible for the improvement [9,10]. Nevertheless, the characteristics are largely impaired at a young age due to FA and slag's delayed pozzolanic response time [7,11–13]. Improved chemical reactivity might lead to
+
+better mechanical and durability qualities if particle size and distribution are more uniform [14]. Additionally, it has been found that pozzolanic reactions at an early age speed up with finer SCMs due to an increase in the particles' surface area where reaction takes place [15,16].
+
+Research in binary combinations has extensively studied the effect of fly ash, slag, metakaolin (MK), and silica fume (SF). Johari et al. [17] have experimentally determined an optimum percentage replacement of 15%, 10%, 30%, and 20% for SF, MK, FA and GGBS, respectively in concrete [17]. They concluded that early strength development and higher replacement are affected due to the slower reactivity of FA and slag. Whereas, fine particles of MK and SF have shown better early strengths and improved durability. Hence, the use of ultra-fine SCMs with smaller particle size and larger surface areas are desirable to enhance the strength and pore structure in concrete [18,19]. The use of UFS and UFFA have proved to significantly enhance mechanical and durability properties in binary concrete mixes [3,12,15,20,21]. Replacement of cement up to 15% of ultra-fine materials has been
+
+\* Corresponding author.
+
+E-mail address: [vmagrwal@yahoo.co.in](mailto:vmagrwal@yahoo.co.in) (V.M. Agrawal).
+
+proven to be cost-effective and has effectively improved the compressive strength and durability against chloride migration compared to only OPC concrete [22].
+
+The impact of UFS and UFFA on mechanical and durability properties in ternary combination with OPC and FA has not received much research. In the current study, concrete is made using fly ash as a major ingredient and UFS/UFFA as a ternary substitute. In order to create one reference and four ternary concrete mixes, the FA replacement is 20% and 30% with a constant UFFA/UFS replacement of 15%. Four ternary mixes' findings are contrasted with the standard OPC mix. The suggested ternary combination is anticipated to enhance the concrete's mechanical and durability qualities. The volume of permeable voids, quick chloride migration test, water permeability test, and water sorptivity are evaluated to examine the durability characteristics. Compressive, split tensile, and flexural strength tests were carried out to evaluate the mechanical qualities. The outcomes are contrasted with reference concrete that contains just OPC. Desirability Function Approach of optimization is used to choose the best alternative concrete mix to conclude the research.
+
+## 2. Material characterization and testing methods
+
+### 2.1. Materials
+
+Table 1 lists the physical characteristics and oxide compositions of OPC, FA, UFFA, and UFS. Ordinary Portland cement and ultra-fine slag both include significant amounts of calcium and silica oxides, as well as traces of alumina, iron, sulphur, and magnesium. Fly ash and ultra-fine fly ash have essentially the same chemical compositions since their sources are the same. With residues of iron and calcium oxide, they show rich silica and alumina oxides.
+
+The physical characteristics show that the typical particle sizes of OPC and fly ash are comparable, but that the ultra fine fly ash and ultra fine slag are substantially smaller—nearly a fifth of OPC's size—than the latter. Similar to how cement has the lowest surface area of all the binders, ultra fine slag has a surface area that is approximately four times higher, or 1050 m<sup>2</sup>/kg. Ultra-fine materials with large surface areas speed up reactions and are hence accountable for early hydration. Fig. 1 displays the UFFA and UFS SEM observations.
+
+It can be seen that although UFS displays angular-shaped particles, UFFA displays spherical particles. While angular shaped UFS particles tend to diminish workability by opposing the flow due to friction between neighboring particles, spherical shaped UFFA particles are responsible for increased mobility or better workability. The SEM observation reveals that while the average particle sizes of UFS and UFFA are comparable, they are substantially different from those of FA and OPC.
+
+### 2.2. Mixture proportions
+
+The mechanical and durability characteristics of one control/
+
+**Table 1**  
+Details of Oxide compositions and physical characteristics of all binders.
+
+| Chemical analysis                        | OPC (%) | FA (%) | UFS (%) | UFFA (%) |
+|------------------------------------------|---------|--------|---------|----------|
+| MgO                                      | 2.15    | 1.47   | 8.1     | 2.28     |
+| Fe <sub>2</sub> O <sub>3</sub>           | 3.81    | 7.99   | 1.25    | 6.14     |
+| SiO <sub>2</sub>                         | 21.36   | 56.41  | 33.62   | 51.25    |
+| SO <sub>3</sub>                          | 2.33    | 0.50   | 0.45    | 0.80     |
+| CaO                                      | 62.25   | 4.12   | 35.5    | 8.05     |
+| Al <sub>2</sub> O <sub>3</sub>           | 5.39    | 24.90  | 17.2    | 27.61    |
+| Physical Properties                      |         |        |         |          |
+| Particle Size d <sub>50</sub> (µm)       | 20.66   | 13.89  | 4.29    | 4.89     |
+| Specific gravity                         | 3.14    | 2.17   | 2.76    | 2.47     |
+| Loss on ignition (%)                     | 2.40    | 1.04   | 0.95    | 1.01     |
+| Blaine surface area (m <sup>2</sup> /kg) | 265     | 377    | 1050    | 642      |
+
+reference mix and four ternary combinations of concrete are investigated. Table 2 displays specifics on the proportions of the concrete mix. The aggregate proportions are adjusted in the mix design as illustrated since the specific gravities of all binders vary. All concrete mixtures intended to be M35 grade concrete were mixed with a superplasticizer dosage of 0.4% and a constant water to binder ratio of 0.38.
+
+To assess the changes brought on by replacement in subsequent mixes, a reference mix of concrete is used with no OPC replacement. Mix R is the designation for this 100% OPC concrete mixture. Of UFFA and UFS, Mix A and Mix B, respectively, contain 20% FA with 15% UFFA and UFS. Comparatively, Mix C and Mix D have 30% FA with 15% UFFA and UFS. Cement is replaced by weight rather than volume. Due to the fact that all binders' specific gravities are equivalent to being lower than those of OPC, this has led to an increase in paste volume. Therefore, the design mix is suitably adjusted for the proportion of fine and coarse aggregate. In the study that is being given, several characteristics of these ternary concrete combinations Mix A, B, C, and D are compared with a reference concrete Mix R.
+
+### 2.3. Test methods
+
+A laboratory-scale mixer was used to combine the concrete's components while it was at room temperature. According to IS516 (2004) standards, the compressive strength is tested on a standard concrete cube specimen of 150 mm dimension at 7, 28, and 90 days. All mixtures have also had their 28-day flexural strength and 28-day splitting tensile strength evaluated in accordance with IS 516 (1959) and IS 5816 (1999), respectively. The rapid chloride migration test (RCMT) and water permeability test were carried out on all concrete mixtures at ages of 28 and 90 days in terms of durability metrics. The non-steady-state chloride migration coefficient for concrete was measured using the RCMT test and is determined in accordance with NT Build 492 (1999). According to EN 12390, water permeability tests are conducted (2009). The depth of water penetration measured in mm for each combination after the 3-day test of water permeability under pressure is provided. As per ASTM 1585-13, the rate of water absorption, commonly known as sorptivity, is measured. According to standard, the original and secondary sorptivity is recorded. According to C642-13, the amount of permeable voids in hardened concrete are measured.
+
+## 3. Results and discussions
+
+### 3.1. Compressive, tensile and flexural strength
+
+Fig. 2 and Appendix A show the average compressive strengths calculated at 7, 28, and 90 days for all concrete combinations. Reference concrete Mix R provides a 37.7 MPa compressive strength at a 7-day age. All other ternary mixes exhibit greater early age strength compared to Mix R. Mix D achieves the highest early strength, which is 21% higher than the reference mix. Ternary concrete mixtures have been shown to have considerably greater compressive strengths at 28 and 90 days than reference mix. Mix D reports the increase with the greatest percentage, 32.2%. Similar findings were observed at 90 days, when Mix D's strength increased by 36.2%. For all ages, all ternary mixtures exhibit noticeably greater strength than reference concrete.
+
+Concrete using UFS has shown greater strength at all ages when compared to two ultra-fine materials. At 7, 28, and 90 days, Mix B outperforms Mix A in terms of strength by 2.1%, 6.1%, and 3.3%, respectively. Mix D exhibits greater strength than Mix C at 7, 28, and 90 days, respectively, by 6.8%, 2.1%, and 0.5%. It can be shown that the strength with a greater FA content, i.e. 30%, produces stronger strength even with the same 15% of ultra-fine content. As far as compressive strength tests are concerned, UFS has reportedly been shown to be a superior binder over UFFA.
+
+The early strength growth in concrete is dominated by the filler effect. UFS is extremely fine, which has significantly enhanced the pace of
+
+![Figure 1: (a) SEM observation of UFFA showing spherical particles with size labels: 1.06µm, 1.27µm, 1.71µm, 2.11µm, 2.76µm, 1.75µm, 735nm, 742nm, 706nm. (b) SEM observation of UFS showing irregular angular particles with size labels: 3.43µm, 3.88µm, 960nm, 1.52µm, 2.03µm, 982nm. Both images are at 15kV, X5,500 magnification, 2µm scale bar, NCPOR.](7e2f2d03a5dda38b038fd4884629a2b4_img.jpg)
+
+Figure 1: (a) SEM observation of UFFA showing spherical particles with size labels: 1.06µm, 1.27µm, 1.71µm, 2.11µm, 2.76µm, 1.75µm, 735nm, 742nm, 706nm. (b) SEM observation of UFS showing irregular angular particles with size labels: 3.43µm, 3.88µm, 960nm, 1.52µm, 2.03µm, 982nm. Both images are at 15kV, X5,500 magnification, 2µm scale bar, NCPOR.
+
+Fig. 1. (a) SEM observation of UFFA. (b) SEM observation of UFS.
+
+Table 2
+
+Details of concrete mix proportion for mixtures.
+
+| Mix ID | Mixture proportion<br>OPC:FA:UFFA/UFS | Binders (kg/m <sup>3</sup> ) |     |      |     | Aggregates<br>(kg/m <sup>3</sup> ) |        | Water<br>(kg/m <sup>3</sup> ) |
+|--------|---------------------------------------|------------------------------|-----|------|-----|------------------------------------|--------|-------------------------------|
+|        |                                       | OPC                          | FA  | UFFA | UFS | Fine                               | Coarse |                               |
+| Mix R  | 100:0:0                               | 375                          | 0   | 0    | 0   | 715                                | 1345   | 142.5                         |
+| Mix A  | 65:20:15UFFA                          | 244                          | 75  | 56   | 0   | 701                                | 1317   | 142.5                         |
+| Mix B  | 65:20:15UFS                           | 244                          | 75  | 0    | 56  | 705                                | 1325   | 142.5                         |
+| Mix C  | 55:30:15UFFA                          | 206                          | 113 | 56   | 0   | 697                                | 1308   | 142.5                         |
+| Mix D  | 55:30:15UFS                           | 206                          | 113 | 0    | 56  | 700                                | 1317   | 142.5                         |
+
+![Figure 2: A line graph showing the compressive strength (MPa) versus age (Days) for five concrete mixtures. The y-axis ranges from 30 to 80 MPa, and the x-axis ranges from 0 to 100 days. Mix R (solid line, square) shows the lowest strength, reaching ~55 MPa at 90 days. Mix A (dashed line, circle) reaches ~65 MPa. Mix B (dotted line, triangle) reaches ~68 MPa. Mix C (dash-dot line, diamond) reaches ~74 MPa. Mix D (dashed line, star) reaches ~74 MPa. All mixes show increasing strength over time.](87658d45f2d2f009cbb9cd1079519cb5_img.jpg)
+
+| Age (Days) | Mix R (MPa) | Mix A (MPa) | Mix B (MPa) | Mix C (MPa) | Mix D (MPa) |
+|------------|-------------|-------------|-------------|-------------|-------------|
+| 0          | 38          | 38          | 38          | 38          | 38          |
+| 10         | 40          | 42          | 43          | 43          | 45          |
+| 30         | 47          | 48          | 52          | 62          | 62          |
+| 90         | 55          | 65          | 68          | 74          | 74          |
+
+Figure 2: A line graph showing the compressive strength (MPa) versus age (Days) for five concrete mixtures. The y-axis ranges from 30 to 80 MPa, and the x-axis ranges from 0 to 100 days. Mix R (solid line, square) shows the lowest strength, reaching ~55 MPa at 90 days. Mix A (dashed line, circle) reaches ~65 MPa. Mix B (dotted line, triangle) reaches ~68 MPa. Mix C (dash-dot line, diamond) reaches ~74 MPa. Mix D (dashed line, star) reaches ~74 MPa. All mixes show increasing strength over time.
+
+Fig. 2. Compressive strength of reference and ternary concrete mixtures.
+
+hydration responses. The pozzolanic reaction of UFS is more rapid than that of UFFA, which is attributable to high early strengths in FA-UFS ternary concrete [14]. Additionally, the C-S-H & A-S-H gel formation caused by the microstructure's compactness is responsible for the increase in compressive strength [23–25]. This improvement can be
+
+attributed to UFS's superior pozzolanic action over UFFA, which is brought on by UFS's greater CaO concentration and smaller particle size. In contrast to reference concrete, FA-UFS ternary mix exhibits higher mechanical characteristics because the use of FA and UFS caused the concrete to have a finer pore size distribution and fewer capillary pores.
+
+Fig. 3 and Appendix A display the splitting tensile and flexural strengths of all concrete mixtures after 28 days. Improvement in flexural and tensile strengths is seen with the addition of UFS and UFFA in ternary combinations. In comparison to Mix R, ternary mixes' tensile and flexural strengths increase by 1.6% to 13.1% and 2.2% to 22.2%, respectively. The split and flexural tensile strengths using UFS or UFFA have only slightly differed, varying from 1.6% to 6.5%. As a result, neither the use of UFFA nor UFS had a significant impact on flexural strength. Similar to how they affect compressive strength, UFFA and UFS also have an impact on flexural and tensile strengths. As seen in Fig. 3, all concrete mixes invariably have flexural strengths that are higher than split tensile strengths, and these strengths often follow the same pattern as compressive strengths. Sofi et al. [26] reported making an equivalent observation.
+
+### 3.2. Chloride-ion permeability
+
+It can be seen that the reference concrete mix has a very high chloride ion permeability coefficient in comparison to ternary concrete mixes. The chloride migration coefficient values for all ternary concrete mixes recorded at 28 days and 90 days are reported in Appendix B and illustrated in Fig. 4. At the age of 28 days, the ternary mixes' chloride migration coefficients vary from  $1.32 \times 10^{-12} \text{ m}^2/\text{s}$  to  $0.77 \times 10^{-12} \text{ m}^2/\text{s}$ , whereas reference mix R had a value of  $10.61 \times 10^{-12} \text{ m}^2/\text{s}$ . This shows an improvement of between 87.5 and 92.7% as a result of the ternary combination of UFFA and UFS. At 90 days of age, a comparable 87.2 to 91.9% improvement was noted. At 90 days,  $9.28 \times 10^{-12} \text{ m}^2/\text{s}$  of chloride migration of Reference Mix R was recorded. Mix D had the greatest improvement of 92%, with the least chloride migration coefficient after 28 and 90 days, respectively, of  $0.77 \times 10^{-12} \text{ m}^2/\text{s}$  and  $0.75 \times 10^{-12} \text{ m}^2/\text{s}$ . The mixes containing ultra-fine slag outperform all others in terms of their ability to withstand chloride migration when compared to concrete with UFFA incorporated into it.
+
+Based on their chloride migration coefficient ( $D_{nssm} \times 10^{12} \text{ m}^2/\text{s}$ ), these ternary concrete mixes may be categorised as low, moderate, high, very high, or severe resistant to chloride penetration [3]. Reference mix has moderate to high resistance to chloride penetration at all ages, according to this categorization. Comparatively, ternary mix combinations demonstrate extraordinarily great resistance to chlorine penetration at
+
+![Figure 4: A dual-axis scatter plot showing Chloride Migration Coefficient (CM) and Depth of Water Penetration (WP) for four concrete mixes (Mix A, Mix B, Mix C, Mix D) at 28 and 90 days. The left y-axis is Water Permeability (mm) ranging from 0 to 14. The right y-axis is Chloride Migration Coefficient (Dnssm x 10^-12 m^2/s) ranging from 0.0 to 1.4. The x-axis is Mix ID. Data series include WP 28 D (open squares), WP 90 D (open triangles), CM 28 D (open circles), and CM 90 D (filled stars).](954ff3c220707f98bcb2c4b197bd7d9f_img.jpg)
+
+| Mix ID | WP 28 D (mm) | WP 90 D (mm) | CM 28 D ( $D_{nssm} \times 10^{-12} \text{ m}^2/\text{s}$ ) | CM 90 D ( $D_{nssm} \times 10^{-12} \text{ m}^2/\text{s}$ ) |
+|--------|--------------|--------------|-------------------------------------------------------------|-------------------------------------------------------------|
+| Mix A  | ~10.5        | ~9.0         | ~1.35                                                       | ~1.25                                                       |
+| Mix B  | ~6.0         | ~4.0         | ~0.90                                                       | ~0.85                                                       |
+| Mix C  | ~5.0         | ~3.0         | ~0.85                                                       | ~0.90                                                       |
+| Mix D  | ~3.0         | ~2.0         | ~0.75                                                       | ~0.75                                                       |
+
+Figure 4: A dual-axis scatter plot showing Chloride Migration Coefficient (CM) and Depth of Water Penetration (WP) for four concrete mixes (Mix A, Mix B, Mix C, Mix D) at 28 and 90 days. The left y-axis is Water Permeability (mm) ranging from 0 to 14. The right y-axis is Chloride Migration Coefficient (Dnssm x 10^-12 m^2/s) ranging from 0.0 to 1.4. The x-axis is Mix ID. Data series include WP 28 D (open squares), WP 90 D (open triangles), CM 28 D (open circles), and CM 90 D (filled stars).
+
+Fig. 4. Chloride migration (CM) coefficient and depth of water penetration (WP) of concrete.
+
+28 and 90 days since their chloride migration coefficient value is less than  $2.5 \times 10^{-12} \text{ m}^2/\text{s}$ . The use of ultra-fine binders in ternary mixes has resulted in a dense microstructure, which is primarily responsible for the increase in chloride migration resistance.
+
+### 3.3. Water permeability
+
+The level of water penetration of control, binary, and ternary concrete mixes at 28 and 90 days is shown in Appendix B and Fig. 4. At 28 and 90 days, the maximum depth of water penetration for reference concrete Mix R was reported to be 38 mm and 32 mm, respectively. All ternary combinations exhibit a substantial drop in water permeability. When compared to reference concrete, there has been a decrease in water penetration of between 71% and 93.7%. For the Mix D ternary combination, the water penetration depth fell by 92.1% and 93.7%, respectively, at 28 and 90 days. When compared to Mix R, which had documented penetration depths of 38 and 32 mm at 28 and 90 days, respectively, Mix D had penetration depths of 3 mm and 2 mm.
+
+![Figure 3: A dual-axis bar chart showing Compressive and Tensile strengths for five concrete mixes (Mix R, Mix A, Mix B, Mix C, Mix D) at 28 days. The left y-axis is Compressive strength at 28 days (MPa) ranging from 20 to 70. The right y-axis is Tensile strength (MPa) ranging from 4 to 9. The x-axis is Mix ID. Data series include Compressive strength at 28 days (hatched bars), Split tensile strength (filled stars), and Flexural strength (filled squares).](61d9180e505c3366d5ad3dd72408f6fe_img.jpg)
+
+| Mix ID | Compressive strength at 28 days (MPa) | Split tensile strength (MPa) | Flexural strength (MPa) |
+|--------|---------------------------------------|------------------------------|-------------------------|
+| Mix R  | ~47                                   | ~6.1                         | ~4.8                    |
+| Mix A  | ~48                                   | ~6.2                         | ~4.9                    |
+| Mix B  | ~51                                   | ~6.5                         | ~5.1                    |
+| Mix C  | ~61                                   | ~6.7                         | ~5.4                    |
+| Mix D  | ~62                                   | ~7.0                         | ~5.5                    |
+
+Figure 3: A dual-axis bar chart showing Compressive and Tensile strengths for five concrete mixes (Mix R, Mix A, Mix B, Mix C, Mix D) at 28 days. The left y-axis is Compressive strength at 28 days (MPa) ranging from 20 to 70. The right y-axis is Tensile strength (MPa) ranging from 4 to 9. The x-axis is Mix ID. Data series include Compressive strength at 28 days (hatched bars), Split tensile strength (filled stars), and Flexural strength (filled squares).
+
+Fig. 3. Compressive and tensile strengths of different concrete combinations.
+
+Similar findings from other studies [27–33] indicate that the addition of pozzolanic materials causes water penetration to decrease. Faster hydration [33], which filled the gaps in concrete led to denser microstructure as a result of the pozzolanic reactions brought on by FA and UFS. Concrete now has a filler and packing effect because of UFS's reduced particle size. As a result, the pore structure has been improved, resulting in a denser mix [30], which has improved the concrete's water permeability. Concrete's permeability has increased as a result of the formation of new hydration products like C-S-H and A-S-H gels brought about by the addition of UFFA and UFS [27], much like the improvement in chloride resistance.
+
+### 3.4. Water sorptivity and volume of permeable voids
+
+Volume of permeable voids in hardened concrete, initial sorptivity, and secondary sorptivity are shown in Appendix C and Fig. 5 for all concrete mixtures. Mix R has initial and secondary sorptivity measurements of  $16.85 \times 10^{-4} \text{ mm/s}^{1/2}$  and  $4.14 \times 10^{-4} \text{ mm/s}^{1/2}$ , respectively. For ternary concrete, a significant drop in sorptivity between 36.7% and 61.3% is noted. Mix D showed the greatest improvement at initial and secondary sorptivity, respectively, of 60.9% and 61.3%.
+
+Volume of permeable voids of Mix R is noted as 14.50%. For all ternary concrete, a reduction in voids in the range of 20.7% to 29.5% was seen. Mix D showed the most improvement overall. In general, it has been shown that UFS-based ternary concrete performs better than UFFA-based ternary concrete in terms of sorptivity and the amount of permeable voids.
+
+### 3.5. Optimization method
+
+Optimization is a crucial technique for finding the optimal choice that satisfies the performance requirements of the measured response. Compressive and flexural strengths, coefficients of chloride migration, sorptivity, and volume of voids are performance criteria that were assessed in the current study. The Desirability Function Approach is used as an optimization strategy to optimize a number of replies. The approach assigns a value to each component's desirability on a scale of 0 to 1. Eqs. (1) and (2) are used to determine the maximum and minimum desirability of any given response, respectively [14].
+
+$$f_i = \left[ \frac{X_i - \min g_i}{\max g_i - \min g_i} \right]^t \quad (1)$$
+
+$$f_i = \left[ \frac{\max X_i - X_i}{\max g_i - \min g_i} \right]^t \quad (2)$$
+
+![Figure 5: A dual-axis scatter plot showing Water Sorptivity (left axis, 0 to 20) and Volume of Permeable Voids (%) (right axis, 5 to 15) for five concrete mixtures (Mix R, Mix A, Mix B, Mix C, Mix D). The legend indicates: Secondary Sorptivity (filled square), Initial Sorptivity (filled circle), and Permeable Voids (star).](1a6d75c94d3fd49936527eadd25e9278_img.jpg)
+
+| Mix ID | Secondary Sorptivity (mm/s <sup>1/2</sup> ) | Initial Sorptivity (mm/s <sup>1/2</sup> ) | Permeable Voids (%) |
+|--------|---------------------------------------------|-------------------------------------------|---------------------|
+| Mix R  | 4.14                                        | 16.85                                     | 14.50               |
+| Mix A  | 2.50                                        | 10.50                                     | 12.50               |
+| Mix B  | 2.50                                        | 10.00                                     | 12.00               |
+| Mix C  | 1.80                                        | 7.50                                      | 11.00               |
+| Mix D  | 1.50                                        | 6.50                                      | 10.50               |
+
+Figure 5: A dual-axis scatter plot showing Water Sorptivity (left axis, 0 to 20) and Volume of Permeable Voids (%) (right axis, 5 to 15) for five concrete mixtures (Mix R, Mix A, Mix B, Mix C, Mix D). The legend indicates: Secondary Sorptivity (filled square), Initial Sorptivity (filled circle), and Permeable Voids (star).
+
+Fig. 5. Water sorptivity and volume of permeable voids of concrete mix.
+
+where  $f_i$  is the individual desirability function.  $X_i$ ,  $\min g_i$  and  $\max g_i$  are the measured, lowest, and highest value of  $i$ th response, respectively [14]. The value  $t$  is the weighting factor of the  $i$ th response.
+
+Next step is to determine overall desirability function ( $F$ ). It is calculated as given in Eq. (3).  $F$  is the geometric mean of individual desirability functions  $f_i$ . The optimal solution will be the one with maximum value of  $F$  which ranges between 0 and 1 [14].
+
+$$F = (f_1 \times f_2 \times f_3 \times \dots \times f_n)^{\frac{1}{n}} \quad (3)$$
+
+where,  $n$  = number of responses.
+
+The highest possible mechanical qualities in terms of strengths are needed. Accordingly, the individual desirability functions for compressive strength at 7, 28, and 90 days, flexural strength, and split tensile strength are computed using Eq. (1) and are designated as  $f_1$ ,  $f_2$ ,  $f_3$ , and  $f_4$ , and  $f_5$  respectively, as shown in Table 3. The durability requirements should be as low as possible. As a result, the volume of permeable voids, initial and secondary sorptivity, water permeability at 28 and 90 days, chloride migration coefficient at 28 and 90 days, and so on are computed using Eq. (2) and represented as  $f_6$ ,  $f_7$ ,  $f_8$ ,  $f_9$ ,  $f_{10}$ ,  $f_{11}$ , and  $f_{12}$ , respectively, as shown in Table 3. The value of  $t$  in Eqs. (1) and (2) is taken to be 1, as the response in the optimization are thought to be of equal relevance. Using Eq. (3), the overall desirability ( $F$ ) is calculated and shown in Table 3.
+
+As can be seen in Table 3, Mix D had the best overall desirability rating since it contained all of the individual response optimal values. Mix R has the lowest mechanical characteristics and the greatest values for durability parameters, giving it a desirability score of zero overall. In comparison to Mix B and Mix A, Mix D and Mix C have displayed a wide range of high desirability levels. Therefore, it may be inferred that 30% FA in ternary concrete produces better concrete than 20% FA. Additionally, the UFS has demonstrated superior performance than the UFFA when compared to the same replacement of ultra-fine material. As a result, Mix D, a UFS-based ternary concrete with 30% FA substitution, is determined to be the best concrete from the current investigation.
+
+## 4. Conclusions
+
+This study evaluated the mechanical and durability characteristics of UFFA and UFS ternary concrete mixtures to those of OPC concrete alone. The key findings that may be made are as follows:
+
+1. In terms of 28 and 90 day compressive strength, all ternary concrete has fared better. Mix D outperformed reference concrete to the greatest extent possible, increasing 28-day compressive strength by 32.2% and 90-day strength by 36.2%. Other concrete combinations all shown greater 7-day strength. Comparing UFS and UFFA mixed concrete, UFS has demonstrated stronger strength properties. Flexural strength and split tensile strength show a similar trend as compressive strength in all ternary combinations. Maximum improvement was observed to be 22.2% higher for Mix D. UFS blended concrete have shown better tensile strength as compared to UFFA blended concrete.
+2. When ternary combinations are used instead of reference concrete, the resistance to chloride migration is improved by 87.2% to 92.7%. Similar improvements may be seen in water permeability, which is up to 93.7% better than reference concrete. When it comes to chloride migration and water permeability, Mix D has produced the greatest results. Once more, it has been noted that UFS blended concrete has outperformed UFFA blended concrete in terms of outcomes. There is 36.7 – 61.3% improvement in water sorptivity of ternary combinations as compared to reference concrete. Similarly, volume of permeable voids shows an improvement of up to 29.5% as compared to reference concrete. Mix D have shown best results with regards to sorptivity and permeable voids.
+
+**Table 3**  
+Individual (f<sub>i</sub>) and overall desirability (F) functions for measured parameters.
+
+| Mix ID | Individual desirability functions |      |      |      |      |                       |      |      |      |       |       |       | Overall desirability function |
+|--------|-----------------------------------|------|------|------|------|-----------------------|------|------|------|-------|-------|-------|-------------------------------|
+|        | Mechanical properties             |      |      |      |      | Durability properties |      |      |      |       |       |       |                               |
+|        | (f1)                              | (f2) | (f3) | (f4) | (f5) | (f6)                  | (f7) | (f8) | (f9) | (f10) | (f11) | (f12) |                               |
+| Mix R  | 0.00                              | 0.00 | 0.00 | 0.00 | 0.00 | 0.00                  | 0.00 | 0.00 | 0.00 | 0.00  | 0.00  | 0.00  | 0.00                          |
+| Mix A  | 0.05                              | 0.09 | 0.51 | 0.13 | 0.10 | 0.77                  | 0.77 | 0.94 | 0.95 | 0.60  | 0.60  | 0.70  | 0.46                          |
+| Mix B  | 0.15                              | 0.29 | 0.62 | 0.25 | 0.40 | 0.91                  | 0.93 | 0.98 | 0.99 | 0.64  | 0.66  | 0.76  | 0.64                          |
+| Mix C  | 0.63                              | 0.91 | 0.98 | 0.50 | 0.80 | 0.94                  | 0.97 | 0.98 | 0.98 | 0.91  | 0.94  | 0.91  | 0.89                          |
+| Mix D  | 1.00                              | 1.00 | 1.00 | 1.00 | 1.00 | 1.00                  | 1.00 | 1.00 | 1.00 | 1.00  | 1.00  | 1.00  | 1.00                          |
+
+3. When compared to UFFA blended concrete, UFS blended ternary concrete exhibits roughly 22% more compressive and tensile strength. Similar improvements were shown in the results of tests on water permeability and chloride migration for UFS compared to UFFA-based concrete, respectively, of around 30% and 55%.
+
+4. Mix D exhibits the best results in terms of all assessed parameters among the reference and four ternary concrete combinations examined in the current study. With reference to the DFA optimization approach, this is validated. Additionally, it has been found that UFS blended concrete performs better than UFFA blended concrete for all measured parameters.
+
+Investigation, Formal analysis, Data curation, Conceptualization. **Purananand P. Savoikar:** Writing – review & editing, Validation, Supervision, Conceptualization.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Data availability
+
+Data will be made available on request.
+
+## CRediT authorship contribution statement
+
+**Vinay Mohan Agrawal:** Writing – original draft, Methodology,
+
+## Appendix A. Mechanical strengths of ternary concrete combinations
+
+| Mix ID | Mixture proportion<br>OPC:FA:UFFA/UFS | Compressive strength (MPa) |        |        | Flexural strength (MPa) |        | Split tensile strength (MPa) |
+|--------|---------------------------------------|----------------------------|--------|--------|-------------------------|--------|------------------------------|
+|        |                                       | 7 Day                      | 28 Day | 90 Day | 28 Day                  | 28 Day | 28 Day                       |
+| Mix R  | 100:0:0                               | 37.7                       | 47.2   | 55.0   | 6.1                     |        | 4.5                          |
+| Mix A  | 65:20:15UFFA                          | 38.1                       | 48.5   | 65.2   | 6.2                     |        | 4.6                          |
+| Mix B  | 65:20:15UFS                           | 38.9                       | 51.6   | 67.4   | 6.3                     |        | 4.9                          |
+| Mix C  | 55:30:15UFFA                          | 42.7                       | 61.1   | 74.5   | 6.5                     |        | 5.3                          |
+| Mix D  | 55:30:15UFS                           | 45.6                       | 62.4   | 74.9   | 6.9                     |        | 5.5                          |
+
+## Appendix B. Water permeability and chloride migration coefficient of concrete mixtures
+
+| Mix ID | Mixture proportion<br>C:FA:UFFA/UFS | Chloride migration coefficient,<br>$D_{pssm} \times 10^{-12} \text{ m}^2/\text{s}$ |        | Water permeability (mm) |        |
+|--------|-------------------------------------|------------------------------------------------------------------------------------|--------|-------------------------|--------|
+|        |                                     | 28 Day                                                                             | 90 Day | 28 Day                  | 90 Day |
+| Mix R  | 100:0:0                             | 10.61                                                                              | 9.28   | 38                      | 32     |
+| Mix A  | 65:20:15UFFA                        | 1.32                                                                               | 1.18   | 11                      | 9      |
+| Mix B  | 65:20:15UFS                         | 0.92                                                                               | 0.84   | 6                       | 4      |
+| Mix C  | 55:30:15UFFA                        | 0.94                                                                               | 0.90   | 5                       | 3      |
+| Mix D  | 55:30:15UFS                         | 0.77                                                                               | 0.75   | 3                       | 2      |
+
+## Appendix C. Volume of permeable voids, initial and secondary sorptivity of concrete combinations
+
+| Mix ID | Mixture proportion<br>C:FA:UFFA/UFS | Water sorptivity,<br>$\times 10^{-4} \text{ mm/s}^{1/2}$ |           | Volume of permeable voids (%) |
+|--------|-------------------------------------|----------------------------------------------------------|-----------|-------------------------------|
+|        |                                     | Initial                                                  | Secondary |                               |
+| Mix R  | 100:0:0                             | 16.85                                                    | 4.14      | 14.50                         |
+| Mix A  | 65:20:15UFFA                        | 10.66                                                    | 2.61      | 11.50                         |
+| Mix B  | 65:20:15UFS                         | 10.27                                                    | 2.46      | 11.25                         |
+| Mix C  | 55:30:15UFFA                        | 7.48                                                     | 1.75      | 10.60                         |
+| Mix D  | 55:30:15UFS                         | 6.58                                                     | 1.60      | 10.23                         |
+
+## References
+
+- [1] A. Borosnyói, Long term durability performance and mechanical properties of high performance concretes with combined use of supplementary cementing materials, *Constr. Build. Mater.* 112 (2016) 307–324.
+- [2] H.S. Chore, M.P. Joshi, Strength evaluation of concrete with fly ash and GGBFS as cement replacing materials, *Adv. Concr. Construct.* 3 (2015) 223–236.
+- [3] S. Teng, T.Y.D. Lim, D.B. Sabet, Durability and mechanical properties of high strength concrete incorporating ultra fine Ground Granulated Blast-furnace Slag, *Constr. Build. Mater.* 40 (2013) 875–881.
+- [4] A.B. Hossain, S. Shrestha, J. Summers, Properties of concrete incorporating ultrafine fly ash and silica fume, *Transp. Res. Rec.* 2113 (2009) 41–46.
+- [5] Z. Guo, T. Jiang, J. Zhang, X. Kong, C. Chen, D.E. Lehman, Mechanical and durability properties of sustainable self-compacting concrete with recycled concrete aggregate and fly ash, slag and silica fume, *Constr. Build. Mater.* 231 (2020), 117115.
+- [6] G. Hannesson, K. Kuder, R. Shogren, D. Lehman, The influence of high volume of fly ash and slag on the compressive strength of self-consolidating concrete, *Constr. Build. Mater.* 30 (2012) 161–168.
+- [7] A. Hosan, F.U.A. Shaikh, Influence of nano- $\text{CaCO}_3$  addition on the compressive strength and microstructure of high volume slag and high volume slag-fly ash blended pastes, *J. Build. Eng.* 27 (2020), 100929.
+- [8] A.M. Rashad, An investigation of high-volume fly ash concrete blended with slag subjected to elevated temperatures, *J. Clean. Prod.* 93 (2015) 47–55.
+- [9] S.K. Agarwal, Pozzolanic activity of various siliceous materials, *Cem. Concr. Res.* 5 (2006).
+- [10] E. Özbay, M. Erdemir, H.i. Durmuş, Utilization and efficiency of ground granulated blast furnace slag on concrete properties – A review, *Constr. Build. Mater.* 105 (2016) 423–434.
+- [11] D.K. Ashish, S. Bhupinder, K.V. Surender, The effect of attack of chloride and sulphate on ground granulated blast furnace slag concrete, *Adv. Concr. Construct.* 4 (2016) 107–121.
+- [12] S.J. Choi, S.S. Lee, P.J.M. Monteiro, Effect of Fly ash fineness on temperature rise, setting, and strength development of mortar, *J. Mater. Civ. Eng.* 24 (2012) 499–505.
+- [13] Y. Jeong, H. Park, Y. Jun, J.-H. Jeong, J.E. Oh, Microstructural verification of the strength performance of ternary blended cement systems with high volumes of fly ash and GGBFS, *Constr. Build. Mater.* 95 (2015) 96–107.
+- [14] O. Sengul, M.A. Tasdemir, Compressive strength and rapid chloride permeability of concretes with ground fly ash and slag, *J. Mater. Civ. Eng.* 21 (2009) 494–501.
+- [15] F.U.A. Shaikh, S.W.M. Supit, Compressive strength and durability properties of high volume fly ash (HVFA) concretes containing ultrafine fly ash (UFFA), *Constr. Build. Mater.* 82 (2009) 192–205.
+- [16] L. Krishnaraj, P.T. Ravichandran, Characterisation of ultra-fine fly ash as sustainable cementitious material for masonry construction, *Ain Shams Eng. J.* 12 (2021) 259–269.
+- [17] M.A. Megat Johari, J.J. Brooks, S. Kabir, P. Rivard, Influence of supplementary cementitious materials on engineering properties of high strength concrete, *Constr. Build. Mater.* 25 (2011) 2639–2648.
+- [18] Q. Niu, N. Feng, J. Yang, X. Zheng, Effect of superfine slag powder on cement properties, *Cem. Concr. Res.* 7 (2002).
+- [19] Q.L. Li, M.Z. Chen, F. Liu, S.P. Wu, Y. Sang, Effect of superfine blast furnace slag powder on properties of cement-based materials, *Mater. Res. Innovat.* 19 (2015). S1–168–S1–171.
+- [20] P. Kara De Maeijer, B. Craeye, R. Snellings, H. Kazemi-Kamyab, M. Loots, K. Janssens, G. Nuyts, Effect of ultra-fine fly ash on concrete performance and durability, *Constr. Build. Mater.* 263 (2020), 120493.
+- [21] X. Han, J. Yang, J. Peng, C. Zhou, X. Wang, Research on hydration mechanism of ultrafine fly ash and cement composite, *Constr. Build. Mater.* 227 (2019), 116697.
+- [22] P. Sharmila, G. Dhinakaran, Compressive strength, porosity and sorptivity of ultra fine slag based high strength concrete, *Constr. Build. Mater.* 120 (2016) 48–53.
+- [23] G. Fang, W.K. Ho, W. Tu, M. Zhang, Workability and mechanical properties of alkali-activated fly ash-slag concrete cured at ambient temperature, *Constr. Build. Mater.* 172 (2018) 476–487.
+- [24] N.K. Lee, H.K. Lee, Setting and mechanical properties of alkali-activated fly ash/ slag concrete manufactured at room temperature, *Constr. Build. Mater.* 47 (2013) 1201–1209.
+- [25] M. Venu, T.D. Gunneswara Rao, Tie-confinement aspects of fly ash-GGBS based geopolymer concrete short columns, *Constr. Build. Mater.* 151 (2017) 28–35.
+- [26] M. Sofi, J.S.J. Van Deventer, P.A. Mendis, G.C. Lukey, Engineering properties of inorganic polymer concretes (IPCs), *Cem. Concr. Res.* 37 (2007) 251–257.
+- [27] B. Bhushan Jindal, P. Jangra, A. Garg, Effects of ultra fine slag as mineral admixture on the compressive strength, water absorption and permeability of rice husk ash based geopolymer concrete, *Mater. Today: Proc.* (2020). S2214785320328340.
+- [28] N. Chusilp, C. Jaturapitakkul, K. Kiattikomol, Utilization of bagasse ash as a pozzolanic material in concrete, *Constr. Build. Mater.* 23 (2009) 3352–3358.
+- [29] A. Muthadhi, S. Kothandaraman, Experimental investigations of performance characteristics of rice husk ash-blended concrete, *J. Mater. Civ. Eng.* 25 (2013) 1115–1118.
+- [30] C. Rattanashotinunt, W. Tangchirapat, C. Jaturapitakkul, T. Cheewaket, P. Chindaprasirt, Investigation on the strength, chloride migration, and water permeability of eco-friendly concretes from industrial by-product materials, *J. Clean. Prod.* 172 (2018) 1691–1698.
+- [31] P. Rattanachu, W. Tangchirapat, C. Jaturapitakkul, Water permeability and sulfate resistance of eco-friendly high-strength concrete composed of ground bagasse ash and recycled concrete aggregate, *J. Mater. Civ. Eng.* 31 (2019) 04019093.
+- [32] R. Somna, C. Jaturapitakkul, A.M. Amde, Effect of ground fly ash and ground bagasse ash on the durability of recycled aggregate concrete, *Cem. Concr. Compos.* 34 (2012) 848–854.
+- [33] Z. Yu, C. Ni, M. Tang, X. Shen, Relationship between water permeability and pore structure of Portland cement paste blended with fly ash, *Constr. Build. Mater.* 175 (2018) 458–466.

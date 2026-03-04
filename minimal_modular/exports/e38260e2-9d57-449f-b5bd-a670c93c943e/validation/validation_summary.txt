@@ -1,0 +1,167 @@
+================================================================================
+VALIDATION REPORT: NT_BUILD_492_Validation_Config
+================================================================================
+
+OVERALL STATISTICS
+--------------------------------------------------------------------------------
+Total Rows: 1682
+Total Rules: 20
+Enabled Rules: 20
+Overall Pass Rate: 7.69%
+
+PER-RULE VALIDATION RESULTS
+================================================================================
+  R_SCOPE_01: Scope Check - Test Methodology: 1682/1682 rows pas ✓ PASS
+    pass_rate: 1.0
+    total_rows: 1682
+    passed_rows: 1682
+    failed_rows: 0
+  C1_reference_missing: Reference Present: 2/1682 rows passed ✗ FAIL
+    pass_rate: 0.0011890606420927466
+    total_rows: 1682
+    passed_rows: 2
+    failed_rows: 1680
+  C2_mixid_missing: Mix ID Present: 54/1682 rows passed ✗ FAIL
+    pass_rate: 0.03210463733650416
+    total_rows: 1682
+    passed_rows: 54
+    failed_rows: 1628
+  R1_wb_invalid_hard: Water/Binder Ratio Hard Limits: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  R1_wb_soft_high: Water/Binder Ratio Soft Limit: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  KG0_neg_check: Non-negative Mass Constraints: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  KG1_soft_water: Water Content Typical Range: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  KG1_soft_cement: Cement Content Typical Range: 10/1682 rows passed ✗ FAIL
+    pass_rate: 0.005945303210463734
+    total_rows: 1682
+    passed_rows: 10
+    failed_rows: 1672
+  TEMP1_invalid_curing: Curing Temperature Hard Limits: 71/1682 rows passe ✗ FAIL
+    pass_rate: 0.04221165279429251
+    total_rows: 1682
+    passed_rows: 71
+    failed_rows: 1611
+  TEMP1_soft_curing: Curing Temperature Typical: 89/1682 rows passed ✗ FAIL
+    pass_rate: 0.05291319857312723
+    total_rows: 1682
+    passed_rows: 89
+    failed_rows: 1593
+  AGE2_migration_invalid: Migration Age Validity: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  DN1_nonpositive: Dnssm Positive: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  DN2_soft_out: Dnssm Typical Range: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  SOL1_NaCl_invalid: Cathode Solution NaCl Limit: 16/1682 rows passed ✗ FAIL
+    pass_rate: 0.009512485136741973
+    total_rows: 1682
+    passed_rows: 16
+    failed_rows: 1666
+  SOL2_NaOH_invalid: Anode Solution NaOH Limit: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  OX1_invalid_cement_sio2: Oxide Range Check: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+  X1_binder_total_zero: Binder Total Non-Zero: 108/1682 rows passed ✗ FAIL
+    pass_rate: 0.06420927467300833
+    total_rows: 1682
+    passed_rows: 108
+    failed_rows: 1574
+  X2_agg_mismatch: Aggregate Sum Consistency: 21/1682 rows passed ✗ FAIL
+    pass_rate: 0.01248513674197384
+    total_rows: 1682
+    passed_rows: 21
+    failed_rows: 1661
+  X3_wb_mismatch: w/b Consistency Check: 347/1682 rows passed ✗ FAIL
+    pass_rate: 0.20630202140309156
+    total_rows: 1682
+    passed_rows: 347
+    failed_rows: 1335
+  X4_density_order_fail: Density Logic: 0/1682 rows passed ✗ FAIL
+    pass_rate: 0.0
+    total_rows: 1682
+    passed_rows: 0
+    failed_rows: 1682
+
+RULES BY SEVERITY
+--------------------------------------------------------------------------------
+  ERROR: 13 rules (pass rate: 7.69%)
+  WARNING: 7 rules (pass rate: 0.00%)
+
+RULES BY SCOPE
+--------------------------------------------------------------------------------
+  ROW: 20 rules
+
+PAPER-LEVEL METRICS
+================================================================================
+  Constraint Pass Rate: 5.0% (1/20 rules passed)
+  Completeness: N/A (requires dataframe)
+  Schema Valid Rate: 100%
+  Physics Outlier Rate: 0%
+
+EXTRACTION QUALITY INDEX (EQI)
+================================================================================
+  EQI Score: 34.0 / 100
+  Interpretation: ✗ UNRELIABLE EXTRACTION
+
+ACCEPTANCE DECISION
+================================================================================
+  Paper Accept: ✗ NO
+  Failed Criteria:
+    - cpr_ok: 5.0% < 95% required
+    - eqi_ok: 34.0 < 80 required
+
+FAILED/SKIPPED RULES SUMMARY
+--------------------------------------------------------------------------------
+  [ERROR] C1_reference_missing: Reference Present: 2/1682 rows passed
+    Affected rows: 1680
+  [ERROR] C2_mixid_missing: Mix ID Present: 54/1682 rows passed
+    Affected rows: 1628
+  [ERROR] R1_wb_invalid_hard: Water/Binder Ratio Hard Limits: 0/1682 rows passed
+    Affected rows: 1682
+  [WARNING] R1_wb_soft_high: Water/Binder Ratio Soft Limit: 0/1682 rows passed
+    Affected rows: 1682
+  [ERROR] KG0_neg_check: Non-negative Mass Constraints: 0/1682 rows passed
+    Affected rows: 1682
+  [WARNING] KG1_soft_water: Water Content Typical Range: 0/1682 rows passed
+    Affected rows: 1682
+  [WARNING] KG1_soft_cement: Cement Content Typical Range: 10/1682 rows passed
+    Affected rows: 1672
+  [ERROR] TEMP1_invalid_curing: Curing Temperature Hard Limits: 71/1682 rows passed
+    Affected rows: 1611
+  [WARNING] TEMP1_soft_curing: Curing Temperature Typical: 89/1682 rows passed
+    Affected rows: 1593
+  [ERROR] AGE2_migration_invalid: Migration Age Validity: 0/1682 rows passed
+    Affected rows: 1682
+  ... and 9 more
+
+================================================================================

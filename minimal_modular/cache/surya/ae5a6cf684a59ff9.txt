@@ -1,0 +1,647 @@
+
+
+![Elsevier logo featuring a tree and the word ELSEVIER](935eed7aa61f7777f62cfc032e11bee9_img.jpg)
+
+Elsevier logo featuring a tree and the word ELSEVIER
+
+![Cover image of Construction and Building Materials journal](390120de4fe440c42fea8154fcaad334_img.jpg)
+
+Cover image of Construction and Building Materials journal
+
+![Check for updates button](0538daaa5583c23e17db3a12f2281a55_img.jpg)
+
+Check for updates button
+
+# Durability of mortar matrices of low-cement concrete with specific additions
+
+Eliana Soldado<sup>a,\*</sup>, Ana Antunes<sup>b,c</sup>, Hugo Costa<sup>a,b</sup>, Ricardo do Carmo<sup>a,b</sup>, Eduardo Júlio<sup>b,c</sup>
+
+<sup>a</sup> ISEC-Polytechnic Institute of Coimbra
+
+<sup>b</sup> CERIS - Instituto Superior Técnico, University of Lisbon
+
+<sup>c</sup> Instituto Superior Técnico, University of Lisbon
+
+## ARTICLE INFO
+
+### Keywords:
+
+LCC  
+Mortar matrices  
+Durability  
+Carbonation resistance  
+Service life  
+Chloride penetration  
+Electrical resistivity
+
+## ABSTRACT
+
+The decarbonization of concrete sector is a priority to counteract the global environmental harmful. Knowing that Portland cement is responsible for huge anthropogenic emissions worldwide, the significant reduction of cement content in concrete mixtures is a key issue, combined with the optimization of mechanical and durability performances, allowing to improve concrete eco-efficiency. The present work fits in a research project that consists in improving the durability of concrete used to produce reinforced concrete poles for the electric distribution lines. The main goals for this research are: the optimized formulation of concrete matrices by maximizing compactness, reducing cement content up to 50% and incorporating different additions, in order to promote performance and durability; study the influence of different specific additions, combined with high compactness, on different exposures to carbonation or chloride ingress and; predict the service life of the structures/poles for those exposure conditions.
+
+Two matrices formulations were considered, fresh moulded concrete with dry consistency and formwork moulded concrete with plastic consistency, considering 350 kg/m<sup>3</sup> of powder content in optimized mixtures. For each one, different cement content and several additions (limestone filler, fly ash, natural pozzolan and electric furnace slag) were considered to replace the cement, which were single used or combined. The mortar matrices of the concrete formulation were characterized regarding main durability properties (capillary water absorption, electrical resistivity, accelerated carbonation and chloride ingress) and compared with reference cement-based mixtures. The service life of structures produced with those concrete matrices was estimated, taking into account the deterioration caused by the reinforcement corrosion induced by concrete carbonation or by chlorides attack. Results revealed that, depending on the specific addition, it is possible to formulate eco-efficient concrete matrices with less binder powder and half of the cement content and obtain durability parameters equal to or better than the reference fully cement-based mixtures.
+
+## 1. Introduction
+
+Concerns with the ecological footprint has led to important efforts towards carbon neutrality. Since the construction sector plays an essential role in carbon emissions, huge actions are needed to promote environmental sustainability. The chemical process of Portland cement production, using clinker, causes 60–65% of cement manufacturing emissions [1]. In 2018, global cement production is estimated at approximately 3.99 billion tonnes, 2.7% less than the previous year [2]. There is a clear willingness by legislators and industries to apply strategies to reduce the CO<sub>2</sub> emissions, both in the short (2030) and
+
+medium-long term (2050). Eco-efficient and economical concrete production has been achieved, among other strategies, by partially replacing Portland cement with by-products from other industries. This replacement is already proposed by the European Cement Association. In long-term strategies, suggestions for the use of fly ash, granulated slag, silica fume, pozzolans, among others, are strongly recommended and foresees a reduction of CO<sub>2</sub> emissions, in this process, of up to 3.5% in 2030 and up to 8% in 2050 [1]. Thus, the reduction of cement dosage will contribute significantly to the sustainability of the construction sector and, at the same time, there is a reuse of wastes from other industries, promoting a circular economy, reducing the consumption of
+
+\* Corresponding author.
+
+E-mail address: [eacsoldado@gmail.com](mailto:eacsoldado@gmail.com) (E. Soldado).
+
+natural resources. Besides, the production cost of concrete with cement replacement by additions also decrease. The great potential for this reduction impact has been identified mainly for concrete with current strength levels, but also for high and ultra-high strength concrete.
+
+The granulometric packing optimization, combined with the use of highly reactive cement and powder additions as partial replacement of cement, as well as with the use of powerful superplasticizers and significant water reduction, allow a significant reduction in the content of Portland clinker. It should be stressed out that it is possible to design and produce concrete with low cement content and good mechanical performance [3,4]. This evolution, from conventional formulation to eco-efficient concrete mixtures, should not impair the performance of resulting cementitious matrices and must take into account their workability, strength and durability performances. The optimization of low cement concrete formulation has a potential positive influence on the mechanical properties at longer ages due to the pozzolanic effect, depending on the additions, as well as on the durability properties. Although the development of initial strength is usually slower compared to traditional concrete, it is possible to obtain concrete mixtures with higher mechanical strength at older ages, since pozzolanic reactions are slow but prolonged [3,5,6].
+
+The additions are incorporated into the concrete, as partial replacement of Portland cement, with the aim of promoting better performances both in the fresh and hardened states [5]. The most commonly used additions are silica fume, fly ash, ground granulated blast furnace slag, metakaolin and limestone filler, between other industrial by-products. Fly ash is a by-product from burning coal or even biomass that, when single used or combined with filler, has been proven to promote increased workability, reduced hydration heat, increased maximum strength at longer ages and reduced permeability and consequently improved durability, mainly regarding chloride ingress [3,4,7–11]. Its spherical shape and reduced and smooth surface of its fine particles allow the reduction of friction between them, consequently facilitating the particles mobility, allowing the optimization of the space occupied by the particles, thus being associated with its water-reducing ability. However, fly ash is sensitive to the maximum content used, and existing studies propose different percentages of cement replacement, since its replacement in large quantities presents problems, such as the decrease in pH, which can lead to an easier penetration of carbonation. Usually, the recommended replacement rates range from 15 to 20% [8] of the weight of the cement, although there are studies that guarantee that up to 40% [12] or 50% or more [8,9,13] its performance is not compromised, ensuring high workability, strength and durability.
+
+In recent years, published works indicate that a significant reduction of the amount of cement is achieved with the production of eco-efficient concrete, without changing the properties of the mixtures, reducing the CO<sub>2</sub> emissions per cubic meter of concrete by 25% [14,15]. For example, a reduction of >65% in environmental impact is achieved when ground granulated blast-furnace slag (GGBS) is used to partially replace cement [3]. Most studies have given priority to fly ash as a partial substitute for cement (generally up to 30 or 40% of replacement rate). It is an addition that has been proven to have a strong influence on the properties of concrete, with benefits in workability, mechanical performance and economy [3,8–13,16–18]. Some studies emphasize the influence of fly ash on the durability of concrete, in particular regarding resistance to chlorides migration, permeability, and porosity [8,19,20], being often identified the negative effect on the carbonation resistance. However, other studies [4,6] proved that the combination of using fly ash with limestone filler would overcome the limitations of the first addition. When single used, and in high proportion, fly ash addition as cement replacement presents a slow hardening at young ages, which is why it is sometimes less accepted in the construction industry [21]. However, this limitation can be overcome by accelerating the development of initial strengths, using fly ash with greater fineness. The limestone filler acts as a setting accelerator during the initial hydration of the cement, although not participating in the chemical reaction; in the cement hydration
+
+process, due to its main constituent, calcium carbonate (CaCO<sub>3</sub>), the limestone filler modify the initial reaction of tricalcium aluminate (C<sub>3</sub>A), accelerating the hydration rate of tricalcium silicate (C<sub>3</sub>S), therefore decreasing the hardening times [18,22–24], but may not accelerate the strength development. Though, the announced extinction of fly ash production in developed countries gives rise to the need to develop sustainable and efficient alternatives, such as natural pozzolans or other by-products, like slags.
+
+Several studies [25–33] consider, instead of an experimental approach, mathematical, statistical or numerical models to design and to predict the behaviour of mixtures with specific additions and high compactness. However, those predictions have limitations, since they are suitable only for the used materials and parameters, beyond optimized algorithms must be employed [34].
+
+Optimizing packing density is not only beneficial to reduce the amount of water, but also to reduce the space between the particles, which influences the porous microstructure. To optimize the packing density of concrete, particle distribution must be selected to maximize the filling of voids between larger particles with the smaller particles, to obtain a dense structure of the matrix and reduced permeability. This strategy also reduces the space that needs to be filled by hydration products, which results in matrices with higher strength [4,35,36]. The water volume needed to ensure a proper workability can also be reduced by adding superplasticizers to the matrix [3,5,6,14,37–39]. This is also beneficial for the durability of concrete, since the problems related to this issue are often associated to excessive water [8], providing reduced resistance to carbonation and to chloride penetration, allowing the corrosion of steel reinforcement. The packing density of concrete is also highly influenced by the relative proportions of the aggregates and by the particle size distribution [14,40].
+
+Nevertheless, along with the concrete formulation, it is extremely important to take into account its association with durability, in terms of the corrosion risk, both caused by carbonation and by chlorides, and service life requirements of concrete structures. Most reinforced concrete structures are designed to achieve a service life of 50 and 100 years, but many structures require significant intervention sooner than expected, although they are far from their projected service life [16,23], which can be avoided through durable concrete. The durability is mainly linked to its ability to resist to penetration of substances present in the environment, ruled by the transport properties of concrete, which depends mainly on the internal structure of its matrix [7]. The water absorption through capillarity, the carbonation depth and the chloride diffusion are factors to be taken into account in an assessment of the concrete durability and its service life. The analysis of capillary absorption is very important in the study of concrete durability, since it is through this capillary network that water and dissolved aggressive agents get inside the cover of reinforced concrete [42].
+
+The corrosion of steel reinforcement is the main cause of deterioration of reinforced concrete structures. The structures are conditioned by the aggressive environments to which they are exposed and, frequently, they present deterioration phenomena in the cover concrete caused by carbonation and chlorides. When those agents achieve the reinforcement depth, a structural degradation promoted by corrosion will probably occur, affecting not only the structure behaviour in service conditions, but also compromising its safety, since its load capacity is decreased [43,44]. Carbonation-induced corrosion affects all structures in a continuous or cyclical manner with different seasonal environmental exposure conditions, and, in general, 2/3 of the structural concrete is exposed to those conditions [45]. Due to different carbon dioxide concentrations between the concrete and the exposed environment, the carbon dioxide diffuses through the capillary network and is dissolved into the water present in the pores, forming carbonic acid, which reacts with the alkalis (calcium hydroxide) and forms calcium carbonates, reducing the alkalinity and the total porosity of concrete [43,46,47]. The carbonation phenomenon can also have a direct influence on chloride migration, accelerating the corrosion process [48], but those
+
+phenomena can be independent.
+
+The action of chloride ions that migrate to concrete matrix also affects the durability of the concrete, causing greater risk of corrosion. Its transport occurs predominantly through the cementitious matrix and depends on the continuity and the structure of the pores [49]. Under normal conditions, the concrete is subjected to alternating cycles of drying and wetting water with dissolved chloride ions. At the beginning of the wetting stage they are absorbed by capillary absorption, passing to the binder paste by diffusion, remaining steady inside the paste [42]. When high concentration of chloride ions reaches the reinforcement level, the passive layer of steel reinforcement is destroyed and, together with oxygen and electrolyte environmental of concrete, the conditions for the corrosion reaction to occur are ensured.
+
+## 2. Research significance
+
+Studies related with concrete with low cement content [3,5,14,37,39,50,51] are mainly focused on optimizing the binder matrix, promoting strength improvements, increasing the compactness and replacing cement with additions, such as fly ash and GGBS, using single additions or combined with limestone filler. However, the bibliography is scarce or inexistent regarding the durability properties of mixtures with high compactness and replacement of cement by specific additions, such as ground electric-furnace slags. The studies that address concrete durability in depth, regarding resistance to carbonation, chlorides and permeability [8–11], are not focused on concrete with low cement content and high compactness. In addition, the durability behaviour of concrete regarding the risk of corrosion, with specific additions on the binder matrix, as natural pozzolan or electric furnace slag, is also unknown. The considered parameters of the study, including the use of the mentioned specific additions, intent to evaluate their influence on durability properties and to eventually fill that need. Thus, studying the durability of low cement concrete matrices with the aforementioned parameters is essential for the correct knowledge of its behaviour.
+
+Different methodologies for assessing durability have been developed, which significantly improve the performance prediction of concrete [41,52,53]. The LNEC E 465 specification [54] defines a methodology for estimating the concrete performance properties to comply with the design service life of the reinforced concrete structures under different environmental exposures. The present study characterizes the main durability properties of concrete matrices with low cement content, in terms of the risk of corrosion, for structural proposes, in order to quantify the influence of the considered formulation parameters, including different specific additions, on the main durability properties and on the predicted lifetime.
+
+The present work fits in a research project that consists in improving the durability of concrete used to produce reinforced concrete poles for the electric distribution lines, both in eco-efficiency and durability conditioned by the corrosion of rebars, mainly caused by carbonation and chlorides. Industrial concrete, both in precast and ready-mixed production, is not generally optimized in terms of formulation, regarding cost, eco-efficiency and performance. The problems associated with the durability of those reinforced concrete poles are related with permanent exposure to very aggressive environments, particularly in seaside areas due to chloride exposure. The main goals defined for this research were: i) the optimized formulation of concrete matrices by maximizing compactness, reducing cement content up to 50% and incorporating different additions, in order to promote performance and durability, and reducing carbon footprint; ii) study the influence of different specific additions, combined with high compactness, on different exposures to carbonation or chloride ingress; iii) study the correlation between durability properties; iv) predict the service life for those exposure conditions.
+
+The production of different poles depend on two types of concrete consistency. Thus, the mixtures were divided into two series, in order to study the corresponding durability: one mixture with dry consistency for
+
+fresh moulded concrete (BT series); another mixture with plastic consistency (MT series), for formwork moulded concrete. Two reference mixtures were considered, based on the used formulation of the pre-fabrication poles company, which consider 400 and 360 kg/m<sup>3</sup> of cement (CEM II-A/L 42.5R) content. The formulation of eco-efficient concrete mixtures with high compactness and low cement content were studied and developed for both series. The partial replacement of cement was performed with high replacement rates, up to 50%, considering different additions: limestone filler, fly ash, natural pozzolans or ground electric furnace slags. The powder content considered in the binder paste was set in 350 kg/m<sup>3</sup>, which was proved to be the suitable to assure the proper workability in a previous work [4]. Lower powder content (between 250 and 300 kg/m<sup>3</sup>) does not assure the required workability. The considered cement (CEM II-A/L 42.5R) content varied between 200 and 250 kg/m<sup>3</sup>, which correspond to clinker content of circa 170 to 213 kg/m<sup>3</sup>. The remainder powder was composed of the mentioned additions, proportioned to achieve similar strength levels to those of reference mixtures. The durability performance was evaluated in the mortar matrices of the studied concrete mixtures, and the following properties were characterized: water absorption through capillarity, electrical resistivity, accelerated carbonation and chloride ion migration. Service life was predicted considering the different conditions of exposure to carbonation and to chloride environment.
+
+## 3. Experimental program
+
+### 3.1. Materials and concrete formulation
+
+In order to evaluate the durability performance of low cement concrete, regarding the risk of corrosion, optimized mixtures were formulated and compared to reference fully cement-based mixtures. The following powder materials were selected for those optimized mixtures, being the composition presented in Table 1: CEM II-A/L 42.5R (C); F-type fly ash (FA); limestone filler (LF); Cape Verde pozzolans (Poz) and; electric furnace slag (Slag). The corresponding density values, in kg/dm<sup>3</sup> were characterized: 3.08; 2.30; 2.70; 2.30 and; 3.83. The Blaine fineness of cement and of fly ash, characterized by the manufacturer, present the following results, in cm<sup>2</sup>/g: 5124 for CEM II-A/L 42.5R; 3848 for fly ash. Since both pozzolan and slag were provided in rock samples, the procedure used to grind those was first by fragmenting in Los Angeles equipment and afterwards by grinding during 25 min in a laboratory planetary ball mill, using a speed of 400 rpm. The selected aggregates were: fine siliceous sand 0/1 mm (S0/1); medium siliceous sand 0/4 mm
+
+**Table 1**  
+Chemical composition of the powders, characterized by XRF.
+
+| Test                             | Poz   | Slag  | FA        | C     |
+|----------------------------------|-------|-------|-----------|-------|
+| % SiO <sub>2</sub>               | 46.18 | 16.10 | 54.0      | 17.38 |
+| % Al <sub>2</sub> O <sub>3</sub> | 16.44 | 11.08 | 22.0      | 4.67  |
+| % Fe <sub>2</sub> O <sub>3</sub> | 6.30  | 31.75 | 8.5       | 2.91  |
+| % CaO                            | 6.11  | 27.31 | 6.0       | 62.00 |
+| % MgO                            | 3.09  | 5.71  | 1.6       | 1.38  |
+| % SO <sub>3</sub>                | 0.01  | 0.31  | 0.0       | 2.96  |
+| % K <sub>2</sub> O               | 4.19  | 0.02  | 1.6       | 0.54  |
+| % Na <sub>2</sub> O              | 5.80  | 0.07  | 1.0       | 0.09  |
+| % TiO <sub>2</sub>               | 1.91  | 0.67  | 1.2       | –     |
+| % P <sub>2</sub> O <sub>5</sub>  | 0.41  | 0.50  | 0.8       | –     |
+| % MnO                            | 0.26  | 3.53  | <0.3(l.q) | –     |
+| % SrO                            | 0.08  | 0.03  | –         | –     |
+| % CuO                            | –     | 0.04  | –         | –     |
+| % V <sub>2</sub> O <sub>5</sub>  | –     | 0.11  | –         | –     |
+| % Cr <sub>2</sub> O <sub>3</sub> | –     | 1.92  | –         | –     |
+| % ZrO <sub>2</sub>               | –     | 0.03  | –         | –     |
+| % Nb <sub>2</sub> O <sub>5</sub> | –     | 0.03  | –         | –     |
+| % BaO                            | –     | 0.12  | –         | –     |
+| % Cl                             | –     | 0.04  | –         | 0.05  |
+| % F                              | –     | 0.65  | –         | –     |
+
+(SO/4); crushed limestone gravel 2/5 mm (C2/5) and crushed limestone gravel 6/12 mm (C6/12). Two types of admixtures were used, dissolved in the effective water (tap water from public supply): a water reducer and hardening accelerator for moulded cohesive concrete with dry consistency (WR), with density of 1.17 kg/dm<sup>3</sup>, favouring a better cement dispersion for the dry mixtures of BT series; ether-polycarboxylate based superplasticizer (SP) with a density of 1.06 kg/dm<sup>3</sup>, to increase plasticity and reduce the water content of mixtures of MT series.
+
+For the development of all mixtures, the methodology proposed by Lourenço et al. [55] and later improved by Costa [56] was adopted. Two types of consistency of mortar matrixes were considered and divided in two series, BT-dry consistency and MT-plastic consistency, formulated according to the proportioning of the corresponding concretes. Compactness is a packing density parameter, which is the volumetric ratio between the volume of solid particles and the total volume of the mixtures. Compactness in fresh compacted state is firstly estimated using the formulation parameters, not only those of the binder paste, but also the shape and the granulometric distribution of the aggregates. An optimized fitting between the aggregates curve to a reference granulometric curve allows to obtain the best proportions for the selected aggregates. Finally, the fresh state compactness is validated through indirect experimental control, measuring the values of density, air content and volume of the compacted mixture, which must fit those predicted in the formulation. The formulation parameters were adopted, in order to minimize the cement dosage and to maximize the compactness, taking into account a maximum amount of binder of 350 kg/m<sup>3</sup>. The corresponding amount of cement ranged from 200 to 250 kg/m<sup>3</sup>, depending on the selected additions and on the target strength of circa 50 MPa at 56 days. The resulting proportions of additions varied from 29% to 43% for those mixtures, being the higher replacement for pozzolanic additions. An additional mixture was considered for MT series, adopting powder content of 400 kg/m<sup>3</sup>, in which 50% is cement weight and the remaining 50% is fly ash, whose purpose was to evaluate the influence of having higher powder content and higher fly ash content. The mortar matrix of the concrete mixtures is composed of the binder paste and the sand fractions. Since sand has a great influence on the grain size of the mixtures, particularly on compactness and workability, a mixture of fine sand 0/1 mm and medium 0/4 mm sand was used. Admixtures' dosages were adjusted to achieve the target consistency of each mixture, whose dosage in relation to the cement weight varied between 2.9% and 3.8% in BT and between 0.7% and 1.1% in MT.
+
+The formulation of the mixtures are presented in Table 2, together with water/cement ratio (W/C), water/binder ratio (W/B) and the compactness of each mixture, and compared with the two reference mixtures, BT\_Ref and MT\_Ref, which have current design parameters of prefabrication concrete company. The air content was targeted to 2.0%
+
+in BT and 1.5% in MT mixtures, which corresponds to 3.5% and 2.4%, respectively in mortar matrices.
+
+### 3.2. Fresh state and mechanical properties
+
+The tests to measure the consistency through spreading table and air content of the mixtures were performed according to the EN 1015-3 [57] and EN 1015-7 [58], respectively, in order to slightly adjust the admixtures dosages and to validate the target parameters. The characterization of the mechanical properties of the studied mortar matrixes is presented in Table 3. The tests to access flexural and compressive strengths on mortars were performed on prismatic specimens (40 × 40 × 160 mm<sup>3</sup>), according to EN 1015-11 [59], and the results were obtained by averaging three specimens for flexural strength ( $f_{ctm}$ ) and six half specimens for compressive strength ( $f_{cm}$ ), at each age (28 and 56 days). The Young's modulus ( $E_{cm}$ ) was tested at 56 days of age [60], using a prismatic mortar specimen of 50 × 50 × 300 mm<sup>3</sup> and averaging two specimens.
+
+### 3.3. Durability tests
+
+Once the formulation of the concrete matrixes was established and the mechanical properties were evaluated, the mixtures were characterized for durability, performing the following tests (Fig. 1): (i) water absorption through capillarity, evaluated by averaging three specimens of 40 × 40 × 160 mm<sup>3</sup>, according to the LNEC E393 [61] specification; (ii) accelerated carbonation with a 5% concentration of CO<sub>2</sub>, assessed according to NT Build 357 [62] specification by averaging two specimens of 40 × 40 × 80 mm<sup>3</sup> at different exposure ages (7, 14, 28, 56 and 90 days); (iii) chloride ion diffusion by non-steady state migration, obtained according to NT Build 492 [63], at 28 and 56 days, and
+
+**Table 3**  
+Mechanical properties of the studied mortar matrixes.
+
+| Mixtures   | $f_{ctm,t,28}$<br>(MPa) | $f_{ctm,t,56}$<br>(MPa) | $f_{cm,28}$<br>(MPa) | $f_{cm,56}$<br>(MPa) | $E_{cm}$<br>(GPa) |
+|------------|-------------------------|-------------------------|----------------------|----------------------|-------------------|
+| BT ref     | 6.18                    | 7.44                    | 47.87                | 54.01                | 27.6              |
+| BT200 FA   | 8.04                    | 7.48                    | 52.60                | 60.19                | 30.0              |
+| BT200 Poz  | 5.18                    | 4.99                    | 46.07                | 50.99                | 32.1              |
+| BT250      | 7.28                    | 6.75                    | 50.18                | 51.13                | 30.7              |
+| BT250 Slag | 8.57                    | 7.77                    | 50.64                | 55.17                | 30.9              |
+| MT ref     | 4.79                    | 5.36                    | 45.89                | 49.07                | 29.8              |
+| MT250 FA   | 8.62                    | 6.43                    | 47.44                | 54.41                | 31.6              |
+| MT250 Poz  | 5.95                    | 6.38                    | 42.15                | 44.73                | 31.5              |
+| MT250      | 8.88                    | 9.77                    | 48.80                | 51.46                | 30.0              |
+| Slag       |                         |                         |                      |                      |                   |
+| MT+200 FA  | 9.59                    | 8.99                    | 39.53                | 48.67                | 29.0              |
+
+**Table 2**
+
+Constituents proportioning and formulation parameters of the studied concrete mixtures.
+
+| Constituents                    | BT Ref | BT200 FA | BT200 Poz | BT250 | BT250 Slag | MT Ref | MT250 FA | MT250 Poz | MT250 Slag | MT+200 FA |
+|---------------------------------|--------|----------|-----------|-------|------------|--------|----------|-----------|------------|-----------|
+| C (kg/m <sup>3</sup> )          | 400    | 200      | 200       | 250   | 250        | 360    | 250      | 250       | 250        | 200       |
+| LF (kg/m <sup>3</sup> )         | –      | –        | –         | 50    | 50         | –      | –        | –         | –          | –         |
+| FA (kg/m <sup>3</sup> )         | –      | 150      | –         | 50    | –          | –      | 100      | –         | –          | 200       |
+| Poz (kg/m <sup>3</sup> )        | –      | –        | 150       | –     | –          | –      | –        | 100       | –          | –         |
+| Slag (kg/m <sup>3</sup> )       | –      | –        | –         | –     | 50         | –      | –        | –         | 100        | –         |
+| WR (kg/m <sup>3</sup> )         | –      | 7.0      | 7.5       | 7.3   | 7.5        | –      | –        | –         | –          | –         |
+| SP (kg/m <sup>3</sup> )         | –      | –        | –         | –     | –          | 2.2    | 1.8      | 2.5       | 2.3        | 2.1       |
+| W (kg/m <sup>3</sup> )          | 160    | 109      | 114       | 113   | 113        | 173    | 143      | 143       | 143        | 143       |
+| SO/1 (kg/m <sup>3</sup> )       | –      | 402      | 398       | 414   | 430        | –      | 270      | 270       | 286        | 358       |
+| SO/4 (kg/m <sup>3</sup> )       | 923    | 403      | 399       | 415   | 431        | 773    | 632      | 632       | 671        | 539       |
+| C2/5 (kg/m <sup>3</sup> )       | 898    | 1144     | 1138      | 1129  | 1120       | 586    | 197      | 197       | 195        | 184       |
+| C5/12 (kg/m <sup>3</sup> )      | –      | –        | –         | –     | –          | 457    | 795      | 795       | 787        | 741       |
+| Aggregates (kg/m <sup>3</sup> ) | 1822   | 1949     | 1935      | 1958  | 1981       | 1816   | 1894     | 1894      | 1939       | 1821      |
+| W/C                             | 0.40   | 0.55     | 0.57      | 0.45  | 0.45       | 0.48   | 0.57     | 0.57      | 0.57       | 0.72      |
+| W/B                             | 0.40   | 0.31     | 0.33      | 0.32  | 0.32       | 0.48   | 0.41     | 0.41      | 0.41       | 0.36      |
+| Compactness                     | 0.820  | 0.865    | 0.860     | 0.860 | 0.860      | 0.805  | 0.840    | 0.840     | 0.840      | 0.840     |
+
+![Figure 1: Durability tests. (a) Water absorption through capillarity: concrete specimens being weighed and submerged. (b) Carbonation resistance: specimens in a climate chamber. (c) Chloride ion diffusion: specimens in a diffusion cell and NaCl/NaOH solutions. (d) Surface electrical resistivity: a handheld meter measuring a specimen.](edd10d3006553f0a7a5a7f844ed8cd01_img.jpg)
+
+Figure 1: Durability tests. (a) Water absorption through capillarity: concrete specimens being weighed and submerged. (b) Carbonation resistance: specimens in a climate chamber. (c) Chloride ion diffusion: specimens in a diffusion cell and NaCl/NaOH solutions. (d) Surface electrical resistivity: a handheld meter measuring a specimen.
+
+**Fig. 1.** Durability tests: a) Water absorption through capillarity; b) Carbonation resistance; c) Chloride ion diffusion by non-steady state migration; d) Surface electrical resistivity.
+
+determined by averaging, per age, three cylindrical specimens with 100 mm diameter and 50 mm high; (iv) surface electrical resistivity, following the AASHTO T-358 [64] specification, evaluated at several ages.
+
+## 4. Results and discussion
+
+### 4.1. Capillarity water absorption
+
+The capillarity test determines the amount of water absorbed through the concrete capillaries. Fig. 2 shows the evolution of capillary absorption values,  $S_a$  ( $\text{mg}/\text{mm}^2$ ) with the square root of time, for BT and MT mixtures. By analysing the graphs, water absorption occurs more intensely in the first hours of the test, with a tendency to stabilize over time. In both series, mixtures with increased compactness and addition of slag present the best results in terms of amplitude, absorbing less capillary water than the respective references (less 43% in BT and 61% in MT). The addition of fly ash and pozzolans, combined with the increased compactness, is also beneficial for MT mixtures, although not as pronounced as the slag addition. The mixture with the addition of single used fly ash (MT250 FA) promotes less 24% of capillary absorption than reference, being that reduction of 42% with pozzolans addition (MT250 Poz). The same does not occur in BT series, since the cement replacement is quite high (43%, instead of 29% in MT series). The mixtures with fly ash addition presents a capillary absorption similar to
+
+the reference, and those with pozzolans addition have higher capillary absorption. The cement replacement by combined addition of fly ash and limestone filler promotes higher capillary absorption than reference, of circa 153% for BT series (BT250 mixture).
+
+In general, the decrease of the powder content combined with partial replacement of cement by additions proved to be an advantageous in decreasing water absorption over time. In MT+200 FA mixture, the powder content was  $400 \text{ kg}/\text{m}^3$ , but resulted in higher capillary absorption than MT250FA, proving that cement content is more important than powder content to reduce capillary absorption. The mixtures of BT series, in comparison to those of MT series also prove the influence of cement content in reducing capillary absorption. However, the influence of combined higher compactness and higher cement content in reducing capillary absorption it is also noticeable.
+
+The quality of the concrete as a function of the  $S_a$  absorption coefficient can be assessed, according to Browne [65], through the following classification: above  $0.2 \text{ mg}/\text{mm}^2 \times \text{min}^{1/2}$  is of “low quality”; between 0.1 and  $0.2 \text{ mg}/\text{mm}^2 \times \text{min}^{1/2}$  is “medium quality” and below  $0.1 \text{ mg}/\text{mm}^2 \times \text{min}^{1/2}$  is “high quality”. In BT series, only BT250 can be considered medium quality, while the remaining are of “high quality”. In MT series, the addition of pozzolans and slags (MT250 Poz and MT250 Slag) proved to be very effective, presenting low absorption over time, fitting as “high quality” throughout the test. The remaining mixtures (MT ref, MT250 FA and MT+200 FA) start to be classified as “medium quality” in the first hours of the test, but changes to “high
+
+![Figure 2: Evolution of capillarity water absorption through square root of time. Left graph: BT mixtures. Right graph: MT mixtures. Both graphs plot Sa (mg/mm²) vs t (min¹/²). Reference lines are S=0.1 (dashed) and S=0.2 (solid).](c82c7d8107cba121734a9cfba891216d_img.jpg)
+
+| Mixture    | $t (\text{min}^{1/2})$ | $S_a (\text{mg}/\text{mm}^2)$ |
+|------------|------------------------|-------------------------------|
+| BT ref     | 0                      | 0                             |
+|            | 15                     | 1.5                           |
+|            | 30                     | 2.5                           |
+|            | 60                     | 5.5                           |
+| BT250      | 0                      | 0                             |
+|            | 15                     | 1.0                           |
+|            | 30                     | 1.5                           |
+|            | 60                     | 2.5                           |
+| BT200 FA   | 0                      | 0                             |
+|            | 15                     | 1.0                           |
+|            | 30                     | 1.5                           |
+|            | 60                     | 2.0                           |
+| MT ref     | 0                      | 0                             |
+|            | 15                     | 1.5                           |
+|            | 30                     | 2.5                           |
+|            | 60                     | 4.5                           |
+| MT250 Poz  | 0                      | 0                             |
+|            | 15                     | 1.2                           |
+|            | 30                     | 1.8                           |
+|            | 60                     | 2.5                           |
+| MT250 Slag | 0                      | 0                             |
+|            | 15                     | 1.0                           |
+|            | 30                     | 1.5                           |
+|            | 60                     | 1.8                           |
+| MT250 FA   | 0                      | 0                             |
+|            | 15                     | 1.5                           |
+|            | 30                     | 2.0                           |
+|            | 60                     | 3.5                           |
+| MT+200 FA  | 0                      | 0                             |
+|            | 15                     | 1.8                           |
+|            | 30                     | 2.5                           |
+|            | 60                     | 4.0                           |
+
+Figure 2: Evolution of capillarity water absorption through square root of time. Left graph: BT mixtures. Right graph: MT mixtures. Both graphs plot Sa (mg/mm²) vs t (min¹/²). Reference lines are S=0.1 (dashed) and S=0.2 (solid).
+
+**Fig. 2.** Evolution of capillarity water absorption through square root of time: BT mixtures (left); MT mixtures (right).
+
+quality" classification over time. The results shows the nonlinear evolution of capillary absorption over square root of time for these mixtures and, considering the trend, there is a great potential to improve the performance for longer ages, higher than the 28 days, due to pozzolanic effect of most mixtures.
+
+### 4.2. Carbonation resistance
+
+Concrete carbonation is a physical–chemical process that occurs in the presence of carbon dioxide ( $\text{CO}_2$ ). Due to different  $\text{CO}_2$  concentration between inner concrete and the external environment causes the  $\text{CO}_2$  diffusion through the capillary pores of concrete. Carbonic acid is originated, reducing the pH (visible reaction with phenolphthalein solution), which reacts with calcium hydroxide ( $\text{Ca}(\text{OH})_2$ ) to produce calcium carbonate ( $\text{CaCO}_3$ ). The deposition of  $\text{CaCO}_3$  in the matrix voids slight increases the strength and reduces permeability [43,47,66,67]. An example of the tested measurements is illustrated in Fig. 3, where the evolution of carbonation depth is compared at different exposure days between BT mixtures with pozzolan and with slag.
+
+Fig. 4 shows the results of the carbonation depth ( $\text{C}_{\text{di}}$ ), measured in mm, of BT and MT series. The evolution with square root of time tends to be linear for most mixtures.
+
+In general, the graphs shows a quicker increase of the carbonation depth in the first days, followed by its stabilization. This phenomenon is explained by the fact that the carbonation rate decreases, due to the resulting products occupying the empty spaces of the pores of the concrete matrix, delaying the diffusion of carbon dioxide [7]. Analysing the results, it is noticeable that, similarly to capillary absorption, the cement content has a positive and significant influence on the resistance to carbonation, since reference mixtures (with greater amount of cement) have clearly a lower carbonation depth. Despite the high compactness of the optimized mixtures of both BT and MT series, when cement is partially replaced by pozzolanic additions, the carbonation generally increases significantly. Although mixtures with pozzolanic additions have worse results than the respective references, the mixtures with slag addition prove to be highly effective in reducing carbonation: in MT series (MT250 Slag) it was obtained a reduced carbonation depth of circa 33% compared to reference mixture; in BT series (BT250 Slag), the values of carbonation depth are similar to those of reference mixtures, although the trend is to provide better long-term results.
+
+In BT series, the mixture BT250 (fly ash addition combined with
+
+limestone filler) present higher carbonation than reference, but the difference tends to be decrease at longer ages. The higher cement content than that of mixtures with single pozzolanic additions, combined with those two additions, promote favourable effect at longer ages. On the contrary, the single additions of fly ash and pozzolans of the optimized mixtures (BT200 FA and BT200 Poz), present worse results than the reference, being almost 3 times higher at 56 days of exposure. Again, in these mixtures, the difference drops at longer ages, at 90 days, the carbonation depth is only 59% and 88% higher than reference, respectively.
+
+In the MT series, the optimized mixtures show similar trends, although with slight differences. The carbonation depth on mixture MT250 FA, with fly ash addition, is about just 17% higher than the reference, up to 56 days of exposure, revealing that the pozzolanic effect can mitigate that difference at longer ages. The carbonation depth of mixture with natural pozzolan, MT250 Poz, have a carbonation depth of circa 38% higher than the reference. The combined analysis between series, also allows to verify that the increase of cement replacement, by pozzolanic additions, is harmful to the carbonation resistance. In addition, the MT+200 FA mixture stands out negatively, with carbonation depth values 78% higher than reference.
+
+It is possible to conclude that the increase of compactness of optimized mixtures with pozzolanic additions has lower influence in reducing carbonation than the cement content. However, it is quite evident that the slag addition (single used or combined with filler), greatly influences the reduction of carbonation. Further studies are recommended to study optimal dosages of slag in cement replacement for mixtures with high compactness and reduced cement content, complemented with the microstructure analysis.
+
+### 4.3. Chloride migration
+
+In this test is applied an external electrical potential, forcing the chloride ions that are outside to migrate to the specimen [68]. The penetration depth of chlorides into the specimen is measured through the area that has a silver colour, corresponding to the precipitate of silver nitrate, that appears when the specimens is sprayed right after the test, as shown in Fig. 5.
+
+The results shown in Fig. 6 represent the chloride diffusion coefficient ( $D_0$ ) by non-steady state migration test, calculated through NT Build 492 specification [63], at 28 and 56 days. As lower is  $D_0$  coefficient
+
+![Figure 3: Specimens tested for resistance to carbonation over exposure time. The figure shows two rows of photographs of concrete cross-sections. The top row is labeled 'BT200Poz' and the bottom row is labeled 'BT200Slag'. Each row contains five photographs showing the carbonation depth at 7, 14, 28, 56, and 90 days. The carbonation is indicated by a pinkish-purple color change from the outer edge. A scale bar is visible on the right side of the 90-day images.](f0200666838a543ef56e6baba94f5e95_img.jpg)
+
+Figure 3: Specimens tested for resistance to carbonation over exposure time. The figure shows two rows of photographs of concrete cross-sections. The top row is labeled 'BT200Poz' and the bottom row is labeled 'BT200Slag'. Each row contains five photographs showing the carbonation depth at 7, 14, 28, 56, and 90 days. The carbonation is indicated by a pinkish-purple color change from the outer edge. A scale bar is visible on the right side of the 90-day images.
+
+Fig. 3. Specimens tested for resistance to carbonation over exposure time.
+
+![Figure 4: Carbonation depth through square root of exposure time for BT and MT mixtures. The left graph shows BT mixtures (ref, 200 FA, 200 Poz, 250, 250 Slag) and the right graph shows MT mixtures (ref, 250 FA, 250 Poz, 250 Slag, +200 FA). Both graphs plot carbonation depth (C_d in mm) against the square root of exposure time (t in days^1/2).](c0843c6d138705289960d9f53a6e72a1_img.jpg)
+
+| Mixture    | t (days <sup>1/2</sup> ) | C <sub>d</sub> (mm) |
+|------------|--------------------------|---------------------|
+| BT ref     | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 8.5                 |
+| BT200 FA   | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.2                 |
+|            | 6.0                      | 2.5                 |
+|            | 10.0                     | 13.0                |
+| BT200 Poz  | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.5                 |
+|            | 4.0                      | 1.5                 |
+|            | 6.0                      | 3.0                 |
+|            | 10.0                     | 15.5                |
+| BT250      | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 10.0                |
+| BT250 Slag | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 4.5                 |
+| MT ref     | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 10.0                |
+| MT250 FA   | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 12.0                |
+| MT250 Poz  | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 15.0                |
+| MT250 Slag | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 7.0                 |
+| MT+200 FA  | 0.0                      | 0.0                 |
+|            | 2.0                      | 0.2                 |
+|            | 4.0                      | 1.0                 |
+|            | 6.0                      | 2.0                 |
+|            | 10.0                     | 20.0                |
+
+Figure 4: Carbonation depth through square root of exposure time for BT and MT mixtures. The left graph shows BT mixtures (ref, 200 FA, 200 Poz, 250, 250 Slag) and the right graph shows MT mixtures (ref, 250 FA, 250 Poz, 250 Slag, +200 FA). Both graphs plot carbonation depth (C\_d in mm) against the square root of exposure time (t in days^1/2).
+
+Fig. 4. Carbonation depth through square root of exposure time: BT mixtures (left); MT mixtures (right).
+
+![Figure 5: Specimens tested for resistance to chloride migration at 28 and 56 days. The image shows four cross-sections of concrete specimens. The top row is for BT200Poz and the bottom row is for BT250. Each row shows a specimen at 28 days and a specimen at 56 days. A scale bar is visible on the right side of the 56-day specimens.](0872c27ab0a48c6e88ef4f09f773872f_img.jpg)
+
+Figure 5: Specimens tested for resistance to chloride migration at 28 and 56 days. The image shows four cross-sections of concrete specimens. The top row is for BT200Poz and the bottom row is for BT250. Each row shows a specimen at 28 days and a specimen at 56 days. A scale bar is visible on the right side of the 56-day specimens.
+
+Fig. 5. Specimens tested for resistance to chloride migration, at 28 and 56 days.
+
+![Figure 6: D0 coefficient at 28 and 56 days for BT and MT mixtures. The figure consists of a table on the left and a horizontal bar chart on the right. The table lists D0 values for various mixtures at 28 and 56 days. The bar chart compares D0 values for the same mixtures at 28 days (black bars) and 56 days (grey bars).](01da0d212fb571933f10f96556157745_img.jpg)
+
+| Mixtures   | D <sub>0</sub> (×10 <sup>-12</sup> m <sup>2</sup> /s) | 28 days | 56 days |
+|------------|-------------------------------------------------------|---------|---------|
+| BT ref     |                                                       | 9.4     | 7.4     |
+| BT200 FA   |                                                       | 6.9     | 2.4     |
+| BT200 Poz  |                                                       | 2.6     | 1.1     |
+| BT250      |                                                       | 10.6    | 6.8     |
+| BT250 Slag |                                                       | 12.0    | 12.4    |
+| MT ref     |                                                       | 11.3    | 9.5     |
+| MT250 FA   |                                                       | 7.4     | 4.6     |
+| MT250 Poz  |                                                       | 3.3     | 2.3     |
+| MT250 Slag |                                                       | 11.8    | 12.0    |
+| MT+200 FA  |                                                       | 5.1     | 2.6     |
+
+Figure 6: D0 coefficient at 28 and 56 days for BT and MT mixtures. The figure consists of a table on the left and a horizontal bar chart on the right. The table lists D0 values for various mixtures at 28 and 56 days. The bar chart compares D0 values for the same mixtures at 28 days (black bars) and 56 days (grey bars).
+
+Fig. 6. D<sub>0</sub> coefficient at 28 and 56 days, for BT and MT mixtures.
+
+as higher is the resistance to chloride migration, corresponding to a better performance in terms of durability.
+
+Fig. 6 shows that, due to the maturity development and to the pozzolanic effect, mixtures show better results at 56 days than at 28 days, excepting for mixtures with slag additions, in which the age does not provide improvements. Mixtures with addition of pozzolans in both series, BT200Poz and MT250Poz, stand out for the excellent results in the evaluation of this parameter, presenting a very low D<sub>0</sub> value. Despite the excellent results at 28 days, those are even better at 56 days, achieving a reduction of 85% and 76%, respectively for the mentioned mixtures, compared to the references. It is noticeable that as higher is the pozzolan addition, replacing cement, as better is the reduction of
+
+chloride migration. Mixtures with the addition of single used fly ash (BT200 FA and MT250 FA) proved to be better than BT250 (combined fly ash and filler additions). Those mixtures resulted in values of D<sub>0</sub> 67% and 52% lower than the respective references, at 56 days, age at which the difference is most noticeable. The increase of the amount of binder, combined with the high fly ash content, of MT+200 FA mixture, proves to be beneficial in reducing chloride penetration, presenting lower values than the mixture with less binder and half of fly ash content MT250 FA. Compared to the reference, MT+200 FA presented D<sub>0</sub> coefficient of circa 72% lower at 56 days, close to values of mixture with pozzolan addition.
+
+The exception to the great influence of pozzolanic additions in
+
+reducing the chloride migration is the formulation with slag additions. Despite having similar or higher strength levels than reference mixtures, and mixtures with pozzolanic additions, both series (BT250 Slag and MT250 Slag) have high chloride migration, being about 26% and 67% higher than reference in MT and BT mixtures, respectively. Furthermore, the slag addition does not reduce with age, like reference cementitious mixtures or those with pozzolanic additions. The optimized mixtures with pozzolans and fly ash additions proved to be highly effective in reducing the chloride migration, providing a proper protection of the reinforcement in structures exposed to this type of environmental conditions.
+
+### 4.4. Electrical resistivity
+
+The electrical resistivity is associated with the physical and chemical characteristics of concrete and can be correlated with the concrete permeability to fluids. The measurement of electrical resistivity allows, indirectly, to predict the diffusion of chloride ions and, consequently, the concrete resistance to the chloride ion penetration [59,60]. Fig. 7 shows the results of the electrical resistivity ( $\rho$ ), in  $k\Omega\cdot cm$ , of BT and MT mixtures, through time.
+
+The results presented in Fig. 7 show that the reference mixtures and those with slag addition have not a significant variation of electrical resistivity with age. On the contrary, the mixtures with additions of fly ash and of pozzolan proved to promote significant increases of  $\rho$  with age. The mixtures with higher fly ash content (BT200 FA and MT+200 FA) present higher evolution, being the resistivity at 300 days almost 15 to 16 times higher than the corresponding references mixtures. The remaining mixtures with pozzolanic additions also showed high improvements with age, with values at 300 days between 6 and 10 times higher than the references. The evolution with age is similar between BT and MT series, but is different depending on the additions: almost constant for cementitious references and for mixtures with slag additions; pronounced evolution at early ages for mixtures with pozzolan, however inflecting at 56 days for a moderate increase with time; moderate evolution at early ages for mixtures with fly ash, however inflecting at 90 to 120 days for a pronounced increase with time.
+
+Those different evolutions of mixtures with pozzolanic additions are certainly related with different pozzolanic reactivity with time, despite the similar compositions of fly ash and of pozzolans. The standard by which this test is conducted [64] identifies the pozzolanic additions as one of the main factors in concrete formulation that affect the electrical resistivity. As already mentioned, this test provides a quick indication of the concrete resistance to the penetration of chloride ions. Thus, Table 4 presents the correlation between electrical resistivity and the penetration of chloride ions. At 300 days, in both BT and MT series, mixtures with pozzolanic additions can be classified as very low relatively to the penetration of chloride ions. Contrarily, the mixtures with slag additions are classified as moderate. Fig. 8 relates the electrical resistivity with the
+
+**Table 4**  
+Correlation between Chloride Ion Penetration and Surface Resistivity Test [64]
+
+| Chloride Ion Penetration | Surface Resistivity Test ( $k\Omega\cdot cm$ ) |
+|--------------------------|------------------------------------------------|
+| High                     | < 12                                           |
+| Moderate                 | 12–21                                          |
+| Low                      | 21–37                                          |
+| Very low                 | 37–254                                         |
+| Negligible               | > 254                                          |
+
+![Fig. 8. Correlation between surface electrical resistivity and D0 coefficient for measured values at 28 and 56 days. The graph plots resistivity ρ (kΩ·cm) on the y-axis (0 to 50) against the D0 coefficient (×10^-12 m²/s) on the x-axis (0 to 14). Two data series are shown: BT (purple diamonds) and MT (green diamonds). Two power-law fits are provided: ρ = 107.01 × D0^-1.127 (R² = 0.9786) for MT and ρ = 44.56 × D0^-0.694 (R² = 0.9571) for BT.](f5e70cbe66e71e65b4ae4aa7816d266a_img.jpg)
+
+Fig. 8. Correlation between surface electrical resistivity and D0 coefficient for measured values at 28 and 56 days. The graph plots resistivity ρ (kΩ·cm) on the y-axis (0 to 50) against the D0 coefficient (×10^-12 m²/s) on the x-axis (0 to 14). Two data series are shown: BT (purple diamonds) and MT (green diamonds). Two power-law fits are provided: ρ = 107.01 × D0^-1.127 (R² = 0.9786) for MT and ρ = 44.56 × D0^-0.694 (R² = 0.9571) for BT.
+
+Fig. 8. Correlation between surface electrical resistivity and  $D_0$  coefficient for measured values at 28 and 56 days.
+
+chloride diffusion coefficient  $D_0$  and shows a very reliable correlation between these two variables, since at 28 and 56 days, the power function has high  $R^2$  values. Nevertheless, there is a variation of the correlation curve between mixtures of BT and MT series, probably due to different formulation parameters (maximum dimension of aggregates and maximum compactness).
+
+### 4.5. Prediction of service life
+
+#### 4.5.1. Environmental exposure XC (corrosion induced by carbonation)
+
+The carbonation depth,  $C_{di}$ , measured through the laboratory tests, with mortar matrices exposed to a highly concentrated in carbon dioxide environment, was used to determine the carbonation resistance,  $R_{C65}$  ( $kg\cdot year/m^5$ ) [54], for each matrix (Eq. (1));
+
+$$R_{C65} = \frac{2 \times C_{acel} \times t_i}{X_i^2} \quad (1)$$
+
+where  $C_{acel}$  is  $90 \times 10^{-3} kg/m^3$ ,  $t_i$  is the time exposed in years and  $X_i$  has
+
+![Fig. 7 (left). Surface electrical resistivity through time for BT mixtures. The graph plots resistivity ρ (kΩ·cm) on the y-axis (0 to 210) against time t (days) on the x-axis (0 to 300). Six series are shown: BT ref (purple asterisk), BT200 FA (orange dashed line with diamond), BT200 Poz (blue solid line with square), BT250 (grey dashed line with triangle), and BT250 Slag (green solid line with circle).](26c8a50517bc00b6cbfe94f46fbc7c08_img.jpg)
+
+Fig. 7 (left). Surface electrical resistivity through time for BT mixtures. The graph plots resistivity ρ (kΩ·cm) on the y-axis (0 to 210) against time t (days) on the x-axis (0 to 300). Six series are shown: BT ref (purple asterisk), BT200 FA (orange dashed line with diamond), BT200 Poz (blue solid line with square), BT250 (grey dashed line with triangle), and BT250 Slag (green solid line with circle).
+
+![Fig. 7 (right). Surface electrical resistivity through time for MT mixtures. The graph plots resistivity ρ (kΩ·cm) on the y-axis (0 to 210) against time t (days) on the x-axis (0 to 300). Six series are shown: MT ref (purple asterisk), MT250 FA (orange dashed line with diamond), MT250 Poz (blue solid line with square), MT250 Slag (green solid line with circle), and MT+200 FA (red dashed line with triangle).](94539a6c0424ca8abd75262d22d4a608_img.jpg)
+
+Fig. 7 (right). Surface electrical resistivity through time for MT mixtures. The graph plots resistivity ρ (kΩ·cm) on the y-axis (0 to 210) against time t (days) on the x-axis (0 to 300). Six series are shown: MT ref (purple asterisk), MT250 FA (orange dashed line with diamond), MT250 Poz (blue solid line with square), MT250 Slag (green solid line with circle), and MT+200 FA (red dashed line with triangle).
+
+Fig. 7. Surface electrical resistivity through time: BT mixtures (left); MT mixtures (right).
+
+the same meaning of  $C_{di}$  (carbonation depth). Table 5 presents the values of the carbonation resistance,  $R_{C65}$ , considering only the results at 90 days because as longer is the exposure time minor is the impact of the error related with the measurement of the carbonation depth. At first days, the  $C_{di}$  has a small value and a small difference has a huge impact on  $R_{C65}$  quantification.
+
+The deterioration of reinforced concrete by corrosion of steel is divided into 2 periods, the initiation,  $t_{ic}$ , and the propagation of corrosion,  $t_p$ . The LNEC E-465 [54] defines the minimum propagation period,  $t_p$ , for each exposure class (Table 6) and the randomness of the lifetime is considered to occur during  $t_{ic}$ . The service life,  $t_g$ , can be predicted using the Eq. (2), knowing the safety factor of service life,  $\gamma$ , and the design period of initiation,  $t_{ic}$ . For this analysis, the electrical poles can be associated to the reliability class (RC1), where the safety factor of service life is equal to 2.0 [54].
+
+$$t_{ic} = \gamma \cdot (t_g - t_p) \quad (2)$$
+
+The design period of initiation of structures using the binging matrices developed can be determined through the Eq. (3), knowing that  $X$  is equal to the cover defined and the  $R_{C65}$  previously obtained for of each mortar.
+
+$$X = \sqrt{\frac{2 \times 0.0007 \times t_{ic}}{R_{C65}}} \times \sqrt{k_0 \times k_1 \times k_2} \times \left(\frac{t_0}{t_{ic}}\right)^n \quad (3)$$
+
+$k_0$  is a factor related with the tests conditions and is equal to 3,  $t_0$  is the reference period and is 1 year,  $k_1$  is a factor related with the relative humidity,  $k_2$  is related with concrete cure conditions and is also 1, and  $n$  is related with the influence of wetting/drying periods over time. The service life was computed for different exposure classes considering a cover equal to 10, 15, 20 and 25 mm, see Fig. 9, Fig. 10 and Table 7. The results presented are only conditioned by the requirements to protect the steel reinforcement against corrosion, those values were not determined to ensure a safety transmission of bond forces and an adequate fire resistance. The standards for concrete poles, generally considers minimum cover depths between 15 and 30 mm, depending only on the exposure conditions, but regarding concrete formulation, no parameter is considered, namely, the influence of the pozzolanic additions is just considered a criterion depending on concrete strength.
+
+For the environmental conditions related with exposure classes XC2 and XC3, a 10 mm cover using any of the developed matrices is enough to ensure a service lifetime of at least 38 years. This means that the carbonation resistance,  $R_{C65}$ , of the studied mortars is suitable for these conditions. For exposure classes XC4, 10 mm cover is not enough when mortars with pozzolanic additions are used: BT200CV, BT200 Poz, MTref, MT250CV, MT+200CV and MT250Poz. It is quite known the prejudicial effect of fly ash addition regarding carbonation, mainly when replacement rates higher than 25% are considered, but the natural pozzolan is even worst. In these cases, is necessary to increase the cover to 15 mm to ensure the proper steel protection and, for mortars MT + 200 CV and MT250 Poz, is recommended to increase to 20 mm to ensure at least 30 years of service life. Even for the mixtures with lower
+
+**Table 6**  
+Values of  $t_p$  for each exposure class XC.
+
+|               | XC1  | XC2 | XC3 | XC4 (dry reg.) | XC4 (wet reg.) |
+|---------------|------|-----|-----|----------------|----------------|
+| $t_p$ (years) | >100 | 10  | 45  | 15             | 5              |
+
+carbonation resistance, if a 20 mm cover is considered, a proper protection is provided.
+
+#### 4.5.2. Environmental exposure XS (chloride-induced corrosion)
+
+The propagation periods,  $t_p$ , due to chlorides are different from carbonation, assuming 0 years for XS1 and XS3, and 40 years for exposure class XS2 [54]. The chloride diffusion coefficient,  $D$  ( $m^2/s$ ), is determined for each developed mortar, through the Eq. (4) and using the experimentally determined values of non-steady-state migration coefficients,  $D_0$  (Fig. 6). Combining Eqs. (4) and (5), considering  $t$  equal to the design period of initiation,  $t_{ic}$ , and  $X$  equal to the thickness defined for the cover, it is possible to determine the design period of initiation of structures for each case;
+
+$$D(t) = k \cdot D_0 \cdot (t_0/t)^n \quad (4)$$
+
+$$X = 2 \cdot \xi \cdot \sqrt{D \cdot t_{ic}} \quad (5)$$
+
+where [54]:  $k$  is a factor that takes into account the curing conditions, the relative humidity and the temperature;  $n$  is a factor that considers the chloride diffusion decrease during time;  $t_0$  is equal to 28 days;  $t$  is the exposure time in days;  $\xi$  is a parameter related with the concentration of chlorides in the binding paste and;  $X$  is the cover. The prediction of service life,  $t_p$ , for chloride exposure classes are presented in Table 8 and Fig. 11.
+
+Although it is highly unlikely that electric poles will be placed on tidal splash or spray zones, the results show clearly that those formulations cannot be used in such zones. These matrices with high compactness and reduced cement content are proper to be used in environment exposed to the air sea salts, depending on the used additions. In that exposure class, XS1, only the matrices BT200Poz and BT200FA, those with high content of pozzolanic additions, provide the proper protection using a cover lower than 20 mm to ensure a service life of 30 years, being the minimum cover of 13 mm for the former mixture and 20 mm for the latter one. Regarding MT mixtures exposed to XS1, also the matrices with pozzolanic additions (fly ash and pozzolan) provide proper protection to chloride ingress for a service life of 30 years, with the following minimum cover thickness: 17, 19 and 25 mm, respectively for MT250Poz, MT+200FA and MT250FA. Those values are related with the  $W/(C + \text{Add}_{II})$  ratio, as proved in Fig. 12, where  $\text{Add}_{II}$  are the type II additions, i.e. pozzolanic additions. There is no doubt that the pozzolanic addition has a very positive effect in the resistance against the chlorides' ingress, being the mortars BT200 Poz and MT250 Poz, with natural pozzolan providing better protection, with lower cover than the minimum specified.
+
+## 5. Conclusions
+
+The experimental study herein presented was defined to characterize the durability performance in optimized matrices with reduced carbon footprint. Based on the results obtained, was possible to understand the influence of different specific additions, combined with high compactness, on the durability properties, in terms of the risk of corrosion. It was also established relations between formulation parameters of matrices and the service life of structures exposed to carbonation or to chloride ingress. The main conclusions for the two types of mortar mixtures studied, BT, with dry consistency, and MT, with plastic consistency, are presented below.
+
+**Table 5**
+
+Values of carbonation resistance  $R_{C65}$  for 90 days of exposure to carbonation.
+
+| Mixtures   | $R_{C65}$ ( $\text{kg}\cdot\text{year}/\text{m}^5$ ) |
+|------------|------------------------------------------------------|
+| BT ref     | 614                                                  |
+| BT200 FA   | 244                                                  |
+| BT250      | 444                                                  |
+| BT200 Poz  | 173                                                  |
+| BT250 Slag | 1775                                                 |
+| MT ref     | 351                                                  |
+| MT250 FA   | 322                                                  |
+| MT+200 FA  | 111                                                  |
+| MT250 Poz  | 185                                                  |
+| MT250 Slag | 789                                                  |
+
+![Figure 9: Prediction of the service life for poles with BT matrices, classes XC. The figure consists of four subplots for classes XC2, XC3, XC4 (dry reg.), and XC4 (wet reg.). Each subplot shows Service lifetime - t_b (years) on the y-axis (0 to 200) versus compactness c (mm) on the x-axis (10 to 25). Six curves are shown for each class: BT ref (blue), BT200 FA (orange), BT250 (grey), BT200 Poz (red), and BT250 Slag (yellow).](7801d00a216dc4dc8a7d210dcb5fe3c5_img.jpg)
+
+Figure 9: Prediction of the service life for poles with BT matrices, classes XC. The figure consists of four subplots for classes XC2, XC3, XC4 (dry reg.), and XC4 (wet reg.). Each subplot shows Service lifetime - t\_b (years) on the y-axis (0 to 200) versus compactness c (mm) on the x-axis (10 to 25). Six curves are shown for each class: BT ref (blue), BT200 FA (orange), BT250 (grey), BT200 Poz (red), and BT250 Slag (yellow).
+
+Fig. 9. Prediction of the service life for poles with BT matrices, classes XC.
+
+![Figure 10: Prediction of the service life for poles with MT matrices, classes XC. The figure consists of four subplots for classes XC2, XC3, XC4 (dry reg.), and XC4 (wet reg.). Each subplot shows Service lifetime - t_b (years) on the y-axis (0 to 200) versus compactness c (mm) on the x-axis (10 to 25). Six curves are shown for each class: MT ref (blue), MT250 FA (orange), MT+200 FA (grey), MT250 Poz (red), and MT250 Slag (yellow).](6b32b7b928d34eeccb15c29cdf9d2cb3_img.jpg)
+
+Figure 10: Prediction of the service life for poles with MT matrices, classes XC. The figure consists of four subplots for classes XC2, XC3, XC4 (dry reg.), and XC4 (wet reg.). Each subplot shows Service lifetime - t\_b (years) on the y-axis (0 to 200) versus compactness c (mm) on the x-axis (10 to 25). Six curves are shown for each class: MT ref (blue), MT250 FA (orange), MT+200 FA (grey), MT250 Poz (red), and MT250 Slag (yellow).
+
+Fig. 10. Prediction of the service life for poles with MT matrices, classes XC.
+
+- Capillarity water absorption: (i) the increase of compactness has reduced influence on water absorption in the BT series, unlike the MT series; (ii) in general, the substitution of cement by additions, combined with compactness increase, is highly beneficial to reduce capillary absorption, highlighting the slag addition, with improvements of 43% in BT mixtures and 61% in MT, compared to the respective references; mixtures with fly ash addition in the BT series
+
+and mixtures with and pozzolans and fly ash additions in the MT series also promote significant improvements, up to 42%.
+
+- Carbonation resistance: (i) cement dosage has an important positive influence on reducing carbonation depth, since reference mixtures present reduced values; (ii) mixtures with slag addition have similar or even better effect in reducing carbonation than references, even those with higher cement content, was recorded a reduction of the carbonation depth, similar or down to 33% lower than the
+
+**Table 7**  
+Prediction of the service lifetime,  $t_g$ , for different cover values.
+
+| Mixtures   | 10 mm |     |                   |                   | 15 mm |      |                   |                   |
+|------------|-------|-----|-------------------|-------------------|-------|------|-------------------|-------------------|
+|            | XC2   | XC3 | XC4<br>(dry reg.) | XC4<br>(wet reg.) | XC2   | XC3  | XC4<br>(dry reg.) | XC4<br>(wet reg.) |
+| BT ref     | >200  | 56  | 54                | 44                | >200  | 70   | 120               | 110               |
+| BT200 FA   | 107   | 49  | 28                | 18                | >200  | 55   | 49                | 39                |
+| BT250      | >200  | 53  | 41                | 31                | >200  | 63   | 86                | 76                |
+| BT200 Poz  | 66    | 48  | 23                | 13                | >200  | 52   | 37                | 27                |
+| BT250 Slag | >200  | 77  | 158               | 148               | >200  | 120  | >200              | >200              |
+| MT ref     | 181   | 51  | 35                | 25                | >200  | 59   | 68                | 58                |
+| MT250 FA   | 159   | 50  | 33                | 23                | >200  | 58   | 63                | 53                |
+| MT+200 FA  | 38    | 47  | 20                | 10                | 110   | 49   | 28                | 18                |
+| MT250 Poz  | 73    | 48  | 24                | 14                | >200  | 52   | 39                | 29                |
+| MT250 Slag | >200  | 59  | 68                | 58                | >200  | 77   | 158               | 148               |
+| Mixtures   | 20 mm |     |                   |                   | 25 mm |      |                   |                   |
+|            | XC2   | XC3 | XC4<br>(dry reg.) | XC4<br>(wet reg.) | XC2   | XC3  | XC4<br>(dry reg.) | XC4<br>(wet reg.) |
+| BT ref     | >200  | 90  | >200              | >200              | >200  | 117  | >200              | >200              |
+| BT200 FA   | >200  | 62  | 84                | 74                | >200  | 73   | 133               | 123               |
+| BT250      | >200  | 77  | 158               | 148               | >200  | 97   | >200              | >200              |
+| BT200 Poz  | >200  | 57  | 60                | 50                | >200  | 64   | 93                | 83                |
+| BT250 Slag | >200  | 182 | >200              | >200              | >200  | >200 | >200              | >200              |
+| MT ref     | >200  | 70  | 122               | 112               | >200  | 85   | 200               | 190               |
+| MT250 FA   | >200  | 68  | 111               | 101               | >200  | 82   | 181               | 171               |
+| MT+200 FA  | >200  | 53  | 41                | 31                | >200  | 57   | 60                | 50                |
+| MT250 Poz  | >200  | 58  | 64                | 54                | >200  | 66   | 100               | 90                |
+| MT250 Slag | >200  | 104 | >200              | >200              | >200  | 139  | >200              | >200              |
+
+**Table 8**  
+Prediction of the service life,  $t_p$ , for exposure class XS\*.
+
+| Cover (mm) |        | XS1 <sup>1</sup> | XS3 <sup>2</sup> |          | XS1 <sup>1</sup> | XS3 <sup>2</sup> |           | XS1 <sup>1</sup> | XS3 <sup>2</sup> |           | XS1 <sup>1</sup> | XS3 <sup>2</sup> |            |     |     |
+|------------|--------|------------------|------------------|----------|------------------|------------------|-----------|------------------|------------------|-----------|------------------|------------------|------------|-----|-----|
+| 10         | BT ref | 0.4              | 0.0              | BT200 FA | 1.5              | 0.0              | BT250     | 0.3              | 0.0              | BT200 Poz | 10.7             | 0.2              | BT250 Slag | 0.1 | 0.0 |
+| 15         |        | 2.1              | 0.0              |          | 8.8              | 0.1              |           | 1.8              | 0.0              |           | 64.9             | 0.9              |            | 0.8 | 0.0 |
+| 20         |        | 7.7              | 0.1              |          | 31.7             | 0.4              |           | 6.6              | 0.1              |           | 233.0            | 3.3              |            | 3.0 | 0.0 |
+| 25         |        | 20.8             | 0.4              |          | 85.6             | 1.1              |           | 17.7             | 0.3              |           | 628.2            | 9.0              |            | 8.2 | 0.2 |
+| 10         | MT ref | 0.1              | 0.0              | MT250 FA | 0.5              | 0.0              | MT+200 FA | 1.6              | 0.0              | MT250 Poz | 3.2              | 0.1              | MT250 Slag | 0.1 | 0.0 |
+| 15         |        | 0.9              | 0.0              |          | 3.2              | 0.1              |           | 9.7              | 0.2              |           | 19.3             | 0.4              |            | 0.5 | 0.0 |
+| 20         |        | 3.1              | 0.1              |          | 11.5             | 0.2              |           | 34.9             | 0.6              |           | 69.4             | 1.4              |            | 1.9 | 0.1 |
+| 25         |        | 8.4              | 0.2              |          | 31.0             | 0.6              |           | 94.1             | 1.7              |           | 187.2            | 3.8              |            | 5.0 | 0.2 |
+
+\*In this analysis, the worst scenario was considered, i.e. the structures are located on the coast.
+
+<sup>1</sup>Structures exposed to the air sea salts. <sup>2</sup>Structures in tidal splash and spray zones.
+
+![Figure 11: Prediction of the service lifetime for current structures, classes XS: BT mixtures (left); MT mixtures (right). The figure consists of two line graphs. The left graph is for BT mixtures and the right graph is for MT mixtures. Both graphs plot Service lifetime - t_g (years) on the y-axis (0 to 100) against cover c (mm) on the x-axis (10 to 25). A horizontal dashed line at 30 years indicates the target service life. The legend for both graphs includes: BT ref (blue line), BT200 FA (orange line), BT250 (grey line), BT200 Poz (red line), and BT250 Slag (yellow line). In the BT graph, the service lifetime increases significantly with cover, with BT200 Poz reaching over 100 years at 25 mm cover. In the MT graph, the service lifetime also increases with cover, but remains below 100 years across the range of covers shown.](0ac183e926716c7de215c87c38e61dbc_img.jpg)
+
+Figure 11: Prediction of the service lifetime for current structures, classes XS: BT mixtures (left); MT mixtures (right). The figure consists of two line graphs. The left graph is for BT mixtures and the right graph is for MT mixtures. Both graphs plot Service lifetime - t\_g (years) on the y-axis (0 to 100) against cover c (mm) on the x-axis (10 to 25). A horizontal dashed line at 30 years indicates the target service life. The legend for both graphs includes: BT ref (blue line), BT200 FA (orange line), BT250 (grey line), BT200 Poz (red line), and BT250 Slag (yellow line). In the BT graph, the service lifetime increases significantly with cover, with BT200 Poz reaching over 100 years at 25 mm cover. In the MT graph, the service lifetime also increases with cover, but remains below 100 years across the range of covers shown.
+
+**Fig. 11.** Prediction of the service lifetime for current structures, classes XS: BT mixtures (left); MT mixtures (right).
+
+references, in the BT and MT series, respectively; (iii) the increase of cement replacement by pozzolanic additions does not benefit carbonation resistance, in both series, the mixtures BT200FA and BT200Poz present values 3 times higher than BTref and mixtures MT250FA, MT250Poz and MT+200FA values of 17%, 38% and 78% above MTref, respectively, although there is a perception that the pozzolanic effect can mitigate these differences at longer ages.
+
+- The service life of structures exposed to carbonation: (i) in general, higher cement dosage promotes longer lifetime; (ii) in XC2 and XC3 environments, a service life for 38 years is ensured for all optimized mixtures with only 10 mm cover; in XC4 exposure environments, it is necessary to increase the cover between 15 and 20 mm, in order to ensure at least 30 years of service life, with the exception of mixtures with slag addition, which promote higher resistance to carbonation.
+
+![Figure 12: Scatter plot showing the relation between the minimum cover required (C_min,dur in mm) and the W/(C + Add_II) ratio. The x-axis ranges from 0.2 to 0.6, and the y-axis ranges from 0 to 40. Data points are categorized as BT (red circles) and MT (blue circles). A horizontal line at C_min,dur = 25 mm is labeled 'Service lifetime of 30 years'.](f176174c2978785e86a8352bd45e322e_img.jpg)
+
+| W/(C + Add <sub>II</sub> ) | C <sub>min,dur</sub> (mm) | Type |
+|----------------------------|---------------------------|------|
+| 0.30                       | 20                        | BT   |
+| 0.33                       | 13                        | BT   |
+| 0.35                       | 28                        | BT   |
+| 0.37                       | 27                        | BT   |
+| 0.38                       | 20                        | MT   |
+| 0.40                       | 17                        | MT   |
+| 0.40                       | 25                        | MT   |
+| 0.45                       | 33                        | BT   |
+| 0.47                       | 33                        | MT   |
+| 0.55                       | 37                        | MT   |
+
+Figure 12: Scatter plot showing the relation between the minimum cover required (C\_min,dur in mm) and the W/(C + Add\_II) ratio. The x-axis ranges from 0.2 to 0.6, and the y-axis ranges from 0 to 40. Data points are categorized as BT (red circles) and MT (blue circles). A horizontal line at C\_min,dur = 25 mm is labeled 'Service lifetime of 30 years'.
+
+Fig. 12. Relation between the minimum cover required to ensure a service lifetime of 30 years and the  $W/(C + \text{Add}_{II})$  ratio.
+
+- Chloride migration: (i) the chloride diffusion coefficient,  $D_0$ , is highly influenced by the pozzolanic effect and by the maturity of the matrices, being the type II additions (fly ash and pozzolans) very advantageous in increasing resistance to chloride migration; (ii) pozzolans promote high performance regarding chloride migration, since it reduces the  $D_0$  by 85% and 76%, in BT200Poz and MT200Poz mixtures, respectively, comparing to the references; mixtures with fly ash additions, BT200FA and MT250FA, have a  $D_0$  67% and 52% lower than those of the respective references; (iii) higher amount of binder combined with high content of fly ash is beneficial in reducing chloride penetration, presenting  $D_0$  circa 72% lower than the reference; (iv) the addition of electric furnace slag has negative effect on resistance to chloride penetration, since it increases the chloride coefficient 26% and 67%, respectively in MT and BT mixtures, compared to references, and does not improve with age.
+- Electrical resistivity: (i) type II additions (fly ash and pozzolans) promote great increase of resistivity over time, presenting results up until 15 to 16 times higher than references, in BT and MT series, respectively; (ii) the resistivity test provides a projection of the penetration of chloride ions and herein is demonstrated a high correlation between these two variables. The resistivity test can be used to predict the resistance to chloride penetration in concrete with low cement content and high compactness.
+- The service life of structures exposed to chloride ions: (i) pozzolanic addition highly increases the resistance to chlorides penetration, proved by the correlation between the minimum cover required and the ratio  $W/(C + \text{ad II})$ . With these additions is achieved a better protection than the minimum defined in specifications; (ii) for exposure class XS1, mixtures with the addition of fly ash and pozzolans require a minimum cover between 13 and 25 mm; mixtures without pozzolanic additions provide no proper protection when is used a cover lower than 25 mm.
+
+Overall, the evolution of conventional cementitious mixtures to eco-efficient mixtures with high compactness and with less cement content, replaced by additions, does not decrease the durability of materials, regarding the risk of corrosion. On the contrary, depending on the additions, it may result in significant improvements of the durability performances and, consequently, in a higher service life of the structures produced with this type of concretes.
+
+## CRediT authorship contribution statement
+
+**Eliana Soldado:** Methodology, Investigation, Data curation, Validation, Formal analysis, Writing - original draft. **Ana Antunes:** Methodology, Investigation, Data curation, Validation, Formal analysis. **Hugo Costa:** Conceptualization, Methodology, Resources, Validation,
+
+Writing - review & editing, Supervision. **Ricardo do Carmo:** Conceptualization, Resources, Visualization, Writing - review & editing. **Eduardo Júlio:** Supervision, Project administration, Writing - review & editing.
+
+## Declaration of Competing Interest
+
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+## Acknowledgements
+
+This work is co-financed by the European Regional Development Fund (ERDF), through the partnership agreement Portugal2020 - Operational Program for Competitiveness and Internationalization (COMPETE2020), under the project POCI-01-0247-FEDER-033523 "POSTEJO 4.0: Inovação para a diversificação e a exportação". Authors also acknowledge the materials supply to the following companies: Postejo, Cimpor, Sarendur, Sabril, Omya, Harsco, Basf, Sika.
+
+## References
+
+- [1] The European Cement Association (CEMBUREAU), Cementing the European Green Deal - The roadmap, 2020. [https://cembureau.eu/media/kuxd32gi/cembureau-2050-roadmap\\_final-version\\_web.pdf](https://cembureau.eu/media/kuxd32gi/cembureau-2050-roadmap_final-version_web.pdf).
+- [2] The European Cement Association (CEMBUREAU), Activity Report 2019, 2020. <https://cembureau.eu/media/clkd45/activity-report-2019.pdf>.
+- [3] T. Proške, S. Hainer, M. Rezvani, C.A. Graubner, Eco-friendly concretes with reduced water and cement content - Mix design principles and application in practice, Constr. Build. Mater. 67 (2014) 413–421, <https://doi.org/10.1016/j.conbuildmat.2013.12.066>.
+- [4] K. Robalo, E. Soldado, H. Costa, R. do Carmo, H. Alves, E. Júlio, Efficiency of cement content and of compactness on mechanical performance of low cement concrete designed with packing optimization, Constr. Build. Mater. 266 (2021) 121077, <https://doi.org/10.1016/j.conbuildmat.2020.121077>.
+- [5] S.A.A.M. Fennis, J.C. Walraven, J.A. Den Uijl, The use of particle packing models to design ecological concrete, Heron. 54 (2009) 183–202.
+- [6] H. Costa, H. Alves, E. Freitas, E. Júlio, Mechanical performance of concrete with low cement dosage (in portuguese), in: Natl. Meet. Struct. Concr. - BE2016, Coimbra - Portugal, 2016.
+- [7] K. Robalo, E. Soldado, H. Costa, L. Carvalho, R. do Carmo, E. Júlio, Durability and time-dependent properties of low-cement concrete, Materials (Basel) 13 (16) (2020) 3583, <https://doi.org/10.3390/ma13163583>.
+- [8] P. Kumar Mehta, High-performance, high-volume fly ash concrete for sustainable development, Int. Work. Sustain. Dev. Concr. Technol. (2004) 3–c.
+- [9] D.P. Bentz, A.S. Hansen, J.M. Guyman, Optimization of cement and fly ash particle sizes to produce sustainable concretes, Cem. Concr. Compos. 33 (8) (2011) 824–831, <https://doi.org/10.1016/j.cemcom.2011.04.008>.
+- [10] P.K. Mehta, Sustainable cements and concrete for the climate change era - A review, in: 2nd Int. Conf. Sustain. Constr. Mater. Technol., Università Politecnica delle Marche, Ancona, Italy, 2010: pp. 1–10.
+- [11] J.A. Bogas, S. Real, A review on the carbonation and chloride penetration resistance of structural lightweight aggregate concrete, Materials (Basel). 12 (20) (2019) 3456, <https://doi.org/10.3390/ma12203456>.
+- [12] E. Teixeira, F. Branco, A. Camões, Eco-efficient concrete study through the use of biomass fly ash. (In portuguese), in: 3rd Luso-Brazilian Congr. Sustain. Constr. Mater., Coimbra, 2018.
+- [13] J. Nasvik, Sustainable concrete structures – How to use concrete for sustainable purposes, Concr. Constr. 2 (2013) 765–780. [https://www.concreteconstruction.net/business/management/sustainable-concrete-structures\\_o](https://www.concreteconstruction.net/business/management/sustainable-concrete-structures_o).
+- [14] S.A.A.M. Fennis, J.C. Walraven, Using particle packing technology for sustainable concrete mixture design, Heron. 57 (2012) 73–101.
+- [15] S.A.A.M. Fennis, Design of ecological concrete by particle packing optimization. Tese (Doutorado em Engenharia Civil), Delft University of Technology, Holanda, 2011, Delft University of Technology, 2011. <http://repository.tudelft.nl/view/i/uuid:5a1e445b-36a7-4f27-a89a-d48372d2a45c/>.
+- [16] L.H. Jiang, V.M. Malhotra, Reduction in water demand of non-air-entrained concrete incorporating large volumes of fly ash, Cem. Concr. Res. 30 (11) (2000) 1785–1789, [https://doi.org/10.1016/S0008-8846\(00\)00397-5](https://doi.org/10.1016/S0008-8846(00)00397-5).
+- [17] P. Mehta, P. Monteiro, Concrete: Microstructure, Properties, and Materials, 4th Edition, McGraw-Hill Education, 2014.
+- [18] D.P. Bentz, T. Sato, I. de la Varga, W.J. Weiss, Fine limestone additions to regulate setting in high volume fly ash mixtures, Cem. Concr. Compos. 34 (1) (2012) 11–17, <https://doi.org/10.1016/j.cemcom.2011.09.004>.
+- [19] A. Nazari, J.G. Sanjayan, in: Handbook of Low Carbon Concrete, Elsevier, Amsterdam, 2016, <https://doi.org/10.1016/j.cemcom.2015-0-01844-5>.
+- [20] A.K. Saha, Effect of class F fly ash on the durability properties of concrete, Sustain. Environ. Res. 28 (1) (2018) 25–31, <https://doi.org/10.1016/j.serj.2017.09.001>.
+
+- [21] V. Cost, F. Aci, Concrete Sustainability versus Constructability – Closing the Gap, in: Int. Concr. Sustain. Conf., Boston, 2011: pp. 1–15.
+- [22] G. Menéndez, V. Bonavetti, E.F. Irassar, Strength development of ternary blended cement with limestone filler and blast-furnace slag, *Cem. Concr. Compos.* 25 (1) (2003) 61–67, [https://doi.org/10.1016/S0958-9465\(01\)00056-7](https://doi.org/10.1016/S0958-9465(01)00056-7).
+- [23] G. Kakali, S. Tsivilis, E. Aggelis, M. Bati, Hydration products of C3A, C3S and Portland cement in the presence of CaCO<sub>3</sub>, *Cem. Concr. Res.* 30 (7) (2000) 1073–1077, [https://doi.org/10.1016/S0008-8846\(00\)00292-1](https://doi.org/10.1016/S0008-8846(00)00292-1).
+- [24] K. De Weerdt, M.B. Haha, G. Le Saout, K.O. Kjellsen, H. Justnes, B. Lothenbach, Hydration mechanisms of ternary Portland cements containing limestone powder and fly ash, *Cem. Concr. Res.* 41 (3) (2011) 279–291, <https://doi.org/10.1016/j.cemconres.2010.11.014>.
+- [25] A. Hammoudi, K. Moussacbe, C. Belebchouche, F. Dahmoune, Comparison of artificial neural network (ANN) and response surface methodology (RSM) prediction in compressive strength of recycled concrete aggregates, *Constr. Build. Mater.* 209 (2019) 425–436, <https://doi.org/10.1016/j.conbuildmat.2019.03.119>.
+- [26] A. Habibi, A.M. Ramezanianpour, M. Mahdikhani, O. Bamshad, RSM-based evaluation of mechanical and durability properties of recycled aggregate concrete containing GGBFS and silica fume, *Constr. Build. Mater.* 270 (2021) 121431, <https://doi.org/10.1016/j.conbuildmat.2020.121431>.
+- [27] A. Habibi, A.M. Ramezanianpour, M. Mahdikhani, RSM-based optimized mix design of recycled aggregate concrete containing supplementary cementitious materials based on waste generation and global warming potential, *Resour. Conserv. Recycl.* 167 (2021) 105420, <https://doi.org/10.1016/j.resconrec.2021.105420>.
+- [28] E. Ghafari, H. Costa, E. Júlio, Statistical mixture design approach for eco-efficient UHPC, *Cem. Concr. Compos.* 55 (2015) 17–25, <https://doi.org/10.1016/j.cemconcomp.2014.07.016>.
+- [29] E. Ghafari, H. Costa, E. Júlio, RSM-based model to predict the performance of self-compacting UHPC reinforced with hybrid steel micro-fibers, *Constr. Build. Mater.* 66 (2014) 375–383, <https://doi.org/10.1016/j.conbuildmat.2014.05.064>.
+- [30] E. Ghafari, M. Bandarabadi, H. Costa, E. Júlio, Design of UHPC using artificial neural networks, *Brittle Matrix Compos.* 10 (2012) 61–69, <https://doi.org/10.1533/9780857099891.61>.
+- [31] M. Aziminezhad, M. Mahdikhani, M.M. Memarpour, RSM-based modeling and optimization of self-consolidating mortar to predict acceptable ranges of rheological properties, *Constr. Build. Mater.* 189 (2018) 1200–1213, <https://doi.org/10.1016/j.conbuildmat.2018.09.019>.
+- [32] Y. Kellouche, M. Ghrici, B. Boukhatem, Service life prediction of fly ash concrete using an artificial neural network, *Front. Struct. Civ. Eng.* 15 (2021) 793–805, <https://doi.org/10.1007/s11709-021-0717-9>.
+- [33] E.F. Felix, R. Carrazedo, E. Possan, Carbonation model for fly ash concrete based on artificial neural network: Development and parametric analysis, *Constr. Build. Mater.* 266 (2021) 121050, <https://doi.org/10.1016/j.conbuildmat.2020.121050>.
+- [34] M.A. DeRousseau, J.R. Kasprzyk, W.V. Srubar, Computational design optimization of concrete mixtures: A review, *Cem. Concr. Res.* 109 (2018) 42–53, <https://doi.org/10.1016/j.cemconres.2018.04.007>.
+- [35] S.A.A.M. Fennis, J.C. Walraven, J.A. den Uijl, Defined-performance design of ecological concrete, *Mater. Struct.* 46 (4) (2013) 639–650, <https://doi.org/10.1617/s11527-012-9922-2>.
+- [36] M.T. de Grazia, L.F.M. Sanchez, R.C.O. Romano, R.G. Pileggi, Investigation of the use of continuous particle packing (PPMs) on the fresh and hardened properties of low-cement concrete (LCC) systems, *Constr. Build. Mater.* 195 (2019) 524–536, <https://doi.org/10.1016/j.conbuildmat.2018.11.051>.
+- [37] S.A.A.M. Fennis, J.C. Walraven, J.A. Den Uijl, Compaction-interaction packing mode: Regarding the effect of fillers in concrete mixture design, *Mater. Struct.* 46 (2013) 463–478, <https://doi.org/10.1617/s11527-012-9910-6>.
+- [38] H.S. Müller, R. Bremera, J.S. Moffatta, M. Haista, Design and properties of sustainable concrete, *Procedia Eng.* 95 (2014) 290–304, <https://doi.org/10.1016/j.proeng.2014.12.189>.
+- [39] J. Björnström, S. Chandra, Effect of superplasticizers on the rheological properties of cements, *Mater. Struct.* 36 (2003) 685–692, <https://doi.org/10.1617/13912>.
+- [40] J. Faury, Le Béton, 3rd ed, Dunod, Paris, 1958.
+- [41] P.F. Marques, A. Costa, F. Lanata, Service life of RC structures: Chloride induced corrosion: Prescriptive versus performance-based methodologies, *Mater. Struct.* 45 (1–2) (2012) 277–296, <https://doi.org/10.1617/s11527-011-9765-2>.
+- [42] J.S. Coutinho, Improving the durability of concrete by treating formwork (in portuguese), FEUP Edition, 2005.
+- [43] M.G. Richardson, in: Fundamentals of Durable Reinforced Concrete, Taylor & Francis, London, UK, 2002, <https://doi.org/10.4324/9780203223192>.
+- [44] Y.G. Du, L.A. Clark, A.H.C. Chan, Residual capacity of corroded reinforcing bars, *Mag. Concr. Res.* 57 (3) (2005) 135–147, <https://doi.org/10.1680/macr.2005.57.3.135>.
+- [45] M.R. Jones, R.K. Dhir, M.D. Newlands, A.M.O. Abbas, Study of the CEN test method for measurement of the carbonation depth of hardened concrete, *Mater. Struct. Constr.* 33 (2000) 135–142, <https://doi.org/10.1007/bf02484168>.
+- [46] V.T. Ngala, C.L. Page, Effects of carbonation on pore structure and diffusional properties of hydrated cement pastes, *Cem. Concr. Res.* 27 (7) (1997) 995–1007, [https://doi.org/10.1016/S0008-8846\(97\)00102-6](https://doi.org/10.1016/S0008-8846(97)00102-6).
+- [47] V. Shah, S. Bishnoi, Analysis of Pore Structure Characteristics of Carbonated Low-Clinker Cements, *Transp. Porous Media.* 124 (3) (2018) 861–881, <https://doi.org/10.1007/s11242-018-1101-7>.
+- [48] R.L.M.C. Malheiro, G. Camacho, A. Camões, G. Meira, Durabilidade do betão à ação combinada da carbonatação e dos íões cloreto, *Encontro Nac. Betão Estrutural* 2016 (2016) 1–8, <http://repositorium.sdum.uminho.pt/handle/1822/44101>.
+- [49] W. Dodds, C. Christodoulou, C. Goodier, S. Austin, D. Dunne, Durability performance of sustainable structural concrete: Effect of coarse crushed concrete aggregate on rapid chloride migration and accelerated corrosion, *Constr. Build. Mater.* 155 (2017) 511–521, <https://doi.org/10.1016/j.conbuildmat.2017.08.073>.
+- [50] W. Zuo, J. Liu, Q. Tian, W. Xu, W. She, P. Feng, C. Miao, Optimum design of low-binder Self-Compacting Concrete based on particle packing theories, *Constr. Build. Mater.* 163 (2018) 938–948, <https://doi.org/10.1016/j.conbuildmat.2017.12.167>.
+- [51] M.T. De Grazia, L.F.M. Sanchez, R. Romano, R. Pileggi, Evaluation of the fresh and hardened state properties of low cement content systems, *Mag. Concr. Res.* 72 (5) (2020) 232–245, <https://doi.org/10.1680/jmacr.18.00271>.
+- [52] A. Costa, J. Appleton, Chloride penetration into concrete in marine environment - Part I: Main parameters affecting chloride penetration, *Mater. Struct. Constr.* 32 (4) (1999) 252–259, <https://doi.org/10.1007/bf02479594>.
+- [53] A. Costa, J. Appleton, Case studies of concrete deterioration in a marine environment in Portugal, *Cem. Concr. Compos.* 24 (1) (2002) 169–179, [https://doi.org/10.1016/S0958-9465\(01\)00037-3](https://doi.org/10.1016/S0958-9465(01)00037-3).
+- [54] E 465, Concrete, Methodology for Estimating the Concrete Performance Properties Allowing to Comply with the Design Working Life of the Reinforced or Prestressed Concrete Structures under the Environmental Exposures XC and XS. (In Portuguese), National Laboratory, 2007.
+- [55] J. Lourenço, E. Júlio, P. Maranhão, Expanded clay lightweight aggregate concrete (in portuguese), APEB, Lisbon, 2004.
+- [56] H. Costa, Structural Concretes of Light Aggregates. Applications in Prefabrication and Reinforcement of Structures. (In Portuguese), Ph.D. Thesis. University of Coimbra, Coimbra, Portugal, 2012.
+- [57] British standard, Methods of test for mortar for masonry — Part 3: Determination of consistency of fresh mortar (by flow table), 2006.
+- [58] European committee for standardization CEN, EUROPEAN STANDARD EUROPA EN 1015-7 Methods of test for mortar for masonry. Part 7 : Determination of air content of fresh mortar, 1998.
+- [59] EN 1015-11, Methods of test for mortar for masonry - Part 11: Determination of flexural and compressive strength of hardened mortar. European Committee for Standardization. CEN, 1999, <http://www.docin.com/p-279781425.html>.
+- [60] E 397, Hardened concrete - Determination of the modulus of elasticity of concrete in compression. (In Portuguese), 1993.
+- [61] LNEC E 394 1993, Determination of the absorption of water immersion, 1993.
+- [62] NT Build 357, Concrete, Repairing Materials and Protective Coating: Carbonation resistance, Nordtest, 1989.
+- [63] NT Build 492, Concrete, mortar and cement-based repair materials: Chloride migration coefficient from non-steady-state migration experiments, Nordtest, 1999.
+- [64] T 358, Surface resistivity indication of concrete's ability to resist chloride ion penetration. AASHTO, 2015.
+- [65] R.D. Browne, Field Investigations: Site & Laboratory Tests: Maintenance, Repair and Rehabilitation of Concrete Structures, CEEC, Lisbon, 1991.
+- [66] A.M. Neville, J. Brooks, in: Concrete technology, 2nd ed., Pearson, London, UK, 1991 <https://doi.org/10.1080/09613219108727128>.
+- [67] R.V. Silva, R. Neves, J. De Brito, R.K. Dhir, Carbonation behaviour of recycled aggregate concrete, *Cem. Concr. Compos.* 62 (2015) 22–32, <https://doi.org/10.1016/j.cemconcomp.2015.04.017>.
+- [68] C. Frazão, A. Camões, J. Barros, D. Gonçalves, Durability of steel fiber reinforced self-compacting concrete, *Proc. Twin Civilha Int. Conf. Civ. Eng. - Towar. a Better Environ. CE 2013 Concr. Futur. CF 2013*. (2013) 1–30.
