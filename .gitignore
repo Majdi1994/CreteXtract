@@ -36,3 +36,16 @@ minimal_modular/**/_report/
 *.png
 *.zip
 *.log
+
+# Runtime outputs / traces (DO NOT COMMIT)
+minimal_modular/exports/
+minimal_modular/ipc/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Accidental nested git folders
+**/.git/
+**/-.git/
