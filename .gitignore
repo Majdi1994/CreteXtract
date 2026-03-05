@@ -64,4 +64,4 @@ minimal_modular/paper/benchmarks/
 # Nested git repos (accidental)
 # =========================
 **/.git/
-**/-.git/
+**/-.git/"minimal_modular/app.db" 
