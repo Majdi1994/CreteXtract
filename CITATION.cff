@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "CSR Reproducibility Kernel"
+authors:
+  - family-names: Flah
+    given-names: Majdi
+    affiliation: McMaster University
+version: 1.0
+date-released: 2026-03-15
+repository-code: "https://github.com/Majdi1994/CreteXtract"
+doi: 10.5281/zenodo.19028791
+abstract: "Reference implementation of the Controlled Scientific Reconstruction (CSR) framework accompanying the manuscript 'Controlled reconstruction of experimental datasets from scientific literature using structural invariants'."
