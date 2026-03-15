@@ -4,19 +4,19 @@ import os
 LLM_PROVIDER = os.environ.get("LLM_PROVIDER", "gemini")  # Options: "openai", "gemini", "anthropic", "deepseek"
 
 # OpenAI GPT API
-OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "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")
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "") #add your API key
 OPENAI_API_URL = "https://api.openai.com/v1/chat/completions"
-OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "gpt-4o")  # Default: gpt-4o, supports gpt-5
+OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "gpt-5")  # Default: gpt-4o, supports gpt-5
 OPENAI_TIMEOUT_SECONDS = 600
 
 # Google Gemini API
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "AIzaSyDcTNGbhShOhqb7mujz9u_ZCzOv0yoUYfc")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "") #add your API key
 GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GEMINI_MODEL = "gemini-3-pro-preview"
 GEMINI_TIMEOUT_SECONDS = 600
 
 # Anthropic Claude API
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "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")
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "") #add your API key
 ANTHROPIC_API_URL = "https://api.anthropic.com/v1/messages"
 ANTHROPIC_MODEL = "claude-opus-4-5"  # Claude Opus 4.5 (most intelligent)
 ANTHROPIC_TIMEOUT_SECONDS = 600
@@ -24,7 +24,7 @@ ANTHROPIC_EXTENDED_THINKING = True  # Enable extended thinking for complex reaso
 ANTHROPIC_THINKING_BUDGET = 10000  # Max tokens for thinking (billed as output tokens)
 
 # DeepSeek API (OpenAI-compatible)
-DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "sk-272279cf50544328a8024c5f4297dd4e")
+DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "") #add your API key
 DEEPSEEK_API_URL = "https://api.deepseek.com/v1/chat/completions"
 DEEPSEEK_MODEL = "deepseek-reasoner"  # Options: "deepseek-chat" (V3), "deepseek-reasoner" (R1)
 DEEPSEEK_TIMEOUT_SECONDS = 600
