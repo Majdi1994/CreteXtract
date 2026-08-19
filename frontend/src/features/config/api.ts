@@ -26,15 +26,33 @@ export type ConfigCategoryInfo = {
   count: number;
 };
 
+export type LlmModelOption = {
+  value: string;
+  label: string;
+  provider: string;
+  source?: "live" | "curated";
+};
+
+export type LlmModelRefreshResult = {
+  models: LlmModelOption[];
+  refreshedAt: string;
+  liveProviders: string[];
+  fallbackProviders: string[];
+  warnings: { provider: string; message: string }[];
+};
+
 export const ConfigAPI = {
   list: () => http<ConfigEntry[]>(`/config`),
-  upsert: (entry: Partial<ConfigEntry> & { key: string }) => 
+  upsert: (entry: Partial<ConfigEntry> & { key: string }) =>
     http<ConfigEntry>(`/config`, { method: "POST", body: JSON.stringify(entry) }),
   remove: (key: string) => http<void>(`/config/${encodeURIComponent(key)}`, { method: "DELETE" }),
   reset: (key: string) => http<{ message: string; value: string }>(`/config/${encodeURIComponent(key)}/reset`, { method: "POST" }),
   importConfig: (data: Record<string, string>) =>
     http<void>(`/config/import`, { method: "POST", body: JSON.stringify({ data }) }),
   categories: () => http<ConfigCategoryInfo[]>(`/config/categories`),
-  /** Available LLM models for run creation. Configure API keys in Config tab. */
-  llmModels: () => http<{ value: string; label: string; provider: string }[]>(`/config/llm-models`),
+  /** Curated fallback models for run creation. */
+  llmModels: () => http<LlmModelOption[]>(`/config/llm-models`),
+  /** Access-specific live provider catalogs. Provider keys remain server-side. */
+  refreshLlmModels: () =>
+    http<LlmModelRefreshResult>(`/config/llm-models/refresh`, { method: "POST" }),
 };

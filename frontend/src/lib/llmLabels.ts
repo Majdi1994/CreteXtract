@@ -29,5 +29,6 @@ export const LLM_LABELS: Record<string, string> = {
 }
 
 export function getLlmLabel(providerOrModel: string): string {
-  return LLM_LABELS[providerOrModel] ?? providerOrModel
+  const modelId = providerOrModel.includes("::") ? providerOrModel.split("::", 2)[1] : providerOrModel
+  return LLM_LABELS[modelId] ?? modelId
 }

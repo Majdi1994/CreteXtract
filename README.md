@@ -51,6 +51,7 @@ See `minimal_modular/.env.example`. Main ones:
 | `LLM_PROVIDER` | `openai` / `gemini` / `anthropic` / `deepseek` |
 | `OPENAI_MODEL` | Default OpenAI model ID (for example `gpt-5.6-terra`) |
 | `GEMINI_MODEL` | Default Gemini model ID (for example `gemini-3.1-pro-preview`) |
+| `MODEL_DISCOVERY_LIMIT_PER_PROVIDER` | Maximum live catalog entries shown per provider after an explicit refresh (default `20`) |
 | `*_API_KEY` | Provider API keys as needed |
 | `SKIP_LLM_PREFLIGHT` | Keep `0` in production so model access is checked before Datalab processing |
 | `SCHEMA_SHEET_NAME` | Optional explicit schema-sheet override; otherwise the widest populated first row is selected |
@@ -85,6 +86,8 @@ See `minimal_modular/.env.example`. Main ones:
 3. Preserve the existing persistent database/volume and take its provider-level snapshot before deployment.
 4. Run `/health`, load `/config/llm-models`, and complete a one-PDF smoke test with Datalab cache reads enabled.
 5. If the smoke test fails, redeploy the recorded backup commit without modifying the persistent volume.
+
+The run-creation model dropdown starts with a curated offline catalog. The **Refresh latest models** control queries each configured provider through the backend, so API keys remain server-side. A successful provider refresh replaces that provider's fallback entries with its access-specific generation models. Every selected model still passes an exact endpoint preflight before Datalab processing.
 
 ---
 

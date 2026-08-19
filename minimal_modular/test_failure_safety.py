@@ -57,6 +57,44 @@ class FailureSafetyTests(unittest.TestCase):
         self.assertEqual("secret-key", kwargs["headers"]["x-goog-api-key"])
         self.assertEqual("[REDACTED]", api_logger._serialize_headers(kwargs["headers"])["x-goog-api-key"])
 
+    def test_live_openai_catalog_filters_non_generation_and_shutdown_models(self):
+        response = FakeResponse(
+            200,
+            {
+                "data": [
+                    {"id": "gpt-6", "created": 20, "shutdown_date": None},
+                    {"id": "gpt-image-2", "created": 30, "shutdown_date": None},
+                    {"id": "text-embedding-4", "created": 40, "shutdown_date": None},
+                    {"id": "gpt-5-retired", "created": 10, "shutdown_date": "2026-01-01"},
+                ]
+            },
+        )
+        with patch.object(llm_client.requests, "get", return_value=response) as get:
+            models = llm_client.discover_models_for_provider("openai", "secret-key")
+        self.assertEqual(["gpt-6"], models)
+        args, kwargs = get.call_args
+        self.assertNotIn("secret-key", args[0])
+        self.assertEqual("Bearer secret-key", kwargs["headers"]["Authorization"])
+
+    def test_live_gemini_catalog_requires_generate_content(self):
+        response = FakeResponse(
+            200,
+            {
+                "models": [
+                    {"name": "models/gemini-4-pro", "supportedGenerationMethods": ["generateContent"]},
+                    {"name": "models/gemini-embedding", "supportedGenerationMethods": ["embedContent"]},
+                ]
+            },
+        )
+        with patch.object(llm_client.requests, "get", return_value=response):
+            models = llm_client.discover_models_for_provider("gemini", "secret-key")
+        self.assertEqual(["gemini-4-pro"], models)
+
+    def test_future_model_values_preserve_provider_routing(self):
+        value = llm_client.encode_model_value("openai", "gpt-6")
+        self.assertEqual("openai::gpt-6", value)
+        self.assertEqual(("openai", "gpt-6"), llm_client.decode_model_value(value))
+
     def test_schema_uses_widest_first_row_and_preserves_locked_headers(self):
         workbook = Workbook()
         readme = workbook.active

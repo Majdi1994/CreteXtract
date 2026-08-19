@@ -107,6 +107,29 @@ CURATED_MODELS = [
     {"value": "deepseek-coder", "label": "DeepSeek Coder", "provider": "deepseek"},
 ]
 
+DYNAMIC_MODEL_SEPARATOR = "::"
+try:
+    MODEL_DISCOVERY_LIMIT_PER_PROVIDER = max(1, int(os.environ.get("MODEL_DISCOVERY_LIMIT_PER_PROVIDER", "20")))
+except ValueError:
+    MODEL_DISCOVERY_LIMIT_PER_PROVIDER = 20
+
+
+def encode_model_value(provider: str, model: str) -> str:
+    """Keep registered model values stable and namespace future discovered IDs."""
+    if get_provider_for_model(model) == provider:
+        return model
+    return f"{provider}{DYNAMIC_MODEL_SEPARATOR}{model}"
+
+
+def decode_model_value(value: str):
+    """Return a provider/model pair for namespaced live-catalog values."""
+    if DYNAMIC_MODEL_SEPARATOR not in str(value or ""):
+        return None
+    provider, model = str(value).split(DYNAMIC_MODEL_SEPARATOR, 1)
+    if provider not in {"openai", "gemini", "anthropic", "deepseek"} or not model:
+        return None
+    return provider, model
+
 
 def redact_sensitive_text(value: str) -> str:
     """Remove credentials from URLs and exception text before logging."""
@@ -150,6 +173,93 @@ def _raise_for_api_error(response, provider: str, model: str) -> None:
         detail = getattr(response, "text", "") or ""
 
     raise LLMAPIError(provider, model, response.status_code, detail, error_code)
+
+
+def _is_openai_text_generation_model(model_id: str) -> bool:
+    value = model_id.lower()
+    included = value.startswith(("gpt-", "chatgpt-", "o1", "o3", "o4", "o5"))
+    excluded_tokens = (
+        "realtime", "audio", "transcribe", "tts", "image", "embedding",
+        "moderation", "search", "instruct", "whisper", "dall-e",
+    )
+    return included and not any(token in value for token in excluded_tokens)
+
+
+def _catalog_created_value(item: dict) -> int:
+    raw = item.get("created_at") or item.get("created") or 0
+    try:
+        return int(raw)
+    except (TypeError, ValueError):
+        try:
+            return int(datetime.fromisoformat(str(raw).replace("Z", "+00:00")).timestamp())
+        except (TypeError, ValueError):
+            return 0
+
+
+def _natural_model_sort_value(model_id: str) -> str:
+    return re.sub(r"\d+", lambda match: f"{int(match.group()):08d}", model_id)
+
+
+def discover_models_for_provider(provider: str, api_key: str, limit: int = None) -> List[str]:
+    """List access-specific text-generation models from one provider catalog."""
+    if provider not in {"openai", "gemini", "anthropic", "deepseek"}:
+        raise ValueError(f"Unknown provider: {provider}")
+    if not api_key:
+        raise ValueError(f"{provider} API key is not configured")
+
+    timeout = 30
+    if provider == "openai":
+        url = os.environ.get("OPENAI_MODELS_API_URL", "https://api.openai.com/v1/models")
+        headers = {"Authorization": f"Bearer {api_key}"}
+    elif provider == "gemini":
+        url = os.environ.get("GEMINI_MODELS_API_URL", "https://generativelanguage.googleapis.com/v1beta/models")
+        headers = {"x-goog-api-key": api_key}
+    elif provider == "anthropic":
+        url = os.environ.get("ANTHROPIC_MODELS_API_URL", "https://api.anthropic.com/v1/models")
+        headers = {"x-api-key": api_key, "anthropic-version": "2023-06-01"}
+    else:
+        url = os.environ.get("DEEPSEEK_MODELS_API_URL", "https://api.deepseek.com/models")
+        headers = {"Authorization": f"Bearer {api_key}"}
+
+    response = requests.get(url, headers=headers, timeout=timeout)
+    _raise_for_api_error(response, provider, "model-catalog")
+    payload = response.json()
+    discovered = []
+
+    if provider == "gemini":
+        for item in payload.get("models", []):
+            model_id = str(item.get("name", "")).removeprefix("models/")
+            methods = set(item.get("supportedGenerationMethods") or [])
+            if model_id.startswith("gemini-") and "generateContent" in methods:
+                discovered.append((model_id, 0))
+    else:
+        for item in payload.get("data", []):
+            model_id = str(item.get("id", "")).strip()
+            if not model_id:
+                continue
+            if provider == "openai":
+                shutdown_date = item.get("shutdown_date")
+                if shutdown_date and str(shutdown_date) <= datetime.now(timezone.utc).date().isoformat():
+                    continue
+                if not _is_openai_text_generation_model(model_id):
+                    continue
+            elif provider == "anthropic" and not model_id.startswith("claude-"):
+                continue
+            elif provider == "deepseek" and not model_id.startswith("deepseek-"):
+                continue
+            discovered.append((model_id, _catalog_created_value(item)))
+
+    # Provider timestamps determine priority when available. Exact IDs provide
+    # deterministic ordering for Gemini and equal-timestamp entries.
+    unique = {}
+    for model_id, created in discovered:
+        unique[model_id] = max(created, unique.get(model_id, 0))
+    ordered = sorted(
+        unique,
+        key=lambda model_id: (unique[model_id], _natural_model_sort_value(model_id)),
+        reverse=True,
+    )
+    return ordered[: limit or MODEL_DISCOVERY_LIMIT_PER_PROVIDER]
 
 
 def get_provider_for_model(model: str) -> Optional[str]:

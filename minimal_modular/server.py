@@ -34,7 +34,14 @@ from config import (
     DEEPSEEK_API_KEY, DATALAB_API_KEY,
     OPENAI_MODEL, GEMINI_MODEL, ANTHROPIC_MODEL, DEEPSEEK_MODEL
 )
-from llm_client import get_provider_for_model, MODEL_REGISTRY, CURATED_MODELS
+from llm_client import (
+    get_provider_for_model,
+    decode_model_value,
+    encode_model_value,
+    discover_models_for_provider,
+    MODEL_REGISTRY,
+    CURATED_MODELS,
+)
 
 
 def get_llm_provider_and_model(run_llm_value: str):
@@ -44,6 +51,9 @@ def get_llm_provider_and_model(run_llm_value: str):
     """
     if not run_llm_value:
         run_llm_value = LLM_PROVIDER
+    discovered = decode_model_value(run_llm_value)
+    if discovered:
+        return discovered
     provider = get_provider_for_model(run_llm_value)
     if provider:
         return (provider, run_llm_value)  # value is a model id
@@ -7819,6 +7829,62 @@ def list_llm_models():
     Users configure the corresponding API keys in the Config tab.
     """
     return jsonify(CURATED_MODELS)
+
+
+@app.route("/config/llm-models/refresh", methods=["POST"])
+@require_auth
+def refresh_llm_models():
+    """Refresh access-specific provider catalogs while retaining safe fallbacks."""
+    user_id = g.current_user["id"]
+    providers = ("openai", "gemini", "anthropic", "deepseek")
+    key_names = {
+        "openai": "OPENAI_API_KEY",
+        "gemini": "GEMINI_API_KEY",
+        "anthropic": "ANTHROPIC_API_KEY",
+        "deepseek": "DEEPSEEK_API_KEY",
+    }
+    curated_by_provider = {
+        provider: [dict(model, source="curated") for model in CURATED_MODELS if model["provider"] == provider]
+        for provider in providers
+    }
+    curated_labels = {(model["provider"], model["value"]): model["label"] for model in CURATED_MODELS}
+
+    catalog = []
+    live_providers = []
+    fallback_providers = []
+    warnings = []
+
+    for provider in providers:
+        api_key = get_api_key_from_config(key_names[provider], user_id)
+        if not api_key:
+            catalog.extend(curated_by_provider[provider])
+            fallback_providers.append(provider)
+            continue
+
+        try:
+            model_ids = discover_models_for_provider(provider, api_key)
+            if not model_ids:
+                raise ValueError("provider returned no compatible text-generation models")
+            for model_id in model_ids:
+                catalog.append({
+                    "value": encode_model_value(provider, model_id),
+                    "label": curated_labels.get((provider, model_id), model_id),
+                    "provider": provider,
+                    "source": "live",
+                })
+            live_providers.append(provider)
+        except Exception as exc:
+            catalog.extend(curated_by_provider[provider])
+            fallback_providers.append(provider)
+            warnings.append({"provider": provider, "message": str(exc)[:500]})
+
+    return jsonify({
+        "models": catalog,
+        "refreshedAt": datetime.now(timezone.utc).isoformat(),
+        "liveProviders": live_providers,
+        "fallbackProviders": fallback_providers,
+        "warnings": warnings,
+    })
 
 
 @app.route("/config", methods=["GET"])
