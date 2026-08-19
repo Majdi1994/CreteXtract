@@ -4,6 +4,7 @@ import os
 import json
 import hashlib
 import uuid
+import re
 from datetime import datetime, timezone
 from typing import Optional, List
 from config import (
@@ -24,6 +25,9 @@ from cache_utils import get_gpt_cache, set_gpt_cache
 # =============================================================================
 MODEL_REGISTRY = {
     # OpenAI Models
+    "gpt-5.6-sol": {"provider": "openai"},
+    "gpt-5.6-terra": {"provider": "openai"},
+    "gpt-5.6-luna": {"provider": "openai"},
     "gpt-5.3-codex": {"provider": "openai"},
     "gpt-5.2": {"provider": "openai"},
     "gpt-5": {"provider": "openai"},
@@ -43,6 +47,9 @@ MODEL_REGISTRY = {
     "o4-mini": {"provider": "openai"},
     
     # Google Gemini Models
+    "gemini-3.1-pro-preview": {"provider": "gemini"},
+    "gemini-3.7-flash": {"provider": "gemini"},
+    "gemini-3.1-flash-lite": {"provider": "gemini"},
     "gemini-3-pro-preview": {"provider": "gemini"},
     "gemini-3-flash-preview": {"provider": "gemini"},
     "gemini-2.5-pro": {"provider": "gemini"},
@@ -63,6 +70,7 @@ MODEL_REGISTRY = {
     "claude-opus-4-6": {"provider": "anthropic"},
     "claude-opus-4-5": {"provider": "anthropic"},
     "claude-sonnet-4-5": {"provider": "anthropic"},
+    "claude-haiku-4-5": {"provider": "anthropic"},
     "claude-sonnet-4": {"provider": "anthropic"},
     "claude-haiku-3-5": {"provider": "anthropic"},
     "claude-3-opus": {"provider": "anthropic"},
@@ -81,6 +89,69 @@ MODEL_REGISTRY = {
 }
 
 
+# This is the single backend source of truth for the run-creation dropdown.
+# Legacy IDs stay in MODEL_REGISTRY so historical runs remain resolvable, but
+# retired models are deliberately excluded from the selectable catalog.
+CURATED_MODELS = [
+    {"value": "gpt-5.6-sol", "label": "GPT-5.6 Sol", "provider": "openai"},
+    {"value": "gpt-5.6-terra", "label": "GPT-5.6 Terra", "provider": "openai"},
+    {"value": "gpt-5.6-luna", "label": "GPT-5.6 Luna", "provider": "openai"},
+    {"value": "gemini-3.1-pro-preview", "label": "Gemini 3.1 Pro Preview", "provider": "gemini"},
+    {"value": "gemini-3.7-flash", "label": "Gemini 3.7 Flash", "provider": "gemini"},
+    {"value": "gemini-3.1-flash-lite", "label": "Gemini 3.1 Flash-Lite", "provider": "gemini"},
+    {"value": "claude-opus-4-6", "label": "Claude Opus 4.6", "provider": "anthropic"},
+    {"value": "claude-sonnet-4-5", "label": "Claude Sonnet 4.5", "provider": "anthropic"},
+    {"value": "claude-haiku-4-5", "label": "Claude Haiku 4.5", "provider": "anthropic"},
+    {"value": "deepseek-chat", "label": "DeepSeek V3.2 (Chat)", "provider": "deepseek"},
+    {"value": "deepseek-reasoner", "label": "DeepSeek V3.2 Reasoner", "provider": "deepseek"},
+    {"value": "deepseek-coder", "label": "DeepSeek Coder", "provider": "deepseek"},
+]
+
+
+def redact_sensitive_text(value: str) -> str:
+    """Remove credentials from URLs and exception text before logging."""
+    text = str(value or "")
+    text = re.sub(r"([?&](?:key|api_key|token)=)[^&\s]+", r"\1[REDACTED]", text, flags=re.IGNORECASE)
+    text = re.sub(r"(Bearer\s+)[A-Za-z0-9._~+/=-]+", r"\1[REDACTED]", text, flags=re.IGNORECASE)
+    return text
+
+
+class LLMAPIError(RuntimeError):
+    """Provider error with a safe, actionable message and no credentials."""
+
+    def __init__(self, provider: str, model: str, status_code: int, detail: str = "", error_code: str = ""):
+        self.provider = provider
+        self.model = model
+        self.status_code = status_code
+        self.detail = redact_sensitive_text(detail)[:2000]
+        self.error_code = str(error_code or "")
+        code_suffix = f" ({self.error_code})" if self.error_code else ""
+        detail_suffix = f": {self.detail}" if self.detail else ""
+        super().__init__(
+            f"{provider} model '{model}' failed with HTTP {status_code}{code_suffix}{detail_suffix}"
+        )
+
+
+def _raise_for_api_error(response, provider: str, model: str) -> None:
+    if response.status_code < 400:
+        return
+
+    detail = ""
+    error_code = ""
+    try:
+        payload = response.json()
+        error = payload.get("error", payload) if isinstance(payload, dict) else payload
+        if isinstance(error, dict):
+            detail = error.get("message") or error.get("detail") or json.dumps(error, ensure_ascii=False)
+            error_code = error.get("code") or error.get("status") or error.get("type") or ""
+        else:
+            detail = str(error)
+    except Exception:
+        detail = getattr(response, "text", "") or ""
+
+    raise LLMAPIError(provider, model, response.status_code, detail, error_code)
+
+
 def get_provider_for_model(model: str) -> Optional[str]:
     """Return provider name for a model, or None if unknown."""
     return MODEL_REGISTRY.get(model, {}).get("provider")
@@ -94,6 +165,15 @@ def get_all_models() -> List[str]:
 def get_models_for_provider(provider: str) -> List[str]:
     """Return list of model names for a specific provider."""
     return [m for m, info in MODEL_REGISTRY.items() if info.get("provider") == provider]
+
+
+def get_default_model_for_provider(provider: str) -> Optional[str]:
+    return {
+        "openai": OPENAI_MODEL,
+        "gemini": GEMINI_MODEL,
+        "anthropic": ANTHROPIC_MODEL,
+        "deepseek": DEEPSEEK_MODEL,
+    }.get(provider)
 
 
 def is_truncated(response: dict) -> bool:
@@ -143,7 +223,7 @@ def call_openai_api(system_prompt: str, user_prompt: str, model: str, timeout: i
         json=payload,
         timeout=timeout
     )
-    resp.raise_for_status()
+    _raise_for_api_error(resp, "openai", model)
     response = resp.json()
     
     # Extract finish_reason for truncation detection
@@ -165,6 +245,7 @@ def call_gemini_api(system_prompt: str, user_prompt: str, model: str, timeout: i
     url = GEMINI_API_URL.format(model=model)
     headers = {
         "Content-Type": "application/json",
+        "x-goog-api-key": GEMINI_API_KEY,
     }
     
     payload = {
@@ -177,14 +258,13 @@ def call_gemini_api(system_prompt: str, user_prompt: str, model: str, timeout: i
     if temperature is not None:
         payload["generationConfig"] = {"temperature": float(temperature)}
     
-    # Add API key as query parameter for Gemini
     resp = requests.post(
-        f"{url}?key={GEMINI_API_KEY}",
+        url,
         headers=headers,
         json=payload,
         timeout=timeout
     )
-    resp.raise_for_status()
+    _raise_for_api_error(resp, "gemini", model)
     gemini_response = resp.json()
     
     # Convert Gemini response to OpenAI format for compatibility
@@ -247,7 +327,7 @@ def call_anthropic_api(system_prompt: str, user_prompt: str, model: str, timeout
         json=payload,
         timeout=timeout
     )
-    resp.raise_for_status()
+    _raise_for_api_error(resp, "anthropic", model)
     anthropic_response = resp.json()
     
     # Extract text content from Claude response
@@ -309,7 +389,7 @@ def call_deepseek_api(system_prompt: str, user_prompt: str, model: str, timeout:
         json=payload,
         timeout=timeout
     )
-    resp.raise_for_status()
+    _raise_for_api_error(resp, "deepseek", model)
     deepseek_response = resp.json()
     
     # DeepSeek returns OpenAI-compatible format, add provider tag
@@ -324,6 +404,29 @@ def call_deepseek_api(system_prompt: str, user_prompt: str, model: str, timeout:
             deepseek_response['_reasoning'] = message['reasoning_content']
     
     return deepseek_response
+
+
+def preflight_llm(provider: str, model: str) -> None:
+    """Verify the configured key, endpoint, and exact model before paid PDF processing."""
+    if not provider or not model:
+        raise ValueError("LLM provider and model are required for preflight")
+
+    if get_provider_for_model(model) not in (None, provider):
+        raise ValueError(f"Model '{model}' does not belong to provider '{provider}'")
+
+    system_prompt = "This is a connection preflight. Follow the user's instruction exactly."
+    user_prompt = "Reply with only OK."
+
+    if provider == "openai":
+        call_openai_api(system_prompt, user_prompt, model, min(OPENAI_TIMEOUT_SECONDS, 60))
+    elif provider == "gemini":
+        call_gemini_api(system_prompt, user_prompt, model, min(GEMINI_TIMEOUT_SECONDS, 60))
+    elif provider == "anthropic":
+        call_anthropic_api(system_prompt, user_prompt, model, min(ANTHROPIC_TIMEOUT_SECONDS, 60))
+    elif provider == "deepseek":
+        call_deepseek_api(system_prompt, user_prompt, model, min(DEEPSEEK_TIMEOUT_SECONDS, 60))
+    else:
+        raise ValueError(f"Unknown provider: {provider}")
 
 
 def call_openai(
@@ -410,6 +513,3 @@ def call_openai(
         set_gpt_cache(system_prompt, user_prompt, cache_key_model, response)
     
     return response
-
-
-

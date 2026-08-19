@@ -33,8 +33,16 @@ import {
 
 // Fallback LLM list if API is unavailable. Backend exposes full list via GET /config/llm-models.
 const LLM_MODELS_FALLBACK: Record<string, { value: string; label: string }[]> = {
-  openai: [{ value: "gpt-4o", label: "GPT-4o" }],
-  gemini: [{ value: "gemini-3-pro-preview", label: "Gemini 3 Pro Preview (default)" }],
+  openai: [
+    { value: "gpt-5.6-sol", label: "GPT-5.6 Sol" },
+    { value: "gpt-5.6-terra", label: "GPT-5.6 Terra" },
+    { value: "gpt-5.6-luna", label: "GPT-5.6 Luna" },
+  ],
+  gemini: [
+    { value: "gemini-3.1-pro-preview", label: "Gemini 3.1 Pro Preview" },
+    { value: "gemini-3.7-flash", label: "Gemini 3.7 Flash" },
+    { value: "gemini-3.1-flash-lite", label: "Gemini 3.1 Flash-Lite" },
+  ],
   anthropic: [{ value: "claude-3-5-sonnet-20241022", label: "Claude 3.5 Sonnet" }],
   deepseek: [{ value: "deepseek-chat", label: "DeepSeek Chat" }],
 };
@@ -130,7 +138,7 @@ export default function RunCreate() {
   const [sourceType, setSourceType] = useState<"pdf" | "search" | "links">("pdf");
 
   const [name, setName] = useState("");
-  const [llmProvider, setLlmProvider] = useState("gemini-3-pro-preview");
+  const [llmProvider, setLlmProvider] = useState("gpt-5.6-terra");
   const [llmModelsByProvider, setLlmModelsByProvider] = useState<Record<string, { value: string; label: string }[]>>(LLM_MODELS_FALLBACK);
   const [pdfsZip, setPdfsZip] = useState<File | null>(null);
   const [excelSchema, setExcelSchema] = useState<File | null>(null);

@@ -34,7 +34,7 @@ from config import (
     DEEPSEEK_API_KEY, DATALAB_API_KEY,
     OPENAI_MODEL, GEMINI_MODEL, ANTHROPIC_MODEL, DEEPSEEK_MODEL
 )
-from llm_client import get_provider_for_model, MODEL_REGISTRY
+from llm_client import get_provider_for_model, MODEL_REGISTRY, CURATED_MODELS
 
 
 def get_llm_provider_and_model(run_llm_value: str):
@@ -50,8 +50,9 @@ def get_llm_provider_and_model(run_llm_value: str):
     # Legacy: value is a provider name (e.g. "gemini")
     provider = run_llm_value
     defaults = {"openai": OPENAI_MODEL, "gemini": GEMINI_MODEL, "anthropic": ANTHROPIC_MODEL, "deepseek": DEEPSEEK_MODEL}
-    model = defaults.get(provider, GEMINI_MODEL)
-    return (provider, model)
+    if provider in defaults:
+        return (provider, defaults[provider])
+    raise ValueError(f"Unknown or unavailable LLM model/provider: {run_llm_value}")
 
 
 # ============================================================================
@@ -254,6 +255,7 @@ def init_db():
         "ALTER TABLE runs ADD COLUMN cache_flags TEXT",
         "ALTER TABLE runs ADD COLUMN enable_chunked_extraction INTEGER",
         "ALTER TABLE runs ADD COLUMN chunk_size INTEGER",
+        "ALTER TABLE runs ADD COLUMN error_message TEXT",
     ]:
         try:
             cur.execute(stmt)
@@ -1618,17 +1620,20 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
         if new_status in ("completed", "failed", "aborted"):
             if entries_count is not None:
                 cur.execute(
-                    "UPDATE runs SET status = ?, data_entries_count = ?, completed_at = ? WHERE id = ?",
-                    (new_status, entries_count, now_iso, run_id),
+                    "UPDATE runs SET status = ?, data_entries_count = ?, completed_at = ?, error_message = ? WHERE id = ?",
+                    (new_status, entries_count, now_iso, error_message, run_id),
                 )
             else:
-                cur.execute("UPDATE runs SET status = ?, completed_at = ? WHERE id = ?", (new_status, now_iso, run_id))
+                cur.execute(
+                    "UPDATE runs SET status = ?, completed_at = ?, error_message = ? WHERE id = ?",
+                    (new_status, now_iso, error_message, run_id),
+                )
         else:
             if entries_count is not None:
-                cur.execute("UPDATE runs SET status = ?, data_entries_count = ? WHERE id = ?",
+                cur.execute("UPDATE runs SET status = ?, data_entries_count = ?, error_message = NULL WHERE id = ?",
                            (new_status, entries_count, run_id))
             else:
-                cur.execute("UPDATE runs SET status = ? WHERE id = ?", (new_status, run_id))
+                cur.execute("UPDATE runs SET status = ?, error_message = NULL WHERE id = ?", (new_status, run_id))
         conn.commit()
         conn.close()
     
@@ -1803,7 +1808,14 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
         
         # Set environment for LLM provider and model (one LLM for the whole run)
         env = os.environ.copy()
-        provider, model = get_llm_provider_and_model(llm_provider)
+        try:
+            provider, model = get_llm_provider_and_model(llm_provider)
+        except Exception as exc:
+            error_msg = str(exc)
+            update_run_status(run_id, "failed", error_message=error_msg, entries_count=0)
+            _finalize_execution(execution_id, run_ipc_dir, "failed", 0, error_msg)
+            log_message(f"Extraction model configuration error: {error_msg}", "ERROR", run_id)
+            return
         env["LLM_PROVIDER"] = provider
         env["ROWCOUNT_PROVIDER"] = provider
         env["ROWCOUNT_MODEL"] = model
@@ -1895,6 +1907,16 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                                 entries_count = len(data) if isinstance(data, list) else 0
                         except:
                             pass
+
+                    if entries_count == 0:
+                        error_msg = (
+                            "Extraction produced zero rows. The run was failed to prevent provider, "
+                            "schema, or prompt errors from being reported as success."
+                        )
+                        update_run_status(run_id, "failed", error_message=error_msg, entries_count=0)
+                        _finalize_execution(execution_id, run_ipc_dir, "failed", 0, error_msg)
+                        log_message(error_msg, "ERROR", run_id)
+                        return
                     
                     # Parse validation results if validation was enabled
                     validation_pass_rate = None
@@ -1920,7 +1942,8 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                     now_iso = datetime.now(timezone.utc).isoformat()
                     cur.execute("""
                         UPDATE runs SET status = ?, data_entries_count = ?,
-                        validation_pass_rate = ?, validation_accepted_count = ?, validation_rejected_count = ?, completed_at = ?
+                        validation_pass_rate = ?, validation_accepted_count = ?, validation_rejected_count = ?,
+                        completed_at = ?, error_message = NULL
                         WHERE id = ?
                     """, ("completed", entries_count, validation_pass_rate, validation_accepted, validation_rejected, now_iso, run_id))
                     conn.commit()
@@ -2541,6 +2564,7 @@ def get_run(run_id):
         "cacheFlags": cache_flags,
         "extractionPromptFileId": run.get("extraction_prompt_file_id"),
         "validationPromptFileId": run.get("validation_prompt_file_id"),
+        "errorMessage": run.get("error_message"),
     }
     
     return jsonify(result)
@@ -7794,24 +7818,7 @@ def list_llm_models():
     so the dropdown is clear and focused on the latest, strongest models.
     Users configure the corresponding API keys in the Config tab.
     """
-    models = [
-        # OpenAI – GPT‑5 family
-        {"value": "gpt-5.3-codex", "label": "GPT-5.3 Codex", "provider": "openai"},
-        {"value": "gpt-5.2", "label": "GPT-5.2", "provider": "openai"},
-        {"value": "gpt-5", "label": "GPT-5", "provider": "openai"},
-        # Google Gemini – Gemini 3 family
-        {"value": "gemini-3-pro-preview", "label": "Gemini 3 Pro", "provider": "gemini"},
-        {"value": "gemini-3-flash-preview", "label": "Gemini 3 Flash Preview", "provider": "gemini"},
-        # Anthropic Claude – 4.x family
-        {"value": "claude-opus-4-6", "label": "Claude Opus 4.6", "provider": "anthropic"},
-        {"value": "claude-sonnet-4-5", "label": "Claude Sonnet 4.5", "provider": "anthropic"},
-        {"value": "claude-haiku-4-5", "label": "Claude Haiku 4.5", "provider": "anthropic"},
-        # DeepSeek – V3.2 / R1-style
-        {"value": "deepseek-chat", "label": "DeepSeek V3.2 (Chat)", "provider": "deepseek"},
-        {"value": "deepseek-reasoner", "label": "DeepSeek V3.2 Reasoner", "provider": "deepseek"},
-        {"value": "deepseek-coder", "label": "DeepSeek Coder", "provider": "deepseek"},
-    ]
-    return jsonify(models)
+    return jsonify(CURATED_MODELS)
 
 
 @app.route("/config", methods=["GET"])
@@ -10968,4 +10975,3 @@ if __name__ == "__main__":
     # Disable reloader to prevent server restart when files are uploaded to uploads/ folder
     # This caused CONNECTION_RESET errors for browser file uploads
     app.run(host="0.0.0.0", port=port, debug=True, threaded=True, use_reloader=False)
-

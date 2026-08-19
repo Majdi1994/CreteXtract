@@ -38,7 +38,13 @@ def tlog(message: str) -> None:
 from schema_inference import infer_schema_from_excel
 from pdf_converter import convert_pdf_to_text
 from prompt_builder import synthesize_extraction_prompt, synthesize_constrained_extraction_prompt, SYSTEM_PROMPT, CONSTRAINED_SYSTEM_PROMPT
-from llm_client import call_openai, get_provider_for_model
+from llm_client import (
+    call_openai,
+    get_provider_for_model,
+    get_default_model_for_provider,
+    preflight_llm,
+    LLMAPIError,
+)
 from row_counter import RowCountingConfig, run_row_counting_phase, save_row_counting_result, chunk_row_descriptions, get_chunk_size_for_row_count, make_fixed_row_count_result
 from response_parser import parse_llm_response, parse_json_from_text
 from normalizer import normalize_entries, prune_empty_rows
@@ -485,6 +491,17 @@ def main():
         with open(instructions, "r", encoding="utf-8") as f:
             instructions = f.read()
 
+    # Fail before schema enrichment or paid Datalab conversion when the
+    # selected model/key/endpoint combination is unavailable.
+    if os.environ.get("SKIP_LLM_PREFLIGHT", "0").lower() not in ("1", "true", "yes"):
+        tlog(f"[0/4] Verifying {EXTRACT_PROVIDER} model access ({EXTRACT_MODEL or 'provider default'})...")
+        try:
+            preflight_llm(EXTRACT_PROVIDER, EXTRACT_MODEL or get_default_model_for_provider(EXTRACT_PROVIDER))
+            tlog("      → LLM preflight passed")
+        except Exception as e:
+            print(f"FATAL: LLM preflight failed: {e}", file=sys.stderr)
+            sys.exit(2)
+
     # 2. Infer schema from Excel FIRST (needed for validation config generation)
     tlog(f"[1/4] Loading schema from {args.excel}...")
     try:
@@ -551,7 +568,8 @@ def main():
             else:
                 tlog(f"      → WARNING: Failed to generate validation config")
         except Exception as e:
-            tlog(f"      → ERROR generating validation config: {e}")
+            print(f"FATAL: Validation configuration generation failed: {e}", file=sys.stderr)
+            sys.exit(2)
 
     # VALIDATION-ONLY MODE: Skip extraction, load existing data, jump to validation
     if getattr(args, 'validation_only', False):
@@ -851,6 +869,8 @@ def main():
                                 # Persist incremental progress per batch
                                 update_progress(i - 1, len(pdf_files), filename, "running", len(all_entries) + len(entries))
                                 break
+                        except LLMAPIError:
+                            raise
                         except Exception as e:
                             print(f"      → Batch {chunk_idx} attempt {attempt + 1} failed: {e}")
                             last_count = -1
@@ -925,6 +945,8 @@ def main():
                             row_count_mismatch = True
                             break
                     row_count_mismatch = len(entries) != total_rows
+                except LLMAPIError:
+                    raise
                 except Exception as e:
                     print(f"      → Extraction failed for this source: {e}")
                     print(f"      → Skipping {filename}, continuing with other sources...")
@@ -962,6 +984,8 @@ def main():
                 entries = extraction_result.entries
                 validation_summary = extraction_result.validation_summary
                 quality_flags = extraction_result.quality_flags
+            except LLMAPIError:
+                raise
             except Exception as e:
                 print(f"      → Extraction failed for this source: {e}")
                 print(f"      → Skipping {filename}, continuing with other sources...")
@@ -1063,6 +1087,14 @@ def main():
         final_entries = kept_entries + all_entries
         tlog(f"[MERGE] Merged: kept {len(kept_entries)} existing + {len(all_entries)} new = {len(final_entries)} total")
     
+    if len(final_entries) == 0:
+        update_progress(len(pdf_files), len(pdf_files), "", "failed", 0)
+        print(
+            "FATAL: Extraction produced zero rows. The run is marked failed so provider, schema, or prompt errors cannot be mistaken for success.",
+            file=sys.stderr,
+        )
+        sys.exit(3)
+
     print(f"\n[4/5] Final: {len(final_entries)} total entries in {global_json_path}")
     update_progress(len(pdf_files), len(pdf_files), "", "completed", len(final_entries))
     with open(global_json_path, "w", encoding="utf-8") as f:

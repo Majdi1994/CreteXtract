@@ -122,16 +122,46 @@ def _serialize_body(body: Any) -> str:
     return str(body)
 
 
+def _redact_url(url: Any) -> str:
+    """Redact credentials carried in query parameters before persistence."""
+    value = str(url or "")
+    return re.sub(
+        r"([?&](?:key|api_key|access_token|token)=)[^&\s]+",
+        r"\1[REDACTED]",
+        value,
+        flags=re.IGNORECASE,
+    )
+
+
+def _redact_error(value: Any) -> Optional[str]:
+    if value is None:
+        return None
+    text = _redact_url(value)
+    return re.sub(
+        r"(Bearer\s+)[A-Za-z0-9._~+/=-]+",
+        r"\1[REDACTED]",
+        text,
+        flags=re.IGNORECASE,
+    )
+
+
 def _serialize_headers(headers: Any) -> Dict[str, str]:
     """Serialize headers to dict."""
     if headers is None:
         return {}
     if isinstance(headers, dict):
-        return {str(k): str(v) for k, v in headers.items()}
-    try:
-        return dict(headers)
-    except:
-        return {"_raw": str(headers)}
+        values = {str(k): str(v) for k, v in headers.items()}
+    else:
+        try:
+            values = {str(k): str(v) for k, v in dict(headers).items()}
+        except Exception:
+            return {"_raw": "[UNSERIALIZABLE HEADERS]"}
+
+    sensitive_names = {"authorization", "proxy-authorization", "x-api-key", "x-goog-api-key", "api-key"}
+    return {
+        key: "[REDACTED]" if key.lower() in sensitive_names or "token" in key.lower() or "secret" in key.lower() else value
+        for key, value in values.items()
+    }
 
 
 _requests_patched = False
@@ -177,7 +207,7 @@ def _patch_requests():
                 return response
                 
             except Exception as e:
-                error = str(e)
+                error = _redact_error(e)
                 raise
                 
             finally:
@@ -193,7 +223,7 @@ def _patch_requests():
                     "library": "requests",
                     "timestamp": timestamp,
                     "method": method,
-                    "url": url,
+                    "url": _redact_url(url),
                     "request_headers": request_headers,
                     "request_body": request_body,
                     "response_status": response_status,
@@ -265,7 +295,7 @@ def _patch_aiohttp():
                 return response
                 
             except Exception as e:
-                error = str(e)
+                error = _redact_error(e)
                 raise
                 
             finally:
@@ -281,7 +311,7 @@ def _patch_aiohttp():
                     "library": "aiohttp",
                     "timestamp": timestamp,
                     "method": str(method),
-                    "url": str(url),
+                    "url": _redact_url(url),
                     "request_headers": request_headers,
                     "request_body": request_body,
                     "response_status": response_status,
@@ -326,14 +356,14 @@ def log_outward_call(
         "library": "manual",
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "method": method,
-        "url": url,
+        "url": _redact_url(url),
         "request_headers": _serialize_headers(request_headers),
         "request_body": _serialize_body(request_body),
         "response_status": response_status,
         "response_headers": _serialize_headers(response_headers),
         "response_body": _serialize_body(response_body),
         "duration_ms": duration_ms,
-        "error": error
+        "error": _redact_error(error)
     }
     
     if extra:

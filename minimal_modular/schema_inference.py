@@ -1,11 +1,44 @@
 """Schema inference from Excel files with caching."""
 import hashlib
 import json
+import os
 import re
 from typing import List
 from openpyxl import load_workbook
 from cache_utils import get_schema_cache, set_schema_cache
 from llm_client import call_openai
+
+
+def _headers_from_first_row(worksheet) -> List[str]:
+    return [str(cell.value or "").strip() for cell in worksheet[1] if str(cell.value or "").strip()]
+
+
+def _select_schema_sheet(workbook):
+    """Choose the sheet whose first row most plausibly represents the extraction schema."""
+    preferred = os.environ.get("SCHEMA_SHEET_NAME", "").strip()
+    if preferred:
+        if preferred not in workbook.sheetnames:
+            raise ValueError(f"Configured schema sheet '{preferred}' was not found")
+        worksheet = workbook[preferred]
+        if not _headers_from_first_row(worksheet):
+            raise ValueError(f"Configured schema sheet '{preferred}' has no headers in row 1")
+        return worksheet
+
+    candidates = [(len(_headers_from_first_row(ws)), index, ws) for index, ws in enumerate(workbook.worksheets)]
+    candidates = [candidate for candidate in candidates if candidate[0] > 0]
+    if not candidates:
+        raise ValueError("No worksheet contains schema headers in row 1")
+
+    # Documentation sheets generally have one title cell. The actual locked
+    # schema has the widest populated first row (ASR_Fair_55 has 55 headers).
+    return max(candidates, key=lambda candidate: (candidate[0], -candidate[1]))[2]
+
+
+def _is_locked_canonical_schema(headers: List[str]) -> bool:
+    """Recognize already-canonical headers that must not be renamed by an LLM."""
+    return bool(headers) and len(headers) == len(set(headers)) and all(
+        re.fullmatch(r"[a-z][a-z0-9_]*", header) for header in headers
+    )
 
 
 def infer_schema_from_excel(excel_path: str, instructions: str = "", use_cache: bool = True) -> dict:
@@ -18,16 +51,24 @@ def infer_schema_from_excel(excel_path: str, instructions: str = "", use_cache: 
     Returns:
         Schema dict with 'title' and 'fields' array
     """
-    wb = load_workbook(excel_path)
-    ws = wb.active
+    wb = load_workbook(excel_path, data_only=False)
+    ws = _select_schema_sheet(wb)
+    raw_headers = _headers_from_first_row(ws)
+    if len(raw_headers) < 2:
+        raise ValueError(
+            f"Schema sheet '{ws.title}' contains only {len(raw_headers)} populated header in row 1; "
+            "select or provide a sheet with the complete schema"
+        )
 
     engine_context = (
         "You extract structured experimental concrete research data. "
-        "Your schema must support concrete mix design and chloride migration testing context (e.g., NT BUILD 492). "
+        "Your schema must support concrete mix design, exposure conditions, test methods, and measured responses. "
         "Use stable, single-line canonical field names, keep units when present, and do not invent fields."
     )
 
-    context_hash = hashlib.sha256((engine_context + "\n" + (instructions or "")).encode("utf-8")).hexdigest()
+    context_hash = hashlib.sha256(
+        (engine_context + "\n" + ws.title + "\n" + json.dumps(raw_headers) + "\n" + (instructions or "")).encode("utf-8")
+    ).hexdigest()
 
     # Check cache first (only valid if context matches)
     if use_cache:
@@ -139,33 +180,49 @@ def infer_schema_from_excel(excel_path: str, instructions: str = "", use_cache: 
             "schemaContextHash": context_hash,
         }
 
-    # Extract headers from first row
-    raw_headers = []
-    for cell in ws[1]:
-        val = str(cell.value or "").strip()
-        if val:
-            raw_headers.append(val)
-
-    try:
-        schema = _build_schema_with_llm(raw_headers, ws.title)
-    except Exception:
-        canonical_headers = _deterministic_canonicalize(raw_headers)
-        fields = [
-            {
-                "name": canonical_headers[i],
-                "type": "string",
-                "description": f"Extract '{canonical_headers[i]}' exactly as reported in the paper; use Missing if not found.",
-            }
-            for i in range(len(canonical_headers))
-        ]
+    if _is_locked_canonical_schema(raw_headers):
+        # Locked benchmark schemas are already canonical. Preserve exact names
+        # and order so GT/prediction comparison remains mechanically valid.
         schema = {
             "title": ws.title,
-            "fields": fields,
+            "fields": [
+                {
+                    "name": header,
+                    "type": "string",
+                    "description": f"Extract '{header}' exactly as reported in the paper; use Missing if not found.",
+                }
+                for header in raw_headers
+            ],
             "canonicalized": True,
-            "fieldMapping": {canonical_headers[i]: raw_headers[i] for i in range(len(raw_headers))},
-            "schemaVersion": "canon_desc_v1",
+            "fieldMapping": {header: header for header in raw_headers},
+            "schemaVersion": "locked_headers_v1",
             "schemaContextHash": context_hash,
+            "sourceSheet": ws.title,
         }
+    else:
+        try:
+            schema = _build_schema_with_llm(raw_headers, ws.title)
+            schema["sourceSheet"] = ws.title
+        except Exception as exc:
+            print(f"      [SCHEMA WARNING] LLM enrichment failed; preserving deterministic headers: {exc}")
+            canonical_headers = _deterministic_canonicalize(raw_headers)
+            fields = [
+                {
+                    "name": canonical_headers[i],
+                    "type": "string",
+                    "description": f"Extract '{canonical_headers[i]}' exactly as reported in the paper; use Missing if not found.",
+                }
+                for i in range(len(canonical_headers))
+            ]
+            schema = {
+                "title": ws.title,
+                "fields": fields,
+                "canonicalized": True,
+                "fieldMapping": {canonical_headers[i]: raw_headers[i] for i in range(len(raw_headers))},
+                "schemaVersion": "canon_desc_v1",
+                "schemaContextHash": context_hash,
+                "sourceSheet": ws.title,
+            }
     
     # Cache the result
     if use_cache:
