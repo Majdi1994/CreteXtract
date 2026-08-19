@@ -4,7 +4,7 @@ import { Link } from "react-router-dom"
 
 const PLATFORM_VERSION = "1.0.0"
 const CREATOR_NAME = "Majdi Flah, P.Eng. M.E.Sc., PhD Candidate"
-const PARTNER_NAME = "Dhia Hassen"
+const PARTNER_NAME = ""
 
 export default function About() {
   return (

@@ -23,7 +23,15 @@ import Reports from "./pages/Reports";
 import About from "./pages/About";
 import MyPage from "./pages/MyPage";
 
-const queryClient = new QueryClient();
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      staleTime: 30000,
+      refetchOnWindowFocus: false,
+      retry: 1,
+    },
+  },
+});
 
 const App = () => {
   

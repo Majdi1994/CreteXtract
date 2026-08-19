@@ -19,7 +19,7 @@ type AuthContextType = {
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
-const API_BASE_URL = "http://localhost:5007";
+const API_BASE_URL = "/api";
 const TOKEN_KEY = "cretextract_token";
 const USER_KEY = "cretextract_user";
 

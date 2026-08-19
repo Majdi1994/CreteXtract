@@ -4158,7 +4158,7 @@ export default function RunDetails() {
                         <Button
                           variant="outline"
                           size="sm"
-                          onClick={() => window.open(`http://localhost:5007/runs/${id}/data/download?format=json`, "_blank")}
+                          onClick={() => window.open(`/api/runs/${id}/data/download?format=json`, "_blank")}
                         >
                           <Download className="h-3 w-3 mr-1" />
                           JSON
@@ -4166,7 +4166,7 @@ export default function RunDetails() {
                         <Button
                           variant="outline"
                           size="sm"
-                          onClick={() => window.open(`http://localhost:5007/runs/${id}/data/download?format=csv`, "_blank")}
+                          onClick={() => window.open(`/api/runs/${id}/data/download?format=csv`, "_blank")}
                         >
                           <Download className="h-3 w-3 mr-1" />
                           CSV
@@ -4174,7 +4174,7 @@ export default function RunDetails() {
                         <Button
                           variant="outline"
                           size="sm"
-                          onClick={() => window.open(`http://localhost:5007/runs/${id}/data/download?format=excel`, "_blank")}
+                          onClick={() => window.open(`/api/runs/${id}/data/download?format=excel`, "_blank")}
                         >
                           <Download className="h-3 w-3 mr-1" />
                           Excel
