@@ -23,7 +23,7 @@ export const ExportsAPI = {
   },
   download: (id: string) => {
     // Direct download - open in new tab
-    window.open(`${import.meta.env.VITE_API_URL || 'http://localhost:5007'}/exports/${id}/download`, '_blank');
+    window.open(`${import.meta.env.VITE_API_URL || '/api'}/exports/${id}/download`, '_blank');
     return Promise.resolve({ url: '' });
   },
   remove: (id: string) => http<void>(`/exports/${id}`, { method: "DELETE" }),
