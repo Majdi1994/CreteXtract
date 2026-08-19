@@ -42,6 +42,7 @@ from llm_client import (
     MODEL_REGISTRY,
     CURATED_MODELS,
 )
+from version import __version__, RELEASE_VERSION
 
 
 def get_llm_provider_and_model(run_llm_value: str):
@@ -11029,14 +11030,20 @@ def submit_feedback():
 @app.route("/health", methods=["GET"])
 def health():
     """Health check endpoint."""
-    return jsonify({"status": "ok", "timestamp": datetime.now(timezone.utc).isoformat()})
+    return jsonify({
+        "status": "ok",
+        "application": "CreteXtract",
+        "version": RELEASE_VERSION,
+        "semver": __version__,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    })
 
 # ============================================================================
 # Main
 # ============================================================================
 
 if __name__ == "__main__":
-    log_message("Server starting...", "INFO")
+    log_message(f"Server starting: CreteXtract {RELEASE_VERSION}", "INFO")
     port = int(os.environ.get("PORT", "5007"))
     # Disable reloader to prevent server restart when files are uploaded to uploads/ folder
     # This caused CONNECTION_RESET errors for browser file uploads

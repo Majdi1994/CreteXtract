@@ -9,6 +9,7 @@ from openpyxl import Workbook
 import api_logger
 import llm_client
 from schema_inference import infer_schema_from_excel
+from version import __version__, RELEASE_VERSION
 
 
 class FakeResponse:
@@ -22,6 +23,10 @@ class FakeResponse:
 
 
 class FailureSafetyTests(unittest.TestCase):
+    def test_release_version_is_v0_1_0(self):
+        self.assertEqual("0.1.0", __version__)
+        self.assertEqual("v0.1.0", RELEASE_VERSION)
+
     def test_curated_catalog_excludes_retired_models(self):
         values = {entry["value"] for entry in llm_client.CURATED_MODELS}
         self.assertNotIn("gemini-3-pro-preview", values)

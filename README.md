@@ -1,4 +1,4 @@
-# CreteXtract — Data Collection Platform
+# CreteXtract v0.1.0 — Data Collection Platform
 
 Structured data extraction from PDFs and the web: schema-driven extraction, row-count control, validation, and a web UI.
 
@@ -20,6 +20,8 @@ python server.py
 
 - API: **http://localhost:5007**
 - Health: **http://localhost:5007/health**
+
+The health response identifies the running release through `version: "v0.1.0"` and `semver: "0.1.0"`.
 
 ### 2. Frontend
 
@@ -78,6 +80,8 @@ See `minimal_modular/.env.example`. Main ones:
 2. **Frontend:** Deploy to Vercel or Netlify. Set `VITE_API_BASE_URL` to your backend URL. Build command: `npm run build`; output: `dist`.
 3. **DNS:** Point `app.yourdomain.com` → frontend, `api.yourdomain.com` → backend. Use HTTPS.
 4. **Paper-grade:** Archive a release on GitHub + Zenodo DOI. Use the "Code availability" statement in the manuscript (see below).
+
+The release identifier is defined in `minimal_modular/version.py`. Git tag `v0.1.0` must reference the reviewed production commit that returns the same version from `/health`.
 
 ### Safe upgrade and rollback
 

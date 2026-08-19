@@ -41,7 +41,16 @@ export type LlmModelRefreshResult = {
   warnings: { provider: string; message: string }[];
 };
 
+export type HealthResult = {
+  status: string;
+  application: string;
+  version: string;
+  semver: string;
+  timestamp: string;
+};
+
 export const ConfigAPI = {
+  health: () => http<HealthResult>(`/health`),
   list: () => http<ConfigEntry[]>(`/config`),
   upsert: (entry: Partial<ConfigEntry> & { key: string }) =>
     http<ConfigEntry>(`/config`, { method: "POST", body: JSON.stringify(entry) }),

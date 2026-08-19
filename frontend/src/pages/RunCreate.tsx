@@ -196,6 +196,7 @@ export default function RunCreate() {
   const [llmModelsByProvider, setLlmModelsByProvider] = useState<Record<string, { value: string; label: string }[]>>(LLM_MODELS_FALLBACK);
   const [refreshingModels, setRefreshingModels] = useState(false);
   const [modelCatalogStatus, setModelCatalogStatus] = useState("");
+  const [appVersion, setAppVersion] = useState("");
   const [pdfsZip, setPdfsZip] = useState<File | null>(null);
   const [excelSchema, setExcelSchema] = useState<File | null>(null);
   const [enableRowCounting, setEnableRowCounting] = useState(false);
@@ -235,6 +236,9 @@ export default function RunCreate() {
 
   // Fetch available LLM models from backend (user configures API keys in Config tab)
   useEffect(() => {
+    ConfigAPI.health()
+      .then((health) => setAppVersion(health.version))
+      .catch(() => { /* version remains hidden if backend health is unavailable */ });
     ConfigAPI.llmModels()
       .then((list) => {
         setLlmModelsByProvider(groupLlmModels(list));
@@ -474,6 +478,7 @@ export default function RunCreate() {
           <CardTitle className="flex items-center gap-2">
             <Upload className="h-5 w-5" />
             Create New Extraction Run
+            {appVersion && <span className="rounded bg-muted px-2 py-0.5 text-xs font-medium text-muted-foreground">{appVersion}</span>}
           </CardTitle>
           <CardDescription>
             Choose a source for your extraction: upload PDFs or search the web using AI.
