@@ -2,7 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { BookOpen, Target, Eye, Code, Mail, Sparkles } from "lucide-react"
 import { Link } from "react-router-dom"
 
-const PLATFORM_VERSION = "1.0.0"
+const PLATFORM_VERSION = "0.1.0"
 const CREATOR_NAME = "Majdi Flah, P.Eng. M.E.Sc., PhD Candidate"
 const PARTNER_NAME = ""
 
