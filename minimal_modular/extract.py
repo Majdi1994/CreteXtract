@@ -50,6 +50,7 @@ from response_parser import parse_llm_response, parse_json_from_text
 from normalizer import normalize_entries, prune_empty_rows
 from cache_utils import get_cache_stats, clear_cache, set_cache_user, set_cache_flags
 from csv_utils import ensure_output_dirs, write_csv_entries
+from row_integrity import scan_rows, write_integrity_artifacts
 
 # Provider/model overrides for the two-call flow
 ROWCOUNT_PROVIDER = os.environ.get("ROWCOUNT_PROVIDER", "gemini")
@@ -176,6 +177,25 @@ def run_validation_postprocess(all_entries: list, validation_config_path: str, o
             df_validated = merge_validation_flags(df, report)
             df_validated = create_composite_flags(df_validated, config)
             accepted_df = df_validated[df_validated.get('row_accept_candidate', True)]
+
+            # Run a second deterministic integrity scan after validation.  This
+            # catches duplicates introduced by extraction retries or validation
+            # correction while preserving same-input rows with different target
+            # values for explicit scientific review.
+            accepted_integrity = scan_rows(
+                accepted_df.to_dict('records'),
+                schema_fields,
+                require_complete_targets=True,
+            )
+            accepted_df = pd.DataFrame(
+                accepted_integrity.rows,
+                columns=accepted_df.columns,
+            )
+            write_integrity_artifacts(
+                accepted_integrity,
+                validation_dir,
+                stem="validated_row_integrity",
+            )
             
             clean_json = os.path.join(output_dir, "validated_data.json")
             clean_csv = os.path.join(output_dir, "validated_data.csv")
@@ -1004,6 +1024,41 @@ def main():
         # Add row count mismatch to quality flags if applicable
         if row_count_mismatch:
             quality_flags.append("ROW_COUNT_MISMATCH")
+
+        # First integrity scan operates at source level before metadata and
+        # warning files are written, so all corrective actions are traceable in
+        # the same source record.
+        source_integrity = scan_rows(
+            entries,
+            schema_fields,
+            source_hint=filename,
+        )
+        entries = source_integrity.rows
+        write_integrity_artifacts(
+            source_integrity,
+            os.path.join(args.output_dir, "sources"),
+            stem=f"{os.path.splitext(filename)[0]}_row_integrity",
+        )
+        duplicates_removed = source_integrity.summary["exact_duplicates_removed"]
+        repeated_input_groups = source_integrity.summary["repeated_input_groups_for_review"]
+        missing_target_rows = source_integrity.summary.get("rows_missing_required_targets") or 0
+        if duplicates_removed:
+            quality_flags.append("EXACT_DUPLICATES_REMOVED")
+            print(f"      → Removed {duplicates_removed} canonical exact duplicate rows")
+        if repeated_input_groups:
+            quality_flags.append("REPEATED_CANONICAL_INPUTS_REVIEW")
+            print(
+                f"      → Preserved {repeated_input_groups} same-input groups with different values for review"
+            )
+        if missing_target_rows:
+            quality_flags.append("INCOMPLETE_TARGET_SET_REVIEW")
+            print(
+                f"      → Preserved {missing_target_rows} raw rows missing configured targets; validated output will quarantine them"
+            )
+        if expected_row_count is not None and len(entries) != expected_row_count:
+            row_count_mismatch = True
+            if "ROW_COUNT_MISMATCH" not in quality_flags:
+                quality_flags.append("ROW_COUNT_MISMATCH")
         
         # Handle validation warnings (data kept but has quality issues)
         if validation_summary:
@@ -1042,6 +1097,7 @@ def main():
             "extracted_rows": len(entries),
             "row_count_mismatch": row_count_mismatch,
             "expected_row_count": expected_row_count,
+            "row_integrity": source_integrity.summary,
         }
         metadata_path = os.path.join(args.output_dir, "sources", f"{os.path.splitext(filename)[0]}_metadata.json")
         with open(metadata_path, 'w', encoding='utf-8') as f:
@@ -1086,6 +1142,18 @@ def main():
         kept_entries = [e for e in existing_entries if e.get("__source") not in reparsed_sources]
         final_entries = kept_entries + all_entries
         tlog(f"[MERGE] Merged: kept {len(kept_entries)} existing + {len(all_entries)} new = {len(final_entries)} total")
+
+    # Final run-level scan protects merged and progressively written outputs.
+    # Canonical IDs remain in the separate ledger, so the locked user schema is
+    # unchanged.
+    final_integrity = scan_rows(final_entries, schema_fields)
+    final_entries = final_integrity.rows
+    write_integrity_artifacts(final_integrity, args.output_dir, stem="row_integrity")
+    if final_integrity.summary["exact_duplicates_removed"]:
+        tlog(
+            "[ROW INTEGRITY] Removed "
+            f"{final_integrity.summary['exact_duplicates_removed']} final exact duplicates"
+        )
     
     if len(final_entries) == 0:
         update_progress(len(pdf_files), len(pdf_files), "", "failed", 0)
@@ -1099,6 +1167,9 @@ def main():
     update_progress(len(pdf_files), len(pdf_files), "", "completed", len(final_entries))
     with open(global_json_path, "w", encoding="utf-8") as f:
         json.dump(final_entries, f, indent=2, ensure_ascii=False)
+    # Replace the progressively appended CSV with the same canonical final
+    # records stored in global_data.json.
+    write_csv_entries(global_csv_path, final_entries, schema_fields, mode='w')
     
     # Update all_entries for validation
     all_entries = final_entries
