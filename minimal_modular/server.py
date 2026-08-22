@@ -6448,27 +6448,58 @@ def rerun_validation_logic(run_id):
             row_flags_df.insert(0, "row_index", range(len(row_flags_df)))
             row_flags_df.to_csv(os.path.join(validation_dir, "row_flags.csv"), index=False)
         
-        # Save validated data (non-destructive: keep all rows)
+        # Save accepted validated data and remove only canonical exact
+        # duplicates.  Same-input rows with different values remain available
+        # for scientific review in the integrity report.
         error_rules = [r for r in report.all_results if r.severity == RuleSeverity.ERROR]
         failed_rows = set()
         if error_rules:
             for r in error_rules:
                 if not r.passed:
                     failed_rows.update(r.affected_rows)
-        accepted_rows = len(extracted_data) - len(failed_rows)
+
+        accepted_data = [
+            record for index, record in enumerate(extracted_data)
+            if index not in failed_rows
+        ]
+        schema_fields = [
+            key for key in (accepted_data[0].keys() if accepted_data else [])
+            if not key.startswith("__") and key != "row_accept_candidate"
+        ]
+        from row_integrity import scan_rows, write_integrity_artifacts
+        integrity_result = scan_rows(
+            accepted_data,
+            schema_fields,
+            require_complete_targets=True,
+        )
+        validated_data = integrity_result.rows
+        write_integrity_artifacts(
+            integrity_result,
+            validation_dir,
+            stem="validated_row_integrity",
+        )
+        accepted_rows = len(validated_data)
         
         with open(os.path.join(validation_dir, "validated_data.json"), "w", encoding="utf-8") as f:
-            json.dump(extracted_data, f, indent=2, default=str)
+            json.dump(validated_data, f, indent=2, default=str)
         
-        validated_df = pd.DataFrame(extracted_data)
+        validated_df = pd.DataFrame(validated_data)
         validated_df.to_csv(os.path.join(validation_dir, "validated_data.csv"), index=False)
         
         # Generate summary
+        target_completeness = integrity_result.summary["target_completeness_pct"]
+        target_completeness_text = (
+            "not configured" if target_completeness is None else f"{target_completeness}%"
+        )
         summary_lines = [
             f"Validation Re-run Complete",
             f"Total rows: {len(extracted_data)}",
             f"Accepted rows: {accepted_rows}",
-            f"Rejected rows: {len(extracted_data) - accepted_rows}",
+            f"Validation-rejected rows: {len(failed_rows)}",
+            f"Exact duplicates removed: {integrity_result.summary['exact_duplicates_removed']}",
+            f"Incomplete target sets quarantined: {integrity_result.summary['incomplete_target_rows_quarantined']}",
+            f"Same-input groups retained for review: {integrity_result.summary['repeated_input_groups_for_review']}",
+            f"Target completeness: {target_completeness_text}",
             f"Pass rate: {report.summary.get('overall_pass_rate', 0):.1%}"
         ]
         with open(os.path.join(validation_dir, "validation_summary.txt"), "w", encoding="utf-8") as f:
