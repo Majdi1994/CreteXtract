@@ -240,14 +240,13 @@ class RuleEngine:
         pass_mask = None
         
         # Priority 1: python_expression (new generic approach)
-        # Generated validation expressions define acceptance conditions:
-        # True means that the row passes the rule.  Treating them as failure
-        # conditions inverted every rule and produced contradictory reports in
-        # which valid rows had a zero-percent pass rate.
+        # IMPORTANT: Expressions define FAILURE conditions (True = row fails)
+        # So we invert the result to get pass_mask (True = row passes)
         if rule.python_expression:
             try:
                 from .generic_evaluator import evaluate_expression
-                pass_mask = evaluate_expression(subset, rule.python_expression, rule.columns)
+                fail_mask = evaluate_expression(subset, rule.python_expression, rule.columns)
+                pass_mask = ~fail_mask  # Invert: expression=True means FAIL, so pass=False
             except Exception as e:
                 print(f"WARNING: Rule {rule.rule_id} expression failed: {e}")
                 return ValidationResult(

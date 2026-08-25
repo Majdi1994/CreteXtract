@@ -75,19 +75,11 @@ Focus on identifying:
 3. A brief description of each expected row"""
 
 
-def build_row_counting_prompt(
-    instructions: str,
-    pdf_text: str,
-    max_candidates: int = 5,
-    target_fields: Optional[List[str]] = None,
-) -> str:
+def build_row_counting_prompt(instructions: str, pdf_text: str, max_candidates: int = 5) -> str:
     """Build the prompt for row counting with multiple hypothesis candidates."""
     counting_rules = extract_counting_rules(instructions)
 
-    prompt = f"""DECLARED TARGET FIELDS:
-{json.dumps(list(target_fields or []), ensure_ascii=False)}
-
-COUNTING RULES FROM EXTRACTION INSTRUCTIONS:
+    prompt = f"""COUNTING RULES FROM EXTRACTION INSTRUCTIONS:
 {counting_rules if counting_rules else "(No specific counting rules provided)"}
 
 ======================================================================
@@ -109,8 +101,6 @@ DEFINITION OF ONE ROW (be explicit):
 
 IMPORTANT:
 - Under-extraction is worse than slight over-extraction, but OUT-OF-SCOPE rows are forbidden.
-- When target fields are declared, count only observations for which every declared target is source-supported for the same observation identity.
-- Exclude conditions that report ancillary measurements but do not report the complete declared target set.
 - If the paper contains multiple tests, you must prefer the candidate aligned with the target durability mechanism/coefficient implied by the instructions.
 - If values are only in figures, flag that clearly and reduce extractability.
 - Be consistent: the same paper structure and instructions should lead to the same winning candidate across runs; prefer the candidate that best matches the counting rules verbatim.
@@ -156,15 +146,30 @@ def extract_counting_rules(instructions: str) -> str:
     if not instructions:
         return ""
     
-    # Cardinality is often constrained by several separated sections, such as
-    # scope, target completeness, exclusions, row identity, and duplication.
-    # Passing one short paragraph caused the counter to select broader
-    # ancillary-measurement candidates that violated later target rules.
-    # Preserve the full bounded instruction set so all user constraints remain
-    # jointly available to the counter.
-    if len(instructions) <= 30000:
-        return instructions
-    return instructions[:30000]
+    lines = instructions.split('\n')
+    counting_section = []
+    in_counting_section = False
+    
+    for line in lines:
+        line_lower = line.lower()
+        if 'counting rule' in line_lower or 'row count' in line_lower or 'number of rows' in line_lower:
+            in_counting_section = True
+        
+        if in_counting_section:
+            counting_section.append(line)
+            if line.strip() == '' and len(counting_section) > 3:
+                break
+    
+    if counting_section:
+        return '\n'.join(counting_section)
+    
+    for keyword in ['mix design', 'exposure', 'temperature', 'age', 'duration']:
+        if keyword in instructions.lower():
+            start_idx = instructions.lower().find(keyword)
+            end_idx = min(start_idx + 500, len(instructions))
+            return instructions[max(0, start_idx-100):end_idx]
+    
+    return ""
 
 
 def parse_row_counting_response(response_text: str) -> Dict[str, Any]:
@@ -238,12 +243,7 @@ def run_row_counting_phase(
     max_candidates = config.max_candidates
     print(f"      → Provider: {provider}, max candidates: {max_candidates}")
 
-    user_prompt = build_row_counting_prompt(
-        instructions,
-        pdf_text,
-        max_candidates=max_candidates,
-        target_fields=target_fields,
-    )
+    user_prompt = build_row_counting_prompt(instructions, pdf_text, max_candidates=max_candidates)
 
     try:
         response = llm_call_fn(
