@@ -106,6 +106,33 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertIn("include an observation only when every declared target", prompt)
         self.assertIn("must not enter the extraction manifest", prompt)
 
+    def test_reconstruction_counter_preserves_full_profile_universe(self):
+        instructions = (
+            "EXTRACTION_MODE: profile_reconstruction\n"
+            "RECONSTRUCTION_METHOD: fick_1d_erfc\n"
+        )
+        counter_prompt = build_row_counting_prompt(
+            instructions,
+            "Three mixes, two surfaces, profiles at five ages.",
+            target_fields=["cs", "d"],
+        )
+        self.assertIn("count every distinct source-reported experimental profile", counter_prompt)
+        self.assertIn("do not remove the profile from the count", counter_prompt)
+        self.assertIn("Do not prefer a smaller candidate", counter_prompt)
+
+        manifest_prompt = build_observation_manifest_prompt(
+            instructions=instructions,
+            pdf_text="Figure 1 contains the chloride profiles.",
+            expected_count=6,
+            row_definition="one mixture x surface x age profile",
+            target_fields=["cs", "d"],
+            enforce_expected_count=False,
+        )
+        self.assertIn("every distinct source-reported experimental profile", manifest_prompt)
+        self.assertIn("Mark reconstructable targets as derived", manifest_prompt)
+        self.assertIn("Do not shrink the experimental profile universe", manifest_prompt)
+        self.assertNotIn("must not enter the extraction manifest", manifest_prompt)
+
     def test_source_reported_mode_is_default_and_reconstruction_is_explicit(self):
         self.assertEqual(resolve_extraction_mode("Extract rows.")["mode"], "source_reported")
         resolved = resolve_extraction_mode(

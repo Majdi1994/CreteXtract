@@ -567,6 +567,14 @@ def build_observation_manifest_prompt(
     prior = list(prior_observations or [])
     end = len(pdf_text) if segment_end is None else int(segment_end)
     mode = resolve_extraction_mode(instructions)
+    if mode["mode"] == "profile_reconstruction":
+        target_manifest_rules = """8. Enumerate every distinct source-reported experimental profile eligible for the declared reconstruction method, even when its declared targets are not already reported numerically.
+9. A curve or profile with a grounded figure/series identity is source-supported evidence. Mark reconstructable targets as derived; uncertainty in later digitization or fitting is a risk, not a reason to omit the observation from this manifest.
+10. Do not shrink the experimental profile universe to the subset with already-reported fitted target values. Digitization, fitting, and threshold acceptance occur later, independently for each manifested profile."""
+    else:
+        target_manifest_rules = """8. When target fields are declared, include an observation only when every declared target is source-supported for that same observation identity.
+9. Ancillary measurements, expected ages, and conditions with a missing or uncertain declared target remain review candidates and must not enter the extraction manifest.
+10. For each declared target, state reported, figure_only, derived, missing, or uncertain in target_availability. Do not omit a declared target key."""
     return f"""EXTRACTION MODE:
 {mode['mode']}
 
@@ -604,9 +612,7 @@ CARDINALITY RULES:
 5. Do not invent placeholder observations.
 6. Identify values reported only in figures as figure evidence. Do not digitize them in this phase.
 7. Every observation requires a source locator such as a table and row, figure and series, page and paragraph, or supplementary-file location.
-8. When target fields are declared, include an observation only when every declared target is source-supported for that same observation identity.
-9. Ancillary measurements, expected ages, and conditions with a missing or uncertain declared target remain review candidates and must not enter the extraction manifest.
-10. For each declared target, state reported, figure_only, derived, missing, or uncertain in target_availability. Do not omit a declared target key.
+{target_manifest_rules}
 11. figure_only identifies a review candidate; it does not assert that a numeric value has been recovered.
 12. derived targets require profile_reconstruction mode and an explicit reconstruction method.
 

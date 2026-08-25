@@ -83,6 +83,16 @@ def build_row_counting_prompt(
 ) -> str:
     """Build the prompt for row counting with multiple hypothesis candidates."""
     counting_rules = extract_counting_rules(instructions)
+    from observation_manifest import resolve_extraction_mode
+
+    extraction_mode = resolve_extraction_mode(instructions)["mode"]
+    if extraction_mode == "profile_reconstruction":
+        target_counting_rule = """- PROFILE RECONSTRUCTION MODE: count every distinct source-reported experimental profile that is eligible for the declared reconstruction method. The row universe is defined by experimental identities (for example mixture x surface x exposure age), not by whether the paper already reports fitted target values.
+- A profile shown only as a curve is source-supported evidence and must remain in the candidate universe even when digitization may later fail. Record that risk in extractability; do not remove the profile from the count.
+- Do not prefer a smaller candidate merely because its target values are already tabulated or reported. Digitization, fitting, and acceptance thresholds are later per-profile stages."""
+    else:
+        target_counting_rule = """- When target fields are declared, count only observations for which every declared target is source-supported for the same observation identity.
+- Exclude conditions that report ancillary measurements but do not report the complete declared target set."""
 
     prompt = f"""DECLARED TARGET FIELDS:
 {json.dumps(list(target_fields or []), ensure_ascii=False)}
@@ -109,8 +119,7 @@ DEFINITION OF ONE ROW (be explicit):
 
 IMPORTANT:
 - Under-extraction is worse than slight over-extraction, but OUT-OF-SCOPE rows are forbidden.
-- When target fields are declared, count only observations for which every declared target is source-supported for the same observation identity.
-- Exclude conditions that report ancillary measurements but do not report the complete declared target set.
+{target_counting_rule}
 - If the paper contains multiple tests, you must prefer the candidate aligned with the target durability mechanism/coefficient implied by the instructions.
 - If values are only in figures, flag that clearly and reduce extractability.
 - Be consistent: the same paper structure and instructions should lead to the same winning candidate across runs; prefer the candidate that best matches the counting rules verbatim.
