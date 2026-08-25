@@ -18,6 +18,7 @@ Exclude fitted curves when measured markers are distinguishable. Return JSON onl
 
 SECONDS_PER_YEAR = 365.0 * 24.0 * 60.0 * 60.0
 SUPPORTED_METHODS = {"fick_1d_erfc", "fick1d_erfc", "fick_1d"}
+PROFILE_DIGITIZATION_BATCH_SIZE = 4
 
 
 def _target_role(field: str) -> Optional[str]:
@@ -207,11 +208,57 @@ def reconstruct_profile_targets(
     document_call_fn: Callable[..., Dict[str, Any]],
 ) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
     config = parse_reconstruction_method(reconstruction_method)
-    prompt = build_profile_digitization_prompt(observations, rows, target_fields, config)
-    response = document_call_fn(system_prompt=SYSTEM_PROMPT, user_prompt=prompt, pdf_path=pdf_path)
-    response_text = response.get("choices", [{}])[0].get("message", {}).get("content", "")
-    parsed = _parse_json_object(response_text)
-    profiles = parsed.get("profiles") if isinstance(parsed.get("profiles"), list) else []
+    requested = [
+        observation for observation in observations
+        if any(
+            str(value).casefold() == "derived"
+            for value in (observation.get("target_availability") or {}).values()
+        )
+    ]
+    profiles: List[Dict[str, Any]] = []
+    response_records: List[Dict[str, Any]] = []
+
+    def digitize_batch(batch: Sequence[Dict[str, Any]]) -> None:
+        """Split malformed model responses until each profile has an audit outcome."""
+        prompt = build_profile_digitization_prompt(batch, rows, target_fields, config)
+        response_text = ""
+        try:
+            response = document_call_fn(
+                system_prompt=SYSTEM_PROMPT,
+                user_prompt=prompt,
+                pdf_path=pdf_path,
+            )
+            response_text = response.get("choices", [{}])[0].get("message", {}).get("content", "")
+            parsed = _parse_json_object(response_text)
+            returned = parsed.get("profiles") if isinstance(parsed.get("profiles"), list) else []
+            profiles.extend(item for item in returned if isinstance(item, dict))
+            response_records.append({
+                "observation_ids": [str(item.get("id") or "") for item in batch],
+                "status": "parsed",
+                "raw_response_text": response_text,
+            })
+        except Exception as exc:
+            response_records.append({
+                "observation_ids": [str(item.get("id") or "") for item in batch],
+                "status": "parse_failed",
+                "reason": str(exc),
+                "raw_response_text": response_text,
+            })
+            if len(batch) > 1:
+                midpoint = len(batch) // 2
+                digitize_batch(batch[:midpoint])
+                digitize_batch(batch[midpoint:])
+                return
+            observation_id = str(batch[0].get("id") or "")
+            profiles.append({
+                "observation_id": observation_id,
+                "status": "unreadable",
+                "reason": f"digitization_response_parse_failed: {exc}",
+            })
+
+    for start in range(0, len(requested), PROFILE_DIGITIZATION_BATCH_SIZE):
+        digitize_batch(requested[start : start + PROFILE_DIGITIZATION_BATCH_SIZE])
+
     by_id = {str(item.get("observation_id") or ""): item for item in profiles if isinstance(item, dict)}
     target_lookup = {_target_role(field): field for field in target_fields if _target_role(field)}
     cs_field, d_field = target_lookup.get("cs"), target_lookup.get("d")
@@ -255,11 +302,11 @@ def reconstruct_profile_targets(
         "mode": "profile_reconstruction",
         "method": config,
         "ground_truth_used": False,
-        "candidate_observations": len(by_id),
+        "candidate_observations": len(requested),
         "reconstructed_cells": reconstructed_cells,
         "successful_profiles": sum(item.get("status") == "reconstructed" for item in fits),
         "fits": fits,
         "digitized_profiles": profiles,
-        "raw_response_text": response_text,
+        "digitization_responses": response_records,
     }
     return output, audit

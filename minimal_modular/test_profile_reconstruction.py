@@ -61,6 +61,57 @@ class ProfileReconstructionTests(unittest.TestCase):
         self.assertIsInstance(result[0]["surface_chloride_wt_pct"], float)
         self.assertIsInstance(result[0]["diffusion_coefficient_m2s"], float)
 
+    def test_malformed_batch_is_retried_as_individual_profiles(self):
+        rows = [
+            {"Cs": None, "D": None, "__observation_id": "obs1"},
+            {"Cs": None, "D": None, "__observation_id": "obs2"},
+        ]
+        observations = [
+            {"id": "obs1", "target_availability": {"Cs": "derived", "D": "derived"}},
+            {"id": "obs2", "target_availability": {"Cs": "derived", "D": "derived"}},
+        ]
+        points = [{"depth": x, "chloride": y} for x, y in [(0, .8), (5, .65), (10, .5), (20, .25), (30, .1)]]
+        calls = []
+
+        def fake_call(**kwargs):
+            import json
+            calls.append(kwargs["user_prompt"])
+            if len(calls) == 1:
+                return {"choices": [{"message": {"content": '{"profiles":[{"observation_id":"obs1" "status":"digitized"}]}'}}]}
+            observation_id = "obs1" if len(calls) == 2 else "obs2"
+            payload = {"profiles": [{
+                "observation_id": observation_id,
+                "age_years": 5,
+                "points": points,
+                "status": "digitized",
+            }]}
+            return {"choices": [{"message": {"content": json.dumps(payload)}}]}
+
+        result, audit = reconstruct_profile_targets(
+            "x.pdf", rows, observations, ["Cs", "D"], METHOD, fake_call,
+        )
+        self.assertEqual(len(calls), 3)
+        self.assertEqual(audit["candidate_observations"], 2)
+        self.assertEqual(audit["successful_profiles"], 2)
+        self.assertTrue(all(isinstance(row["Cs"], float) for row in result))
+        self.assertEqual(audit["digitization_responses"][0]["status"], "parse_failed")
+
+    def test_single_profile_parse_failure_is_audited_without_aborting(self):
+        rows = [{"Cs": None, "D": None, "__observation_id": "obs1"}]
+        observations = [{"id": "obs1", "target_availability": {"Cs": "derived", "D": "derived"}}]
+
+        def fake_call(**kwargs):
+            return {"choices": [{"message": {"content": "not JSON"}}]}
+
+        result, audit = reconstruct_profile_targets(
+            "x.pdf", rows, observations, ["Cs", "D"], METHOD, fake_call,
+        )
+        self.assertIsNone(result[0]["Cs"])
+        self.assertEqual(audit["candidate_observations"], 1)
+        self.assertEqual(audit["successful_profiles"], 0)
+        self.assertEqual(audit["fits"][0]["status"], "unreadable")
+        self.assertIn("parse_failed", audit["fits"][0]["reason"])
+
 
 if __name__ == "__main__":
     unittest.main()
