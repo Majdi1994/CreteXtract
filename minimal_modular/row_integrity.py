@@ -116,20 +116,35 @@ def _hash_identity(prefix: str, source_key: str, fields: Sequence[str], row: Dic
     return f"{prefix}_{digest}"
 
 
-def _resolve_fields(requested: Iterable[str], schema_fields: Sequence[str]) -> List[str]:
+def _resolve_fields(
+    requested: Iterable[str],
+    schema_fields: Sequence[str],
+    field_aliases: Optional[Dict[str, str]] = None,
+) -> List[str]:
     by_name = {_normalized_field_name(field): field for field in schema_fields}
     exact_names = {str(field): field for field in schema_fields}
+    aliases: Dict[str, str] = {}
+    for left, right in (field_aliases or {}).items():
+        if left in exact_names:
+            aliases[_normalized_field_name(right)] = exact_names[left]
+        elif right in exact_names:
+            aliases[_normalized_field_name(left)] = exact_names[right]
     resolved: List[str] = []
     for field in requested:
         # Preserve case-sensitive distinctions such as exposure temperature
         # ``T`` and exposure duration ``t`` before applying tolerant matching.
-        actual = exact_names.get(str(field)) or by_name.get(_normalized_field_name(field))
+        normalized = _normalized_field_name(field)
+        actual = exact_names.get(str(field)) or by_name.get(normalized) or aliases.get(normalized)
         if actual and actual not in resolved:
             resolved.append(actual)
     return resolved
 
 
-def parse_schema_role_directives(instructions: str, schema_fields: Sequence[str]) -> Dict[str, List[str]]:
+def parse_schema_role_directives(
+    instructions: str,
+    schema_fields: Sequence[str],
+    field_aliases: Optional[Dict[str, str]] = None,
+) -> Dict[str, List[str]]:
     """Parse explicit per-run field roles from an extraction prompt.
 
     Only unambiguous control lines are recognized. Free-form scientific prose
@@ -157,7 +172,7 @@ def parse_schema_role_directives(instructions: str, schema_fields: Sequence[str]
         else:
             requested = [value.strip() for value in raw_value.split(",") if value.strip()]
         key = "input_fields" if role.casefold() == "input" else "target_fields"
-        declared[key] = _resolve_fields(requested, schema_fields)
+        declared[key] = _resolve_fields(requested, schema_fields, field_aliases)
 
     # Accept a prose declaration only when it is structurally explicit: a line
     # naming a target set or target pair followed immediately by bullet or
@@ -185,9 +200,9 @@ def parse_schema_role_directives(instructions: str, schema_fields: Sequence[str]
                     break
                 continue
             candidate = match.group(1).strip()
-            if _resolve_fields([candidate], schema_fields):
+            if _resolve_fields([candidate], schema_fields, field_aliases):
                 requested_targets.append(candidate)
-        declared["target_fields"] = _resolve_fields(requested_targets, schema_fields)
+        declared["target_fields"] = _resolve_fields(requested_targets, schema_fields, field_aliases)
     return declared
 
 

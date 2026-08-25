@@ -65,6 +65,20 @@ class TargetAwareRegressionTests(unittest.TestCase):
         )
         self.assertEqual(roles["target_fields"], ["cs", "d"])
 
+    def test_target_pair_resolves_through_canonical_schema_mapping(self):
+        canonical_fields = ["surface_chloride_wt_pct", "diffusion_coefficient_m2s"]
+        roles = parse_schema_role_directives(
+            "Every final row must contain a numeric target pair:\n"
+            "• Cs: surface chloride concentration; and\n"
+            "• D: apparent diffusion coefficient.\n",
+            canonical_fields,
+            field_aliases={
+                "surface_chloride_wt_pct": "Cs",
+                "diffusion_coefficient_m2s": "D",
+            },
+        )
+        self.assertEqual(roles["target_fields"], canonical_fields)
+
     def test_counter_receives_complete_bounded_instruction_set(self):
         instructions = (
             "ROW COUNT RULES\nOne row per condition.\n\n"
