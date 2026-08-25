@@ -33,6 +33,37 @@ def observation(observation_id, descriptor="M1 at one year"):
 
 
 class ObservationManifestTests(unittest.TestCase):
+    def test_figure_label_grounds_visual_series_for_later_verification(self):
+        response = json.dumps({
+            "status": "accepted",
+            "row_definition": "one mixture x surface x age profile",
+            "observations": [{
+                "descriptor": "C-PC cut surface at 35 days",
+                "dimensions": {"mixture": "C-PC", "surface": "cut", "age": "35 days"},
+                "evidence": [{
+                    "kind": "figure",
+                    "label": "Figure 1",
+                    "locator": "C-PC graph, 35d dotted line",
+                }],
+                "target_availability": {"cs": "derived", "d": "derived"},
+            }],
+        })
+        manifest = parse_observation_manifest(
+            response,
+            expected_count=1,
+            source_text="Figure 1 presents chloride profiles for all mixtures and ages.",
+            target_fields=["cs", "d"],
+            extraction_mode="profile_reconstruction",
+            reconstruction_method="fick_1d_erfc",
+        )
+        self.assertEqual(manifest.status, "accepted")
+        evidence = manifest.observations[0].evidence[0]
+        self.assertTrue(evidence["source_verified"])
+        self.assertEqual(
+            evidence["verification_method"],
+            "figure_label_exact_visual_verification_required",
+        )
+
     def test_blind_manifest_treats_counter_count_as_unverified(self):
         prompt = build_observation_manifest_prompt(
             instructions="Extract eligible observations.",

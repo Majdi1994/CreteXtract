@@ -218,6 +218,15 @@ def _evidence_match(item: Dict[str, Any], source_text: str) -> Tuple[bool, str, 
     locator = _normalize_search_text(item.get("locator"))
     if not locator:
         return False, "missing_locator", []
+    kind = _normalize_search_text(item.get("kind"))
+    label = _normalize_search_text(item.get("label"))
+    # Figure series names, line styles, and marker identities frequently exist
+    # only in the page image and therefore cannot co-occur in converted text.
+    # An explicit figure label anchors the observation to a real source object;
+    # the downstream document-vision stage must still verify and digitize the
+    # claimed series before any reconstructed target can be accepted.
+    if kind == "figure" and label and label in normalized_source:
+        return True, "figure_label_exact_visual_verification_required", [label]
     stopwords = {
         "the", "and", "for", "from", "with", "into", "row", "rows", "column",
         "columns", "page", "pages", "table", "figure", "fig", "section",
