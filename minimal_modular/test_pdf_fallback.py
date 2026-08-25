@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import patch
 
 import pdf_converter
-from run_artifacts import export_status_suffix
+from run_artifacts import excel_safe_value, export_status_suffix
 
 
 class PdfFallbackTests(unittest.TestCase):
@@ -42,6 +42,13 @@ class PdfFallbackTests(unittest.TestCase):
         self.assertEqual(export_status_suffix("completed_with_review"), "complete_with_review")
         self.assertEqual(export_status_suffix("failed"), "failed")
         self.assertEqual(export_status_suffix("aborted"), "aborted")
+
+    def test_excel_value_removes_control_characters_and_limits_length(self):
+        value = "before\x00middle\x0bafter" + ("z" * 40000)
+        cleaned = excel_safe_value(value)
+        self.assertNotIn("\x00", cleaned)
+        self.assertNotIn("\x0b", cleaned)
+        self.assertEqual(len(cleaned), 32767)
 
 
 if __name__ == "__main__":

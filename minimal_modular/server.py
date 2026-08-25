@@ -7281,6 +7281,7 @@ def export_run_zip(run_id):
         zf.writestr("database/crawl_jobs.json", json.dumps(crawl_jobs, indent=2, default=str))
         
         # 5. Create Excel workbook with run metadata and related objects
+        from run_artifacts import excel_safe_value
         wb = openpyxl.Workbook()
         
         # Sheet 1: Run Overview
@@ -7288,7 +7289,7 @@ def export_run_zip(run_id):
         ws_run.title = "Run Overview"
         ws_run.append(["Property", "Value"])
         for key, value in run_data.items():
-            ws_run.append([str(key), str(value) if value is not None else ""])
+            ws_run.append([excel_safe_value(key), excel_safe_value(value)])
         
         # Sheet 2: Sources
         ws_sources = wb.create_sheet("Sources")
@@ -7296,7 +7297,7 @@ def export_run_zip(run_id):
             headers = list(sources[0].keys())
             ws_sources.append(headers)
             for src in sources:
-                ws_sources.append([str(src.get(h, '')) for h in headers])
+                ws_sources.append([excel_safe_value(src.get(h, '')) for h in headers])
         else:
             ws_sources.append(["No sources found"])
         
@@ -7306,7 +7307,7 @@ def export_run_zip(run_id):
             headers = list(meta_sources[0].keys())
             ws_meta.append(headers)
             for ms in meta_sources:
-                ws_meta.append([str(ms.get(h, '')) for h in headers])
+                ws_meta.append([excel_safe_value(ms.get(h, '')) for h in headers])
         else:
             ws_meta.append(["No meta sources found"])
         
@@ -7316,7 +7317,7 @@ def export_run_zip(run_id):
             headers = list(logs[0].keys())
             ws_logs.append(headers)
             for log in logs:
-                ws_logs.append([str(log.get(h, '')) for h in headers])
+                ws_logs.append([excel_safe_value(log.get(h, '')) for h in headers])
         else:
             ws_logs.append(["No logs found"])
         
@@ -7326,7 +7327,7 @@ def export_run_zip(run_id):
             headers = list(exports[0].keys())
             ws_exports.append(headers)
             for exp in exports:
-                ws_exports.append([str(exp.get(h, '')) for h in headers])
+                ws_exports.append([excel_safe_value(exp.get(h, '')) for h in headers])
         else:
             ws_exports.append(["No exports found"])
         
@@ -7336,7 +7337,7 @@ def export_run_zip(run_id):
             headers = list(files[0].keys())
             ws_files.append(headers)
             for f in files:
-                ws_files.append([str(f.get(h, '')) for h in headers])
+                ws_files.append([excel_safe_value(f.get(h, '')) for h in headers])
         else:
             ws_files.append(["No files found"])
         
@@ -7346,7 +7347,7 @@ def export_run_zip(run_id):
             headers = list(crawl_jobs[0].keys())
             ws_crawl.append(headers)
             for cj in crawl_jobs:
-                ws_crawl.append([str(cj.get(h, '')) for h in headers])
+                ws_crawl.append([excel_safe_value(cj.get(h, '')) for h in headers])
         else:
             ws_crawl.append(["No crawl jobs found"])
         
@@ -7366,7 +7367,7 @@ def export_run_zip(run_id):
                     ws_extracted.append(headers)
                     for row in extracted_data:
                         if isinstance(row, dict):
-                            ws_extracted.append([str(row.get(h, '')) for h in headers])
+                            ws_extracted.append([excel_safe_value(row.get(h, '')) for h in headers])
                 else:
                     ws_extracted.append(["No extracted data rows found"])
             except Exception as e:
@@ -7419,7 +7420,7 @@ def export_run_zip(run_id):
                     for idx, row in enumerate(validated_data):
                         if isinstance(row, dict):
                             row_score = row_scores.get(idx, "")
-                            data_row = [idx + 1, row_score] + [str(row.get(h, '')) for h in headers]
+                            data_row = [idx + 1, row_score] + [excel_safe_value(row.get(h, '')) for h in headers]
                             ws_validated.append(data_row)
                 else:
                     ws_validated.append(["No validated data rows found"])
@@ -7481,7 +7482,7 @@ def export_run_zip(run_id):
                     status = "PASS" if raw_passed else ("FAIL" if severity == "error" else "WARN")
                     affected_count = len(result.get("affected_rows", []))
                     
-                    ws_val_rules.append([
+                    ws_val_rules.append([excel_safe_value(value) for value in [
                         rule_id,
                         config_rule.get("name", ""),
                         severity.upper(),
@@ -7490,7 +7491,7 @@ def export_run_zip(run_id):
                         config_rule.get("description", ""),
                         ", ".join(config_rule.get("columns", [])),
                         _humanize_constraint(config_rule.get("python_expression", ""))
-                    ])
+                    ]])
                 
                 # Sheet 12: Validation by Column
                 ws_val_cols = wb.create_sheet("Validation By Column")
@@ -7545,7 +7546,7 @@ def export_run_zip(run_id):
                                 elif str(val).lower() == "false":
                                     row_values.append("FAIL")
                                 else:
-                                    row_values.append(val)
+                                    row_values.append(excel_safe_value(val))
                             ws_row_flags.append(row_values)
             except Exception as e:
                 ws_val_err = wb.create_sheet("Validation Error")
