@@ -1,0 +1,265 @@
+"""Deterministic reconstruction of Cs and D from chloride concentration profiles."""
+
+from __future__ import annotations
+
+import json
+import math
+from typing import Any, Callable, Dict, List, Mapping, Optional, Sequence, Tuple
+
+import numpy as np
+from scipy.optimize import least_squares
+from scipy.special import erfc
+
+
+SYSTEM_PROMPT = """You digitize experimental chloride concentration profiles from scientific PDFs.
+Use only the supplied PDF. Return plotted measurement points, axis units, series identity, age,
+mixture, surface, and source locator. Do not fit, interpolate, smooth, or use external knowledge.
+Exclude fitted curves when measured markers are distinguishable. Return JSON only."""
+
+SECONDS_PER_YEAR = 365.0 * 24.0 * 60.0 * 60.0
+SUPPORTED_METHODS = {"fick_1d_erfc", "fick1d_erfc", "fick_1d"}
+
+
+def _target_role(field: str) -> Optional[str]:
+    normalized = "".join(character for character in str(field).casefold() if character.isalnum())
+    if normalized == "cs" or "surfacechloride" in normalized:
+        return "cs"
+    if normalized in {"d", "dapp"} or "diffusioncoefficient" in normalized or "diffusivity" in normalized:
+        return "d"
+    return None
+
+
+def _parse_json_object(text: str) -> Dict[str, Any]:
+    value = str(text or "").strip()
+    if value.startswith("```"):
+        value = value[value.find("\n") + 1 :]
+        if value.rstrip().endswith("```"):
+            value = value.rstrip()[:-3]
+    start, end = value.find("{"), value.rfind("}") + 1
+    if start < 0 or end <= start:
+        raise ValueError("Profile digitization response contains no JSON object")
+    parsed = json.loads(value[start:end])
+    if not isinstance(parsed, dict):
+        raise ValueError("Profile digitization response must be a JSON object")
+    return parsed
+
+
+def parse_reconstruction_method(method: Optional[str]) -> Dict[str, Any]:
+    """Parse a reproducible method string without silently selecting assumptions.
+
+    Required form:
+      fick_1d_erfc; c0=0; convection_zone_mm=0; weighting=uniform; min_points=4; min_r2=0.90
+    """
+    parts = [item.strip() for item in str(method or "").split(";") if item.strip()]
+    name = parts[0].casefold().replace("-", "_") if parts else ""
+    if name not in SUPPORTED_METHODS:
+        raise ValueError("Unsupported reconstruction method; use fick_1d_erfc")
+    values: Dict[str, str] = {}
+    for item in parts[1:]:
+        if "=" not in item:
+            raise ValueError(f"Invalid reconstruction option: {item}")
+        key, value = item.split("=", 1)
+        values[key.strip().casefold()] = value.strip()
+    required = {"c0", "convection_zone_mm", "weighting", "min_points", "min_r2"}
+    missing = sorted(required - set(values))
+    if missing:
+        raise ValueError("Missing reconstruction options: " + ", ".join(missing))
+    weighting = values["weighting"].casefold()
+    if weighting != "uniform":
+        raise ValueError("Only uniform weighting is currently validated")
+    config = {
+        "method": "fick_1d_erfc",
+        "c0": float(values["c0"]),
+        "convection_zone_mm": float(values["convection_zone_mm"]),
+        "weighting": weighting,
+        "min_points": int(values["min_points"]),
+        "min_r2": float(values["min_r2"]),
+    }
+    if config["convection_zone_mm"] < 0 or config["min_points"] < 4:
+        raise ValueError("convection_zone_mm must be nonnegative and min_points must be at least 4")
+    if not 0 <= config["min_r2"] <= 1:
+        raise ValueError("min_r2 must be between 0 and 1")
+    return config
+
+
+def fit_fick_profile(
+    depths_mm: Sequence[float],
+    chlorides: Sequence[float],
+    age_years: float,
+    *,
+    c0: float,
+    convection_zone_mm: float,
+    min_points: int,
+) -> Dict[str, Any]:
+    """Fit C(x,t)=C0+(Cs-C0)erfc(x/(2 sqrt(Dt))) using uniform residuals."""
+    x = np.asarray(depths_mm, dtype=float)
+    y = np.asarray(chlorides, dtype=float)
+    valid = np.isfinite(x) & np.isfinite(y) & (x >= float(convection_zone_mm))
+    x, y = x[valid], y[valid]
+    if x.size < int(min_points) or np.unique(x).size < int(min_points):
+        raise ValueError("Insufficient distinct profile points after convection-zone exclusion")
+    if not math.isfinite(float(age_years)) or float(age_years) <= 0:
+        raise ValueError("Exposure age must be positive")
+    order = np.argsort(x)
+    x_m, y = x[order] / 1000.0, y[order]
+    t_s = float(age_years) * SECONDS_PER_YEAR
+    cs0 = max(float(np.max(y)), float(c0) + 1e-9)
+
+    def residual(parameters: np.ndarray) -> np.ndarray:
+        cs, log10_d = parameters
+        d_value = 10.0 ** log10_d
+        predicted = float(c0) + (cs - float(c0)) * erfc(x_m / (2.0 * np.sqrt(d_value * t_s)))
+        return predicted - y
+
+    result = least_squares(
+        residual,
+        x0=np.array([cs0, -12.0]),
+        bounds=(np.array([float(c0), -16.0]), np.array([max(20.0, cs0 * 10.0), -8.0])),
+        method="trf",
+    )
+    if not result.success:
+        raise ValueError(f"Profile fit failed: {result.message}")
+    cs, log10_d = (float(result.x[0]), float(result.x[1]))
+    d_value = 10.0 ** log10_d
+    errors = residual(result.x)
+    sse = float(np.sum(errors ** 2))
+    centered = y - float(np.mean(y))
+    sst = float(np.sum(centered ** 2))
+    r2 = None if sst <= 0 else 1.0 - sse / sst
+    dof = int(x.size) - 2
+    cs_se = d_se = None
+    cs_ci95 = d_ci95 = None
+    if dof > 0 and result.jac.shape[0] >= result.jac.shape[1]:
+        try:
+            covariance = np.linalg.inv(result.jac.T @ result.jac) * (sse / dof)
+            cs_se = math.sqrt(max(0.0, float(covariance[0, 0])))
+            log10_d_se = math.sqrt(max(0.0, float(covariance[1, 1])))
+            d_se = math.log(10.0) * d_value * log10_d_se
+            cs_ci95 = [cs - 1.96 * cs_se, cs + 1.96 * cs_se]
+            d_ci95 = [max(0.0, d_value - 1.96 * d_se), d_value + 1.96 * d_se]
+        except np.linalg.LinAlgError:
+            pass
+    return {
+        "cs": cs,
+        "d": d_value,
+        "n_points": int(x.size),
+        "rmse": math.sqrt(sse / x.size),
+        "r2": r2,
+        "cs_standard_error": cs_se,
+        "d_standard_error": d_se,
+        "cs_ci95": cs_ci95,
+        "d_ci95": d_ci95,
+        "depth_min_mm": float(np.min(x)),
+        "depth_max_mm": float(np.max(x)),
+        "converged": True,
+    }
+
+
+def build_profile_digitization_prompt(
+    observations: Sequence[Mapping[str, Any]],
+    rows: Sequence[Mapping[str, Any]],
+    target_fields: Sequence[str],
+    method_config: Mapping[str, Any],
+) -> str:
+    row_by_id = {str(row.get("__observation_id") or ""): dict(row) for row in rows}
+    candidates = []
+    for observation in observations:
+        availability = {str(k).casefold(): str(v).casefold() for k, v in (observation.get("target_availability") or {}).items()}
+        if not any(availability.get(str(field).casefold()) == "derived" for field in target_fields):
+            continue
+        observation_id = str(observation.get("id") or "")
+        candidates.append({
+            "observation_id": observation_id,
+            "descriptor": observation.get("desc") or observation.get("descriptor"),
+            "dimensions": observation.get("dimensions") or {},
+            "evidence": observation.get("evidence") or [],
+            "current_row": row_by_id.get(observation_id, {}),
+        })
+    return f"""TARGET FIELDS:\n{json.dumps(list(target_fields), ensure_ascii=False)}
+
+AUTHORIZED METHOD:\n{json.dumps(dict(method_config), ensure_ascii=False)}
+
+PROFILE OBSERVATIONS:\n{json.dumps(candidates, ensure_ascii=False, default=str)}
+
+Return JSON only:
+{{"profiles":[{{"observation_id":"exact supplied ID","age_years":number,
+"depth_unit":"mm","chloride_unit":"same numeric basis required for Cs",
+"points":[{{"depth":number,"chloride":number}}],"figure":"Figure label",
+"page":number_or_null,"series":"series label","confidence":0_to_1,
+"status":"digitized|unreadable","reason":"source-based reason"}}]}}
+
+Rules:
+1. Return every supplied observation_id exactly once.
+2. Return measured markers only and preserve the plotted precision.
+3. Convert depth to mm only when the source unit is explicit.
+4. Preserve the chloride numerical basis; declare its unit.
+5. Return unreadable when series identity, axes, units, or markers are ambiguous.
+6. Do not fit Cs or D and do not interpolate points.
+"""
+
+
+def reconstruct_profile_targets(
+    pdf_path: str,
+    rows: Sequence[Dict[str, Any]],
+    observations: Sequence[Dict[str, Any]],
+    target_fields: Sequence[str],
+    reconstruction_method: str,
+    document_call_fn: Callable[..., Dict[str, Any]],
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    config = parse_reconstruction_method(reconstruction_method)
+    prompt = build_profile_digitization_prompt(observations, rows, target_fields, config)
+    response = document_call_fn(system_prompt=SYSTEM_PROMPT, user_prompt=prompt, pdf_path=pdf_path)
+    response_text = response.get("choices", [{}])[0].get("message", {}).get("content", "")
+    parsed = _parse_json_object(response_text)
+    profiles = parsed.get("profiles") if isinstance(parsed.get("profiles"), list) else []
+    by_id = {str(item.get("observation_id") or ""): item for item in profiles if isinstance(item, dict)}
+    target_lookup = {_target_role(field): field for field in target_fields if _target_role(field)}
+    cs_field, d_field = target_lookup.get("cs"), target_lookup.get("d")
+    if not cs_field or not d_field:
+        raise ValueError("Profile reconstruction requires canonical Cs and D target fields")
+    output, fits, reconstructed_cells = [], [], 0
+    for original in rows:
+        row = dict(original)
+        observation_id = str(row.get("__observation_id") or "")
+        profile = by_id.get(observation_id)
+        fit_record: Dict[str, Any] = {"observation_id": observation_id, "status": "not_requested"}
+        if profile and str(profile.get("status") or "").casefold() == "digitized":
+            try:
+                points = profile.get("points") or []
+                fit = fit_fick_profile(
+                    [point.get("depth") for point in points],
+                    [point.get("chloride") for point in points],
+                    float(profile.get("age_years")),
+                    c0=config["c0"],
+                    convection_zone_mm=config["convection_zone_mm"],
+                    min_points=config["min_points"],
+                )
+                if fit["r2"] is None or fit["r2"] < config["min_r2"]:
+                    raise ValueError(
+                        f"Profile fit R2 {fit['r2']} is below the declared minimum {config['min_r2']}"
+                    )
+                for field, key in ((cs_field, "cs"), (d_field, "d")):
+                    if row.get(field) in (None, "", "Missing"):
+                        row[field] = fit[key]
+                        reconstructed_cells += 1
+                fit_record = {**fit, "observation_id": observation_id, "status": "reconstructed", "figure": profile.get("figure"), "page": profile.get("page"), "series": profile.get("series"), "digitization_confidence": profile.get("confidence")}
+                row["__profile_reconstruction"] = fit_record
+            except Exception as exc:
+                fit_record = {"observation_id": observation_id, "status": "failed", "reason": str(exc)}
+        elif profile:
+            fit_record = {"observation_id": observation_id, "status": "unreadable", "reason": profile.get("reason")}
+        if profile:
+            fits.append(fit_record)
+        output.append(row)
+    audit = {
+        "mode": "profile_reconstruction",
+        "method": config,
+        "ground_truth_used": False,
+        "candidate_observations": len(by_id),
+        "reconstructed_cells": reconstructed_cells,
+        "successful_profiles": sum(item.get("status") == "reconstructed" for item in fits),
+        "fits": fits,
+        "digitized_profiles": profiles,
+        "raw_response_text": response_text,
+    }
+    return output, audit

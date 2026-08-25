@@ -73,6 +73,7 @@ from cardinality_recovery import reconcile_manifest_rows, write_cardinality_arti
 from evidence_graph import build_evidence_graph, write_evidence_graph
 from durability_expert import DurabilityExpert, write_expert_report
 from figure_value_recovery import recover_figure_only_targets
+from profile_reconstruction import parse_reconstruction_method, reconstruct_profile_targets
 
 # Provider/model overrides for the two-call flow
 ROWCOUNT_PROVIDER = os.environ.get("ROWCOUNT_PROVIDER", "gemini")
@@ -711,6 +712,8 @@ def main():
         if target_fields:
             input_fields = [field for field in input_fields if field not in target_fields]
         extraction_mode = resolve_extraction_mode(instructions)
+        if extraction_mode["mode"] == "profile_reconstruction":
+            parse_reconstruction_method(extraction_mode["reconstruction_method"])
         preview = schema_fields[:5]
         suffix = "..." if len(schema_fields) > 5 else ""
         tlog(f"      → {len(schema_fields)} fields: {preview}{suffix}")
@@ -1469,6 +1472,48 @@ def main():
                 for value in (spec.get("target_availability") or {}).values()
             )
         ]
+        reconstruction_candidates = [
+            spec for spec in observation_specs
+            if any(
+                str(value).strip().casefold() == "derived"
+                for value in (spec.get("target_availability") or {}).values()
+            )
+        ]
+        if extraction_mode["mode"] == "profile_reconstruction" and reconstruction_candidates:
+            try:
+                reconstruction_model = ROWCOUNT_MODEL or get_default_model_for_provider("gemini")
+
+                def _reconstruction_document_call(**kwargs):
+                    return call_gemini_document_api(
+                        model=reconstruction_model,
+                        timeout=int(os.environ.get("PROFILE_RECONSTRUCTION_TIMEOUT_SECONDS", "600")),
+                        temperature=0,
+                        **kwargs,
+                    )
+
+                entries, reconstruction_audit = reconstruct_profile_targets(
+                    pdf_path=filepath,
+                    rows=entries,
+                    observations=reconstruction_candidates,
+                    target_fields=target_fields,
+                    reconstruction_method=extraction_mode["reconstruction_method"],
+                    document_call_fn=_reconstruction_document_call,
+                )
+                reconstruction_audit_path = os.path.join(
+                    args.output_dir,
+                    "sources",
+                    f"{os.path.splitext(filename)[0]}_profile_reconstruction.json",
+                )
+                with open(reconstruction_audit_path, "w", encoding="utf-8") as handle:
+                    json.dump(reconstruction_audit, handle, indent=2, ensure_ascii=False)
+                if reconstruction_audit["successful_profiles"]:
+                    quality_flags.append("PROFILE_TARGETS_RECONSTRUCTED_REVIEW")
+                if reconstruction_audit["successful_profiles"] < reconstruction_audit["candidate_observations"]:
+                    quality_flags.append("PROFILE_RECONSTRUCTION_INCOMPLETE")
+            except Exception as exc:
+                quality_flags.append("PROFILE_RECONSTRUCTION_FAILED")
+                print(f"      [REVIEW] Profile reconstruction failed: {exc}")
+
         if ENABLE_FIGURE_VALUE_RECOVERY_ENV and figure_candidates and target_fields:
             try:
                 figure_model = ROWCOUNT_MODEL or get_default_model_for_provider("gemini")
