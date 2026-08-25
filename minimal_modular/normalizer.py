@@ -8,6 +8,14 @@ from llm_client import call_openai
 from missing_utils import normalize_value
 
 
+INTERNAL_METADATA_FIELDS = {
+    "__observation_id",
+    "__evidence_ids",
+    "__provenance_class",
+    "__extraction_confidence",
+}
+
+
 def normalize_entries(entries: list, schema_fields: list, source: str = "") -> list:
     """Normalize entries according to schema fields.
     
@@ -91,6 +99,12 @@ def normalize_entries(entries: list, schema_fields: list, source: str = "") -> l
         
         # Add source metadata
         rec["__source"] = source
+        # Reserved reconstruction metadata remains outside the locked user
+        # schema and is omitted by schema-based CSV exports. It supports
+        # manifest reconciliation, evidence graphs, and reversible audits.
+        for metadata_field in INTERNAL_METADATA_FIELDS:
+            if metadata_field in row:
+                rec[metadata_field] = row[metadata_field]
         out.append(rec)
     
     return out

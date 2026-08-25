@@ -37,7 +37,13 @@ def tlog(message: str) -> None:
 
 from schema_inference import infer_schema_from_excel
 from pdf_converter import convert_pdf_to_text
-from prompt_builder import synthesize_extraction_prompt, synthesize_constrained_extraction_prompt, SYSTEM_PROMPT, CONSTRAINED_SYSTEM_PROMPT
+from prompt_builder import (
+    synthesize_extraction_prompt,
+    synthesize_constrained_extraction_prompt,
+    record_evidence_windowing_audit,
+    SYSTEM_PROMPT,
+    CONSTRAINED_SYSTEM_PROMPT,
+)
 from llm_client import (
     call_openai,
     get_provider_for_model,
@@ -50,7 +56,17 @@ from response_parser import parse_llm_response, parse_json_from_text
 from normalizer import normalize_entries, prune_empty_rows
 from cache_utils import get_cache_stats, clear_cache, set_cache_user, set_cache_flags
 from csv_utils import ensure_output_dirs, write_csv_entries
-from row_integrity import scan_rows, write_integrity_artifacts
+from row_integrity import (
+    parse_schema_role_directives,
+    resolve_input_fields,
+    resolve_target_fields,
+    scan_rows,
+    write_integrity_artifacts,
+)
+from observation_manifest import run_observation_manifest_phase, resolve_observation_plan
+from cardinality_recovery import reconcile_manifest_rows, write_cardinality_artifacts
+from evidence_graph import build_evidence_graph, write_evidence_graph
+from durability_expert import DurabilityExpert, write_expert_report
 
 # Provider/model overrides for the two-call flow
 ROWCOUNT_PROVIDER = os.environ.get("ROWCOUNT_PROVIDER", "gemini")
@@ -88,6 +104,79 @@ def _make_fallback_llm_call():
     print(f"      → Truncation fallback enabled: {fallback_model} ({fallback_provider})")
     return _make_llm_call(fallback_provider, fallback_model)
 
+
+def _attach_observation_manifest(
+    row_count_result,
+    content: str,
+    instructions: str,
+    schema_fields: list,
+    target_fields: list,
+    use_cache: bool,
+    enforce_expected_count: bool = False,
+):
+    """Attach an evidence-grounded manifest to fixed-count benchmark runs."""
+    if not row_count_result or row_count_result.status != "accepted":
+        return row_count_result
+    manifest = run_observation_manifest_phase(
+        pdf_text=content,
+        instructions=instructions,
+        expected_count=row_count_result.winner_count,
+        row_definition=row_count_result.winner_logic,
+        llm_call_fn=_make_llm_call(ROWCOUNT_PROVIDER, ROWCOUNT_MODEL),
+        schema_fields=schema_fields,
+        target_fields=target_fields,
+        use_cache=use_cache,
+        max_retries=OBSERVATION_MANIFEST_RETRIES_ENV,
+        enforce_expected_count=enforce_expected_count,
+    )
+    row_count_result.row_descriptions = [item.to_dict() for item in manifest.observations]
+    row_count_result.manifest_status = manifest.status
+    row_count_result.manifest_count = manifest.manifest_count
+    row_count_result.manifest_issues = list(manifest.issues)
+    row_count_result.manifest_grounded_count = manifest.grounded_count
+    row_count_result.manifest_coverage_complete = manifest.coverage_complete
+    row_count_result.manifest_source_chars = manifest.source_chars
+    row_count_result.manifest_chars_analyzed = manifest.chars_analyzed
+    row_count_result.manifest_response_truncated = manifest.response_truncated
+    row_count_result.raw_manifest_response_text = manifest.raw_response_text
+    row_count_result.raw_manifest_parsed_json = manifest.raw_parsed_json
+    return row_count_result
+
+
+def _enrich_manifest_metadata(rows: list, observation_specs: list) -> list:
+    """Attach derived evidence metadata without modifying locked schema cells."""
+    specs_by_id = {str(spec.get("id") or "").strip(): spec for spec in observation_specs}
+    enriched = []
+    for original in rows:
+        row = dict(original)
+        observation_id = str(row.get("__observation_id") or "").strip()
+        spec = specs_by_id.get(observation_id)
+        if spec:
+            evidence = spec.get("evidence") or []
+            row["__evidence_ids"] = [
+                str(item.get("label") or item.get("locator") or "").strip()
+                for item in evidence
+                if isinstance(item, dict) and str(item.get("label") or item.get("locator") or "").strip()
+            ]
+            evidence_kinds = {
+                str(item.get("kind") or "").strip().casefold()
+                for item in evidence
+                if isinstance(item, dict)
+            }
+            if "table" in evidence_kinds:
+                row["__provenance_class"] = "direct_table"
+            elif "text" in evidence_kinds:
+                row["__provenance_class"] = "direct_text"
+            elif "supplement" in evidence_kinds:
+                row["__provenance_class"] = "external_supplement"
+            elif "figure" in evidence_kinds:
+                row["__provenance_class"] = "figure_reported"
+            else:
+                row["__provenance_class"] = "unresolved"
+        enriched.append(row)
+    return enriched
+
+
 # Initialize cache user from environment (set by server for sandboxing)
 _cache_user_id = os.environ.get("CACHE_USER_ID")
 if _cache_user_id:
@@ -101,6 +190,34 @@ EXTRACTION_CHUNK_SIZE_ENV = int(os.environ.get("EXTRACTION_CHUNK_SIZE", "0"))
 # Truncation fallback config from environment
 ENABLE_TRUNCATION_FALLBACK_ENV = os.environ.get("ENABLE_TRUNCATION_FALLBACK", "0").strip().lower() in {"1", "true", "yes"}
 TRUNCATION_FALLBACK_MODEL_ENV = os.environ.get("TRUNCATION_FALLBACK_MODEL", "gemini-2.5-flash")
+ENABLE_OBSERVATION_MANIFEST_ENV = os.environ.get("ENABLE_OBSERVATION_MANIFEST", "1").strip().lower() in {"1", "true", "yes"}
+OBSERVATION_MANIFEST_RETRIES_ENV = int(os.environ.get("OBSERVATION_MANIFEST_RETRIES", "1"))
+CARDINALITY_RECOVERY_RETRIES_ENV = int(os.environ.get("CARDINALITY_RECOVERY_RETRIES", "1"))
+MANIFEST_FAILURE_POLICY_ENV = os.environ.get("MANIFEST_FAILURE_POLICY", "review").strip().lower()
+if MANIFEST_FAILURE_POLICY_ENV not in {"review", "fail"}:
+    MANIFEST_FAILURE_POLICY_ENV = "review"
+ENABLE_EVIDENCE_GRAPH_ENV = os.environ.get("ENABLE_EVIDENCE_GRAPH", "1").strip().lower() in {"1", "true", "yes"}
+ENABLE_DURABILITY_EXPERT_ENV = os.environ.get("ENABLE_DURABILITY_EXPERT", "1").strip().lower() in {"1", "true", "yes"}
+DURABILITY_EXPERT_PROFILE_ENV = os.environ.get("DURABILITY_EXPERT_PROFILE", "").strip()
+
+
+def _load_durability_expert_profile() -> dict:
+    """Load an optional versioned review profile without assuming a domain."""
+    if not DURABILITY_EXPERT_PROFILE_ENV:
+        return {}
+    try:
+        with open(DURABILITY_EXPERT_PROFILE_ENV, "r", encoding="utf-8") as handle:
+            profile = json.load(handle)
+        if not isinstance(profile, dict):
+            raise ValueError("review profile must be a JSON object")
+        return profile
+    except Exception as exc:
+        print(f"      → WARNING: Durability Expert profile could not be loaded: {exc}")
+        return {
+            "name": "invalid-profile-fallback",
+            "version": None,
+            "load_error": str(exc),
+        }
 
 
 def show_cache_stats():
@@ -126,8 +243,16 @@ def do_clear_cache():
     print("Done!")
 
 
-def run_validation_postprocess(all_entries: list, validation_config_path: str, output_dir: str, schema_fields: list, 
-                                pdfs_dir: str = None, run_id: str = None):
+def run_validation_postprocess(
+    all_entries: list,
+    validation_config_path: str,
+    output_dir: str,
+    schema_fields: list,
+    pdfs_dir: str = None,
+    run_id: str = None,
+    input_fields: list = None,
+    target_fields: list = None,
+):
     """Run validation post-processing on extracted data.
     
     Single source of truth for validation logic, used by both:
@@ -185,6 +310,8 @@ def run_validation_postprocess(all_entries: list, validation_config_path: str, o
             accepted_integrity = scan_rows(
                 accepted_df.to_dict('records'),
                 schema_fields,
+                input_fields=input_fields,
+                target_fields=target_fields,
                 require_complete_targets=True,
             )
             accepted_df = pd.DataFrame(
@@ -511,13 +638,53 @@ def main():
         with open(instructions, "r", encoding="utf-8") as f:
             instructions = f.read()
 
-    # Fail before schema enrichment or paid Datalab conversion when the
-    # selected model/key/endpoint combination is unavailable.
+    # Fail before schema enrichment or paid Datalab conversion when any model
+    # that this run can actually call is unavailable. Extraction, row-count /
+    # manifest, and optional truncation fallback may use different providers.
     if os.environ.get("SKIP_LLM_PREFLIGHT", "0").lower() not in ("1", "true", "yes"):
-        tlog(f"[0/4] Verifying {EXTRACT_PROVIDER} model access ({EXTRACT_MODEL or 'provider default'})...")
+        preflight_targets = [
+            (
+                "extraction",
+                EXTRACT_PROVIDER,
+                EXTRACT_MODEL or get_default_model_for_provider(EXTRACT_PROVIDER),
+            )
+        ]
+        if args.enable_row_counting:
+            preflight_targets.append(
+                (
+                    "row-count/manifest",
+                    ROWCOUNT_PROVIDER,
+                    ROWCOUNT_MODEL or get_default_model_for_provider(ROWCOUNT_PROVIDER),
+                )
+            )
+        if ENABLE_TRUNCATION_FALLBACK_ENV:
+            fallback_provider = get_provider_for_model(TRUNCATION_FALLBACK_MODEL_ENV)
+            if not fallback_provider:
+                print(
+                    f"FATAL: truncation fallback model is not provider-routable: "
+                    f"{TRUNCATION_FALLBACK_MODEL_ENV}",
+                    file=sys.stderr,
+                )
+                sys.exit(2)
+            preflight_targets.append(
+                ("truncation fallback", fallback_provider, TRUNCATION_FALLBACK_MODEL_ENV)
+            )
+
+        # Preserve order while avoiding duplicate paid test calls.
+        unique_targets = []
+        seen_targets = set()
+        for role, provider, model in preflight_targets:
+            key = (provider, model)
+            if key in seen_targets:
+                continue
+            seen_targets.add(key)
+            unique_targets.append((role, provider, model))
+
         try:
-            preflight_llm(EXTRACT_PROVIDER, EXTRACT_MODEL or get_default_model_for_provider(EXTRACT_PROVIDER))
-            tlog("      → LLM preflight passed")
+            for role, provider, model in unique_targets:
+                tlog(f"[0/4] Verifying {role}: {provider} model access ({model})...")
+                preflight_llm(provider, model)
+            tlog(f"      → LLM preflight passed for {len(unique_targets)} distinct model route(s)")
         except Exception as e:
             print(f"FATAL: LLM preflight failed: {e}", file=sys.stderr)
             sys.exit(2)
@@ -527,9 +694,14 @@ def main():
     try:
         schema = infer_schema_from_excel(args.excel, instructions=instructions or "", use_cache=use_cache)
         schema_fields = [f["name"] for f in schema.get("fields", [])]
+        prompt_roles = parse_schema_role_directives(instructions, schema_fields)
+        input_fields = resolve_input_fields(schema_fields, prompt_roles["input_fields"])
+        target_fields = resolve_target_fields(schema_fields, prompt_roles["target_fields"])
         preview = schema_fields[:5]
         suffix = "..." if len(schema_fields) > 5 else ""
         tlog(f"      → {len(schema_fields)} fields: {preview}{suffix}")
+        if target_fields:
+            tlog(f"      → Declared target fields: {target_fields}")
     except Exception as e:
         print(f"ERROR: Failed to load schema: {e}", file=sys.stderr)
         sys.exit(1)
@@ -545,6 +717,8 @@ def main():
                     "fieldMapping": schema.get("fieldMapping", {}),
                     "fields": schema_fields,
                     "fieldDefs": schema.get("fields", []),
+                    "inputFields": input_fields,
+                    "targetFields": target_fields,
                 },
                 f,
                 ensure_ascii=False,
@@ -620,7 +794,8 @@ def main():
         tlog(f"[VALIDATION] Running validation on {len(all_entries)} entries")
         tlog("="*80)
         run_validation_postprocess(all_entries, args.validation_config, args.output_dir, schema_fields,
-                                   pdfs_dir=args.pdfs, run_id=os.path.basename(args.output_dir))
+                                   pdfs_dir=args.pdfs, run_id=os.path.basename(args.output_dir),
+                                   input_fields=input_fields, target_fields=target_fields)
         tlog("="*80)
         
         show_cache_stats()
@@ -714,6 +889,7 @@ def main():
     all_entries = []
     for i, filename in enumerate(pdf_files, 1):
         filepath = os.path.join(args.pdfs, filename)
+        oracle_override_used = False
         print(f"\n[3/4] Processing ({i}/{len(pdf_files)}): {filename}")
         
         # Update progress at start of each PDF
@@ -741,14 +917,28 @@ def main():
             if expected_row_counts is not None:
                 fixed_count = expected_row_counts.get(filename) or expected_row_counts.get(os.path.splitext(filename)[0])
             if fixed_count is not None:
+                oracle_override_used = True
                 row_count_result = make_fixed_row_count_result(fixed_count, source_id="fixed")
                 print(f"      → Using fixed expected row count: {fixed_count} (override file)")
+                if ENABLE_OBSERVATION_MANIFEST_ENV:
+                    row_count_result = _attach_observation_manifest(
+                        row_count_result,
+                        content=content,
+                        instructions=instructions,
+                        schema_fields=schema_fields,
+                        target_fields=target_fields,
+                        use_cache=use_cache,
+                        enforce_expected_count=True,
+                    )
             else:
                 row_counting_config = RowCountingConfig(
                     enabled=True,
                     provider=ROWCOUNT_PROVIDER,
                     model=ROWCOUNT_MODEL,
-                    max_candidates=5
+                    max_candidates=5,
+                    manifest_enabled=ENABLE_OBSERVATION_MANIFEST_ENV,
+                    manifest_retries=OBSERVATION_MANIFEST_RETRIES_ENV,
+                    manifest_enforce_expected_count=False,
                 )
                 
                 row_count_result = run_row_counting_phase(
@@ -756,7 +946,9 @@ def main():
                     instructions=instructions,
                     llm_call_fn=_make_llm_call(ROWCOUNT_PROVIDER, ROWCOUNT_MODEL),
                     config=row_counting_config,
-                    use_cache=use_cache
+                    use_cache=use_cache,
+                    schema_fields=schema_fields,
+                    target_fields=target_fields,
                 )
             
             if row_count_result:
@@ -813,10 +1005,74 @@ def main():
         quality_flags = []
         row_count_mismatch = False
         expected_row_count = None
+        source_cardinality_summaries = []
+        source_windowing_audits = []
+        observation_specs = []
+        manifest_ready = False
+        counter_revised_by_manifest = False
+        manifest_incomplete = False
         
         if row_count_result and row_count_result.winner_count > 0:
             total_rows = row_count_result.winner_count
-            expected_row_count = total_rows
+            observation_plan = resolve_observation_plan(
+                row_count_result,
+                allow_grounded_count_revision=not oracle_override_used,
+            )
+            candidate_observation_specs = observation_plan["candidate_specs"]
+            manifest_ready = observation_plan["manifest_ready"]
+            observation_specs = observation_plan["controlled_specs"]
+            planned_rows = observation_plan["planned_rows"]
+            counter_revised_by_manifest = observation_plan["counter_revised"]
+            expected_row_count = planned_rows
+            manifest_incomplete = bool(
+                ENABLE_OBSERVATION_MANIFEST_ENV
+                and row_count_result.manifest_status is not None
+                and not manifest_ready
+            )
+            if counter_revised_by_manifest:
+                quality_flags.append("ROW_COUNT_REVISED_BY_GROUNDED_MANIFEST")
+                print(
+                    "      [REVIEW] Full-source grounded manifest revised the preliminary "
+                    f"row-count hypothesis from {total_rows} to {planned_rows}"
+                )
+            if candidate_observation_specs and not manifest_ready:
+                quality_flags.append("OBSERVATION_MANIFEST_COUNT_MISMATCH")
+                row_count_mismatch = True
+                print(
+                    "      [WARNING] Observation manifest is incomplete "
+                    f"({row_count_result.manifest_count}/{total_rows}, status="
+                    f"{row_count_result.manifest_status}); it will NOT shrink the extraction plan"
+                )
+                if MANIFEST_FAILURE_POLICY_ENV == "fail":
+                    quality_flags.append("CARDINALITY_INCOMPLETE_FAIL_CLOSED")
+                    blocked_metadata = {
+                        "filename": filename,
+                        "status": "cardinality_incomplete",
+                        "quality_flags": quality_flags,
+                        "expected_row_count": expected_row_count,
+                        "preliminary_row_count": total_rows,
+                        "manifest_status": row_count_result.manifest_status,
+                        "manifest_count": row_count_result.manifest_count,
+                        "manifest_grounded_count": row_count_result.manifest_grounded_count,
+                        "manifest_coverage_complete": row_count_result.manifest_coverage_complete,
+                        "manifest_issues": row_count_result.manifest_issues,
+                        "extracted_rows": 0,
+                        "policy": "fail closed; no clean extraction produced from an incomplete manifest",
+                    }
+                    blocked_path = os.path.join(
+                        args.output_dir,
+                        "sources",
+                        f"{os.path.splitext(filename)[0]}_metadata.json",
+                    )
+                    with open(blocked_path, "w", encoding="utf-8") as handle:
+                        json.dump(blocked_metadata, handle, indent=2, ensure_ascii=False)
+                    update_progress(
+                        i, len(pdf_files), filename, "cardinality_incomplete", len(all_entries)
+                    )
+                    continue
+                quality_flags.append("MANIFEST_INCOMPLETE_COUNT_ONLY_FALLBACK")
+            elif not candidate_observation_specs and ENABLE_OBSERVATION_MANIFEST_ENV:
+                quality_flags.append("MANIFEST_UNAVAILABLE_COUNT_ONLY_FALLBACK")
             
             # Determine chunking settings (CLI args override env vars)
             enable_chunking = args.enable_chunked_extraction if args.enable_chunked_extraction is not None else ENABLE_CHUNKED_EXTRACTION_ENV
@@ -828,25 +1084,43 @@ def main():
             else:
                 chunk_size = get_chunk_size_for_row_count(total_rows, len(schema_fields))
             
-            if enable_chunking and total_rows > chunk_size:
-                full_batches = total_rows // chunk_size
-                remainder = total_rows % chunk_size
-                batch_sizes = [chunk_size] * full_batches + ([remainder] if remainder else [])
+            if enable_chunking and planned_rows > chunk_size:
+                if observation_specs:
+                    observation_batches = [
+                        observation_specs[start:start + chunk_size]
+                        for start in range(0, planned_rows, chunk_size)
+                    ]
+                    batch_sizes = [len(batch) for batch in observation_batches]
+                else:
+                    full_batches = planned_rows // chunk_size
+                    remainder = planned_rows % chunk_size
+                    batch_sizes = [chunk_size] * full_batches + ([remainder] if remainder else [])
+                    observation_batches = [None] * len(batch_sizes)
                 total_chunks = len(batch_sizes)
-                print(f"      → Using CHUNKED extraction: {total_rows} rows in {total_chunks} batches of ~{chunk_size}")
+                print(f"      → Using CHUNKED extraction: {planned_rows} rows in {total_chunks} batches of ~{chunk_size}")
                 
                 for chunk_idx, chunk_row_count in enumerate(batch_sizes, 1):
+                    chunk_specs = observation_batches[chunk_idx - 1]
+                    chunk_entries = []
                     print(f"      → Extracting batch {chunk_idx}/{total_chunks} ({chunk_row_count} rows)...")
 
                     # Update progress while still processing this PDF so the API doesn't show 0 entries
                     update_progress(i - 1, len(pdf_files), filename, "running", len(all_entries) + len(entries))
                     
+                    windowing_audit = {}
                     user_prompt = synthesize_constrained_extraction_prompt(
                         schema, instructions, content,
                         row_count=chunk_row_count,
-                        row_descriptions=None,
+                        row_descriptions=chunk_specs,
                         chunk_index=chunk_idx,
-                        total_chunks=total_chunks
+                        total_chunks=total_chunks,
+                        windowing_audit=windowing_audit,
+                    )
+                    record_evidence_windowing_audit(
+                        windowing_audit,
+                        source_windowing_audits,
+                        quality_flags,
+                        stage=f"chunk_{chunk_idx}",
                     )
                     
                     last_count = None
@@ -881,8 +1155,77 @@ def main():
                                 fallback_llm_call_fn=_make_fallback_llm_call()
                             )
                             chunk_entries = chunk_result.entries
+                            if chunk_specs:
+                                reconciliation = reconcile_manifest_rows(chunk_entries, chunk_specs)
+
+                                # A targeted recovery call receives only missing
+                                # observations. Every previously returned row is
+                                # carried into the next reconciliation unchanged.
+                                for recovery_attempt in range(CARDINALITY_RECOVERY_RETRIES_ENV):
+                                    if not reconciliation.missing_observation_ids:
+                                        break
+                                    missing_set = set(reconciliation.missing_observation_ids)
+                                    missing_specs = [
+                                        spec for spec in chunk_specs
+                                        if str(spec.get("id") or "").strip() in missing_set
+                                    ]
+                                    print(
+                                        f"      → Batch {chunk_idx} recovery {recovery_attempt + 1}: "
+                                        f"{len(missing_specs)} missing observations"
+                                    )
+                                    recovery_windowing_audit = {}
+                                    recovery_prompt = synthesize_constrained_extraction_prompt(
+                                        schema,
+                                        instructions,
+                                        content,
+                                        row_count=len(missing_specs),
+                                        row_descriptions=missing_specs,
+                                        chunk_index=chunk_idx,
+                                        total_chunks=total_chunks,
+                                        windowing_audit=recovery_windowing_audit,
+                                    )
+                                    record_evidence_windowing_audit(
+                                        recovery_windowing_audit,
+                                        source_windowing_audits,
+                                        quality_flags,
+                                        stage=f"chunk_{chunk_idx}_recovery_{recovery_attempt + 1}",
+                                    )
+                                    recovery_result = extract_with_retries(
+                                        llm_call_fn=_make_llm_call(EXTRACT_PROVIDER, EXTRACT_MODEL),
+                                        parse_fn=parse_llm_response,
+                                        normalize_fn=normalize_entries,
+                                        validation_config_path=None,
+                                        max_retries=0,
+                                        initial_prompt=recovery_prompt,
+                                        system_prompt=CONSTRAINED_SYSTEM_PROMPT,
+                                        schema_fields=schema_fields,
+                                        filename=filename,
+                                        use_cache=use_cache,
+                                        cache_write_only=cache_write_only,
+                                        generate_rejection=False,
+                                        pdf_text=content,
+                                        retry_for_cached_empty_list=True,
+                                        fallback_llm_call_fn=_make_fallback_llm_call(),
+                                    )
+                                    recovery_candidates = reconciliation.all_rows + recovery_result.entries
+                                    reconciliation = reconcile_manifest_rows(recovery_candidates, chunk_specs)
+
+                                chunk_entries = _enrich_manifest_metadata(
+                                    reconciliation.all_rows,
+                                    chunk_specs,
+                                )
+                                source_cardinality_summaries.append(reconciliation.summary)
+                                write_cardinality_artifacts(
+                                    reconciliation,
+                                    os.path.join(args.output_dir, "sources"),
+                                    stem=f"{os.path.splitext(filename)[0]}_chunk_{chunk_idx}",
+                                )
                             last_count = len(chunk_entries)
-                            if len(chunk_entries) == chunk_row_count:
+                            cardinality_complete = (
+                                reconciliation.summary["cardinality_complete"]
+                                if chunk_specs else len(chunk_entries) == chunk_row_count
+                            )
+                            if cardinality_complete:
                                 entries.extend(chunk_entries)
                                 print(f"      → Batch {chunk_idx}: extracted {len(chunk_entries)} entries (total: {len(entries)})")
 
@@ -905,18 +1248,26 @@ def main():
                             update_progress(i - 1, len(pdf_files), filename, "running", len(all_entries) + len(entries))
                             break
 
-                row_count_mismatch = len(entries) != total_rows
+                row_count_mismatch = row_count_mismatch or len(entries) != expected_row_count
                 if row_count_mismatch:
                     print(
                         f"      [WARNING] Chunked extraction total mismatch: "
-                        f"expected {total_rows}, got {len(entries)} - continuing with extracted data"
+                        f"expected {expected_row_count}, got {len(entries)} - continuing with extracted data"
                     )
             else:
-                print(f"      → Using constrained extraction (target: {total_rows} rows)")
+                print(f"      → Using constrained extraction (target: {planned_rows} identified rows)")
+                windowing_audit = {}
                 user_prompt = synthesize_constrained_extraction_prompt(
                     schema, instructions, content,
-                    row_count=total_rows,
-                    row_descriptions=None
+                    row_count=planned_rows,
+                    row_descriptions=observation_specs or None,
+                    windowing_audit=windowing_audit,
+                )
+                record_evidence_windowing_audit(
+                    windowing_audit,
+                    source_windowing_audits,
+                    quality_flags,
+                    stage="primary",
                 )
                 try:
                     last_count = None
@@ -926,10 +1277,10 @@ def main():
                             attempt_prompt = (
                                 attempt_prompt
                                 + "\n\nCRITICAL: Your previous response had "
-                                + str(last_count)
-                                + " rows, but you MUST return EXACTLY "
-                                + str(total_rows)
-                                + " rows. Fix the output and return ONLY valid JSON."
+                                    + str(last_count)
+                                    + " rows, but you MUST return EXACTLY "
+                                    + str(planned_rows)
+                                    + " rows. Fix the output and return ONLY valid JSON."
                             )
 
                         extraction_result = extract_with_retries(
@@ -951,20 +1302,83 @@ def main():
                         )
                         entries = extraction_result.entries
                         validation_summary = extraction_result.validation_summary
-                        quality_flags = extraction_result.quality_flags
+                        for flag in extraction_result.quality_flags:
+                            if flag not in quality_flags:
+                                quality_flags.append(flag)
+
+                        if observation_specs:
+                            reconciliation = reconcile_manifest_rows(entries, observation_specs)
+                            for recovery_attempt in range(CARDINALITY_RECOVERY_RETRIES_ENV):
+                                if not reconciliation.missing_observation_ids:
+                                    break
+                                missing_set = set(reconciliation.missing_observation_ids)
+                                missing_specs = [
+                                    spec for spec in observation_specs
+                                    if str(spec.get("id") or "").strip() in missing_set
+                                ]
+                                print(
+                                    f"      → Cardinality recovery {recovery_attempt + 1}: "
+                                    f"{len(missing_specs)} missing observations"
+                                )
+                                recovery_windowing_audit = {}
+                                recovery_prompt = synthesize_constrained_extraction_prompt(
+                                    schema,
+                                    instructions,
+                                    content,
+                                    row_count=len(missing_specs),
+                                    row_descriptions=missing_specs,
+                                    windowing_audit=recovery_windowing_audit,
+                                )
+                                record_evidence_windowing_audit(
+                                    recovery_windowing_audit,
+                                    source_windowing_audits,
+                                    quality_flags,
+                                    stage=f"primary_recovery_{recovery_attempt + 1}",
+                                )
+                                recovery_result = extract_with_retries(
+                                    llm_call_fn=_make_llm_call(EXTRACT_PROVIDER, EXTRACT_MODEL),
+                                    parse_fn=parse_llm_response,
+                                    normalize_fn=normalize_entries,
+                                    validation_config_path=None,
+                                    max_retries=0,
+                                    initial_prompt=recovery_prompt,
+                                    system_prompt=CONSTRAINED_SYSTEM_PROMPT,
+                                    schema_fields=schema_fields,
+                                    filename=filename,
+                                    use_cache=use_cache,
+                                    cache_write_only=cache_write_only,
+                                    generate_rejection=False,
+                                    pdf_text=content,
+                                    retry_for_cached_empty_list=True,
+                                    fallback_llm_call_fn=_make_fallback_llm_call(),
+                                )
+                                recovery_candidates = reconciliation.all_rows + recovery_result.entries
+                                reconciliation = reconcile_manifest_rows(recovery_candidates, observation_specs)
+
+                            entries = _enrich_manifest_metadata(reconciliation.all_rows, observation_specs)
+                            source_cardinality_summaries.append(reconciliation.summary)
+                            write_cardinality_artifacts(
+                                reconciliation,
+                                os.path.join(args.output_dir, "sources"),
+                                stem=f"{os.path.splitext(filename)[0]}_manifest",
+                            )
                         
                         last_count = len(entries)
-                        if len(entries) == total_rows:
+                        cardinality_complete = (
+                            reconciliation.summary["cardinality_complete"]
+                            if observation_specs else len(entries) == planned_rows
+                        )
+                        if cardinality_complete:
                             update_progress(i - 1, len(pdf_files), filename, "running", len(all_entries) + len(entries))
                             break
                         if attempt == CONSTRAINED_ROWCOUNT_RETRIES:
                             print(
                                 f"      [WARNING] Row count mismatch after retries: "
-                                f"expected {total_rows}, got {len(entries)} - continuing with extracted data"
+                                f"expected {expected_row_count}, got {len(entries)} - continuing with extracted data"
                             )
                             row_count_mismatch = True
                             break
-                    row_count_mismatch = len(entries) != total_rows
+                    row_count_mismatch = row_count_mismatch or len(entries) != expected_row_count
                 except LLMAPIError:
                     raise
                 except Exception as e:
@@ -1003,7 +1417,9 @@ def main():
                 )
                 entries = extraction_result.entries
                 validation_summary = extraction_result.validation_summary
-                quality_flags = extraction_result.quality_flags
+                for flag in extraction_result.quality_flags:
+                    if flag not in quality_flags:
+                        quality_flags.append(flag)
             except LLMAPIError:
                 raise
             except Exception as e:
@@ -1024,6 +1440,10 @@ def main():
         # Add row count mismatch to quality flags if applicable
         if row_count_mismatch:
             quality_flags.append("ROW_COUNT_MISMATCH")
+        if any(summary.get("review_rows", 0) for summary in source_cardinality_summaries):
+            quality_flags.append("CARDINALITY_AMBIGUITY_REVIEW")
+        if any(summary.get("missing_observation_ids", 0) for summary in source_cardinality_summaries):
+            quality_flags.append("MANIFEST_OBSERVATIONS_MISSING")
 
         # First integrity scan operates at source level before metadata and
         # warning files are written, so all corrective actions are traceable in
@@ -1032,6 +1452,8 @@ def main():
             entries,
             schema_fields,
             source_hint=filename,
+            input_fields=input_fields,
+            target_fields=target_fields,
         )
         entries = source_integrity.rows
         write_integrity_artifacts(
@@ -1039,12 +1461,21 @@ def main():
             os.path.join(args.output_dir, "sources"),
             stem=f"{os.path.splitext(filename)[0]}_row_integrity",
         )
+        duplicates_detected = source_integrity.summary["exact_duplicates_detected"]
         duplicates_removed = source_integrity.summary["exact_duplicates_removed"]
+        duplicates_preserved = source_integrity.summary[
+            "exact_duplicates_preserved_for_review"
+        ]
         repeated_input_groups = source_integrity.summary["repeated_input_groups_for_review"]
         missing_target_rows = source_integrity.summary.get("rows_missing_required_targets") or 0
         if duplicates_removed:
             quality_flags.append("EXACT_DUPLICATES_REMOVED")
             print(f"      → Removed {duplicates_removed} canonical exact duplicate rows")
+        if duplicates_preserved:
+            quality_flags.append("EXACT_DUPLICATES_PRESERVED_FOR_REVIEW")
+            print(
+                f"      → Preserved {duplicates_preserved} exact-looking rows for scientific review"
+            )
         if repeated_input_groups:
             quality_flags.append("REPEATED_CANONICAL_INPUTS_REVIEW")
             print(
@@ -1059,6 +1490,36 @@ def main():
             row_count_mismatch = True
             if "ROW_COUNT_MISMATCH" not in quality_flags:
                 quality_flags.append("ROW_COUNT_MISMATCH")
+
+        evidence_graph_summary = None
+        if ENABLE_EVIDENCE_GRAPH_ENV and observation_specs:
+            graph = build_evidence_graph(filename, observation_specs, entries)
+            evidence_graph_path = os.path.join(
+                args.output_dir,
+                "sources",
+                f"{os.path.splitext(filename)[0]}_evidence_graph.json",
+            )
+            write_evidence_graph(graph, evidence_graph_path)
+            evidence_graph_summary = graph["summary"]
+
+        expert_review_summary = None
+        if ENABLE_DURABILITY_EXPERT_ENV and observation_specs:
+            expert = DurabilityExpert(_load_durability_expert_profile())
+            expert_report = expert.review(
+                source_name=filename,
+                rows=entries,
+                observation_specs=observation_specs,
+                target_fields=target_fields,
+            )
+            expert_report_path = os.path.join(
+                args.output_dir,
+                "sources",
+                f"{os.path.splitext(filename)[0]}_durability_expert.json",
+            )
+            write_expert_report(expert_report, expert_report_path)
+            expert_review_summary = expert_report["summary"]
+            if expert_review_summary.get("review_required"):
+                quality_flags.append("DURABILITY_EXPERT_REVIEW_REQUIRED")
         
         # Handle validation warnings (data kept but has quality issues)
         if validation_summary:
@@ -1072,8 +1533,19 @@ def main():
                 f.write(validation_summary)
             print(f"      → ⚠ Validation warning saved")
         
-        # Determine source status
-        if len(entries) == 0:
+        # Determine source status. Cardinality uncertainty is a first-class
+        # state and must not be collapsed into a generic successful run.
+        cardinality_incomplete = bool(
+            manifest_incomplete
+            or row_count_mismatch
+            or any(
+                not summary.get("cardinality_complete", False)
+                for summary in source_cardinality_summaries
+            )
+        )
+        if cardinality_incomplete:
+            source_status = "cardinality_incomplete"
+        elif len(entries) == 0:
             source_status = "empty"  # No data extracted (but not rejected)
         elif quality_flags:
             source_status = "partial"  # Data extracted but has issues
@@ -1085,6 +1557,8 @@ def main():
             "filename": filename,
             "status": source_status,
             "row_count": row_count_result.winner_count if row_count_result else None,
+            "planned_row_count": expected_row_count,
+            "row_count_revised_by_manifest": counter_revised_by_manifest,
             "row_count_logic": row_count_result.winner_logic if row_count_result else None,
             "row_count_reasoning": row_count_result.judge_reasoning if row_count_result else None,
             "all_candidates": {
@@ -1097,7 +1571,28 @@ def main():
             "extracted_rows": len(entries),
             "row_count_mismatch": row_count_mismatch,
             "expected_row_count": expected_row_count,
+            "cardinality_mode": (
+                "oracle_override"
+                if oracle_override_used
+                else "blind_manifest"
+                if observation_specs
+                else "blind_count_only"
+                if row_count_result
+                else "unconstrained"
+            ),
+            "manifest_status": row_count_result.manifest_status if row_count_result else None,
+            "manifest_count": row_count_result.manifest_count if row_count_result else None,
+            "manifest_issues": row_count_result.manifest_issues if row_count_result else [],
+            "manifest_grounded_count": row_count_result.manifest_grounded_count if row_count_result else None,
+            "manifest_coverage_complete": row_count_result.manifest_coverage_complete if row_count_result else None,
+            "manifest_source_chars": row_count_result.manifest_source_chars if row_count_result else None,
+            "manifest_chars_analyzed": row_count_result.manifest_chars_analyzed if row_count_result else None,
+            "manifest_response_truncated": row_count_result.manifest_response_truncated if row_count_result else None,
+            "cardinality_reconciliation": source_cardinality_summaries,
+            "evidence_windowing": source_windowing_audits,
             "row_integrity": source_integrity.summary,
+            "evidence_graph": evidence_graph_summary,
+            "durability_expert": expert_review_summary,
         }
         metadata_path = os.path.join(args.output_dir, "sources", f"{os.path.splitext(filename)[0]}_metadata.json")
         with open(metadata_path, 'w', encoding='utf-8') as f:
@@ -1146,13 +1641,24 @@ def main():
     # Final run-level scan protects merged and progressively written outputs.
     # Canonical IDs remain in the separate ledger, so the locked user schema is
     # unchanged.
-    final_integrity = scan_rows(final_entries, schema_fields)
+    final_integrity = scan_rows(
+        final_entries,
+        schema_fields,
+        input_fields=input_fields,
+        target_fields=target_fields,
+    )
     final_entries = final_integrity.rows
     write_integrity_artifacts(final_integrity, args.output_dir, stem="row_integrity")
     if final_integrity.summary["exact_duplicates_removed"]:
         tlog(
             "[ROW INTEGRITY] Removed "
             f"{final_integrity.summary['exact_duplicates_removed']} final exact duplicates"
+        )
+    if final_integrity.summary["exact_duplicates_preserved_for_review"]:
+        tlog(
+            "[ROW INTEGRITY] Preserved and flagged "
+            f"{final_integrity.summary['exact_duplicates_preserved_for_review']} "
+            "final exact-looking rows"
         )
     
     if len(final_entries) == 0:
@@ -1179,7 +1685,8 @@ def main():
         print(f"\n[5/5] POST-PROCESSING: Data Validation")
         print("="*80)
         run_validation_postprocess(all_entries, args.validation_config, args.output_dir, schema_fields,
-                                   pdfs_dir=args.pdfs, run_id=os.path.basename(args.output_dir))
+                                   pdfs_dir=args.pdfs, run_id=os.path.basename(args.output_dir),
+                                   input_fields=input_fields, target_fields=target_fields)
         print("="*80)
     elif args.validation_config and len(all_entries) == 0:
         print(f"\n[5/5] Skipping validation (no data extracted)")

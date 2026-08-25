@@ -1421,7 +1421,7 @@ const DataDisplay = ({ data, title, onCopy }: { data: any; title?: string; onCop
               <div className="flex items-start justify-between gap-4">
                 <div className="flex-1">
                   <div className="text-sm font-medium text-foreground mb-1">
-                    {key.replace(/_/g, " ").replace(/\b\w/g, (l) => l.toUpperCase())}
+                    {key.replace(/_/g, " ").replace(/\b\w/g, (l: string) => l.toUpperCase())}
                   </div>
                   <div className="text-sm text-muted-foreground">
                     {isComplex ? (
@@ -2194,6 +2194,8 @@ export default function RunDetails() {
         return "info";
       case "completed":
         return "success";
+      case "completed_with_review":
+        return "warning";
       case "failed":
         return "destructive";
       case "aborted":
@@ -2218,6 +2220,8 @@ export default function RunDetails() {
         return <Activity className="h-4 w-4 animate-pulse" />;
       case "completed":
         return <CheckCircle className="h-4 w-4" />;
+      case "completed_with_review":
+        return <AlertCircle className="h-4 w-4" />;
       case "waiting":
         return <Clock className="h-4 w-4" />;
       case "failed":
@@ -2348,7 +2352,7 @@ export default function RunDetails() {
                 Resume
               </Button>
             )}
-            {run.status !== "completed" && run.status !== "failed" && run.status !== "aborted" && (
+            {run.status !== "completed" && run.status !== "completed_with_review" && run.status !== "failed" && run.status !== "aborted" && (
               <Button variant="outline" size="sm" onClick={onStop}>
                 <Square className="h-4 w-4 mr-2" />
                 Stop
@@ -2372,7 +2376,7 @@ export default function RunDetails() {
               <Archive className="h-4 w-4 mr-2" />
               Download All
             </Button>
-            {(run.status === "failed" || run.status === "completed" || run.status === "aborted") && (
+            {(run.status === "failed" || run.status === "completed" || run.status === "completed_with_review" || run.status === "aborted") && (
               <Button variant="outline" size="sm" onClick={onRetry}>
                 <RotateCcw className="h-4 w-4 mr-2" />
                 Retry
@@ -2465,6 +2469,33 @@ export default function RunDetails() {
                   </div>
                 </div>
               )}
+            </CardContent>
+          </Card>
+        </div>
+      )}
+
+      {run.status === "completed_with_review" && (
+        <div className="px-6 pt-4">
+          <Card className="border-amber-300 bg-amber-50 dark:border-amber-800 dark:bg-amber-950/30">
+            <CardContent className="pt-4">
+              <div className="flex items-start gap-3">
+                <AlertCircle className="h-5 w-5 mt-0.5 text-amber-700 dark:text-amber-300" />
+                <div className="space-y-1">
+                  <div className="font-semibold text-amber-900 dark:text-amber-100">
+                    Extraction completed, but scientific review is required
+                  </div>
+                  <div className="text-sm text-amber-800 dark:text-amber-200">
+                    {run.qualitySummary?.sources_requiring_review?.length || 0} source(s) have cardinality,
+                    evidence, target-completeness, or duplicate-review flags. Exported rows were preserved;
+                    inspect the Sources tab and review artifacts before downstream use.
+                  </div>
+                  {run.qualitySummary?.warning && (
+                    <div className="text-xs text-amber-800 dark:text-amber-200">
+                      {run.qualitySummary.warning}
+                    </div>
+                  )}
+                </div>
+              </div>
             </CardContent>
           </Card>
         </div>
@@ -2590,7 +2621,7 @@ export default function RunDetails() {
                       </div>
                       <div className="space-y-1">
                         <div className="text-xs text-muted-foreground font-medium">Status</div>
-                        <Badge variant={run.status === "completed" ? "default" : run.status === "failed" ? "destructive" : "secondary"}>
+                        <Badge variant={run.status === "completed" ? "default" : run.status === "completed_with_review" ? "warning" : run.status === "failed" ? "destructive" : "secondary"}>
                           {run.status}
                         </Badge>
                       </div>
@@ -3814,7 +3845,7 @@ export default function RunDetails() {
                               className={`hover:!bg-transparent hover:ring-2 hover:ring-inset hover:ring-primary/50 ${
                                 s.extractionStatus === "rejected" || s.rejectionReason
                                   ? "bg-red-50 dark:bg-red-950/20" 
-                                  : s.extractionStatus === "partial" || (s.qualityFlags && s.qualityFlags.length > 0)
+                                  : s.extractionStatus === "partial" || s.extractionStatus === "cardinality_incomplete" || (s.qualityFlags && s.qualityFlags.length > 0)
                                     ? "bg-yellow-50 dark:bg-yellow-950/20"
                                     : s.extractedRows != null && s.extractedRows > 0
                                       ? "bg-green-50 dark:bg-green-950/20" 
@@ -3851,14 +3882,19 @@ export default function RunDetails() {
                                   {s.rowCount != null ? (
                                     <>
                                       <div className="flex items-center gap-2">
-                                        <span className="font-semibold text-lg">{s.rowCount}</span>
-                                        <span className="text-xs text-muted-foreground">expected</span>
+                                        <span className="font-semibold text-lg">{s.plannedRowCount ?? s.expectedRowCount ?? s.rowCount}</span>
+                                        <span className="text-xs text-muted-foreground">planned</span>
                                         {s.extractedRows != null && (
                                           <Badge 
-                                            variant={s.extractedRows === s.rowCount ? "success" : "warning"}
+                                            variant={s.extractedRows === (s.plannedRowCount ?? s.expectedRowCount ?? s.rowCount) ? "success" : "warning"}
                                             className="text-xs"
                                           >
                                             {s.extractedRows} extracted
+                                          </Badge>
+                                        )}
+                                        {s.rowCountRevisedByManifest && (
+                                          <Badge variant="outline" className="text-xs border-blue-400 text-blue-700">
+                                            preliminary {s.rowCount} → grounded {s.plannedRowCount}
                                           </Badge>
                                         )}
                                       </div>
@@ -3933,6 +3969,11 @@ export default function RunDetails() {
                                         Partial
                                       </Badge>
                                     )}
+                                    {s.extractionStatus === "cardinality_incomplete" && !s.rejectionReason && (
+                                      <Badge variant="warning" className="text-xs bg-orange-600">
+                                        Cardinality review
+                                      </Badge>
+                                    )}
                                     {s.extractionStatus === "empty" && !s.rejectionReason && (
                                       <Badge variant="secondary" className="text-xs">
                                         Empty
@@ -3962,7 +4003,7 @@ export default function RunDetails() {
                                     </Collapsible>
                                   )}
                                   {/* Validation warnings (data kept but has issues) */}
-                                  {s.validationSummary && !s.rejectionReason && (
+                                  {(s.validationSummary || (s.qualityFlags && s.qualityFlags.length > 0)) && !s.rejectionReason && (
                                     <Collapsible>
                                       <CollapsibleTrigger className="flex items-center gap-1 text-xs text-yellow-600 hover:underline cursor-pointer">
                                         <AlertCircle className="h-3 w-3" />
@@ -3970,7 +4011,27 @@ export default function RunDetails() {
                                       </CollapsibleTrigger>
                                       <CollapsibleContent className="mt-2 p-2 bg-yellow-50 dark:bg-yellow-950/30 rounded text-xs text-yellow-800 dark:text-yellow-200 max-w-md whitespace-pre-wrap">
                                         <div className="font-medium mb-1">Quality Flags: {s.qualityFlags?.join(", ") || "None"}</div>
-                                        {s.validationSummary}
+                                        {s.validationSummary || "Review the source-level cardinality and integrity artifacts before use."}
+                                      </CollapsibleContent>
+                                    </Collapsible>
+                                  )}
+                                  {s.manifestStatus && (
+                                    <Collapsible>
+                                      <CollapsibleTrigger className="flex items-center gap-1 text-xs text-blue-700 hover:underline cursor-pointer">
+                                        <GitGraph className="h-3 w-3" />
+                                        View evidence coverage
+                                      </CollapsibleTrigger>
+                                      <CollapsibleContent className="mt-2 p-2 bg-blue-50 dark:bg-blue-950/30 rounded text-xs max-w-md space-y-1">
+                                        <div>Manifest: {s.manifestStatus}</div>
+                                        <div>Grounded observations: {s.manifestGroundedCount ?? 0}/{s.manifestCount ?? 0}</div>
+                                        <div>
+                                          Source coverage: {s.manifestCoverageComplete ? "complete" : "incomplete"}
+                                          {s.manifestSourceChars != null && s.manifestCharsAnalyzed != null
+                                            ? ` (${s.manifestCharsAnalyzed}/${s.manifestSourceChars} characters)`
+                                            : ""}
+                                        </div>
+                                        <div>Provider response truncated: {s.manifestResponseTruncated ? "yes" : "no"}</div>
+                                        <div>Mode: {s.cardinalityMode || "unknown"}</div>
                                       </CollapsibleContent>
                                     </Collapsible>
                                   )}
@@ -4000,7 +4061,7 @@ export default function RunDetails() {
                                     <Button
                                       variant="ghost"
                                       size="sm"
-                                      onClick={() => window.open(s.url, "_blank")}
+                                      onClick={() => window.open(s.url || undefined, "_blank")}
                                       title="Open URL"
                                     >
                                       <ExternalLink className="h-4 w-4" />
@@ -4377,6 +4438,9 @@ export default function RunDetails() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
+                <p className="mb-4 text-xs text-muted-foreground">
+                  This tab is the validation-accepted subset. Every returned extraction row remains available in the raw extracted-data output, including rows flagged for scientific review.
+                </p>
                 {!validatedData?.exists ? (
                   <div className="text-center py-8 text-muted-foreground">
                     <CheckCircle className="h-8 w-8 mx-auto mb-2 opacity-50" />

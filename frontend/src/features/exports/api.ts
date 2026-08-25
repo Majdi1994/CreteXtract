@@ -21,10 +21,10 @@ export const ExportsAPI = {
     const qs = sp.toString();
     return http<Paged<ExportItem>>(`/exports${qs ? `?${qs}` : ""}`);
   },
-  download: (id: string) => {
+  download: (id: number) => {
     // Direct download - open in new tab
     window.open(`${import.meta.env.VITE_API_URL || '/api'}/exports/${id}/download`, '_blank');
     return Promise.resolve({ url: '' });
   },
-  remove: (id: string) => http<void>(`/exports/${id}`, { method: "DELETE" }),
+  remove: (id: number) => http<void>(`/exports/${id}`, { method: "DELETE" }),
 };

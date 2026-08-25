@@ -1046,10 +1046,10 @@ def seed_default_config():
         },
         {
             "key": "ENABLE_ROW_COUNTING",
-            "value": "false",
+            "value": "true",
             "value_type": "boolean",
             "input_type": "switch",
-            "default_value": "false",
+            "default_value": "true",
             "category": "extraction",
             "description": "Enable row counting pre-analysis phase before extraction",
             "display_order": 11
@@ -1593,7 +1593,7 @@ def _finalize_execution(execution_id: str, ipc_dir: str, status: str, entries_co
 
 def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output_dir: str, 
                              instructions: str = "", llm_provider: str = "openai",
-                             enable_row_counting: bool = False, user_id: str = None,
+                             enable_row_counting: bool = True, user_id: str = None,
                              validation_prompt_path: str = None, validation_enabled: bool = False,
                              validation_max_retries: int = 0,
                              cache_flags: dict = None,
@@ -1928,6 +1928,47 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                         _finalize_execution(execution_id, run_ipc_dir, "failed", 0, error_msg)
                         log_message(error_msg, "ERROR", run_id)
                         return
+
+                    review_sources = []
+                    source_metadata_dir = os.path.join(output_dir, "sources")
+                    if os.path.isdir(source_metadata_dir):
+                        for metadata_name in sorted(os.listdir(source_metadata_dir)):
+                            if not metadata_name.endswith("_metadata.json"):
+                                continue
+                            metadata_path = os.path.join(source_metadata_dir, metadata_name)
+                            try:
+                                with open(metadata_path, "r", encoding="utf-8") as handle:
+                                    metadata = json.load(handle)
+                                source_status = str(metadata.get("status") or "").strip()
+                                source_flags = list(metadata.get("quality_flags") or [])
+                                if source_status in {"partial", "cardinality_incomplete", "empty"} or source_flags:
+                                    review_sources.append({
+                                        "filename": metadata.get("filename") or metadata_name,
+                                        "status": source_status,
+                                        "quality_flags": source_flags,
+                                    })
+                            except Exception:
+                                review_sources.append({
+                                    "filename": metadata_name,
+                                    "status": "metadata_unreadable",
+                                    "quality_flags": ["SOURCE_METADATA_UNREADABLE"],
+                                })
+                    completion_status = "completed_with_review" if review_sources else "completed"
+                    with open(
+                        os.path.join(output_dir, "run_quality_summary.json"),
+                        "w",
+                        encoding="utf-8",
+                    ) as handle:
+                        json.dump(
+                            {
+                                "status": completion_status,
+                                "review_required": bool(review_sources),
+                                "sources_requiring_review": review_sources,
+                            },
+                            handle,
+                            indent=2,
+                            ensure_ascii=False,
+                        )
                     
                     # Parse validation results if validation was enabled
                     validation_pass_rate = None
@@ -1956,14 +1997,19 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                         validation_pass_rate = ?, validation_accepted_count = ?, validation_rejected_count = ?,
                         completed_at = ?, error_message = NULL
                         WHERE id = ?
-                    """, ("completed", entries_count, validation_pass_rate, validation_accepted, validation_rejected, now_iso, run_id))
+                    """, (completion_status, entries_count, validation_pass_rate, validation_accepted, validation_rejected, now_iso, run_id))
                     conn.commit()
                     conn.close()
                     
                     # Import API calls from JSONL and update execution history
-                    _finalize_execution(execution_id, run_ipc_dir, "completed", entries_count, None)
+                    _finalize_execution(execution_id, run_ipc_dir, completion_status, entries_count, None)
                     
-                    log_message(f"Extraction completed: {entries_count} entries", "INFO", run_id)
+                    log_message(
+                        f"Extraction {completion_status}: {entries_count} entries; "
+                        f"{len(review_sources)} source(s) require review",
+                        "WARNING" if review_sources else "INFO",
+                        run_id,
+                    )
                 else:
                     # Read stderr for error message
                     error_msg = ""
@@ -2577,6 +2623,22 @@ def get_run(run_id):
         "validationPromptFileId": run.get("validation_prompt_file_id"),
         "errorMessage": run.get("error_message"),
     }
+
+    quality_summary_path = (
+        os.path.join(run["output_dir"], "run_quality_summary.json")
+        if run.get("output_dir")
+        else None
+    )
+    if quality_summary_path and os.path.isfile(quality_summary_path):
+        try:
+            with open(quality_summary_path, "r", encoding="utf-8") as handle:
+                result["qualitySummary"] = json.load(handle)
+        except Exception:
+            result["qualitySummary"] = {
+                "review_required": True,
+                "sources_requiring_review": [],
+                "warning": "Run quality summary could not be read.",
+            }
     
     return jsonify(result)
 
@@ -2707,7 +2769,9 @@ def create_run():
         llm_model_or_provider = request.form.get("llmProvider", LLM_PROVIDER)
         # Store user's choice as-is (model id e.g. gemini-3-pro-preview) so the same LLM is used for the whole run
         llm_provider = llm_model_or_provider
-        enable_row_counting = request.form.get("enableRowCounting", "false").lower() == "true"
+        enable_row_counting = request.form.get("enableRowCounting", "true").lower() == "true"
+        canonical_input_fields = request.form.get("canonicalInputFields", "").strip()
+        canonical_target_fields = request.form.get("canonicalTargetFields", "").strip()
         validation_enabled = request.form.get("validationEnabled", "false").lower() == "true"
         validation_max_retries = int(request.form.get("validationMaxRetries", "0"))
         # Chunking settings (null = use global config)
@@ -2781,6 +2845,13 @@ def create_run():
         if extraction_prompt_path and os.path.exists(extraction_prompt_path):
             with open(extraction_prompt_path, "r", encoding="utf-8") as f:
                 prompt = f.read()
+        role_directives = []
+        if canonical_input_fields:
+            role_directives.append(f"CANONICAL_INPUT_FIELDS={canonical_input_fields}")
+        if canonical_target_fields:
+            role_directives.append(f"CANONICAL_TARGET_FIELDS={canonical_target_fields}")
+        if role_directives:
+            prompt = prompt.rstrip() + "\n\nSCHEMA ROLE CONTROL LINES:\n" + "\n".join(role_directives) + "\n"
         
         # Register individual PDFs
         for pdf_file in os.listdir(pdfs_dir):
@@ -6272,7 +6343,7 @@ def run_validation_only(run_id):
     
     # Only allow validation on completed runs
     run_status = row["status"]
-    if run_status != "completed":
+    if run_status not in {"completed", "completed_with_review"}:
         conn.close()
         return jsonify({"error": f"Cannot validate run with status '{run_status}'. Only completed runs can be validated."}), 400
     
@@ -6466,10 +6537,24 @@ def rerun_validation_logic(run_id):
             key for key in (accepted_data[0].keys() if accepted_data else [])
             if not key.startswith("__") and key != "row_accept_candidate"
         ]
+        input_fields = []
+        target_fields = []
+        schema_mapping_path = os.path.join(output_dir, "schema_mapping.json")
+        if os.path.isfile(schema_mapping_path):
+            try:
+                with open(schema_mapping_path, "r", encoding="utf-8") as handle:
+                    schema_mapping = json.load(handle)
+                input_fields = list(schema_mapping.get("inputFields") or [])
+                target_fields = list(schema_mapping.get("targetFields") or [])
+            except Exception:
+                input_fields = []
+                target_fields = []
         from row_integrity import scan_rows, write_integrity_artifacts
         integrity_result = scan_rows(
             accepted_data,
             schema_fields,
+            input_fields=input_fields,
+            target_fields=target_fields,
             require_complete_targets=True,
         )
         validated_data = integrity_result.rows
@@ -6496,7 +6581,9 @@ def rerun_validation_logic(run_id):
             f"Total rows: {len(extracted_data)}",
             f"Accepted rows: {accepted_rows}",
             f"Validation-rejected rows: {len(failed_rows)}",
-            f"Exact duplicates removed: {integrity_result.summary['exact_duplicates_removed']}",
+            f"Exact duplicates detected: {integrity_result.summary['exact_duplicates_detected']}",
+            f"Exact duplicates preserved for review: {integrity_result.summary['exact_duplicates_preserved_for_review']}",
+            f"Exact duplicates removed by explicit policy: {integrity_result.summary['exact_duplicates_removed']}",
             f"Incomplete target sets quarantined: {integrity_result.summary['incomplete_target_rows_quarantined']}",
             f"Same-input groups retained for review: {integrity_result.summary['repeated_input_groups_for_review']}",
             f"Target completeness: {target_completeness_text}",
@@ -8423,6 +8510,26 @@ def run_sources_list(run_id):
                         d["extractedRows"] = metadata.get("extracted_rows")
                         d["rowCountMismatch"] = metadata.get("row_count_mismatch", False)
                         d["expectedRowCount"] = metadata.get("expected_row_count")
+                        d["plannedRowCount"] = metadata.get("planned_row_count")
+                        d["rowCountRevisedByManifest"] = metadata.get(
+                            "row_count_revised_by_manifest", False
+                        )
+                        d["cardinalityMode"] = metadata.get("cardinality_mode")
+                        d["manifestStatus"] = metadata.get("manifest_status")
+                        d["manifestCount"] = metadata.get("manifest_count")
+                        d["manifestGroundedCount"] = metadata.get("manifest_grounded_count")
+                        d["manifestCoverageComplete"] = metadata.get(
+                            "manifest_coverage_complete"
+                        )
+                        d["manifestSourceChars"] = metadata.get("manifest_source_chars")
+                        d["manifestCharsAnalyzed"] = metadata.get("manifest_chars_analyzed")
+                        d["manifestResponseTruncated"] = metadata.get(
+                            "manifest_response_truncated"
+                        )
+                        d["cardinalityReconciliation"] = metadata.get(
+                            "cardinality_reconciliation", []
+                        )
+                        d["rowIntegrity"] = metadata.get("row_integrity")
                     except Exception:
                         pass
         

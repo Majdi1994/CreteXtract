@@ -2,7 +2,12 @@ import os
 import tempfile
 import unittest
 
-from row_integrity import canonicalize_value, scan_rows, write_integrity_artifacts
+from row_integrity import (
+    canonicalize_value,
+    parse_schema_role_directives,
+    scan_rows,
+    write_integrity_artifacts,
+)
 
 
 SCHEMA = ["Zone", "Rf", "Rb", "w/b", "Rfa", "Rca", "T", "Csw", "t", "Cs", "D", "Ref."]
@@ -47,14 +52,42 @@ def make_row(**overrides):
 
 
 class RowIntegrityTests(unittest.TestCase):
+    def test_prompt_role_directives_are_explicit_and_schema_locked(self):
+        roles = parse_schema_role_directives(
+            'CANONICAL_INPUT_FIELDS=["Zone", "t"]\nTARGET_FIELDS: Cs, D, invented',
+            SCHEMA,
+        )
+        self.assertEqual(roles["input_fields"], ["Zone", "t"])
+        self.assertEqual(roles["target_fields"], ["Cs", "D"])
+
+    def test_free_form_prose_does_not_guess_schema_roles(self):
+        roles = parse_schema_role_directives(
+            "The outputs are surface chloride Cs and diffusion coefficient D.",
+            SCHEMA,
+        )
+        self.assertEqual(roles, {"input_fields": [], "target_fields": []})
+
     def test_numeric_formatting_is_canonical(self):
         self.assertEqual(canonicalize_value("0.4000"), canonicalize_value(0.4))
         self.assertEqual(canonicalize_value("9.5E-12"), canonicalize_value(9.5e-12))
 
-    def test_exact_duplicate_is_removed_even_if_reference_cell_differs(self):
+    def test_exact_duplicate_is_preserved_by_default_even_if_reference_cell_differs(self):
         first = make_row()
         duplicate = make_row(**{"w/b": "0.4000", "Ref.": ""})
         result = scan_rows([first, duplicate], SCHEMA)
+        self.assertEqual(len(result.rows), 2)
+        self.assertEqual(result.summary["exact_duplicates_detected"], 1)
+        self.assertEqual(result.summary["exact_duplicates_removed"], 0)
+        self.assertEqual(result.summary["exact_duplicates_preserved_for_review"], 1)
+
+    def test_exact_duplicate_removal_requires_explicit_opt_in(self):
+        first = make_row()
+        duplicate = make_row(**{"w/b": "0.4000", "Ref.": ""})
+        result = scan_rows(
+            [first, duplicate],
+            SCHEMA,
+            remove_exact_duplicates=True,
+        )
         self.assertEqual(len(result.rows), 1)
         self.assertEqual(result.summary["exact_duplicates_removed"], 1)
 
@@ -76,6 +109,27 @@ class RowIntegrityTests(unittest.TestCase):
         second = make_row(__source="study_b.pdf")
         result = scan_rows([first, second], SCHEMA)
         self.assertEqual(len(result.rows), 2)
+
+    def test_identical_visible_rows_with_distinct_observation_ids_are_preserved(self):
+        first = make_row(__observation_id="obs_000001")
+        second = make_row(__observation_id="obs_000002")
+        result = scan_rows([first, second], SCHEMA)
+        self.assertEqual(len(result.rows), 2)
+        self.assertEqual(result.summary["exact_duplicates_removed"], 0)
+
+    def test_identical_rows_with_same_observation_id_are_audited_as_duplicates(self):
+        first = make_row(__observation_id="obs_000001")
+        duplicate = make_row(__observation_id="obs_000001")
+        result = scan_rows([first, duplicate], SCHEMA)
+        self.assertEqual(len(result.rows), 2)
+        self.assertEqual(result.summary["exact_duplicates_preserved_for_review"], 1)
+        self.assertEqual(result.duplicate_rows, [duplicate])
+
+        with tempfile.TemporaryDirectory() as directory:
+            write_integrity_artifacts(result, directory)
+            self.assertTrue(
+                os.path.isfile(os.path.join(directory, "row_integrity_duplicate_rows.json"))
+            )
 
     def test_verbose_chloride_schema_detects_same_input_conflicts(self):
         base = {

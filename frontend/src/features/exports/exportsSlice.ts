@@ -41,16 +41,16 @@ export const fetchExports = createAsyncThunk<
 });
 
 export const downloadExport = createAsyncThunk<
-  { id: string; url: string },
-  string
+  { id: number; url: string },
+  number
 >("exports/download", async (id) => {
   const res = await ExportsAPI.download(id);
   return { id, url: res.url };
 });
 
 export const deleteExport = createAsyncThunk<
-  { id: string },
-  string
+  { id: number },
+  number
 >("exports/delete", async (id) => {
   await ExportsAPI.remove(id);
   return { id };

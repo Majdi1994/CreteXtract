@@ -11,7 +11,7 @@ Architecture:
 """
 
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import List, Dict, Optional, Any, Callable
 
 
@@ -39,6 +39,17 @@ class RowCountResult:
     raw_llm_response_text: Optional[str] = None
     raw_llm_parsed_json: Optional[Dict[str, Any]] = None
     rejection_reason: Optional[str] = None
+    row_descriptions: List[Dict[str, Any]] = field(default_factory=list)
+    manifest_status: Optional[str] = None
+    manifest_count: Optional[int] = None
+    manifest_issues: List[str] = field(default_factory=list)
+    manifest_grounded_count: Optional[int] = None
+    manifest_coverage_complete: Optional[bool] = None
+    manifest_source_chars: Optional[int] = None
+    manifest_chars_analyzed: Optional[int] = None
+    manifest_response_truncated: Optional[bool] = None
+    raw_manifest_response_text: Optional[str] = None
+    raw_manifest_parsed_json: Optional[Dict[str, Any]] = None
 
 
 @dataclass
@@ -48,6 +59,9 @@ class RowCountingConfig:
     provider: str = "gemini"
     model: Optional[str] = None
     max_candidates: int = 5
+    manifest_enabled: bool = True
+    manifest_retries: int = 1
+    manifest_enforce_expected_count: bool = False
 
 
 COUNTER_SYSTEM_PROMPT = """You are a scientific data structure analyst specialized in concrete research papers.
@@ -201,7 +215,9 @@ def run_row_counting_phase(
     instructions: str,
     llm_call_fn: Callable,
     config: Optional[RowCountingConfig] = None,
-    use_cache: bool = True
+    use_cache: bool = True,
+    schema_fields: Optional[List[str]] = None,
+    target_fields: Optional[List[str]] = None,
 ) -> Optional[RowCountResult]:
     """
     Run the row counting phase using single-model multi-hypothesis approach.
@@ -313,6 +329,38 @@ def run_row_counting_phase(
         raw_llm_parsed_json=parsed
     )
 
+    if config.manifest_enabled:
+        from observation_manifest import run_observation_manifest_phase
+
+        print(f"      → Enumerating {result.winner_count} source-grounded observations")
+        manifest = run_observation_manifest_phase(
+            pdf_text=pdf_text,
+            instructions=instructions,
+            expected_count=result.winner_count,
+            row_definition=result.winner_logic,
+            llm_call_fn=llm_call_fn,
+            schema_fields=schema_fields,
+            target_fields=target_fields,
+            use_cache=use_cache,
+            max_retries=config.manifest_retries,
+            enforce_expected_count=config.manifest_enforce_expected_count,
+        )
+        result.row_descriptions = [observation.to_dict() for observation in manifest.observations]
+        result.manifest_status = manifest.status
+        result.manifest_count = manifest.manifest_count
+        result.manifest_issues = list(manifest.issues)
+        result.manifest_grounded_count = manifest.grounded_count
+        result.manifest_coverage_complete = manifest.coverage_complete
+        result.manifest_source_chars = manifest.source_chars
+        result.manifest_chars_analyzed = manifest.chars_analyzed
+        result.manifest_response_truncated = manifest.response_truncated
+        result.raw_manifest_response_text = manifest.raw_response_text
+        result.raw_manifest_parsed_json = manifest.raw_parsed_json
+        print(
+            f"      → Observation manifest: {manifest.manifest_count}/{result.winner_count} "
+            f"({manifest.status})"
+        )
+
     print(f"      → Final row count: {result.winner_count} (candidate: {result.winner_id})")
     return result
 
@@ -332,6 +380,15 @@ def save_row_counting_result(
         "count": result.winner_count,
         "logic": result.winner_logic,
         "reasoning": result.judge_reasoning,
+        "manifest_status": result.manifest_status,
+        "manifest_count": result.manifest_count,
+        "manifest_issues": result.manifest_issues,
+        "manifest_grounded_count": result.manifest_grounded_count,
+        "manifest_coverage_complete": result.manifest_coverage_complete,
+        "manifest_source_chars": result.manifest_source_chars,
+        "manifest_chars_analyzed": result.manifest_chars_analyzed,
+        "manifest_response_truncated": result.manifest_response_truncated,
+        "observations": result.row_descriptions,
         "all_counts": result.all_counts,
         "candidates": {
             cid: {
@@ -342,6 +399,10 @@ def save_row_counting_result(
             for cid, c in result.all_candidates.items()
         }
     }
+    if result.raw_manifest_response_text is not None:
+        output_data["raw_manifest_response_text"] = result.raw_manifest_response_text
+    if result.raw_manifest_parsed_json is not None:
+        output_data["raw_manifest_parsed_json"] = result.raw_manifest_parsed_json
     
     with open(output_path, 'w', encoding='utf-8') as f:
         json.dump(output_data, f, indent=2, ensure_ascii=False)

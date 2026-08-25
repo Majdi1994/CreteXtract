@@ -1,8 +1,9 @@
 """Deterministic row identity and duplicate-control utilities.
 
 The integrity layer never changes the user-facing schema.  It records row IDs
-in a separate ledger, removes only canonical exact duplicates, and preserves
-rows that share inputs but contain different responses for scientific review.
+in a separate ledger, preserves duplicate-looking rows for scientific review
+by default, and always preserves rows that share inputs but contain different
+responses. Deterministic duplicate removal is an explicit opt-in operation.
 """
 
 from __future__ import annotations
@@ -55,7 +56,9 @@ class RowIntegrityResult:
     rows: List[Dict[str, Any]]
     ledger: List[Dict[str, Any]]
     duplicate_records: List[Dict[str, Any]]
+    duplicate_rows: List[Dict[str, Any]]
     incomplete_target_records: List[Dict[str, Any]]
+    quarantined_rows: List[Dict[str, Any]]
     repeated_input_groups: List[Dict[str, Any]]
     summary: Dict[str, Any]
 
@@ -126,6 +129,38 @@ def _resolve_fields(requested: Iterable[str], schema_fields: Sequence[str]) -> L
     return resolved
 
 
+def parse_schema_role_directives(instructions: str, schema_fields: Sequence[str]) -> Dict[str, List[str]]:
+    """Parse explicit per-run field roles from an extraction prompt.
+
+    Only unambiguous control lines are recognized. Free-form scientific prose
+    is never used to guess roles. Supported forms are ``TARGET_FIELDS: Cs,D``
+    and ``CANONICAL_INPUT_FIELDS=["mix", "age"]``.
+    """
+    declared: Dict[str, List[str]] = {"input_fields": [], "target_fields": []}
+    pattern = re.compile(
+        r"^\s*(?:CANONICAL_)?(INPUT|TARGET)_FIELDS\s*[:=]\s*(.+?)\s*$",
+        re.IGNORECASE,
+    )
+    for line in (instructions or "").splitlines():
+        match = pattern.match(line)
+        if not match:
+            continue
+        role, raw_value = match.groups()
+        raw_value = raw_value.strip()
+        requested: List[str]
+        if raw_value.startswith("["):
+            try:
+                parsed = json.loads(raw_value)
+                requested = [str(value).strip() for value in parsed] if isinstance(parsed, list) else []
+            except json.JSONDecodeError:
+                requested = []
+        else:
+            requested = [value.strip() for value in raw_value.split(",") if value.strip()]
+        key = "input_fields" if role.casefold() == "input" else "target_fields"
+        declared[key] = _resolve_fields(requested, schema_fields)
+    return declared
+
+
 def _identity_fields(schema_fields: Sequence[str]) -> List[str]:
     fields: List[str] = []
     for field in schema_fields:
@@ -185,13 +220,19 @@ def scan_rows(
     input_fields: Optional[Sequence[str]] = None,
     target_fields: Optional[Sequence[str]] = None,
     require_complete_targets: bool = False,
+    remove_exact_duplicates: Optional[bool] = None,
 ) -> RowIntegrityResult:
-    """Remove exact duplicates and report repeated canonical input groups.
+    """Audit exact duplicates and report repeated canonical input groups.
 
     Raw extraction scans preserve incomplete configured target sets and report
     them.  A validated export can set ``require_complete_targets`` to move
-    incomplete rows into the audit ledger instead of clean output.
+    incomplete rows into the audit ledger instead of clean output. Exact rows
+    are preserved unless ``remove_exact_duplicates`` is explicitly enabled.
     """
+    if remove_exact_duplicates is None:
+        remove_exact_duplicates = os.environ.get(
+            "REMOVE_EXACT_DUPLICATE_ROWS", "false"
+        ).strip().casefold() in {"1", "true", "yes", "on"}
     row_fields = _identity_fields(schema_fields)
     resolved_input_fields = resolve_input_fields(schema_fields, input_fields)
     resolved_target_fields = resolve_target_fields(schema_fields, target_fields)
@@ -199,14 +240,21 @@ def scan_rows(
     kept_rows: List[Dict[str, Any]] = []
     ledger: List[Dict[str, Any]] = []
     duplicate_records: List[Dict[str, Any]] = []
+    duplicate_rows: List[Dict[str, Any]] = []
     incomplete_target_records: List[Dict[str, Any]] = []
+    quarantined_rows: List[Dict[str, Any]] = []
     first_by_row_id: Dict[str, int] = {}
     input_groups: Dict[str, List[Dict[str, Any]]] = {}
 
     for original_index, original_row in enumerate(rows):
         row = dict(original_row)
         source_key = str(row.get("__source") or source_hint or "unknown-source")
-        canonical_row_id = _hash_identity("row", source_key, row_fields, row)
+        observation_id = str(row.get("__observation_id") or "").strip()
+        # Distinct manifest observations remain distinct even when every visible
+        # schema value is equal. This preserves physical replicates and repeated
+        # observations without adding identifiers to the user's locked schema.
+        row_source_key = f"{source_key}::{observation_id}" if observation_id else source_key
+        canonical_row_id = _hash_identity("row", row_source_key, row_fields, row)
         canonical_input_id = _hash_identity("input", source_key, resolved_input_fields, row)
         missing_targets = [field for field in resolved_target_fields if _is_missing(row.get(field))]
         target_status = (
@@ -223,21 +271,28 @@ def scan_rows(
                 "action": "quarantined_incomplete_targets",
                 "canonical_row_id": canonical_row_id,
                 "canonical_input_id": canonical_input_id,
+                "observation_id": observation_id,
                 "source": source_key,
                 "target_status": target_status,
                 "missing_targets": ";".join(missing_targets),
             }
             ledger.append(record)
             incomplete_target_records.append(record)
+            quarantined_rows.append(row)
             continue
 
         duplicate_of = first_by_row_id.get(canonical_row_id)
         if duplicate_of is not None:
             record = {
                 "original_index": original_index,
-                "action": "removed_exact_duplicate",
+                "action": (
+                    "removed_exact_duplicate"
+                    if remove_exact_duplicates
+                    else "flagged_exact_duplicate_review"
+                ),
                 "canonical_row_id": canonical_row_id,
                 "canonical_input_id": canonical_input_id,
+                "observation_id": observation_id,
                 "duplicate_of_kept_index": duplicate_of,
                 "source": source_key,
                 "target_status": target_status,
@@ -245,6 +300,14 @@ def scan_rows(
             }
             ledger.append(record)
             duplicate_records.append(record)
+            duplicate_rows.append(row)
+            if remove_exact_duplicates:
+                continue
+
+            kept_index = len(kept_rows)
+            record["kept_index"] = kept_index
+            kept_rows.append(row)
+            input_groups.setdefault(canonical_input_id, []).append(record)
             continue
 
         kept_index = len(kept_rows)
@@ -256,6 +319,7 @@ def scan_rows(
             "action": "kept",
             "canonical_row_id": canonical_row_id,
             "canonical_input_id": canonical_input_id,
+            "observation_id": observation_id,
             "source": source_key,
             "target_status": target_status,
             "missing_targets": ";".join(missing_targets),
@@ -297,7 +361,13 @@ def scan_rows(
     summary = {
         "rows_before": len(rows),
         "rows_after": len(kept_rows),
-        "exact_duplicates_removed": len(duplicate_records),
+        "exact_duplicates_detected": len(duplicate_records),
+        "exact_duplicates_removed": (
+            len(duplicate_records) if remove_exact_duplicates else 0
+        ),
+        "exact_duplicates_preserved_for_review": (
+            0 if remove_exact_duplicates else len(duplicate_records)
+        ),
         "incomplete_target_rows_quarantined": len(incomplete_target_records),
         "repeated_input_groups_for_review": len(repeated_input_groups),
         "canonical_row_fields": row_fields,
@@ -307,13 +377,20 @@ def scan_rows(
         "rows_missing_required_targets": rows_missing_required_targets,
         "target_completeness_pct": target_completeness_pct,
         "require_complete_targets": require_complete_targets,
-        "policy": "remove exact canonical rows; preserve same-input rows with different values for review",
+        "remove_exact_duplicates": bool(remove_exact_duplicates),
+        "policy": (
+            "remove exact canonical rows only by explicit opt-in; preserve same-input rows with different values"
+            if remove_exact_duplicates
+            else "preserve and flag exact-looking rows; preserve same-input rows with different values"
+        ),
     }
     return RowIntegrityResult(
         rows=kept_rows,
         ledger=ledger,
         duplicate_records=duplicate_records,
+        duplicate_rows=duplicate_rows,
         incomplete_target_records=incomplete_target_records,
+        quarantined_rows=quarantined_rows,
         repeated_input_groups=repeated_input_groups,
         summary=summary,
     )
@@ -343,6 +420,7 @@ def write_integrity_artifacts(result: RowIntegrityResult, output_dir: str, stem:
         "action",
         "canonical_row_id",
         "canonical_input_id",
+        "observation_id",
         "duplicate_of_kept_index",
         "source",
         "target_status",
@@ -352,3 +430,20 @@ def write_integrity_artifacts(result: RowIntegrityResult, output_dir: str, stem:
         writer = csv.DictWriter(handle, fieldnames=ledger_fields, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(result.ledger)
+
+    # Preserve the complete scientific content of every removed or quarantined
+    # row in separate artifacts. Audit actions therefore remain reversible.
+    if result.duplicate_rows:
+        with open(
+            os.path.join(output_dir, f"{stem}_duplicate_rows.json"),
+            "w",
+            encoding="utf-8",
+        ) as handle:
+            json.dump(result.duplicate_rows, handle, indent=2, ensure_ascii=False)
+    if result.quarantined_rows:
+        with open(
+            os.path.join(output_dir, f"{stem}_quarantined_rows.json"),
+            "w",
+            encoding="utf-8",
+        ) as handle:
+            json.dump(result.quarantined_rows, handle, indent=2, ensure_ascii=False)

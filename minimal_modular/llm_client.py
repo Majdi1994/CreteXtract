@@ -528,13 +528,21 @@ def preflight_llm(provider: str, model: str) -> None:
     user_prompt = "Reply with only OK."
 
     if provider == "openai":
-        call_openai_api(system_prompt, user_prompt, model, min(OPENAI_TIMEOUT_SECONDS, 60))
+        call_openai_api(
+            system_prompt, user_prompt, model, min(OPENAI_TIMEOUT_SECONDS, 60), temperature=0
+        )
     elif provider == "gemini":
-        call_gemini_api(system_prompt, user_prompt, model, min(GEMINI_TIMEOUT_SECONDS, 60))
+        call_gemini_api(
+            system_prompt, user_prompt, model, min(GEMINI_TIMEOUT_SECONDS, 60), temperature=0
+        )
     elif provider == "anthropic":
-        call_anthropic_api(system_prompt, user_prompt, model, min(ANTHROPIC_TIMEOUT_SECONDS, 60))
+        call_anthropic_api(
+            system_prompt, user_prompt, model, min(ANTHROPIC_TIMEOUT_SECONDS, 60), temperature=0
+        )
     elif provider == "deepseek":
-        call_deepseek_api(system_prompt, user_prompt, model, min(DEEPSEEK_TIMEOUT_SECONDS, 60))
+        call_deepseek_api(
+            system_prompt, user_prompt, model, min(DEEPSEEK_TIMEOUT_SECONDS, 60), temperature=0
+        )
     else:
         raise ValueError(f"Unknown provider: {provider}")
 

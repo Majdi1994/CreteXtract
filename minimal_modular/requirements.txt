@@ -8,6 +8,8 @@ pandas
 numpy
 scipy
 PyMuPDF
+html2text
+beautifulsoup4
 
 # Validation framework
 pandas>=1.5.0

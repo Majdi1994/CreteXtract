@@ -20,10 +20,22 @@ export type Source = {
   rejectionReason?: string | null;  // LLM early rejection (paper unsuitable)
   validationSummary?: string | null;  // Quality issues (data kept but flagged)
   qualityFlags?: string[];  // e.g., ["ROW_COUNT_MISMATCH", "VALIDATION_INCOMPLETE"]
-  extractionStatus?: "rejected" | "partial" | "done" | "empty" | null;
+  extractionStatus?: "rejected" | "partial" | "cardinality_incomplete" | "done" | "empty" | null;
   extractedRows?: number | null;
   rowCountMismatch?: boolean;
   expectedRowCount?: number | null;
+  plannedRowCount?: number | null;
+  rowCountRevisedByManifest?: boolean;
+  cardinalityMode?: "oracle_override" | "blind_manifest" | "blind_count_only" | "unconstrained" | null;
+  manifestStatus?: string | null;
+  manifestCount?: number | null;
+  manifestGroundedCount?: number | null;
+  manifestCoverageComplete?: boolean | null;
+  manifestSourceChars?: number | null;
+  manifestCharsAnalyzed?: number | null;
+  manifestResponseTruncated?: boolean | null;
+  cardinalityReconciliation?: Array<Record<string, unknown>>;
+  rowIntegrity?: Record<string, unknown> | null;
 };
 
 export type SourcePreview = {

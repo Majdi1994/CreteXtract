@@ -14,6 +14,7 @@ interface StatusData {
 
 const STATUS_COLORS: Record<string, { color: string; variant: StatusData["variant"] }> = {
   completed: { color: "#16a34a", variant: "success" },
+  completed_with_review: { color: "#d97706", variant: "warning" },
   running: { color: "#2563eb", variant: "info" },
   waiting: { color: "#ca8a04", variant: "warning" },
   failed: { color: "#dc2626", variant: "destructive" },
@@ -43,7 +44,7 @@ export function StatusBreakdown() {
       const meta = STATUS_COLORS[name] || { color: "#64748b", variant: "secondary" as const }
       return { name, value, color: meta.color, variant: meta.variant }
     })
-    const order = ["completed", "running", "waiting", "paused", "crawling", "searching", "researching", "failed", "aborted"]
+    const order = ["completed", "completed_with_review", "running", "waiting", "paused", "crawling", "searching", "researching", "failed", "aborted"]
     entries.sort((a, b) => order.indexOf(a.name) - order.indexOf(b.name))
     return entries
   }, [items])
@@ -93,7 +94,7 @@ export function StatusBreakdown() {
                 tickFormatter={(v) => v.charAt(0).toUpperCase() + v.slice(1)}
               />
               <Tooltip
-                formatter={(value: number) => [value, "Runs"]}
+                formatter={(value) => [Number(value ?? 0), "Runs"]}
                 labelFormatter={(label) => `Status: ${String(label).charAt(0).toUpperCase() + String(label).slice(1)}`}
               />
               <Bar dataKey="value" name="Runs" radius={[0, 4, 4, 0]} maxBarSize={28}>

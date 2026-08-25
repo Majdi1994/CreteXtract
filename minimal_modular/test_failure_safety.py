@@ -23,9 +23,9 @@ class FakeResponse:
 
 
 class FailureSafetyTests(unittest.TestCase):
-    def test_release_version_is_v0_1_0(self):
-        self.assertEqual("0.1.0", __version__)
-        self.assertEqual("v0.1.0", RELEASE_VERSION)
+    def test_release_version_is_v0_1_1(self):
+        self.assertEqual("0.1.1", __version__)
+        self.assertEqual("v0.1.1", RELEASE_VERSION)
 
     def test_curated_catalog_excludes_retired_models(self):
         values = {entry["value"] for entry in llm_client.CURATED_MODELS}
@@ -99,6 +99,11 @@ class FailureSafetyTests(unittest.TestCase):
         value = llm_client.encode_model_value("openai", "gpt-6")
         self.assertEqual("openai::gpt-6", value)
         self.assertEqual(("openai", "gpt-6"), llm_client.decode_model_value(value))
+
+    def test_preflight_uses_deterministic_parameters_required_by_pipeline(self):
+        with patch.object(llm_client, "call_openai_api") as call:
+            llm_client.preflight_llm("openai", "gpt-5.6-terra")
+        self.assertEqual(0, call.call_args.kwargs["temperature"])
 
     def test_schema_uses_widest_first_row_and_preserves_locked_headers(self):
         workbook = Workbook()

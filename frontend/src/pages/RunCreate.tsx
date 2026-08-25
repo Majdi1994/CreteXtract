@@ -199,7 +199,9 @@ export default function RunCreate() {
   const [appVersion, setAppVersion] = useState("");
   const [pdfsZip, setPdfsZip] = useState<File | null>(null);
   const [excelSchema, setExcelSchema] = useState<File | null>(null);
-  const [enableRowCounting, setEnableRowCounting] = useState(false);
+  const [enableRowCounting, setEnableRowCounting] = useState(true);
+  const [canonicalInputFields, setCanonicalInputFields] = useState("");
+  const [canonicalTargetFields, setCanonicalTargetFields] = useState("");
   
   // Cache control flags
   const [cacheFlags, setCacheFlags] = useState({
@@ -332,6 +334,8 @@ export default function RunCreate() {
         validationEnabled: !!validationPromptFile,
         validationMaxRetries,
         enableRowCounting,
+        canonicalInputFields,
+        canonicalTargetFields,
         cacheFlags,
         enableChunkedExtraction: enableChunkedExtraction ?? undefined,
         chunkSize: chunkSize ?? undefined,
@@ -679,6 +683,37 @@ export default function RunCreate() {
                         </select>
                       </div>
                     )}
+                  </div>
+
+                  {/* Row Counting Toggle */}
+                  <div className="space-y-3 rounded-lg border p-4">
+                    <div>
+                      <Label className="text-base">Scientific row roles</Label>
+                      <p className="text-sm text-muted-foreground">
+                        Optional comma-separated locked-schema fields. Inputs define row identity;
+                        targets are preserved when they differ and are checked for completeness.
+                      </p>
+                    </div>
+                    <div className="grid gap-3 md:grid-cols-2">
+                      <div className="space-y-2">
+                        <Label htmlFor="canonicalInputFields">Canonical input fields</Label>
+                        <Input
+                          id="canonicalInputFields"
+                          placeholder="e.g. Zone, Rf, Rb, w/b, T, t"
+                          value={canonicalInputFields}
+                          onChange={(e) => setCanonicalInputFields(e.target.value)}
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <Label htmlFor="canonicalTargetFields">Target/output fields</Label>
+                        <Input
+                          id="canonicalTargetFields"
+                          placeholder="e.g. Cs, D"
+                          value={canonicalTargetFields}
+                          onChange={(e) => setCanonicalTargetFields(e.target.value)}
+                        />
+                      </div>
+                    </div>
                   </div>
 
                   {/* Row Counting Toggle */}

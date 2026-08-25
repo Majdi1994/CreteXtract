@@ -18,6 +18,7 @@ type LlmSummary = {
   runs: number;
   completed: number;
   failed: number;
+  aborted: number;
   totalDurationMs: number;
 };
 
@@ -46,7 +47,7 @@ export default function Reports() {
   const statusSummary: StatusSummary = useMemo(() => {
     const base: StatusSummary = { total: runs.length, completed: 0, running: 0, failed: 0, aborted: 0 };
     for (const r of runs) {
-      if (r.status === "completed") base.completed++;
+      if (r.status === "completed" || r.status === "completed_with_review") base.completed++;
       else if (r.status === "running" || r.status === "researching" || r.status === "searching" || r.status === "crawling")
         base.running++;
       else if (r.status === "failed") base.failed++;
@@ -93,7 +94,7 @@ export default function Reports() {
       }
       const s = acc[key];
       s.runs++;
-      if (r.status === "completed") s.completed++;
+      if (r.status === "completed" || r.status === "completed_with_review") s.completed++;
       if (r.status === "failed") s.failed++;
       if (r.status === "aborted") s.aborted++;
 
@@ -298,4 +299,3 @@ export default function Reports() {
     </div>
   );
 }
-
