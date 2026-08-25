@@ -2,6 +2,7 @@
 import requests
 import os
 import json
+import base64
 import hashlib
 import uuid
 import re
@@ -390,6 +391,46 @@ def call_gemini_api(system_prompt: str, user_prompt: str, model: str, timeout: i
         }],
         '_original_provider': 'gemini',
         '_finish_reason': finish_reason
+    }
+
+
+def call_gemini_document_api(
+    system_prompt: str,
+    user_prompt: str,
+    pdf_path: str,
+    model: str,
+    timeout: int,
+    temperature: Optional[float] = 0,
+) -> dict:
+    """Call Gemini with the original PDF so figure values remain visible."""
+    if not GEMINI_API_KEY:
+        raise ValueError("GEMINI_API_KEY is not set in config.py")
+    with open(pdf_path, "rb") as handle:
+        encoded_pdf = base64.b64encode(handle.read()).decode("ascii")
+    url = GEMINI_API_URL.format(model=model)
+    payload = {
+        "contents": [{
+            "parts": [
+                {"inline_data": {"mime_type": "application/pdf", "data": encoded_pdf}},
+                {"text": f"{system_prompt}\n\n{user_prompt}"},
+            ]
+        }]
+    }
+    if temperature is not None:
+        payload["generationConfig"] = {"temperature": float(temperature)}
+    response = requests.post(
+        url,
+        headers={"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY},
+        json=payload,
+        timeout=timeout,
+    )
+    _raise_for_api_error(response, "gemini", model)
+    provider_response = response.json()
+    candidate = provider_response["candidates"][0]
+    return {
+        "choices": [{"message": {"content": candidate["content"]["parts"][0]["text"]}}],
+        "_original_provider": "gemini",
+        "_finish_reason": candidate.get("finishReason", ""),
     }
 
 

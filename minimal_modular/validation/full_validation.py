@@ -44,7 +44,10 @@ class FullValidationResult:
     pdf_path: Optional[str]
     
     def to_dict(self) -> Dict[str, Any]:
-        return asdict(self)
+        result = asdict(self)
+        result["row_count_metric_name"] = "internal_row_count_agreement"
+        result["benchmark_ground_truth_used"] = False
+        return result
 
 
 def run_full_validation_pipeline(

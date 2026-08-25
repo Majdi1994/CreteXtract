@@ -46,6 +46,7 @@ from prompt_builder import (
 )
 from llm_client import (
     call_openai,
+    call_gemini_document_api,
     get_provider_for_model,
     get_default_model_for_provider,
     preflight_llm,
@@ -63,10 +64,15 @@ from row_integrity import (
     scan_rows,
     write_integrity_artifacts,
 )
-from observation_manifest import run_observation_manifest_phase, resolve_observation_plan
+from observation_manifest import (
+    run_observation_manifest_phase,
+    resolve_observation_plan,
+    resolve_extraction_mode,
+)
 from cardinality_recovery import reconcile_manifest_rows, write_cardinality_artifacts
 from evidence_graph import build_evidence_graph, write_evidence_graph
 from durability_expert import DurabilityExpert, write_expert_report
+from figure_value_recovery import recover_figure_only_targets
 
 # Provider/model overrides for the two-call flow
 ROWCOUNT_PROVIDER = os.environ.get("ROWCOUNT_PROVIDER", "gemini")
@@ -198,6 +204,7 @@ if MANIFEST_FAILURE_POLICY_ENV not in {"review", "fail"}:
     MANIFEST_FAILURE_POLICY_ENV = "review"
 ENABLE_EVIDENCE_GRAPH_ENV = os.environ.get("ENABLE_EVIDENCE_GRAPH", "1").strip().lower() in {"1", "true", "yes"}
 ENABLE_DURABILITY_EXPERT_ENV = os.environ.get("ENABLE_DURABILITY_EXPERT", "1").strip().lower() in {"1", "true", "yes"}
+ENABLE_FIGURE_VALUE_RECOVERY_ENV = os.environ.get("ENABLE_FIGURE_VALUE_RECOVERY", "1").strip().lower() in {"1", "true", "yes"}
 DURABILITY_EXPERT_PROFILE_ENV = os.environ.get("DURABILITY_EXPERT_PROFILE", "").strip()
 
 
@@ -699,6 +706,7 @@ def main():
         input_fields = resolve_input_fields(schema_fields, prompt_roles["input_fields"])
         if target_fields:
             input_fields = [field for field in input_fields if field not in target_fields]
+        extraction_mode = resolve_extraction_mode(instructions)
         preview = schema_fields[:5]
         suffix = "..." if len(schema_fields) > 5 else ""
         tlog(f"      → {len(schema_fields)} fields: {preview}{suffix}")
@@ -721,6 +729,8 @@ def main():
                     "fieldDefs": schema.get("fields", []),
                     "inputFields": input_fields,
                     "targetFields": target_fields,
+                    "extractionMode": extraction_mode["mode"],
+                    "reconstructionMethod": extraction_mode["reconstruction_method"],
                 },
                 f,
                 ensure_ascii=False,
@@ -1019,6 +1029,7 @@ def main():
             observation_plan = resolve_observation_plan(
                 row_count_result,
                 allow_grounded_count_revision=not oracle_override_used,
+                allow_figure_recovery=ENABLE_FIGURE_VALUE_RECOVERY_ENV,
             )
             candidate_observation_specs = observation_plan["candidate_specs"]
             manifest_ready = observation_plan["manifest_ready"]
@@ -1446,6 +1457,47 @@ def main():
             quality_flags.append("CARDINALITY_AMBIGUITY_REVIEW")
         if any(summary.get("missing_observation_ids", 0) for summary in source_cardinality_summaries):
             quality_flags.append("MANIFEST_OBSERVATIONS_MISSING")
+
+        figure_candidates = [
+            spec for spec in observation_specs
+            if any(
+                str(value).strip().casefold() == "figure_only"
+                for value in (spec.get("target_availability") or {}).values()
+            )
+        ]
+        if ENABLE_FIGURE_VALUE_RECOVERY_ENV and figure_candidates and target_fields:
+            try:
+                figure_model = ROWCOUNT_MODEL or get_default_model_for_provider("gemini")
+
+                def _document_call(**kwargs):
+                    return call_gemini_document_api(
+                        model=figure_model,
+                        timeout=int(os.environ.get("FIGURE_RECOVERY_TIMEOUT_SECONDS", "300")),
+                        temperature=0,
+                        **kwargs,
+                    )
+
+                entries, figure_audit = recover_figure_only_targets(
+                    pdf_path=filepath,
+                    rows=entries,
+                    observations=figure_candidates,
+                    target_fields=target_fields,
+                    document_call_fn=_document_call,
+                )
+                figure_audit_path = os.path.join(
+                    args.output_dir,
+                    "sources",
+                    f"{os.path.splitext(filename)[0]}_figure_value_recovery.json",
+                )
+                with open(figure_audit_path, "w", encoding="utf-8") as handle:
+                    json.dump(figure_audit, handle, indent=2, ensure_ascii=False)
+                if figure_audit["recovered_cells"]:
+                    quality_flags.append("FIGURE_VALUES_RECOVERED_REVIEW")
+                else:
+                    quality_flags.append("FIGURE_VALUE_RECOVERY_UNRESOLVED")
+            except Exception as exc:
+                quality_flags.append("FIGURE_VALUE_RECOVERY_FAILED")
+                print(f"      [REVIEW] Figure-value recovery failed: {exc}")
 
         # First integrity scan operates at source level before metadata and
         # warning files are written, so all corrective actions are traceable in

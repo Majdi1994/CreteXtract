@@ -38,6 +38,10 @@ class RowCountValidationReport:
             "sources_with_expected": self.sources_with_expected,
             "sources_with_mismatch": self.sources_with_mismatch,
             "row_count_accuracy": self.row_count_accuracy,
+            "metric_name": "internal_row_count_agreement",
+            "reference_source": "model_generated_pre_extraction_count",
+            "benchmark_ground_truth_used": False,
+            "interpretation": "Agreement with the model-generated planning count; not benchmark accuracy",
             "total_expected": self.total_expected,
             "total_actual": self.total_actual,
             "per_source": [asdict(s) for s in self.per_source]
@@ -129,7 +133,7 @@ def validate_row_counts(
         print(f"  Sources analyzed: {len(all_sources)}")
         print(f"  Sources with expected counts: {sources_with_expected}")
         print(f"  Sources with mismatch: {sources_with_mismatch}")
-        print(f"  Row count accuracy: {row_count_accuracy:.1%}")
+        print(f"  Internal row count agreement: {row_count_accuracy:.1%}")
         print(f"  Total expected: {total_expected}, Total actual: {total_actual}")
         
         if sources_with_mismatch > 0:

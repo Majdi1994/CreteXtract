@@ -91,7 +91,11 @@ class EnhancedValidationReport:
     table_score: float = 0.0
     
     def to_dict(self) -> Dict[str, Any]:
-        return asdict(self)
+        result = asdict(self)
+        result["row_count_metric_name"] = "internal_row_count_agreement"
+        result["row_count_reference_source"] = "model_generated_pre_extraction_count"
+        result["benchmark_ground_truth_used"] = False
+        return result
 
 
 def run_enhanced_validation(
@@ -341,7 +345,7 @@ def run_enhanced_validation(
         print(f"  Objective Grade: {objective_report.data_quality_grade}")
         print(f"  Table Score: {scoring_report.table_score:.1f}/100")
         print(f"  Grounding Score: {grounding_report.grounding_score:.1%}")
-        print(f"  Row Count Accuracy: {row_count_report.row_count_accuracy:.1%}")
+        print(f"  Internal Row Count Agreement: {row_count_report.row_count_accuracy:.1%}")
         print(f"  Rule Pass Rate: {rule_pass_rate:.1%}")
         print(f"  Total Errors: {error_report.total_errors}")
         print(f"\n  Reports saved to: {validation_dir}/")

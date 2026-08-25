@@ -205,7 +205,8 @@ class RowIntegrityTests(unittest.TestCase):
         )
         self.assertEqual(len(result.rows), 1)
         self.assertEqual(result.summary["incomplete_target_rows_quarantined"], 1)
-        self.assertEqual(result.summary["target_completeness_pct"], 100.0)
+        self.assertEqual(result.summary["target_completeness_pct"], 50.0)
+        self.assertEqual(result.summary["retained_target_completeness_pct"], 100.0)
 
 
 if __name__ == "__main__":

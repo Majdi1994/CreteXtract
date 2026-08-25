@@ -132,6 +132,51 @@ class ObservationManifest:
         }
 
 
+def resolve_extraction_mode(instructions: str) -> Dict[str, Optional[str]]:
+    """Resolve explicit workflow authority without inferring permission to fit data."""
+    mode = "source_reported"
+    method: Optional[str] = None
+    for line in (instructions or "").splitlines():
+        match = re.match(r"^\s*EXTRACTION_MODE\s*[:=]\s*(.+?)\s*$", line, re.I)
+        if match:
+            requested = match.group(1).strip().casefold().replace("-", "_")
+            if requested in {"source_reported", "profile_reconstruction"}:
+                mode = requested
+        method_match = re.match(r"^\s*RECONSTRUCTION_METHOD\s*[:=]\s*(.+?)\s*$", line, re.I)
+        if method_match:
+            method = method_match.group(1).strip() or None
+    return {"mode": mode, "reconstruction_method": method}
+
+
+def _target_availability_issues(
+    observations: Sequence[ObservationSpec],
+    target_fields: Optional[Sequence[str]],
+    extraction_mode: str,
+    reconstruction_method: Optional[str],
+) -> List[str]:
+    """Identify target claims that the active workflow cannot recover numerically."""
+    issues: List[str] = []
+    targets = [str(field).strip().casefold() for field in (target_fields or []) if str(field).strip()]
+    for observation in observations:
+        availability = {
+            str(key).strip().casefold(): str(value).strip().casefold()
+            for key, value in (observation.target_availability or {}).items()
+        }
+        for target in targets:
+            status = availability.get(target)
+            if not status:
+                issues.append(f"TARGET_AVAILABILITY_MISSING:{observation.observation_id}:{target}")
+            elif status in {"missing", "uncertain"}:
+                issues.append(f"TARGET_NOT_NUMERICALLY_AVAILABLE:{observation.observation_id}:{target}:{status}")
+            elif status == "figure_only":
+                issues.append(f"FIGURE_VALUE_RECOVERY_REQUIRED:{observation.observation_id}:{target}")
+            elif status == "derived" and extraction_mode != "profile_reconstruction":
+                issues.append(f"DERIVED_TARGET_NOT_ALLOWED:{observation.observation_id}:{target}")
+    if extraction_mode == "profile_reconstruction" and not reconstruction_method:
+        issues.append("RECONSTRUCTION_METHOD_MISSING")
+    return issues
+
+
 def _clean_text(value: Any) -> str:
     return " ".join(str(value or "").strip().split())
 
@@ -344,6 +389,9 @@ def parse_observation_manifest(
     source_chars: Optional[int] = None,
     chars_analyzed: Optional[int] = None,
     response_truncated: bool = False,
+    target_fields: Optional[Sequence[str]] = None,
+    extraction_mode: str = "source_reported",
+    reconstruction_method: Optional[str] = None,
 ) -> ObservationManifest:
     parsed = _parse_json_object(response_text)
     raw_observations = parsed.get("observations") or parsed.get("rows") or []
@@ -395,6 +443,9 @@ def parse_observation_manifest(
         )
 
     _assign_stable_ids(observations)
+    issues.extend(_target_availability_issues(
+        observations, target_fields, extraction_mode, reconstruction_method
+    ))
     signatures: Dict[str, List[str]] = {}
     for observation in observations:
         if not observation.descriptor:
@@ -426,6 +477,9 @@ def parse_observation_manifest(
         "UNVERIFIED_EVIDENCE:", "MANIFEST_COUNT_MISMATCH:",
         "REPEATED_MANIFEST_SIGNATURE:", "SOURCE_COVERAGE_INCOMPLETE",
         "MANIFEST_RESPONSE_TRUNCATED", "MISSING_ROW_DEFINITION",
+        "TARGET_AVAILABILITY_MISSING:", "TARGET_NOT_NUMERICALLY_AVAILABLE:",
+        "FIGURE_VALUE_RECOVERY_REQUIRED:", "DERIVED_TARGET_NOT_ALLOWED:",
+        "RECONSTRUCTION_METHOD_MISSING",
     )
     blocking = any(issue.startswith(blocking_prefixes) for issue in issues)
     status = "accepted" if requested_status == "accepted" and not blocking else "partial"
@@ -512,7 +566,14 @@ def build_observation_manifest_prompt(
     )
     prior = list(prior_observations or [])
     end = len(pdf_text) if segment_end is None else int(segment_end)
-    return f"""LOCKED SCHEMA FIELDS:
+    mode = resolve_extraction_mode(instructions)
+    return f"""EXTRACTION MODE:
+{mode['mode']}
+
+RECONSTRUCTION METHOD:
+{mode['reconstruction_method'] or '(none authorized)'}
+
+LOCKED SCHEMA FIELDS:
 {json.dumps(fields, ensure_ascii=False)}
 
 DECLARED TARGET FIELDS:
@@ -546,6 +607,8 @@ CARDINALITY RULES:
 8. When target fields are declared, include an observation only when every declared target is source-supported for that same observation identity.
 9. Ancillary measurements, expected ages, and conditions with a missing or uncertain declared target remain review candidates and must not enter the extraction manifest.
 10. For each declared target, state reported, figure_only, derived, missing, or uncertain in target_availability. Do not omit a declared target key.
+11. figure_only identifies a review candidate; it does not assert that a numeric value has been recovered.
+12. derived targets require profile_reconstruction mode and an explicit reconstruction method.
 
 OUTPUT JSON:
 {{
@@ -595,6 +658,7 @@ def resolve_observation_plan(
     row_count_result: Any,
     *,
     allow_grounded_count_revision: bool = True,
+    allow_figure_recovery: bool = False,
 ) -> Dict[str, Any]:
     """Choose a controlled manifest plan without allowing partial shrinkage."""
     if not row_count_result or row_count_result.winner_count <= 0:
@@ -626,6 +690,10 @@ def resolve_observation_plan(
     # noticed every eligible observation in that text.
     upward_revision = manifest_count > total_rows
     manifest_issues = list(getattr(row_count_result, "manifest_issues", None) or [])
+    figure_recovery_issues = [
+        issue for issue in manifest_issues
+        if issue.startswith("FIGURE_VALUE_RECOVERY_REQUIRED:")
+    ]
     count_mismatch_reported = any(
         issue.startswith("MANIFEST_COUNT_MISMATCH:") for issue in manifest_issues
     )
@@ -635,6 +703,9 @@ def resolve_observation_plan(
         "MANIFEST_PAGE_FAILED:", "MANIFEST_PAGINATION_STALLED:",
         "MANIFEST_MAX_PAGES_REACHED:", "SOURCE_COVERAGE_INCOMPLETE",
         "MANIFEST_RESPONSE_TRUNCATED", "MISSING_ROW_DEFINITION",
+        "TARGET_AVAILABILITY_MISSING:", "TARGET_NOT_NUMERICALLY_AVAILABLE:",
+        "DERIVED_TARGET_NOT_ALLOWED:",
+        "RECONSTRUCTION_METHOD_MISSING",
     )
     has_disallowed_manifest_issue = any(
         issue.startswith(disallowed_issue_prefixes) for issue in manifest_issues
@@ -642,6 +713,12 @@ def resolve_observation_plan(
     manifest_status = str(getattr(row_count_result, "manifest_status", "") or "")
     status_allows_control = bool(
         manifest_status == "accepted"
+        or (
+            manifest_status == "partial"
+            and allow_figure_recovery
+            and bool(figure_recovery_issues)
+            and len(figure_recovery_issues) == len(manifest_issues)
+        )
         or (
             manifest_status == "partial"
             and allow_grounded_count_revision
@@ -692,6 +769,7 @@ def run_observation_manifest_phase(
     )
     page_size = max(1, int(os.environ.get("OBSERVATION_MANIFEST_PAGE_SIZE", DEFAULT_MANIFEST_PAGE_SIZE)))
     max_pages = max(1, int(os.environ.get("OBSERVATION_MANIFEST_MAX_PAGES", DEFAULT_MANIFEST_MAX_PAGES)))
+    mode = resolve_extraction_mode(instructions)
     segments = segment_source_content(pdf_text, window_chars, overlap_chars)
     if not segments:
         return ObservationManifest(
@@ -753,6 +831,9 @@ def run_observation_manifest_phase(
                         response_text, expected_count=expected_count, source_text=segment["text"],
                         require_verified_evidence=True, coverage_complete=False,
                         source_chars=len(pdf_text), chars_analyzed=len(segment["text"]),
+                        target_fields=target_fields,
+                        extraction_mode=str(mode["mode"]),
+                        reconstruction_method=mode["reconstruction_method"],
                     )
                     raw_responses.append(response_text)
                     if candidate.row_definition:
@@ -847,6 +928,12 @@ def run_observation_manifest_phase(
 
     observations = [observation for _, observation in collected]
     _assign_stable_ids(observations)
+    issues.extend(_target_availability_issues(
+        observations,
+        target_fields,
+        str(mode["mode"]),
+        mode["reconstruction_method"],
+    ))
     signatures: Dict[str, List[str]] = {}
     for observation in observations:
         signatures.setdefault(_signature(observation), []).append(observation.observation_id)
@@ -872,6 +959,9 @@ def run_observation_manifest_phase(
         "MANIFEST_PAGE_FAILED:",
         "MANIFEST_PAGINATION_STALLED:", "MANIFEST_MAX_PAGES_REACHED:",
         "SOURCE_COVERAGE_INCOMPLETE", "MANIFEST_RESPONSE_TRUNCATED",
+        "TARGET_AVAILABILITY_MISSING:", "TARGET_NOT_NUMERICALLY_AVAILABLE:",
+        "FIGURE_VALUE_RECOVERY_REQUIRED:", "DERIVED_TARGET_NOT_ALLOWED:",
+        "RECONSTRUCTION_METHOD_MISSING",
     )
     status = "partial" if any(issue.startswith(blocking_prefixes) for issue in issues) else "accepted"
     chars_analyzed = 0

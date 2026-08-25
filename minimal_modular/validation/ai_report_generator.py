@@ -86,7 +86,7 @@ def build_ai_report_prompt(
 ## VALIDATION METRICS
 - Rule-based validation pass rate: {validation_pass_rate:.1%}
 - Source grounding score: {grounding_score:.1%} (% of values found in source PDFs)
-- Row count accuracy: {row_count_accuracy:.1%} (% of sources with correct row count)
+- Internal row count agreement: {row_count_accuracy:.1%} (% of sources matching the model-generated planning count; this is not benchmark accuracy)
 - Average column coverage: {avg_coverage:.1%}
 - Average outlier rate: {avg_outlier_rate:.1%}
 
@@ -289,10 +289,9 @@ def generate_ai_report(
             print("=" * 80)
         
         base_score = int(
-            validation_pass_rate * 30 +
-            grounding_score * 25 +
-            avg_coverage * 20 +
-            row_count_accuracy * 15 +
+            validation_pass_rate * 35 +
+            grounding_score * 30 +
+            avg_coverage * 25 +
             (1 - avg_outlier_rate) * 10
         )
         
@@ -300,7 +299,7 @@ def generate_ai_report(
             overall_quality_score=min(100, max(0, base_score)),
             data_completeness=f"{avg_coverage:.0%}",
             grounding_confidence=f"{grounding_score:.0%}",
-            row_count_accuracy=f"{row_count_accuracy:.0%}",
+            row_count_accuracy=f"{row_count_accuracy:.0%} internal agreement; not benchmarked",
             issues=[],
             recommendations=["AI analysis unavailable - review validation results manually"],
             summary=f"Automated quality score: {base_score}/100. Manual review recommended."

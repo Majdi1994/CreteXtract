@@ -7,7 +7,11 @@ import unittest
 
 import pandas as pd
 
-from observation_manifest import build_observation_manifest_prompt
+from observation_manifest import (
+    build_observation_manifest_prompt,
+    parse_observation_manifest,
+    resolve_extraction_mode,
+)
 from row_counter import build_row_counting_prompt, extract_counting_rules
 from row_integrity import parse_schema_role_directives, scan_rows
 # Load the validation modules without executing validation/__init__.py, whose
@@ -88,6 +92,30 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertIn("include an observation only when every declared target", prompt)
         self.assertIn("must not enter the extraction manifest", prompt)
 
+    def test_source_reported_mode_is_default_and_reconstruction_is_explicit(self):
+        self.assertEqual(resolve_extraction_mode("Extract rows.")["mode"], "source_reported")
+        resolved = resolve_extraction_mode(
+            "EXTRACTION_MODE: profile_reconstruction\n"
+            "RECONSTRUCTION_METHOD: bounded least-squares Fick fit"
+        )
+        self.assertEqual(resolved["mode"], "profile_reconstruction")
+        self.assertIn("least-squares", resolved["reconstruction_method"])
+
+    def test_figure_only_targets_require_a_separate_recovery_stage(self):
+        response = '{"status":"accepted","row_definition":"one profile","observations":[' \
+            '{"descriptor":"M1","evidence":{"kind":"figure","locator":"Figure 3"},' \
+            '"target_availability":{"cs":"figure_only","d":"figure_only"}}]}'
+        manifest = parse_observation_manifest(
+            response,
+            expected_count=1,
+            target_fields=["cs", "d"],
+        )
+        self.assertEqual(manifest.status, "partial")
+        self.assertEqual(
+            sum(issue.startswith("FIGURE_VALUE_RECOVERY_REQUIRED:") for issue in manifest.issues),
+            2,
+        )
+
     def test_complete_target_gate_quarantines_missing_pairs(self):
         rows = [
             {"zone": 1, "cs": 0.5, "d": 3.3e-12, "__source": "15.pdf"},
@@ -102,6 +130,7 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertEqual(len(result.rows), 1)
         self.assertEqual(result.summary["incomplete_target_rows_quarantined"], 1)
         self.assertEqual(result.summary["canonical_target_fields"], ["cs", "d"])
+        self.assertEqual(result.summary["target_completeness_pct"], 50.0)
 
     def test_python_expressions_are_acceptance_conditions(self):
         config = ValidationConfig(
@@ -128,4 +157,3 @@ class TargetAwareRegressionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

@@ -377,15 +377,24 @@ def scan_rows(
     complete_target_rows = None
     rows_missing_required_targets = None
     target_completeness_pct = None
+    retained_target_completeness_pct = None
     if resolved_target_fields:
         complete_target_rows = sum(
+            1
+            for row in rows
+            if all(not _is_missing(row.get(field)) for field in resolved_target_fields)
+        )
+        rows_missing_required_targets = len(rows) - complete_target_rows
+        target_completeness_pct = (
+            round(100.0 * complete_target_rows / len(rows), 2) if rows else None
+        )
+        retained_complete = sum(
             1
             for row in kept_rows
             if all(not _is_missing(row.get(field)) for field in resolved_target_fields)
         )
-        rows_missing_required_targets = len(kept_rows) - complete_target_rows
-        target_completeness_pct = (
-            round(100.0 * complete_target_rows / len(kept_rows), 2) if kept_rows else 100.0
+        retained_target_completeness_pct = (
+            round(100.0 * retained_complete / len(kept_rows), 2) if kept_rows else None
         )
 
     summary = {
@@ -406,6 +415,8 @@ def scan_rows(
         "complete_target_rows": complete_target_rows,
         "rows_missing_required_targets": rows_missing_required_targets,
         "target_completeness_pct": target_completeness_pct,
+        "target_completeness_denominator": "rows_before_quarantine",
+        "retained_target_completeness_pct": retained_target_completeness_pct,
         "require_complete_targets": require_complete_targets,
         "remove_exact_duplicates": bool(remove_exact_duplicates),
         "policy": (
