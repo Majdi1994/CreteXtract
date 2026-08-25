@@ -7628,8 +7628,10 @@ def export_run_zip(run_id):
     zip_buffer.seek(0)
     
     # Save ZIP to exports folder
+    from run_artifacts import export_status_suffix
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    filename = f"{run_name}_{timestamp}_complete.zip"
+    status_suffix = export_status_suffix(run_data.get("status"))
+    filename = f"{run_name}_{timestamp}_{status_suffix}.zip"
     filepath = os.path.join(EXPORTS_FOLDER, filename)
     
     with open(filepath, 'wb') as f:
