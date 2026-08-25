@@ -542,8 +542,10 @@ CARDINALITY RULES:
 4. Do not merge observations because their mixture-design fields are equal.
 5. Do not invent placeholder observations.
 6. Identify values reported only in figures as figure evidence. Do not digitize them in this phase.
-7. Every observation requires a locator that can be found in the supplied source text.
-8. Keep descriptors and locators compact so the JSON response is not truncated.
+7. Every observation requires a source locator such as a table and row, figure and series, page and paragraph, or supplementary-file location.
+8. When target fields are declared, include an observation only when every declared target is source-supported for that same observation identity.
+9. Ancillary measurements, expected ages, and conditions with a missing or uncertain declared target remain review candidates and must not enter the extraction manifest.
+10. For each declared target, state reported, figure_only, derived, missing, or uncertain in target_availability. Do not omit a declared target key.
 
 OUTPUT JSON:
 {{

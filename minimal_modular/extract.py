@@ -695,8 +695,10 @@ def main():
         schema = infer_schema_from_excel(args.excel, instructions=instructions or "", use_cache=use_cache)
         schema_fields = [f["name"] for f in schema.get("fields", [])]
         prompt_roles = parse_schema_role_directives(instructions, schema_fields)
-        input_fields = resolve_input_fields(schema_fields, prompt_roles["input_fields"])
         target_fields = resolve_target_fields(schema_fields, prompt_roles["target_fields"])
+        input_fields = resolve_input_fields(schema_fields, prompt_roles["input_fields"])
+        if target_fields:
+            input_fields = [field for field in input_fields if field not in target_fields]
         preview = schema_fields[:5]
         suffix = "..." if len(schema_fields) > 5 else ""
         tlog(f"      → {len(schema_fields)} fields: {preview}{suffix}")

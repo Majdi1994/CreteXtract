@@ -158,6 +158,36 @@ def parse_schema_role_directives(instructions: str, schema_fields: Sequence[str]
             requested = [value.strip() for value in raw_value.split(",") if value.strip()]
         key = "input_fields" if role.casefold() == "input" else "target_fields"
         declared[key] = _resolve_fields(requested, schema_fields)
+
+    # Accept a prose declaration only when it is structurally explicit: a line
+    # naming a target set or target pair followed immediately by bullet or
+    # numbered field definitions. Every candidate must resolve to a locked
+    # schema field.
+    if not declared["target_fields"]:
+        lines = (instructions or "").splitlines()
+        requested_targets: List[str] = []
+        collecting = False
+        for line in lines:
+            normalized_line = " ".join(line.strip().casefold().split())
+            if "target pair" in normalized_line or "target fields" in normalized_line or "target set" in normalized_line:
+                collecting = True
+                continue
+            if not collecting:
+                continue
+            stripped = line.strip()
+            if not stripped:
+                if requested_targets:
+                    break
+                continue
+            match = re.match(r"^(?:[•*\-]|\d+[.)])\s*([^:;]+)\s*[:;]", stripped)
+            if not match:
+                if requested_targets:
+                    break
+                continue
+            candidate = match.group(1).strip()
+            if _resolve_fields([candidate], schema_fields):
+                requested_targets.append(candidate)
+        declared["target_fields"] = _resolve_fields(requested_targets, schema_fields)
     return declared
 
 
