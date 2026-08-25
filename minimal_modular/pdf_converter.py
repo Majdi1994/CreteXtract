@@ -30,6 +30,23 @@ def _convert_with_pdftotext(pdf_path: str, timeout_seconds: int = 120) -> str:
     return completed.stdout
 
 
+def _convert_with_pymupdf(pdf_path: str) -> str:
+    """Extract page text through the application's supported PyMuPDF backend."""
+    import fitz
+
+    with fitz.open(pdf_path) as document:
+        pages = [page.get_text("text", sort=True) for page in document]
+    return "\n\f\n".join(pages)
+
+
+def _convert_with_pypdf(pdf_path: str) -> str:
+    """Provide a final pure-Python text-layer fallback."""
+    from pypdf import PdfReader
+
+    reader = PdfReader(pdf_path)
+    return "\n\f\n".join((page.extract_text() or "") for page in reader.pages)
+
+
 def _convert_with_surya(pdf_path: str):
     """Load the optional network client only when the Surya route is attempted."""
     from datalab_sdk import DatalabClient
@@ -67,17 +84,29 @@ def convert_pdf_to_text(pdf_path: str, use_cache: bool = True) -> str:
             errors.append(f"Surya attempt {attempt} failed: {exc}")
 
     if not content or len(content.strip()) < 100:
-        try:
-            content = _convert_with_pdftotext(
-                pdf_path,
-                timeout_seconds=int(os.environ.get("PDFTOTEXT_TIMEOUT_SECONDS", "120")),
-            )
-            if not content or len(content.strip()) < 100:
-                raise RuntimeError("pdftotext returned insufficient text")
-            print("      → Surya unavailable; local pdftotext fallback succeeded", flush=True)
-        except Exception as exc:
-            errors.append(f"pdftotext fallback failed: {exc}")
-            raise RuntimeError("; ".join(errors)) from exc
+        local_routes = (
+            (
+                "pdftotext",
+                lambda: _convert_with_pdftotext(
+                    pdf_path,
+                    timeout_seconds=int(os.environ.get("PDFTOTEXT_TIMEOUT_SECONDS", "120")),
+                ),
+            ),
+            ("PyMuPDF", lambda: _convert_with_pymupdf(pdf_path)),
+            ("pypdf", lambda: _convert_with_pypdf(pdf_path)),
+        )
+        for route_name, route in local_routes:
+            try:
+                candidate = route()
+                if not candidate or len(candidate.strip()) < 100:
+                    raise RuntimeError(f"{route_name} returned insufficient text")
+                content = candidate
+                print(f"      → Surya unavailable; local {route_name} fallback succeeded", flush=True)
+                break
+            except Exception as exc:
+                errors.append(f"{route_name} fallback failed: {exc}")
+        if not content or len(content.strip()) < 100:
+            raise RuntimeError("; ".join(errors))
     
     # Cache the result
     if use_cache and content:
