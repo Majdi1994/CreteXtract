@@ -7,6 +7,7 @@ from scipy.special import erfc
 from profile_reconstruction import (
     calibrated_profile_points,
     fit_fick_profile,
+    fit_fick_profile_fixed_cs,
     fit_digitization_sensitivity,
     parse_reconstruction_method,
     reconstruct_profile_targets,
@@ -18,6 +19,17 @@ CALIBRATED_METHOD = METHOD + "; digitization=calibrated_coordinates; coordinate_
 
 
 class ProfileReconstructionTests(unittest.TestCase):
+    def test_fixed_reported_cs_recovers_d_without_overwriting_cs(self):
+        cs, d, age = 0.62, 2.4e-12, 5.0
+        depth = np.array([0, 5, 10, 15, 20, 30], dtype=float)
+        chloride = cs * erfc((depth / 1000) / (2 * np.sqrt(d * age * 365 * 24 * 3600)))
+        fit = fit_fick_profile_fixed_cs(
+            depth, chloride, age, fixed_cs=cs, c0=0, convection_zone_mm=0, min_points=4,
+        )
+        self.assertTrue(math.isclose(fit["cs"], cs, rel_tol=1e-12))
+        self.assertTrue(math.isclose(fit["d"], d, rel_tol=1e-5))
+        self.assertEqual(fit["fit_strategy"], "conditional_d_fixed_reported_cs")
+
     def test_calibrated_coordinates_convert_to_physical_values(self):
         profile = {
             "axis_calibration": {
@@ -88,6 +100,41 @@ class ProfileReconstructionTests(unittest.TestCase):
         point_audit = result[0]["__profile_reconstruction"]["calibrated_points"]
         self.assertEqual(len(point_audit), 6)
         self.assertTrue(all("retained_for_fit" in point for point in point_audit))
+
+    def test_calibrated_mode_prefers_same_profile_reported_cs(self):
+        rows = [{"Cs": 0.62, "D": None, "__observation_id": "obs1"}]
+        observations = [{"id": "obs1", "target_availability": {"Cs": "reported", "D": "derived"}}]
+        d, age = 2.4e-12, 5.0
+        depths = np.array([0, 5, 10, 15, 20, 30], dtype=float)
+        chlorides = 0.62 * erfc((depths / 1000) / (2 * np.sqrt(d * age * 365 * 24 * 3600)))
+        profile = {
+            "observation_id": "obs1", "age_years": age, "status": "digitized",
+            "calibrated_segments": [{
+                "axis_calibration": {
+                    "plot_bounds": {"left": 100, "right": 600, "top": 200, "bottom": 700},
+                    "x_axis": {"min": 0, "max": 50, "scale": "linear", "to_mm": 1},
+                    "y_axis": {"min": 0, "max": 1, "scale": "linear"},
+                },
+                "coordinate_points": [
+                    {"u": 100 + depth / 50 * 500, "v": 200 + (1 - chloride) * 500}
+                    for depth, chloride in zip(depths, chlorides)
+                ],
+            }],
+        }
+
+        def fake_call(**kwargs):
+            import json
+            return {"choices": [{"message": {"content": json.dumps({"profiles": [profile]})}}]}
+
+        result, audit = reconstruct_profile_targets(
+            "x.pdf", rows, observations, ["Cs", "D"], CALIBRATED_METHOD, fake_call,
+        )
+        self.assertEqual(result[0]["Cs"], 0.62)
+        self.assertEqual(audit["successful_profiles"], 1)
+        self.assertEqual(
+            result[0]["__profile_reconstruction"]["fit_strategy"],
+            "conditional_d_fixed_reported_cs",
+        )
 
     def test_requires_all_method_assumptions(self):
         with self.assertRaises(ValueError):

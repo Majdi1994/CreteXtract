@@ -78,6 +78,7 @@ def parse_reconstruction_method(method: Optional[str]) -> Dict[str, Any]:
         "digitization": values.get("digitization", "reported_coordinates").casefold(),
         "coordinate_uncertainty": float(values.get("coordinate_uncertainty", "2")),
         "max_d_relative_span": float(values.get("max_d_relative_span", "1")),
+        "prefer_reported_cs": values.get("prefer_reported_cs", "true").casefold() in {"1", "true", "yes"},
     }
     if config["convection_zone_mm"] < 0 or config["min_points"] < 4:
         raise ValueError("convection_zone_mm must be nonnegative and min_points must be at least 4")
@@ -92,9 +93,8 @@ def parse_reconstruction_method(method: Optional[str]) -> Dict[str, Any]:
     return config
 
 
-def calibrated_profile_points(profile: Mapping[str, Any]) -> Tuple[List[float], List[float]]:
-    """Convert auditable normalized plot coordinates to physical axis values."""
-    calibration = profile.get("axis_calibration") or {}
+def _calibrated_segment_points(segment: Mapping[str, Any]) -> Tuple[List[float], List[float]]:
+    calibration = segment.get("axis_calibration") or {}
     plot = calibration.get("plot_bounds") or {}
     x_axis = calibration.get("x_axis") or {}
     y_axis = calibration.get("y_axis") or {}
@@ -117,7 +117,7 @@ def calibrated_profile_points(profile: Mapping[str, Any]) -> Tuple[List[float], 
     y_min, y_max = float(y_axis["min"]), float(y_axis["max"])
     if not x_max > x_min or not y_max > y_min:
         raise ValueError("Invalid calibrated axis limits")
-    points = profile.get("coordinate_points") or []
+    points = segment.get("coordinate_points") or []
     depths, chlorides = [], []
     for point in points:
         u, v = float(point["u"]), float(point["v"])
@@ -130,38 +130,72 @@ def calibrated_profile_points(profile: Mapping[str, Any]) -> Tuple[List[float], 
     return depths, chlorides
 
 
+def calibrated_profile_points(profile: Mapping[str, Any]) -> Tuple[List[float], List[float]]:
+    """Convert one or more calibrated figure panels to physical axis values."""
+    segments = profile.get("calibrated_segments")
+    if not isinstance(segments, list) or not segments:
+        segments = [profile]
+    combined: List[Tuple[float, float]] = []
+    for segment in segments:
+        if not isinstance(segment, Mapping):
+            continue
+        depths, chlorides = _calibrated_segment_points(segment)
+        combined.extend(zip(depths, chlorides))
+    if not combined:
+        return [], []
+    # The prompt assigns non-overlapping depth ranges to zoomed and full-profile
+    # panels. Retain the first coordinate when rounding reveals a duplicate.
+    unique: Dict[float, Tuple[float, float]] = {}
+    for depth, chloride in combined:
+        unique.setdefault(round(depth, 6), (depth, chloride))
+    ordered = [unique[key] for key in sorted(unique)]
+    return [item[0] for item in ordered], [item[1] for item in ordered]
+
+
 def fit_digitization_sensitivity(
     profile: Mapping[str, Any],
     age_years: float,
     config: Mapping[str, Any],
+    fixed_cs: Optional[float] = None,
 ) -> Dict[str, Any]:
     """Quantify parameter stability under deterministic coordinate perturbations."""
-    calibration = profile.get("axis_calibration") or {}
-    plot = calibration.get("plot_bounds") or {}
-    base_points = profile.get("coordinate_points") or []
     uncertainty = float(profile.get("coordinate_uncertainty") or config["coordinate_uncertainty"])
     fits = []
     # Alternating offsets probe point-location sensitivity without changing the axis calibration.
     patterns = ((0, 0), (-1, 0), (1, 0), (0, -1), (0, 1), (-1, -1), (1, 1))
     for x_sign, y_sign in patterns:
         perturbed = dict(profile)
-        coordinates = []
-        for index, point in enumerate(base_points):
-            alternating = -1 if index % 2 else 1
-            u = float(point["u"]) + x_sign * uncertainty * alternating
-            v = float(point["v"]) + y_sign * uncertainty * alternating
-            u = min(float(plot["right"]), max(float(plot["left"]), u))
-            v = min(float(plot["bottom"]), max(float(plot["top"]), v))
-            coordinates.append({**point, "u": u, "v": v})
-        perturbed["coordinate_points"] = coordinates
+        source_segments = profile.get("calibrated_segments")
+        if not isinstance(source_segments, list) or not source_segments:
+            source_segments = [profile]
+        perturbed_segments = []
+        point_index = 0
+        for source_segment in source_segments:
+            segment = dict(source_segment)
+            plot = (segment.get("axis_calibration") or {}).get("plot_bounds") or {}
+            coordinates = []
+            for point in segment.get("coordinate_points") or []:
+                alternating = -1 if point_index % 2 else 1
+                point_index += 1
+                u = float(point["u"]) + x_sign * uncertainty * alternating
+                v = float(point["v"]) + y_sign * uncertainty * alternating
+                u = min(float(plot["right"]), max(float(plot["left"]), u))
+                v = min(float(plot["bottom"]), max(float(plot["top"]), v))
+                coordinates.append({**point, "u": u, "v": v})
+            segment["coordinate_points"] = coordinates
+            perturbed_segments.append(segment)
+        perturbed["calibrated_segments"] = perturbed_segments
         depths, chlorides = calibrated_profile_points(perturbed)
         try:
-            fits.append(fit_fick_profile(
-                depths, chlorides, age_years,
-                c0=config["c0"],
-                convection_zone_mm=config["convection_zone_mm"],
-                min_points=config["min_points"],
-            ))
+            fit_function = fit_fick_profile_fixed_cs if fixed_cs is not None else fit_fick_profile
+            fit_kwargs = {
+                "c0": config["c0"],
+                "convection_zone_mm": config["convection_zone_mm"],
+                "min_points": config["min_points"],
+            }
+            if fixed_cs is not None:
+                fit_kwargs["fixed_cs"] = fixed_cs
+            fits.append(fit_function(depths, chlorides, age_years, **fit_kwargs))
         except ValueError:
             continue
     if not fits:
@@ -257,6 +291,74 @@ def fit_fick_profile(
     }
 
 
+def fit_fick_profile_fixed_cs(
+    depths_mm: Sequence[float],
+    chlorides: Sequence[float],
+    age_years: float,
+    *,
+    fixed_cs: float,
+    c0: float,
+    convection_zone_mm: float,
+    min_points: int,
+) -> Dict[str, Any]:
+    """Fit only D when an independent same-profile Cs value is available."""
+    x = np.asarray(depths_mm, dtype=float)
+    y = np.asarray(chlorides, dtype=float)
+    valid = np.isfinite(x) & np.isfinite(y) & (x >= float(convection_zone_mm))
+    x, y = x[valid], y[valid]
+    if x.size < int(min_points) or np.unique(x).size < int(min_points):
+        raise ValueError("Insufficient distinct profile points after convection-zone exclusion")
+    if not math.isfinite(float(age_years)) or float(age_years) <= 0:
+        raise ValueError("Exposure age must be positive")
+    if not math.isfinite(float(fixed_cs)) or float(fixed_cs) <= float(c0):
+        raise ValueError("Reported Cs must be numeric and greater than C0")
+    order = np.argsort(x)
+    x_m, y = x[order] / 1000.0, y[order]
+    t_s = float(age_years) * SECONDS_PER_YEAR
+
+    def residual(parameters: np.ndarray) -> np.ndarray:
+        d_value = 10.0 ** float(parameters[0])
+        predicted = float(c0) + (float(fixed_cs) - float(c0)) * erfc(
+            x_m / (2.0 * np.sqrt(d_value * t_s))
+        )
+        return predicted - y
+
+    result = least_squares(residual, x0=np.array([-12.0]), bounds=(-16.0, -8.0), method="trf")
+    if not result.success:
+        raise ValueError(f"Profile fit failed: {result.message}")
+    d_value = 10.0 ** float(result.x[0])
+    errors = residual(result.x)
+    sse = float(np.sum(errors ** 2))
+    sst = float(np.sum((y - float(np.mean(y))) ** 2))
+    r2 = None if sst <= 0 else 1.0 - sse / sst
+    dof = int(x.size) - 1
+    d_se = d_ci95 = None
+    if dof > 0:
+        try:
+            variance = float(np.linalg.inv(result.jac.T @ result.jac)[0, 0]) * (sse / dof)
+            log10_d_se = math.sqrt(max(0.0, variance))
+            d_se = math.log(10.0) * d_value * log10_d_se
+            d_ci95 = [max(0.0, d_value - 1.96 * d_se), d_value + 1.96 * d_se]
+        except np.linalg.LinAlgError:
+            pass
+    return {
+        "cs": float(fixed_cs),
+        "d": d_value,
+        "n_points": int(x.size),
+        "rmse": math.sqrt(sse / x.size),
+        "r2": r2,
+        "cs_standard_error": None,
+        "d_standard_error": d_se,
+        "cs_ci95": None,
+        "d_ci95": d_ci95,
+        "depth_min_mm": float(np.min(x)),
+        "depth_max_mm": float(np.max(x)),
+        "converged": True,
+        "fit_strategy": "conditional_d_fixed_reported_cs",
+        "cs_source": "same_profile_reported",
+    }
+
+
 def build_profile_digitization_prompt(
     observations: Sequence[Mapping[str, Any]],
     rows: Sequence[Mapping[str, Any]],
@@ -278,17 +380,20 @@ def build_profile_digitization_prompt(
             "current_row": row_by_id.get(observation_id, {}),
         })
     if method_config.get("digitization") == "calibrated_coordinates":
-        digitization_contract = """"axis_calibration":{"coordinate_system":"normalized_0_1000",
+        digitization_contract = """"calibrated_segments":[{"figure":"Figure label","page":number_or_null,
+"depth_selection":"explicit non-overlapping physical depth interval",
+"axis_calibration":{"coordinate_system":"normalized_0_1000",
 "plot_bounds":{"left":number,"right":number,"top":number,"bottom":number},
 "x_axis":{"min":number,"max":number,"scale":"linear","unit":"cm|mm","to_mm":number},
 "y_axis":{"min":number,"max":number,"scale":"linear","unit":"chloride unit"}},
-"coordinate_points":[{"u":number,"v":number,"marker":"visible marker description"}]"""
+"coordinate_points":[{"u":number,"v":number,"marker":"visible marker description"}]}]"""
         digitization_rules = """2. Use a normalized 0 to 1000 coordinate system over the complete rendered page.
 3. Calibrate each panel from the visible plot rectangle and labelled axis limits.
 4. Return measured marker centres as u,v coordinates. Exclude fitted curves and error-bar caps.
 5. State the exact marker, colour, line style, mixture, surface, and age used to identify the series.
 6. Return unreadable when plot bounds, axes, units, series identity, or marker centres are ambiguous.
-7. Do not return estimated physical point values. Do not fit Cs or D and do not interpolate points."""
+7. When the same profile appears in a zoomed near-surface panel and a full-depth panel, use the zoomed panel for retained points through 10 mm and the full-depth panel for points above 10 mm. Declare non-overlapping depth_selection intervals and avoid duplicate markers.
+8. Do not return estimated physical point values. Do not fit Cs or D and do not interpolate points."""
     else:
         digitization_contract = '"points":[{"depth":number,"chloride":number}]'
         digitization_rules = """2. Return measured markers only and preserve the plotted precision.
@@ -390,9 +495,17 @@ def reconstruct_profile_targets(
         if profile and str(profile.get("status") or "").casefold() == "digitized":
             try:
                 if config["digitization"] == "calibrated_coordinates":
+                    reported_cs = None
+                    if config["prefer_reported_cs"] and row.get(cs_field) not in (None, "", "Missing"):
+                        try:
+                            reported_cs = float(row[cs_field])
+                        except (TypeError, ValueError):
+                            reported_cs = None
                     fit = fit_digitization_sensitivity(
-                        profile, float(profile.get("age_years")), config,
+                        profile, float(profile.get("age_years")), config, fixed_cs=reported_cs,
                     )
+                    fit.setdefault("fit_strategy", "joint_cs_d")
+                    fit.setdefault("cs_source", "profile_fit")
                     calibrated_depths, calibrated_chlorides = calibrated_profile_points(profile)
                     fit["calibrated_points"] = [
                         {
