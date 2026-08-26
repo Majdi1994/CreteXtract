@@ -97,8 +97,21 @@ def _source_locators(spec: Mapping[str, Any]) -> List[Dict[str, Any]]:
     return locators
 
 
-def _provenance_route(row: Optional[Mapping[str, Any]], kinds: Sequence[str], availability: str) -> str:
-    provenance = _normalized((row or {}).get("__provenance_class"))
+def _provenance_route(
+    row: Optional[Mapping[str, Any]],
+    kinds: Sequence[str],
+    availability: str,
+    target: Optional[str] = None,
+) -> str:
+    target_provenance = (row or {}).get("__target_provenance")
+    provenance = ""
+    if isinstance(target_provenance, Mapping) and target is not None:
+        for field, value in target_provenance.items():
+            if _normalized(field) == _normalized(target):
+                provenance = _normalized(value)
+                break
+    if not provenance:
+        provenance = _normalized((row or {}).get("__provenance_class"))
     if provenance in {"external_supplement", "supplementary_reported"}:
         return ROUTE_SUPPLEMENTARY_REPORTED
     if provenance in {"direct_table", "table_reported"}:
@@ -144,6 +157,11 @@ def discover_supplementary_sources(source_text: str) -> List[Dict[str, Any]]:
         urls = [value.rstrip(".,;:)") for value in _URL_RE.findall(excerpt)]
         raw_files = [value.rstrip(".,;:)") for value in _FILE_RE.findall(excerpt)]
         files = [re.split(r"[/\\]", value)[-1] for value in raw_files]
+        # A generic adjective or an unlinked phrase such as "supplementary
+        # cementing materials" is not a retrievable source.  Only references
+        # that give the user a DOI, URL, or filename are actionable.
+        if not (dois or urls or files):
+            continue
         payload = {
             "mention": _clean(match.group(0)),
             "doi": dois[0] if dois else None,
@@ -151,7 +169,7 @@ def discover_supplementary_sources(source_text: str) -> List[Dict[str, Any]]:
             "filename": files[0] if files else None,
             "source_excerpt": excerpt[:900],
             "source_verified": True,
-            "actionable_reference": bool(dois or urls or files),
+            "actionable_reference": True,
         }
         identity = payload["doi"] or payload["url"] or payload["filename"] or excerpt.casefold()
         digest = hashlib.sha256(str(identity).encode("utf-8")).hexdigest()[:20]
@@ -301,7 +319,7 @@ def build_evidence_routing_plan(
             availability_status = availability.get(target.casefold(), "")
             complete = row is not None and not is_missing(row.get(target))
             if complete:
-                route = _provenance_route(row, kinds, availability_status)
+                route = _provenance_route(row, kinds, availability_status, target)
                 status = "complete" if route != ROUTE_UNRESOLVED else "review"
                 reason = (
                     "target is already nonmissing after primary extraction"

@@ -79,6 +79,22 @@ class TargetAwareRegressionTests(unittest.TestCase):
         )
         self.assertEqual(roles["target_fields"], canonical_fields)
 
+    def test_case_sensitive_temperature_and_duration_aliases_remain_distinct(self):
+        canonical_fields = ["zone", "t_temp", "t_time", "cs", "d"]
+        roles = parse_schema_role_directives(
+            "CANONICAL_INPUT_FIELDS=Zone,T,t\nCANONICAL_TARGET_FIELDS=Cs,D",
+            canonical_fields,
+            field_aliases={
+                "zone": "Zone",
+                "t_temp": "T",
+                "t_time": "t",
+                "cs": "Cs",
+                "d": "D",
+            },
+        )
+        self.assertEqual(roles["input_fields"], ["zone", "t_temp", "t_time"])
+        self.assertEqual(roles["target_fields"], ["cs", "d"])
+
     def test_counter_receives_complete_bounded_instruction_set(self):
         instructions = (
             "ROW COUNT RULES\nOne row per condition.\n\n"

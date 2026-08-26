@@ -142,11 +142,53 @@ class EvidenceRouterTests(unittest.TestCase):
         references = discover_supplementary_sources(
             "The complete measurements are provided in the supplementary information."
         )
-        self.assertEqual(len(references), 1)
-        self.assertIsNone(references[0]["doi"])
-        self.assertIsNone(references[0]["url"])
-        self.assertIsNone(references[0]["filename"])
-        self.assertFalse(references[0]["actionable_reference"])
+        self.assertEqual(references, [])
+
+    def test_supplementary_cementing_material_is_not_a_file_reference(self):
+        references = discover_supplementary_sources(
+            "Fly ash and slag are supplementary cementing materials used in concrete."
+        )
+        self.assertEqual(references, [])
+
+    def test_post_recovery_route_preserves_target_level_reconstruction_provenance(self):
+        spec = make_spec(
+            kind="figure",
+            availability={"Cs": "derived", "D": "derived"},
+            locator="Figure 5, PC series",
+        )
+        spec["evidence"].append(
+            {
+                "kind": "text",
+                "label": "Methods",
+                "locator": "profile sampling description",
+                "source_verified": True,
+            }
+        )
+        rows = [
+            {
+                "__observation_id": "obs_1",
+                "__provenance_class": "direct_text",
+                "__target_provenance": {
+                    "Cs": "profile_reconstructed",
+                    "D": "profile_reconstructed",
+                },
+                "Cs": 0.59,
+                "D": 4.9e-13,
+            }
+        ]
+        plan = build_evidence_routing_plan(
+            source_name="study.pdf",
+            source_text="Figure 5 reports the experimental chloride profile.",
+            observation_specs=[spec],
+            rows=rows,
+            target_fields=["Cs", "D"],
+            extraction_mode="profile_reconstruction",
+            phase="post_recovery",
+        )
+        routes = plan["decisions"][0]["target_routes"]
+        self.assertEqual(routes["Cs"]["route"], ROUTE_PROFILE_RECONSTRUCTION)
+        self.assertEqual(routes["D"]["route"], ROUTE_PROFILE_RECONSTRUCTION)
+        self.assertEqual(plan["queues"]["profile_reconstruction_observation_ids"], [])
 
     def test_duplicate_observation_identity_blocks_expensive_processing(self):
         specs = [make_spec(kind="figure", availability={"Cs": "figure_only", "D": "figure_only"})]

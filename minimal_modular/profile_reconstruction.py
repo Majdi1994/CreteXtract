@@ -620,6 +620,8 @@ def reconstruct_profile_targets(
                 for field, key in ((cs_field, "cs"), (d_field, "d")):
                     if row.get(field) in (None, "", "Missing"):
                         row[field] = fit[key]
+                        target_provenance = row.setdefault("__target_provenance", {})
+                        target_provenance[field] = "profile_reconstructed"
                         reconstructed_cells += 1
                 fit_record = {**fit, "observation_id": observation_id, "status": "reconstructed", "figure": profile.get("figure"), "page": profile.get("page"), "series": profile.get("series"), "digitization_confidence": profile.get("confidence")}
                 row["__profile_reconstruction"] = fit_record

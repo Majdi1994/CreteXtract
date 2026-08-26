@@ -124,18 +124,33 @@ def _resolve_fields(
 ) -> List[str]:
     by_name = {_normalized_field_name(field): field for field in schema_fields}
     exact_names = {str(field): field for field in schema_fields}
-    aliases: Dict[str, str] = {}
+    exact_aliases: Dict[str, str] = {}
+    normalized_alias_candidates: Dict[str, set] = {}
     for left, right in (field_aliases or {}).items():
         if left in exact_names:
-            aliases[_normalized_field_name(right)] = exact_names[left]
+            alias, actual = str(right), exact_names[left]
         elif right in exact_names:
-            aliases[_normalized_field_name(left)] = exact_names[right]
+            alias, actual = str(left), exact_names[right]
+        else:
+            continue
+        exact_aliases[alias] = actual
+        normalized_alias_candidates.setdefault(_normalized_field_name(alias), set()).add(actual)
+    aliases = {
+        alias: next(iter(candidates))
+        for alias, candidates in normalized_alias_candidates.items()
+        if len(candidates) == 1
+    }
     resolved: List[str] = []
     for field in requested:
         # Preserve case-sensitive distinctions such as exposure temperature
         # ``T`` and exposure duration ``t`` before applying tolerant matching.
         normalized = _normalized_field_name(field)
-        actual = exact_names.get(str(field)) or by_name.get(normalized) or aliases.get(normalized)
+        actual = (
+            exact_names.get(str(field))
+            or exact_aliases.get(str(field))
+            or by_name.get(normalized)
+            or aliases.get(normalized)
+        )
         if actual and actual not in resolved:
             resolved.append(actual)
     return resolved

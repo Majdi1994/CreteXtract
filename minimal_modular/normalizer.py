@@ -12,6 +12,7 @@ INTERNAL_METADATA_FIELDS = {
     "__observation_id",
     "__evidence_ids",
     "__provenance_class",
+    "__target_provenance",
     "__extraction_confidence",
 }
 

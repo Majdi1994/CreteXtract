@@ -26,6 +26,10 @@ class FigureValueRecoveryTests(unittest.TestCase):
         )
         self.assertEqual(recovered[0]["cs"], 0.5)
         self.assertEqual(recovered[0]["d"], 2.4e-12)
+        self.assertEqual(
+            recovered[0]["__target_provenance"],
+            {"d": "direct_figure_reported"},
+        )
         self.assertEqual(audit["recovered_cells"], 1)
         self.assertFalse(audit["profile_fitting_authorized"])
 
@@ -64,6 +68,10 @@ class FigureValueRecoveryTests(unittest.TestCase):
             "unused.pdf", rows, observations, ["d"], fake_call
         )
         self.assertTrue(math.isclose(recovered[0]["d"], 3.4e-12, rel_tol=1e-12))
+        self.assertEqual(
+            recovered[0]["__target_provenance"]["d"],
+            "direct_figure_reported",
+        )
         self.assertEqual(audit["normalization_records"][0]["source_value"], 3.4)
         self.assertEqual(audit["normalization_records"][0]["source_multiplier"], 1e-12)
 

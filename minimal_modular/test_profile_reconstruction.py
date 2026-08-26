@@ -219,6 +219,10 @@ class ProfileReconstructionTests(unittest.TestCase):
         result, audit = reconstruct_profile_targets("x.pdf", rows, observations, ["Cs", "D"], METHOD, fake_call)
         self.assertEqual(result[0]["Cs"], .9)
         self.assertIsInstance(result[0]["D"], float)
+        self.assertEqual(
+            result[0]["__target_provenance"],
+            {"D": "profile_reconstructed"},
+        )
         self.assertEqual(audit["reconstructed_cells"], 1)
         self.assertFalse(audit["ground_truth_used"])
 

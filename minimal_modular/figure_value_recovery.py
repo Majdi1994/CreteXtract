@@ -176,6 +176,8 @@ def recover_figure_only_targets(
             if normalized is None:
                 continue
             row[field] = normalized
+            target_provenance = row.setdefault("__target_provenance", {})
+            target_provenance[field] = "direct_figure_reported"
             recovered_cells += 1
         if recovery:
             row["__figure_recovery"] = {
