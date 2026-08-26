@@ -583,7 +583,12 @@ def parse_observation_manifest(
             issues.append(f"NON_OBJECT_OBSERVATION:{index}")
             continue
         declared_id = _clean_text(item.get("id")) or None
-        descriptor = _clean_text(item.get("descriptor") or item.get("desc") or item.get("label"))
+        descriptor = _clean_text(
+            item.get("descriptor")
+            or item.get("description")
+            or item.get("desc")
+            or item.get("label")
+        )
         dimensions = _normalized_mapping(item.get("dimensions"))
         evidence = _normalized_evidence(item.get("evidence"), source_text=source_text)
         target_availability = {
