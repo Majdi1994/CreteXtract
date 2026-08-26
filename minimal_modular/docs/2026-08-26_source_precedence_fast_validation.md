@@ -47,6 +47,12 @@ targets have availability states, the count is complete, `has_more=false`, the
 response is not truncated, and the entire source was within the inspected
 150,000-character window.
 
+Table evidence verification is anchored to the exact table label and a
+bounded table region.  This preserves group labels that are printed once for
+multiple continuation rows.  Synthetic ordinals such as `Row 11` are removed
+from the evidence test because they are not source locators.  An explicit age
+in a locator must occur inside the anchored table region.
+
 If any check fails, CreteXtract automatically calls the pre-existing bounded
 manifest workflow.  Profile-reconstruction mode, long sources, and manifests
 over the configured limit always retain the existing workflow.
@@ -103,8 +109,14 @@ Study 11 run must meet all of these gates:
 - no direct-value conflicts;
 - `manifest_generation_mode` equals `counter_inline`;
 - router reports figure processing skipped because all targets are complete;
+- no `ROW_COUNT_MISMATCH` flag when planned and extracted counts both equal 18;
 - optional advisory stages report disabled; and
 - wall-clock runtime no greater than 5 minutes under normal provider service.
+
+`T` and `Csw` remain blank for Study 11 because the uploaded paper does not
+report numeric exposure temperature or seawater chloride concentration.  GT
+values for these fields require an independently supplied provenance source
+and are excluded from the source-only extraction-accuracy denominator.
 
 If the runtime gate fails, inspect per-call timings before changing scientific
 logic.  Provider latency and extraction retries are operational failures, not

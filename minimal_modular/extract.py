@@ -68,6 +68,7 @@ from observation_manifest import (
     run_observation_manifest_phase,
     resolve_observation_plan,
     resolve_extraction_mode,
+    manifest_incomplete_quality_flag,
 )
 from cardinality_recovery import reconcile_manifest_rows, write_cardinality_artifacts
 from evidence_graph import build_evidence_graph, write_evidence_graph
@@ -1081,8 +1082,10 @@ def main():
                     f"row-count hypothesis from {total_rows} to {planned_rows}"
                 )
             if candidate_observation_specs and not manifest_ready:
-                quality_flags.append("OBSERVATION_MANIFEST_COUNT_MISMATCH")
-                row_count_mismatch = True
+                quality_flags.append(manifest_incomplete_quality_flag(
+                    row_count_result.manifest_count,
+                    total_rows,
+                ))
                 print(
                     "      [WARNING] Observation manifest is incomplete "
                     f"({row_count_result.manifest_count}/{total_rows}, status="

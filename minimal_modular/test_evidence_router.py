@@ -41,6 +41,30 @@ def make_spec(
 
 
 class EvidenceRouterTests(unittest.TestCase):
+    def test_source_reported_complete_table_writes_explicit_figure_skip(self):
+        specs = [make_spec(availability={"Cs": "reported", "D": "reported"})]
+        rows = [{"__observation_id": "obs_1", "Cs": 0.6, "D": 3.2e-12}]
+        plan = build_evidence_routing_plan(
+            source_name="study.pdf",
+            source_text="Table 2 reports Cs and D.",
+            observation_specs=specs,
+            rows=rows,
+            target_fields=["Cs", "D"],
+            extraction_mode="source_reported",
+        )
+        self.assertTrue(plan["summary"]["figure_processing_skipped"])
+        self.assertEqual(
+            plan["summary"]["figure_processing_skip_reason"],
+            "all_declared_targets_complete",
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            paths = write_evidence_routing_artifacts(plan, directory, "study_pre_recovery")
+            with open(paths["routing"], "r", encoding="utf-8") as handle:
+                saved = json.load(handle)
+        self.assertTrue(saved["summary"]["figure_processing_skipped"])
+        self.assertEqual(saved["queues"]["direct_figure_observation_ids"], [])
+        self.assertEqual(saved["queues"]["profile_reconstruction_observation_ids"], [])
+
     def test_complete_table_observation_skips_all_figure_processing(self):
         specs = [make_spec(availability={"Cs": "figure_only", "D": "derived"})]
         rows = [{"__observation_id": "obs_1", "Cs": 0.6, "D": 3.2e-12}]

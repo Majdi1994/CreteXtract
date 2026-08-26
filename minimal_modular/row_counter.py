@@ -108,8 +108,13 @@ def build_row_counting_prompt(
 SOURCE-REPORTED FAST PATH:
 - After selecting the winning candidate, if its count is at most {int(inline_manifest_limit)},
   enumerate every winning observation in the SAME JSON response.
-- Use exact, source-visible table/text locators (for example table label + actual row label).
-  Generic locators such as "row 1" or "observation 1" are invalid.
+- Use exact, source-visible table/text locators.  For a table, copy the table label
+  and the actual printed row content, including the experimental age and compact
+  reported target pair when visible.
+- Never invent ordinal row numbers.  Generic locators such as "row 1" or
+  "observation 1" are invalid because they do not occur in the source.
+- For a continuation row whose group label is printed only once, place the group
+  label in dimensions and use the exact visible continuation-row text as locator.
 - Include every locked schema identity dimension needed to distinguish rows.
 - For every declared target field, state reported, figure_only, missing, or uncertain.
 - Set has_more=false only after all winning observations have been enumerated.

@@ -107,7 +107,6 @@ class ObservationManifest:
             and self.coverage_complete
             and not self.response_truncated
         )
-
     def to_dict(self) -> Dict[str, Any]:
         return {
             "status": self.status,
@@ -130,6 +129,19 @@ class ObservationManifest:
             "raw_llm_response_text": self.raw_response_text,
             "raw_llm_parsed_json": self.raw_parsed_json,
         }
+
+
+def manifest_incomplete_quality_flag(manifest_count: Any, expected_count: Any) -> str:
+    """Distinguish evidence incompleteness from an actual count mismatch."""
+    try:
+        count_matches = int(manifest_count or 0) == int(expected_count or 0)
+    except (TypeError, ValueError):
+        count_matches = False
+    return (
+        "OBSERVATION_MANIFEST_EVIDENCE_INCOMPLETE"
+        if count_matches
+        else "OBSERVATION_MANIFEST_COUNT_MISMATCH"
+    )
 
 
 def resolve_extraction_mode(instructions: str) -> Dict[str, Optional[str]]:
@@ -209,6 +221,102 @@ def _normalize_search_text(value: Any) -> str:
     return " ".join(re.findall(r"[a-z0-9]+", _clean_text(value).casefold()))
 
 
+def _table_locator_tokens(locator: str, label: str) -> List[str]:
+    """Return source-visible tokens from a table locator.
+
+    LLMs sometimes prefix a valid table locator with a synthetic ordinal such
+    as ``Row 11``.  That ordinal is not evidence and must not participate in
+    verification.  Numeric age and target tokens remain informative, including
+    single-digit values that the general prose matcher intentionally ignores.
+    """
+    visible_locator = _normalize_search_text(locator)
+    normalized_label = _normalize_search_text(label)
+    if normalized_label:
+        visible_locator = re.sub(
+            rf"\b{re.escape(normalized_label)}\b", " ", visible_locator, count=1
+        )
+    visible_locator = re.sub(r"\brow\s+\d+\b", " ", visible_locator)
+    stopwords = {
+        "the", "and", "for", "from", "with", "into", "row", "rows",
+        "column", "columns", "page", "pages", "table", "figure", "fig",
+        "section", "paragraph", "supplement", "supplementary", "series",
+        "value", "values", "age", "at",
+    }
+    return list(dict.fromkeys(
+        token
+        for token in visible_locator.split()
+        if token not in stopwords and (token.isdigit() or len(token) >= 2)
+    ))
+
+
+def _table_evidence_match(
+    label: str,
+    locator: str,
+    normalized_source: str,
+) -> Optional[Tuple[bool, str, List[str]]]:
+    """Verify a table row inside a bounded table-labelled source region.
+
+    Markdown and PDF text extraction commonly emit a group label once and
+    leave subsequent rows blank.  Verification therefore anchors the exact
+    table label first, then checks the row-specific locator terms within the
+    same bounded table region.  It never treats a paper-wide token match as
+    sufficient evidence.
+    """
+    normalized_label = _normalize_search_text(label)
+    if not normalized_label or normalized_label not in normalized_source:
+        return None
+    row_tokens = _table_locator_tokens(locator, label)
+    if len(row_tokens) < 2:
+        return None
+
+    source_tokens = normalized_source.split()
+    label_tokens = normalized_label.split()
+    label_size = len(label_tokens)
+    normalized_locator = _normalize_search_text(locator)
+    age_match = re.search(r"\b(\d+)\s+(months?|years?)\b", normalized_locator)
+    label_number = label_tokens[-1] if label_tokens and label_tokens[-1].isdigit() else None
+    label_positions = [
+        index
+        for index in range(0, max(0, len(source_tokens) - label_size + 1))
+        if source_tokens[index : index + label_size] == label_tokens
+    ]
+    for label_position in label_positions:
+        # A 1,200-token table region accommodates multi-column PDF text and
+        # repeated group rows while preventing matches elsewhere in the paper.
+        region_start = max(0, label_position - 40)
+        region_end = min(len(source_tokens), label_position + 1200)
+        for index in range(label_position + label_size, region_end - 1):
+            if (
+                source_tokens[index] == "table"
+                and source_tokens[index + 1].isdigit()
+                and source_tokens[index + 1] != label_number
+            ):
+                region_end = index
+                break
+        region_tokens = source_tokens[region_start:region_end]
+        region_text = " ".join(region_tokens)
+        if age_match and age_match.group(0) not in region_text:
+            continue
+        region_set = set(region_tokens)
+        globally_matched = [token for token in row_tokens if token in region_set]
+        if len(globally_matched) < min(2, len(row_tokens)):
+            continue
+
+        # Require row terms to co-occur locally.  The 241-token span supports
+        # continuation rows whose mixture label is printed only on the first
+        # row of a table block.
+        required = min(3, len(row_tokens))
+        anchor = min(row_tokens, key=lambda token: region_tokens.count(token))
+        for position, token in enumerate(region_tokens):
+            if token != anchor:
+                continue
+            nearby = set(region_tokens[max(0, position - 120) : position + 121])
+            local_matches = [candidate for candidate in row_tokens if candidate in nearby]
+            if len(local_matches) >= required:
+                return True, "table_locator_terms_nearby", sorted(local_matches)
+    return False, "no_local_table_row_match", []
+
+
 def _evidence_match(item: Dict[str, Any], source_text: str) -> Tuple[bool, str, List[str]]:
     """Lexically verify that a claimed locator occurs in converted source text."""
     normalized_source = _normalize_search_text(source_text)
@@ -227,6 +335,14 @@ def _evidence_match(item: Dict[str, Any], source_text: str) -> Tuple[bool, str, 
     # claimed series before any reconstructed target can be accepted.
     if kind == "figure" and label and label in normalized_source:
         return True, "figure_label_exact_visual_verification_required", [label]
+    if kind == "table":
+        table_match = _table_evidence_match(
+            item.get("label") or "",
+            item.get("locator") or "",
+            normalized_source,
+        )
+        if table_match is not None:
+            return table_match
     stopwords = {
         "the", "and", "for", "from", "with", "into", "row", "rows", "column",
         "columns", "page", "pages", "table", "figure", "fig", "section",

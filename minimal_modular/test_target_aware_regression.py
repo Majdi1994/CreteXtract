@@ -10,6 +10,7 @@ import pandas as pd
 
 from observation_manifest import (
     build_observation_manifest_prompt,
+    manifest_incomplete_quality_flag,
     parse_observation_manifest,
     resolve_extraction_mode,
 )
@@ -187,6 +188,122 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertEqual(result.manifest_count, 1)
         self.assertIn("SOURCE-REPORTED FAST PATH", calls[0]["user_prompt"])
 
+    def test_study11_table_continuations_use_one_inline_manifest_call(self):
+        groups = ("PC Control", "P/PFA", "P/GBS")
+        ages = ("6 months", "1 year", "2 years", "3 years", "6 years", "8 years")
+        target_pairs = {
+            "PC Control": (("9.5", "0.35"), ("3.0", "0.69"), ("7.6", "0.38"),
+                           ("5.6", "0.42"), ("10", "0.28"), ("8.7", "0.31")),
+            "P/PFA": (("4.3", "0.42"), ("2.0", "0.53"), ("1.9", "0.45"),
+                      ("1.1", "0.54"), ("0.81", "0.48"), ("0.59", "0.56")),
+            "P/GBS": (("7.5", "0.58"), ("2.9", "0.68"), ("1.9", "0.46"),
+                      ("0.99", "0.54"), ("1.0", "0.46"), ("0.63", "0.48")),
+        }
+        source_lines = [
+            "Table 4",
+            "Best-fit diffusion coefficients and surface concentrations",
+            "| Concrete mix | Age | Da x 10^-12 m2/s | Cs percent concrete |",
+        ]
+        observations = []
+        for group in groups:
+            for index, age in enumerate(ages):
+                printed_group = group if index == 0 else ""
+                d_value, cs_value = target_pairs[group][index]
+                source_lines.append(
+                    f"| {printed_group} | {age} | {d_value} | {cs_value} |"
+                )
+                observations.append({
+                    "id": f"{group}-{age}",
+                    "descriptor": f"{group} at {age}",
+                    "dimensions": {"mixture": group, "age": age},
+                    "evidence": [{
+                        "kind": "table",
+                        "label": "Table 4",
+                        "locator": f"Table 4, row {group}, age {age}",
+                    }],
+                    "target_availability": {"Cs": "reported", "D": "reported"},
+                })
+        payload = {
+            "status": "accepted",
+            "candidates": [{
+                "id": "A",
+                "count": 18,
+                "logic": "one concrete mixture x exposure age with reported Cs and D",
+            }],
+            "pick": {"winner_id": "A", "reasoning": "Table 4 reports 18 pairs"},
+            "row_definition": "one concrete mixture x exposure age with reported Cs and D",
+            "has_more": False,
+            "observations": observations,
+        }
+        calls = []
+
+        def fake_llm(**kwargs):
+            calls.append(kwargs)
+            return {
+                "choices": [{"message": {"content": json.dumps(payload)}}],
+                "_finish_reason": "stop",
+            }
+
+        result = run_row_counting_phase(
+            pdf_text="\n".join(source_lines),
+            instructions="EXTRACTION_MODE: source_reported",
+            llm_call_fn=fake_llm,
+            config=RowCountingConfig(
+                manifest_enabled=True,
+                manifest_retries=1,
+                inline_manifest=True,
+                inline_manifest_limit=30,
+            ),
+            schema_fields=["mixture", "age", "Cs", "D"],
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(result.manifest_generation_mode, "counter_inline")
+        self.assertEqual(result.manifest_status, "accepted")
+        self.assertEqual(result.manifest_grounded_count, 18)
+        self.assertEqual(result.manifest_issues, [])
+
+    def test_table_locator_rejects_age_absent_from_anchored_table(self):
+        payload = {
+            "status": "accepted",
+            "row_definition": "one mixture x age",
+            "has_more": False,
+            "observations": [{
+                "descriptor": "P/PFA at 4 years",
+                "dimensions": {"mixture": "P/PFA", "age": "4 years"},
+                "evidence": [{
+                    "kind": "table",
+                    "label": "Table 4",
+                    "locator": "Table 4, row P/PFA, age 4 years",
+                }],
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            }],
+        }
+        manifest = parse_observation_manifest(
+            json.dumps(payload),
+            expected_count=1,
+            source_text=(
+                "Table 4\n| Concrete mix | Age | D | Cs |\n"
+                "| P/PFA | 1 year | 2.0 | 0.53 |\nTable 5\n| 4 years |"
+            ),
+            require_verified_evidence=True,
+            target_fields=["Cs", "D"],
+            extraction_mode="source_reported",
+        )
+        self.assertEqual(manifest.status, "partial")
+        self.assertEqual(manifest.grounded_count, 0)
+        self.assertTrue(any(issue.startswith("UNVERIFIED_EVIDENCE:") for issue in manifest.issues))
+
+    def test_manifest_evidence_failure_is_not_a_row_count_mismatch(self):
+        self.assertEqual(
+            manifest_incomplete_quality_flag(18, 18),
+            "OBSERVATION_MANIFEST_EVIDENCE_INCOMPLETE",
+        )
+        self.assertEqual(
+            manifest_incomplete_quality_flag(17, 18),
+            "OBSERVATION_MANIFEST_COUNT_MISMATCH",
+        )
+
     def test_profile_counter_never_receives_source_reported_fast_path_by_default(self):
         prompt = build_row_counting_prompt(
             "EXTRACTION_MODE: profile_reconstruction\n"
@@ -196,6 +313,15 @@ class TargetAwareRegressionTests(unittest.TestCase):
         )
         self.assertNotIn("SOURCE-REPORTED FAST PATH", prompt)
         self.assertNotIn('"observations"', prompt)
+
+    def test_source_reported_prompt_prohibits_synthetic_row_ordinals(self):
+        prompt = build_row_counting_prompt(
+            "EXTRACTION_MODE: source_reported",
+            "Table 4 reports one row.",
+            inline_manifest=True,
+        )
+        self.assertIn("Never invent ordinal row numbers", prompt)
+        self.assertIn("actual printed row content", prompt)
 
     def test_invalid_inline_manifest_falls_back_to_existing_manifest_call(self):
         calls = []
