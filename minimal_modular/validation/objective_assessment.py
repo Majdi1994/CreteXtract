@@ -88,6 +88,16 @@ You are an INDEPENDENT REVIEWER performing an objective assessment of the extrac
   - Adherence to the stated extraction rules
 
 **Important:** This is NOT about interpreting validation metrics. You are looking at the actual data values and assessing their quality objectively.
+
+**Scientific limits of this review:**
+- You have not seen the source PDFs, so you cannot determine whether a value is hallucinated,
+  source-grounded, or correctly transcribed. Use "not assessable from extracted data alone".
+- Blank optional fields can mean "not reported by the source"; do not label them incorrect.
+- Reference/citation fields may intentionally be populated only on the first row of a source block.
+  Blank continuation rows must not be treated as missing citations or forward-filled.
+- Never claim a monotonic, time-dependent, dose-response, or causal trend unless every relevant
+  sequence was explicitly calculated from the supplied rows. If a trend is not proven, omit it.
+- A plausible value is not proof of correctness, and an unusual value is not proof of error.
 """
 
 
@@ -168,6 +178,12 @@ Provide an OBJECTIVE assessment of this extracted data quality. Analyze the actu
 4. **Data Patterns**: Are there suspicious patterns suggesting copy errors, hallucinations, or extraction failures?
 5. **Adherence to Mission**: Does the data follow the extraction instructions?
 
+**Required interpretation rules:**
+- Separate completeness, internal consistency, and source provenance; do not collapse them into one claim.
+- Do not recommend forward-filling reference/citation cells when the first row identifies the source block.
+- Do not recommend inventing or externally enriching optional environmental inputs absent from the paper.
+- Describe source verification as requiring PDF/ledger review; this extracted-data-only review cannot perform it.
+
 **Output JSON format:**
 ```json
 {{
@@ -213,9 +229,10 @@ def calculate_column_stats(df: pd.DataFrame) -> Dict[str, Dict[str, Any]]:
     stats = {}
     
     for col in df.columns:
-        col_stats = {
-            'null_pct': df[col].isna().mean() + (df[col].astype(str).str.lower().isin(['n.a.', 'na', 'null', '']).mean())
-        }
+        blank_mask = df[col].isna() | df[col].fillna("").astype(str).str.strip().str.lower().isin(
+            ['n.a.', 'na', 'null', 'none', '']
+        )
+        col_stats = {'null_pct': blank_mask.mean()}
         
         # Try to convert to numeric
         numeric_vals = pd.to_numeric(df[col], errors='coerce')

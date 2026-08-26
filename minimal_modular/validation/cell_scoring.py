@@ -25,7 +25,6 @@ PENALTY_NOT_FOUND_IN_SOURCE = 30
 PENALTY_CONSTRAINT_ERROR = 40
 PENALTY_CONSTRAINT_WARNING = 10
 PENALTY_OUTLIER = 20
-PENALTY_NULL_EMPTY = 50
 
 
 @dataclass
@@ -40,6 +39,9 @@ class CellScore:
     constraint_passed: Optional[bool] = None
     is_outlier: bool = False
     is_null: bool = False
+    excluded_from_accuracy: bool = False
+    blank_reason: Optional[str] = None
+    grounding_status: Optional[str] = None
 
 
 @dataclass
@@ -51,6 +53,14 @@ class ScoringReport:
     row_scores: Dict[int, float]
     column_scores: Dict[str, float]
     cell_scores: List[CellScore]
+    coverage_score: float = 0.0
+    non_null_cells: int = 0
+    intentional_blank_cells: int = 0
+    missing_cells: int = 0
+    score_interpretation: str = (
+        "Quality of populated cells under available deterministic checks; "
+        "not accuracy against external ground truth"
+    )
     
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -59,8 +69,42 @@ class ScoringReport:
             "scored_cells": self.scored_cells,
             "row_scores": self.row_scores,
             "column_scores": self.column_scores,
+            "coverage_score": self.coverage_score,
+            "non_null_cells": self.non_null_cells,
+            "intentional_blank_cells": self.intentional_blank_cells,
+            "missing_cells": self.missing_cells,
+            "score_interpretation": self.score_interpretation,
             "cell_scores": [asdict(c) for c in self.cell_scores]
         }
+
+
+_BLOCK_METADATA_COLUMNS = {"ref", "ref.", "reference", "citation", "source"}
+
+
+def _is_blank(value: Any, na_values: Set[str]) -> bool:
+    if value is None:
+        return True
+    if isinstance(value, str):
+        return value.strip() in na_values
+    return bool(pd.isna(value))
+
+
+def _intentional_block_metadata_blank(
+    extracted_data: List[Dict[str, Any]],
+    row_idx: int,
+    column: str,
+    na_values: Set[str],
+) -> bool:
+    """Recognize first-row-only citations within a source block."""
+    if column.strip().lower() not in _BLOCK_METADATA_COLUMNS:
+        return False
+    source = extracted_data[row_idx].get("__source")
+    if not source:
+        return False
+    return any(
+        other.get("__source") == source and not _is_blank(other.get(column), na_values)
+        for other in extracted_data
+    )
 
 
 def compute_cell_scores(
@@ -97,7 +141,11 @@ def compute_cell_scores(
             scored_cells=0,
             row_scores={},
             column_scores={},
-            cell_scores=[]
+            cell_scores=[],
+            coverage_score=0.0,
+            non_null_cells=0,
+            intentional_blank_cells=0,
+            missing_cells=0,
         )
     
     df = pd.DataFrame(extracted_data)
@@ -113,9 +161,13 @@ def compute_cell_scores(
     
     # Build lookup maps for efficient access
     grounding_lookup: Dict[tuple, bool] = {}
+    grounding_status_lookup: Dict[tuple, str] = {}
     if grounding_report and grounding_report.per_cell:
         for cell in grounding_report.per_cell:
             grounding_lookup[(cell.row, cell.column)] = cell.found_in_pdf
+            grounding_status_lookup[(cell.row, cell.column)] = getattr(
+                cell, "grounding_status", "direct_literal" if cell.found_in_pdf else "unresolved"
+            )
     
     # Build error lookup from error_report
     error_lookup: Dict[tuple, List[str]] = {}
@@ -143,6 +195,9 @@ def compute_cell_scores(
     row_score_counts: Dict[int, int] = {}
     column_score_sums: Dict[str, float] = {}
     column_score_counts: Dict[str, int] = {}
+    non_null_cells = 0
+    intentional_blank_cells = 0
+    missing_cells = 0
     
     na_values = {'N.A.', 'N.A', 'n.a.', 'n.a', 'NA', 'na', 'null', 'NULL', 'None', ''}
     
@@ -151,7 +206,10 @@ def compute_cell_scores(
             value = row.get(col)
             
             # Check if null/empty
-            is_null = value is None or (isinstance(value, str) and value.strip() in na_values)
+            is_null = _is_blank(value, na_values)
+            intentional_blank = is_null and _intentional_block_metadata_blank(
+                extracted_data, row_idx, col, na_values
+            )
             
             # Start with base score
             score = 100.0
@@ -159,9 +217,17 @@ def compute_cell_scores(
             
             # Apply penalties
             if is_null:
-                score -= PENALTY_NULL_EMPTY
-                penalties.append(f"NULL_EMPTY (-{PENALTY_NULL_EMPTY})")
+                # Missingness is a coverage property, not evidence that a populated
+                # value is inaccurate. Keep it out of the accuracy denominator.
+                if intentional_blank:
+                    intentional_blank_cells += 1
+                    blank_reason = "intentional_block_metadata_continuation"
+                else:
+                    missing_cells += 1
+                    blank_reason = "not_reported_or_optional"
             else:
+                non_null_cells += 1
+                blank_reason = None
                 # Check source grounding
                 found_in_source = grounding_lookup.get((row_idx, col))
                 if found_in_source is False:
@@ -191,11 +257,16 @@ def compute_cell_scores(
                 score=score,
                 penalties=penalties,
                 found_in_source=grounding_lookup.get((row_idx, col)),
-                is_null=is_null
+                is_null=is_null,
+                excluded_from_accuracy=is_null,
+                blank_reason=blank_reason,
+                grounding_status=grounding_status_lookup.get((row_idx, col)),
             )
             cell_scores.append(cell_score)
             
             # Accumulate for row/column averages
+            if is_null:
+                continue
             if row_idx not in row_score_sums:
                 row_score_sums[row_idx] = 0.0
                 row_score_counts[row_idx] = 0
@@ -221,11 +292,19 @@ def compute_cell_scores(
             column_scores[col] = round(column_score_sums[col] / column_score_counts[col], 2)
     
     # Compute table score
-    total_score = sum(cs.score for cs in cell_scores)
-    table_score = round(total_score / len(cell_scores), 2) if cell_scores else 0.0
+    accuracy_cells = [cs for cs in cell_scores if not cs.excluded_from_accuracy]
+    total_score = sum(cs.score for cs in accuracy_cells)
+    table_score = round(total_score / len(accuracy_cells), 2) if accuracy_cells else 0.0
+    total_cells = len(df) * len(columns_to_score)
+    coverage_score = (
+        round((non_null_cells + intentional_blank_cells) / total_cells, 4)
+        if total_cells else 0.0
+    )
     
     if verbose:
-        print(f"  Total cells scored: {len(cell_scores)}")
+        print(f"  Accuracy-scored cells: {len(accuracy_cells)}")
+        print(f"  Effective coverage: {coverage_score:.1%}")
+        print(f"  Missing cells: {missing_cells}; intentional block blanks: {intentional_blank_cells}")
         print(f"  Table score: {table_score:.1f}/100")
         print(f"  Row scores range: {min(row_scores.values()):.1f} - {max(row_scores.values()):.1f}" if row_scores else "  No row scores")
         print(f"  Column scores range: {min(column_scores.values()):.1f} - {max(column_scores.values()):.1f}" if column_scores else "  No column scores")
@@ -233,11 +312,15 @@ def compute_cell_scores(
     
     return ScoringReport(
         table_score=table_score,
-        total_cells=len(df) * len(columns_to_score),
-        scored_cells=len(cell_scores),
+        total_cells=total_cells,
+        scored_cells=len(accuracy_cells),
         row_scores=row_scores,
         column_scores=column_scores,
-        cell_scores=cell_scores
+        cell_scores=cell_scores,
+        coverage_score=coverage_score,
+        non_null_cells=non_null_cells,
+        intentional_blank_cells=intentional_blank_cells,
+        missing_cells=missing_cells,
     )
 
 
@@ -266,5 +349,13 @@ def load_scoring_report(input_path: str) -> Optional[ScoringReport]:
         scored_cells=data.get("scored_cells", 0),
         row_scores={int(k): v for k, v in data.get("row_scores", {}).items()},
         column_scores=data.get("column_scores", {}),
-        cell_scores=cell_scores
+        cell_scores=cell_scores,
+        coverage_score=data.get("coverage_score", 0.0),
+        non_null_cells=data.get("non_null_cells", 0),
+        intentional_blank_cells=data.get("intentional_blank_cells", 0),
+        missing_cells=data.get("missing_cells", 0),
+        score_interpretation=data.get(
+            "score_interpretation",
+            "Legacy populated-cell quality score; not benchmark accuracy",
+        ),
     )

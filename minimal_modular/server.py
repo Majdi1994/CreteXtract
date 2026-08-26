@@ -6794,6 +6794,11 @@ def get_validation_scores(run_id):
             "table_score": scores.get("table_score", 0),
             "total_cells": scores.get("total_cells", 0),
             "scored_cells": scores.get("scored_cells", 0),
+            "coverage_score": scores.get("coverage_score", 0),
+            "non_null_cells": scores.get("non_null_cells", 0),
+            "intentional_blank_cells": scores.get("intentional_blank_cells", 0),
+            "missing_cells": scores.get("missing_cells", 0),
+            "score_interpretation": scores.get("score_interpretation", ""),
             "row_scores": scores.get("row_scores", {}),
             "column_scores": scores.get("column_scores", {})
         }

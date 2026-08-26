@@ -233,6 +233,9 @@ export type CellScore = {
   penalties: string[];
   found_in_source: boolean | null;
   is_null: boolean;
+  excluded_from_accuracy?: boolean;
+  blank_reason?: string | null;
+  grounding_status?: string | null;
 };
 
 export type ValidationScoresResponse = {
@@ -241,6 +244,11 @@ export type ValidationScoresResponse = {
   table_score?: number;
   total_cells?: number;
   scored_cells?: number;
+  coverage_score?: number;
+  non_null_cells?: number;
+  intentional_blank_cells?: number;
+  missing_cells?: number;
+  score_interpretation?: string;
   row_scores?: Record<string, number>;
   column_scores?: Record<string, number>;
   cell_scores?: CellScore[];
@@ -269,6 +277,15 @@ export type EnhancedValidationReport = {
     ai_summary: string;
     objective_grade?: string;
     objective_narrative?: string;
+    table_score?: number;
+    literal_match_score?: number;
+    provenance_completeness_score?: number;
+    effective_coverage?: number;
+    intentional_blank_cells?: number;
+    accuracy_scored_cells?: number;
+    grounding_metric_name?: string;
+    table_score_interpretation?: string;
+    objective_assessment_is_advisory?: boolean;
     ai_report?: {
       overall_quality_score: number;
       data_completeness: string;
@@ -277,12 +294,18 @@ export type EnhancedValidationReport = {
       issues: AIIssue[];
       recommendations: string[];
       summary: string;
+      score_method?: string;
+      narrative_model_score?: number | null;
     };
     source_grounding?: {
       grounding_score: number;
       cells_checked: number;
       cells_found: number;
       cells_not_found: number;
+      literal_match_score?: number;
+      provenance_completeness_score?: number;
+      literal_cells_not_found?: number;
+      status_counts?: Record<string, number>;
     };
   };
 };

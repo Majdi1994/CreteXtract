@@ -625,12 +625,12 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
         {/* Enhanced Validation Section (AI Analysis) */}
         {enhancedValidation?.exists && enhancedValidation.report && (
           <div className="space-y-4">
-            {/* AI Quality Score */}
+            {/* Deterministic quality score with advisory narrative */}
             <div className="border rounded-lg p-4 bg-gradient-to-r from-purple-50 to-blue-50 dark:from-purple-950/20 dark:to-blue-950/20">
               <div className="flex items-center justify-between mb-3">
                 <h3 className="font-semibold text-sm flex items-center gap-2">
                   <Activity className="h-4 w-4" />
-                  AI Quality Assessment
+                  Deterministic Validation Assessment
                 </h3>
                 <Badge variant={
                   enhancedValidation.report.ai_quality_score >= 80 ? "default" :
@@ -663,6 +663,9 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
               {enhancedValidation.report.ai_summary && (
                 <p className="text-sm text-muted-foreground mt-3">{enhancedValidation.report.ai_summary}</p>
               )}
+              <p className="text-xs text-muted-foreground mt-2">
+                Score uses deterministic rules, evidence support, internal row-count agreement, outlier checks, and provenance completeness. It is not accuracy against external ground truth.
+              </p>
             </div>
 
             {/* Objective Data Assessment */}
@@ -671,7 +674,7 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
                 <div className="flex items-center justify-between mb-3">
                   <h3 className="font-semibold text-sm flex items-center gap-2">
                     <FileText className="h-4 w-4" />
-                    Objective Data Assessment
+                    Advisory Extracted-Data Review
                   </h3>
                   <Badge variant={
                     enhancedValidation.report.objective_grade === "A" || enhancedValidation.report.objective_grade === "B" ? "default" :
@@ -694,38 +697,45 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
             )}
 
             {/* Enhanced Metrics Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
               <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Source Grounding</div>
+                <div className="text-xs text-muted-foreground mb-1">Evidence Support</div>
                 <div className="text-xl font-bold">
                   {Math.round(enhancedValidation.report.grounding_score * 100)}%
                 </div>
                 <div className="text-xs text-muted-foreground">
-                  {enhancedValidation.report.cells_found_in_source} / {enhancedValidation.report.cells_found_in_source + enhancedValidation.report.cells_not_found} found
+                  literal, transformed, or locator-backed
                 </div>
               </div>
               <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Row Count Accuracy</div>
+                <div className="text-xs text-muted-foreground mb-1">Literal Text Match</div>
+                <div className="text-xl font-bold">
+                  {Math.round((enhancedValidation.report.literal_match_score ?? enhancedValidation.report.grounding_score) * 100)}%
+                </div>
+                <div className="text-xs text-muted-foreground">diagnostic only; not hallucination rate</div>
+              </div>
+              <div className="border rounded-lg p-3 bg-muted/30">
+                <div className="text-xs text-muted-foreground mb-1">Provenance Complete</div>
+                <div className="text-xl font-bold">
+                  {Math.round((enhancedValidation.report.provenance_completeness_score ?? enhancedValidation.report.grounding_score) * 100)}%
+                </div>
+                <div className="text-xs text-muted-foreground">
+                  cell-level evidence or authorized transform
+                </div>
+              </div>
+              <div className="border rounded-lg p-3 bg-muted/30">
+                <div className="text-xs text-muted-foreground mb-1">Effective Coverage</div>
+                <div className="text-xl font-bold">
+                  {Math.round((enhancedValidation.report.effective_coverage ?? enhancedValidation.report.avg_coverage) * 100)}%
+                </div>
+                <div className="text-xs text-muted-foreground">includes intentional block metadata</div>
+              </div>
+              <div className="border rounded-lg p-3 bg-muted/30">
+                <div className="text-xs text-muted-foreground mb-1">Internal Row Agreement</div>
                 <div className="text-xl font-bold">
                   {Math.round(enhancedValidation.report.row_count_accuracy * 100)}%
                 </div>
-                <div className="text-xs text-muted-foreground">
-                  {enhancedValidation.report.sources_with_mismatch} mismatches
-                </div>
-              </div>
-              <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Data Coverage</div>
-                <div className="text-xl font-bold">
-                  {Math.round(enhancedValidation.report.avg_coverage * 100)}%
-                </div>
-                <div className="text-xs text-muted-foreground">avg non-null</div>
-              </div>
-              <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Total Errors</div>
-                <div className="text-xl font-bold text-red-600">
-                  {enhancedValidation.report.total_errors}
-                </div>
-                <div className="text-xs text-muted-foreground">classified</div>
+                <div className="text-xs text-muted-foreground">planning count; not GT accuracy</div>
               </div>
             </div>
 
@@ -4468,7 +4478,7 @@ export default function RunDetails() {
                   <div className="flex items-center gap-4">
                     {validationScores?.exists && validationScores.table_score !== undefined && (
                       <span className={`px-2 py-1 rounded text-sm font-medium ${validationScores.table_score >= 80 ? 'bg-green-100 text-green-700' : validationScores.table_score >= 50 ? 'bg-yellow-100 text-yellow-700' : 'bg-red-100 text-red-700'}`}>
-                        Table Score: {validationScores.table_score.toFixed(1)}/100
+                        Populated-cell checks: {validationScores.table_score.toFixed(1)}/100
                       </span>
                     )}
                     {validatedData?.exists && validatedData.count > 0 && (
@@ -4482,6 +4492,7 @@ export default function RunDetails() {
               <CardContent>
                 <p className="mb-4 text-xs text-muted-foreground">
                   This tab is the validation-accepted subset. Every returned extraction row remains available in the raw extracted-data output, including rows flagged for scientific review.
+                  {validationScores?.score_interpretation ? ` ${validationScores.score_interpretation}.` : ""}
                 </p>
                 {!validatedData?.exists ? (
                   <div className="text-center py-8 text-muted-foreground">
