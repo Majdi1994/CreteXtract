@@ -4015,6 +4015,48 @@ export default function RunDetails() {
                                       </CollapsibleContent>
                                     </Collapsible>
                                   )}
+                                  {Boolean(s.evidenceRouting?.supplementary_sources?.length) && (
+                                    <Collapsible>
+                                      <CollapsibleTrigger className="flex items-center gap-1 text-xs text-violet-700 hover:underline cursor-pointer">
+                                        <ExternalLink className="h-3 w-3" />
+                                        Supplementary file referenced
+                                      </CollapsibleTrigger>
+                                      <CollapsibleContent className="mt-2 p-3 bg-violet-50 dark:bg-violet-950/30 rounded text-xs max-w-md space-y-3">
+                                        <p>
+                                          This PDF refers to supplementary evidence. Download the referenced
+                                          file from the publisher or DOI below, then upload it before resuming
+                                          the affected observations. CreteXtract has not guessed any link.
+                                        </p>
+                                        {s.evidenceRouting?.supplementary_sources?.map((reference, index) => (
+                                          <div
+                                            key={reference.reference_id || `${s.id}-supplement-${index}`}
+                                            className="border-t border-violet-200 dark:border-violet-800 pt-2 space-y-1"
+                                          >
+                                            <div className="font-medium">
+                                              {reference.filename || reference.mention || `Supplementary reference ${index + 1}`}
+                                            </div>
+                                            {reference.doi && <div>DOI: {reference.doi}</div>}
+                                            {(reference.url || reference.doi) && (
+                                              <a
+                                                href={reference.url || `https://doi.org/${reference.doi}`}
+                                                target="_blank"
+                                                rel="noreferrer noopener"
+                                                className="inline-flex items-center gap-1 text-violet-700 dark:text-violet-300 underline break-all"
+                                              >
+                                                Open source reference
+                                                <ExternalLink className="h-3 w-3 shrink-0" />
+                                              </a>
+                                            )}
+                                            {reference.source_excerpt && (
+                                              <div className="text-muted-foreground break-words">
+                                                Source excerpt: {reference.source_excerpt}
+                                              </div>
+                                            )}
+                                          </div>
+                                        ))}
+                                      </CollapsibleContent>
+                                    </Collapsible>
+                                  )}
                                   {s.manifestStatus && (
                                     <Collapsible>
                                       <CollapsibleTrigger className="flex items-center gap-1 text-xs text-blue-700 hover:underline cursor-pointer">

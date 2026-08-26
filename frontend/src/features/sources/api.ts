@@ -1,5 +1,23 @@
 import { http } from "@/lib/http";
 
+export type SupplementarySourceReference = {
+  reference_id?: string;
+  mention?: string;
+  doi?: string | null;
+  url?: string | null;
+  filename?: string | null;
+  source_excerpt?: string;
+  source_verified?: boolean;
+  actionable_reference?: boolean;
+};
+
+export type EvidenceRoutingSummary = {
+  enabled: boolean;
+  pre_recovery?: Record<string, unknown>;
+  post_recovery?: Record<string, unknown>;
+  supplementary_sources?: SupplementarySourceReference[];
+};
+
 export type Source = {
   id: string;
   runId: string;
@@ -35,6 +53,7 @@ export type Source = {
   manifestCharsAnalyzed?: number | null;
   manifestResponseTruncated?: boolean | null;
   cardinalityReconciliation?: Array<Record<string, unknown>>;
+  evidenceRouting?: EvidenceRoutingSummary | null;
   rowIntegrity?: Record<string, unknown> | null;
 };
 

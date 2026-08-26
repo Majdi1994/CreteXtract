@@ -74,6 +74,11 @@ from evidence_graph import build_evidence_graph, write_evidence_graph
 from durability_expert import DurabilityExpert, write_expert_report
 from figure_value_recovery import recover_figure_only_targets
 from profile_reconstruction import parse_reconstruction_method, reconstruct_profile_targets
+from evidence_router import (
+    build_evidence_routing_plan,
+    select_routed_observations,
+    write_evidence_routing_artifacts,
+)
 
 # Provider/model overrides for the two-call flow
 ROWCOUNT_PROVIDER = os.environ.get("ROWCOUNT_PROVIDER", "gemini")
@@ -207,6 +212,10 @@ ENABLE_EVIDENCE_GRAPH_ENV = os.environ.get("ENABLE_EVIDENCE_GRAPH", "1").strip()
 ENABLE_DURABILITY_EXPERT_ENV = os.environ.get("ENABLE_DURABILITY_EXPERT", "1").strip().lower() in {"1", "true", "yes"}
 ENABLE_FIGURE_VALUE_RECOVERY_ENV = os.environ.get("ENABLE_FIGURE_VALUE_RECOVERY", "1").strip().lower() in {"1", "true", "yes"}
 DURABILITY_EXPERT_PROFILE_ENV = os.environ.get("DURABILITY_EXPERT_PROFILE", "").strip()
+# The v2 router is opt-in until shadow/canary equivalence gates pass.  With the
+# flag off, the legacy manifest-status candidate selection below is preserved.
+EVIDENCE_ROUTER_V2_ENV = os.environ.get("EVIDENCE_ROUTER_V2", "0").strip().lower() in {"1", "true", "yes"}
+EVIDENCE_ROUTER_V2_ENFORCE_ENV = os.environ.get("EVIDENCE_ROUTER_V2_ENFORCE", "0").strip().lower() in {"1", "true", "yes"}
 
 
 def _load_durability_expert_profile() -> dict:
@@ -1027,6 +1036,7 @@ def main():
         source_cardinality_summaries = []
         source_windowing_audits = []
         observation_specs = []
+        evidence_routing_summary = None
         manifest_ready = False
         counter_revised_by_manifest = False
         manifest_incomplete = False
@@ -1465,20 +1475,80 @@ def main():
         if any(summary.get("missing_observation_ids", 0) for summary in source_cardinality_summaries):
             quality_flags.append("MANIFEST_OBSERVATIONS_MISSING")
 
-        figure_candidates = [
+        legacy_figure_candidates = [
             spec for spec in observation_specs
             if any(
                 str(value).strip().casefold() == "figure_only"
                 for value in (spec.get("target_availability") or {}).values()
             )
         ]
-        reconstruction_candidates = [
+        legacy_reconstruction_candidates = [
             spec for spec in observation_specs
             if any(
                 str(value).strip().casefold() == "derived"
                 for value in (spec.get("target_availability") or {}).values()
             )
         ]
+        routing_plan = None
+        if EVIDENCE_ROUTER_V2_ENV and observation_specs and target_fields:
+            routing_plan = build_evidence_routing_plan(
+                source_name=filename,
+                source_text=content,
+                observation_specs=observation_specs,
+                rows=entries,
+                target_fields=target_fields,
+                extraction_mode=extraction_mode["mode"],
+                phase="pre_recovery",
+            )
+            routed_figure_candidates = select_routed_observations(
+                observation_specs,
+                routing_plan,
+                "direct_figure_observation_ids",
+            )
+            routed_reconstruction_candidates = select_routed_observations(
+                observation_specs,
+                routing_plan,
+                "profile_reconstruction_observation_ids",
+            )
+            if EVIDENCE_ROUTER_V2_ENFORCE_ENV:
+                figure_candidates = routed_figure_candidates
+                reconstruction_candidates = routed_reconstruction_candidates
+                router_mode = "enforce"
+            else:
+                # Shadow mode computes and records the new decisions while the
+                # legacy stage selection remains the execution authority.
+                figure_candidates = legacy_figure_candidates
+                reconstruction_candidates = legacy_reconstruction_candidates
+                router_mode = "shadow"
+            source_stem = os.path.splitext(filename)[0]
+            write_evidence_routing_artifacts(
+                routing_plan,
+                os.path.join(args.output_dir, "sources"),
+                stem=f"{source_stem}_pre_recovery",
+            )
+            routing_summary = routing_plan["summary"]
+            if EVIDENCE_ROUTER_V2_ENFORCE_ENV:
+                if routing_summary["awaiting_supplementary_observations"]:
+                    quality_flags.append("SUPPLEMENTARY_FILE_REQUIRED")
+                if routing_summary["unresolved_observations"]:
+                    quality_flags.append("EVIDENCE_ROUTE_UNRESOLVED")
+            if routing_summary["figure_processing_skipped"]:
+                skip_reason = routing_summary["figure_processing_skip_reason"]
+                print(
+                    f"      → Evidence router ({router_mode}): no missing target requires "
+                    f"figure processing (reason: {skip_reason})"
+                )
+            else:
+                print(
+                    f"      → Evidence router ({router_mode}): "
+                    f"{len(routed_figure_candidates)} direct-figure and "
+                    f"{len(routed_reconstruction_candidates)} profile-reconstruction candidates"
+                )
+        else:
+            # Backward-compatible path retained verbatim while the v2 router is
+            # disabled or a controlled manifest/target declaration is absent.
+            figure_candidates = legacy_figure_candidates
+            reconstruction_candidates = legacy_reconstruction_candidates
         if extraction_mode["mode"] == "profile_reconstruction" and reconstruction_candidates:
             try:
                 reconstruction_model = ROWCOUNT_MODEL or get_default_model_for_provider("gemini")
@@ -1547,6 +1617,29 @@ def main():
             except Exception as exc:
                 quality_flags.append("FIGURE_VALUE_RECOVERY_FAILED")
                 print(f"      [REVIEW] Figure-value recovery failed: {exc}")
+
+        if routing_plan is not None:
+            final_routing_plan = build_evidence_routing_plan(
+                source_name=filename,
+                source_text=content,
+                observation_specs=observation_specs,
+                rows=entries,
+                target_fields=target_fields,
+                extraction_mode=extraction_mode["mode"],
+                phase="post_recovery",
+            )
+            write_evidence_routing_artifacts(
+                final_routing_plan,
+                os.path.join(args.output_dir, "sources"),
+                stem=os.path.splitext(filename)[0],
+            )
+            evidence_routing_summary = {
+                "enabled": True,
+                "mode": "enforce" if EVIDENCE_ROUTER_V2_ENFORCE_ENV else "shadow",
+                "pre_recovery": routing_plan["summary"],
+                "post_recovery": final_routing_plan["summary"],
+                "supplementary_sources": final_routing_plan["supplementary_sources"],
+            }
 
         # First integrity scan operates at source level before metadata and
         # warning files are written, so all corrective actions are traceable in
@@ -1697,6 +1790,8 @@ def main():
             "evidence_graph": evidence_graph_summary,
             "durability_expert": expert_review_summary,
         }
+        if evidence_routing_summary is not None:
+            source_metadata["evidence_routing"] = evidence_routing_summary
         metadata_path = os.path.join(args.output_dir, "sources", f"{os.path.splitext(filename)[0]}_metadata.json")
         with open(metadata_path, 'w', encoding='utf-8') as f:
             json.dump(source_metadata, f, indent=2, ensure_ascii=False)

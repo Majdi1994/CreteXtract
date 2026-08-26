@@ -8532,6 +8532,7 @@ def run_sources_list(run_id):
                         d["cardinalityReconciliation"] = metadata.get(
                             "cardinality_reconciliation", []
                         )
+                        d["evidenceRouting"] = metadata.get("evidence_routing")
                         d["rowIntegrity"] = metadata.get("row_integrity")
                     except Exception:
                         pass
