@@ -322,7 +322,7 @@ def _table_evidence_match(
         # continuation rows whose mixture label is printed only on the first
         # row of a table block.
         required = min(3, len(row_tokens))
-        anchor = min(row_tokens, key=lambda token: region_tokens.count(token))
+        anchor = min(globally_matched, key=lambda token: region_tokens.count(token))
         for position, token in enumerate(region_tokens):
             if token != anchor:
                 continue
