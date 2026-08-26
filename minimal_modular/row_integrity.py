@@ -58,6 +58,7 @@ class RowIntegrityResult:
     duplicate_records: List[Dict[str, Any]]
     duplicate_rows: List[Dict[str, Any]]
     incomplete_target_records: List[Dict[str, Any]]
+    invalid_target_records: List[Dict[str, Any]]
     quarantined_rows: List[Dict[str, Any]]
     repeated_input_groups: List[Dict[str, Any]]
     summary: Dict[str, Any]
@@ -287,6 +288,7 @@ def scan_rows(
     duplicate_records: List[Dict[str, Any]] = []
     duplicate_rows: List[Dict[str, Any]] = []
     incomplete_target_records: List[Dict[str, Any]] = []
+    invalid_target_records: List[Dict[str, Any]] = []
     quarantined_rows: List[Dict[str, Any]] = []
     first_by_row_id: Dict[str, int] = {}
     input_groups: Dict[str, List[Dict[str, Any]]] = {}
@@ -302,6 +304,19 @@ def scan_rows(
         canonical_row_id = _hash_identity("row", row_source_key, row_fields, row)
         canonical_input_id = _hash_identity("input", source_key, resolved_input_fields, row)
         missing_targets = [field for field in resolved_target_fields if _is_missing(row.get(field))]
+        invalid_targets = []
+        for field in resolved_target_fields:
+            normalized = "".join(character for character in str(field).casefold() if character.isalnum())
+            is_diffusion = normalized in {"d", "dapp"} or "diffusioncoefficient" in normalized or "diffusivity" in normalized
+            if not is_diffusion or _is_missing(row.get(field)):
+                continue
+            try:
+                value = float(row[field])
+            except (TypeError, ValueError):
+                invalid_targets.append(field)
+                continue
+            if not 1e-16 <= value <= 1e-8:
+                invalid_targets.append(field)
         target_status = (
             "complete"
             if resolved_target_fields and not missing_targets
@@ -323,6 +338,24 @@ def scan_rows(
             }
             ledger.append(record)
             incomplete_target_records.append(record)
+            quarantined_rows.append(row)
+            continue
+
+        if require_complete_targets and invalid_targets:
+            record = {
+                "original_index": original_index,
+                "action": "quarantined_invalid_target_units",
+                "canonical_row_id": canonical_row_id,
+                "canonical_input_id": canonical_input_id,
+                "observation_id": observation_id,
+                "source": source_key,
+                "target_status": "invalid_units",
+                "missing_targets": "",
+                "invalid_targets": ";".join(invalid_targets),
+                "reason": "canonical diffusion coefficient outside [1e-16, 1e-8] m2/s",
+            }
+            ledger.append(record)
+            invalid_target_records.append(record)
             quarantined_rows.append(row)
             continue
 
@@ -423,6 +456,7 @@ def scan_rows(
             0 if remove_exact_duplicates else len(duplicate_records)
         ),
         "incomplete_target_rows_quarantined": len(incomplete_target_records),
+        "invalid_target_unit_rows_quarantined": len(invalid_target_records),
         "repeated_input_groups_for_review": len(repeated_input_groups),
         "canonical_row_fields": row_fields,
         "canonical_input_fields": resolved_input_fields,
@@ -446,6 +480,7 @@ def scan_rows(
         duplicate_records=duplicate_records,
         duplicate_rows=duplicate_rows,
         incomplete_target_records=incomplete_target_records,
+        invalid_target_records=invalid_target_records,
         quarantined_rows=quarantined_rows,
         repeated_input_groups=repeated_input_groups,
         summary=summary,
@@ -462,6 +497,7 @@ def write_integrity_artifacts(result: RowIntegrityResult, output_dir: str, stem:
                 "summary": result.summary,
                 "duplicates": result.duplicate_records,
                 "incomplete_target_rows": result.incomplete_target_records,
+                "invalid_target_units": result.invalid_target_records,
                 "repeated_input_groups": result.repeated_input_groups,
             },
             handle,
@@ -481,6 +517,8 @@ def write_integrity_artifacts(result: RowIntegrityResult, output_dir: str, stem:
         "source",
         "target_status",
         "missing_targets",
+        "invalid_targets",
+        "reason",
     ]
     with open(ledger_path, "w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=ledger_fields, extrasaction="ignore")

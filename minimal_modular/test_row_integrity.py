@@ -208,6 +208,21 @@ class RowIntegrityTests(unittest.TestCase):
         self.assertEqual(result.summary["target_completeness_pct"], 50.0)
         self.assertEqual(result.summary["retained_target_completeness_pct"], 100.0)
 
+    def test_validated_scan_quarantines_lost_diffusion_exponent(self):
+        valid = make_row(D=3.4e-12)
+        invalid = make_row(D=3.4)
+        invalid["__observation_id"] = "invalid_units"
+        result = scan_rows(
+            [valid, invalid],
+            SCHEMA,
+            input_fields=INPUT_FIELDS,
+            target_fields=TARGET_FIELDS,
+            require_complete_targets=True,
+        )
+        self.assertEqual(len(result.rows), 1)
+        self.assertEqual(result.summary["invalid_target_unit_rows_quarantined"], 1)
+        self.assertEqual(result.ledger[-1]["action"], "quarantined_invalid_target_units")
+
 
 if __name__ == "__main__":
     unittest.main()

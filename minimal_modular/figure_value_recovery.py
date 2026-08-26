@@ -3,13 +3,69 @@
 from __future__ import annotations
 
 import json
-from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
+import math
+from typing import Any, Callable, Dict, List, Mapping, Optional, Sequence, Tuple
 
 
 SYSTEM_PROMPT = """You recover explicitly plotted numeric values from scientific PDF figures.
 Use only the supplied PDF. Do not fit profiles, interpolate missing ages, infer hidden points,
 or use external knowledge. Return a value only when its series, axis, scale, unit, and point or
 bar are legible. Preserve uncertainty by reporting confidence and the figure locator."""
+
+DIFFUSION_MIN_M2_S = 1e-16
+DIFFUSION_MAX_M2_S = 1e-8
+
+
+def _target_role(field: str) -> Optional[str]:
+    normalized = "".join(character for character in str(field).casefold() if character.isalnum())
+    if normalized in {"d", "dapp"} or "diffusioncoefficient" in normalized or "diffusivity" in normalized:
+        return "d"
+    return None
+
+
+def _normalize_recovered_value(field: str, payload: Any) -> Tuple[Optional[float], Dict[str, Any]]:
+    """Normalize source-grounded scientific notation without inferring a multiplier."""
+    role = _target_role(field)
+    if isinstance(payload, Mapping):
+        source_value = payload.get("source_value")
+        multiplier = payload.get("source_multiplier")
+        source_unit = str(payload.get("source_unit") or "").strip()
+        multiplier_evidence = str(payload.get("multiplier_evidence") or "").strip()
+        if not isinstance(source_value, (int, float)) or not isinstance(multiplier, (int, float)):
+            return None, {"status": "rejected", "reason": "missing_numeric_source_value_or_multiplier"}
+        if not source_unit or not multiplier_evidence:
+            return None, {"status": "rejected", "reason": "missing_source_unit_or_multiplier_evidence"}
+        normalized = float(source_value) * float(multiplier)
+        record = {
+            "status": "normalized",
+            "source_value": float(source_value),
+            "source_multiplier": float(multiplier),
+            "source_unit": source_unit,
+            "multiplier_evidence": multiplier_evidence,
+            "normalized_value": normalized,
+        }
+    elif isinstance(payload, (int, float)) and math.isfinite(float(payload)):
+        normalized = float(payload)
+        record = {
+            "status": "canonical_numeric",
+            "source_value": normalized,
+            "source_multiplier": 1.0,
+            "source_unit": "canonical_schema_unit",
+            "multiplier_evidence": "value already expressed in canonical schema unit",
+            "normalized_value": normalized,
+        }
+    else:
+        return None, {"status": "rejected", "reason": "non_numeric_value"}
+    if role == "d" and not DIFFUSION_MIN_M2_S <= normalized <= DIFFUSION_MAX_M2_S:
+        return None, {
+            **record,
+            "status": "quarantined",
+            "reason": (
+                f"canonical diffusion coefficient {normalized:g} m2/s outside "
+                f"[{DIFFUSION_MIN_M2_S:g}, {DIFFUSION_MAX_M2_S:g}]"
+            ),
+        }
+    return normalized, record
 
 
 def _parse_json_object(text: str) -> Dict[str, Any]:
@@ -56,7 +112,9 @@ FIGURE-ONLY OBSERVATIONS:
 {candidates}
 
 Return JSON only:
-{{"recoveries":[{{"observation_id":"exact supplied ID","values":{{"target":number}},
+{{"recoveries":[{{"observation_id":"exact supplied ID","values":{{
+"target":{{"source_value":number,"source_multiplier":number,
+"source_unit":"visible source unit","multiplier_evidence":"visible axis/header text"}}}},
 "figure":"Figure label","page":number_or_null,"confidence":0_to_1,
 "status":"recovered|unreadable","reason":"short source-based reason"}}]}}
 
@@ -66,6 +124,11 @@ Rules:
 3. Use null and status unreadable when a numeric value is not legible.
 4. Do not calculate Cs or D by fitting chloride profiles.
 5. Do not overwrite a nonmissing current value.
+6. For every recovered target, preserve the displayed number as source_value and the explicit
+   axis, header, or caption scale as source_multiplier. Example: a displayed D value of 3.4
+   under an axis labelled x10^-12 m2/s has source_value 3.4 and source_multiplier 1e-12.
+7. Set status unreadable when the source unit or multiplier is absent or ambiguous. Never infer
+   a scientific-notation multiplier from the magnitude expected for the field.
 """.format(
         targets=json.dumps(list(target_fields), ensure_ascii=False),
         candidates=json.dumps(candidates, ensure_ascii=False, default=str),
@@ -93,6 +156,7 @@ def recover_figure_only_targets(
     target_lookup = {str(field).casefold(): field for field in target_fields}
     output: List[Dict[str, Any]] = []
     recovered_cells = 0
+    normalization_records: List[Dict[str, Any]] = []
     for original in rows:
         row = dict(original)
         observation_id = str(row.get("__observation_id") or "")
@@ -102,9 +166,16 @@ def recover_figure_only_targets(
             field = target_lookup.get(str(raw_field).casefold())
             if not field or value is None or row.get(field) not in (None, "", "Missing"):
                 continue
-            if not isinstance(value, (int, float)):
+            normalized, normalization = _normalize_recovered_value(field, value)
+            normalization_record = {
+                "observation_id": observation_id,
+                "field": field,
+                **normalization,
+            }
+            normalization_records.append(normalization_record)
+            if normalized is None:
                 continue
-            row[field] = value
+            row[field] = normalized
             recovered_cells += 1
         if recovery:
             row["__figure_recovery"] = {
@@ -112,6 +183,10 @@ def recover_figure_only_targets(
                 "page": recovery.get("page"),
                 "confidence": recovery.get("confidence"),
                 "status": recovery.get("status"),
+                "normalization": [
+                    item for item in normalization_records
+                    if item["observation_id"] == observation_id
+                ],
             }
         output.append(row)
     audit = {
@@ -120,6 +195,7 @@ def recover_figure_only_targets(
         "candidate_observations": len(by_id),
         "recovered_cells": recovered_cells,
         "recoveries": recoveries,
+        "normalization_records": normalization_records,
         "raw_response_text": response_text,
     }
     return output, audit
