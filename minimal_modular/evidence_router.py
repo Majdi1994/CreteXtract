@@ -202,6 +202,87 @@ def _unique_rows_by_observation(
     return unique, ambiguous
 
 
+def enforce_primary_route_boundaries(
+    *,
+    rows: Sequence[Mapping[str, Any]],
+    observation_specs: Sequence[Mapping[str, Any]],
+    target_fields: Sequence[str],
+    extraction_mode: str,
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    """Clear targets populated before their authorized recovery stage.
+
+    In evidence-routed mode, ``figure_only`` and ``derived`` are routing
+    declarations rather than permission for the primary text extraction call
+    to populate a target. Direct-figure and profile values become admissible
+    only after their deterministic recovery stages attach target-specific
+    provenance. The rejected value remains in this reversible audit.
+    """
+    output = [dict(row) for row in rows]
+    audit: Dict[str, Any] = {
+        "mode": _normalized(extraction_mode),
+        "policy": (
+            "figure_only and derived targets require target-specific recovery provenance"
+        ),
+        "rejected_cells": [],
+    }
+    if _normalized(extraction_mode) != "evidence_routed":
+        audit["applied"] = False
+        audit["rejected_cell_count"] = 0
+        return output, audit
+
+    specs = {
+        _clean(spec.get("id")): spec
+        for spec in observation_specs
+        if _clean(spec.get("id"))
+    }
+    for row_index, row in enumerate(output):
+        observation_id = _clean(row.get("__observation_id"))
+        spec = specs.get(observation_id)
+        if not spec:
+            continue
+        availability = _target_availability(spec)
+        provenance = row.get("__target_provenance")
+        provenance = dict(provenance) if isinstance(provenance, Mapping) else {}
+        for target in target_fields:
+            status = availability.get(_clean(target).casefold(), "")
+            if status not in {"figure_only", "derived", "missing", "uncertain"}:
+                continue
+            if is_missing(row.get(target)):
+                continue
+            declared_provenance = ""
+            for field, value in provenance.items():
+                if _normalized(field) == _normalized(target):
+                    declared_provenance = _normalized(value)
+                    break
+            # This function executes before either deterministic recovery
+            # stage. Target-specific provenance present at this point came
+            # from the primary LLM response and cannot prove that a recovery
+            # stage ran, so it must not bypass the boundary.
+            audit["rejected_cells"].append(
+                {
+                    "row_index": row_index,
+                    "observation_id": observation_id,
+                    "target": target,
+                    "manifest_availability": status,
+                    "rejected_value": row.get(target),
+                    "declared_target_provenance": declared_provenance or None,
+                    "reason": "target was populated before its authorized evidence route completed",
+                }
+            )
+            row[target] = None
+            for field in list(provenance):
+                if _normalized(field) == _normalized(target):
+                    provenance.pop(field, None)
+        if provenance:
+            row["__target_provenance"] = provenance
+        else:
+            row.pop("__target_provenance", None)
+
+    audit["applied"] = True
+    audit["rejected_cell_count"] = len(audit["rejected_cells"])
+    return output, audit
+
+
 def _missing_target_decision(
     *,
     availability: str,
@@ -236,11 +317,11 @@ def _missing_target_decision(
             True,
         )
     if availability == "derived":
-        if extraction_mode == "profile_reconstruction":
+        if extraction_mode in {"profile_reconstruction", "evidence_routed"}:
             return (
                 ROUTE_PROFILE_RECONSTRUCTION,
                 "queued",
-                "target remains missing and explicit profile reconstruction is authorized",
+                "target remains missing and deterministic profile reconstruction is authorized",
                 True,
             )
         return (

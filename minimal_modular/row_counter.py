@@ -96,6 +96,10 @@ def build_row_counting_prompt(
         target_counting_rule = """- PROFILE RECONSTRUCTION MODE: count every distinct source-reported experimental profile that is eligible for the declared reconstruction method. The row universe is defined by experimental identities (for example mixture x surface x exposure age), not by whether the paper already reports fitted target values.
 - A profile shown only as a curve is source-supported evidence and must remain in the candidate universe even when digitization may later fail. Record that risk in extractability; do not remove the profile from the count.
 - Do not prefer a smaller candidate merely because its target values are already tabulated or reported. Digitization, fitting, and acceptance thresholds are later per-profile stages."""
+    elif extraction_mode == "evidence_routed":
+        target_counting_rule = """- EVIDENCE-ROUTED MODE: count every distinct source-supported experimental observation for which each declared target is recoverable through a supplied supplement, table/text reporting, directly readable figure values, or the declared deterministic profile-reconstruction method.
+- Classify target availability independently. Mixed reported, figure_only, and derived target routes are permitted for one observation when they refer to the same profile identity.
+- Exclude observations whose target evidence remains missing or uncertain after the full-source search. Do not exclude a grounded reconstruction candidate merely because later digitization or fitting may fail."""
     else:
         target_counting_rule = """- When target fields are declared, count only observations for which every declared target is source-supported for the same observation identity.
 - Exclude conditions that report ancillary measurements but do not report the complete declared target set."""
@@ -103,9 +107,24 @@ def build_row_counting_prompt(
     inline_manifest_task = ""
     inline_manifest_output = ""
     if inline_manifest:
+        fast_path_label = (
+            "EVIDENCE-ROUTED FAST PATH"
+            if extraction_mode == "evidence_routed"
+            else "SOURCE-REPORTED FAST PATH"
+        )
+        allowed_statuses = (
+            "reported, figure_only, derived, missing, or uncertain"
+            if extraction_mode == "evidence_routed"
+            else "reported, figure_only, missing, or uncertain"
+        )
+        output_statuses = (
+            "reported|figure_only|derived|missing|uncertain"
+            if extraction_mode == "evidence_routed"
+            else "reported|figure_only|missing|uncertain"
+        )
         inline_manifest_task = f"""
 
-SOURCE-REPORTED FAST PATH:
+{fast_path_label}:
 - After selecting the winning candidate, if its count is at most {int(inline_manifest_limit)},
   enumerate every winning observation in the SAME JSON response.
 - Use exact, source-visible table/text locators.  For a table, copy the table label
@@ -116,7 +135,7 @@ SOURCE-REPORTED FAST PATH:
 - For a continuation row whose group label is printed only once, place the group
   label in dimensions and use the exact visible continuation-row text as locator.
 - Include every locked schema identity dimension needed to distinguish rows.
-- For every declared target field, state reported, figure_only, missing, or uncertain.
+- For every declared target field, state {allowed_statuses}.
 - Set has_more=false only after all winning observations have been enumerated.
 - If the winner exceeds {int(inline_manifest_limit)} observations, return an empty observations
   array and set has_more=true; the bounded manifest workflow will enumerate them later.
@@ -130,11 +149,11 @@ SOURCE-REPORTED FAST PATH:
       "descriptor": "concise unique observation",
       "dimensions": {"dimension": "source-reported value"},
       "evidence": [{"kind": "table|text|supplement|figure", "label": "Table 1", "locator": "Table 1, row PC, age 1 year"}],
-      "target_availability": {"target field": "reported|figure_only|missing|uncertain"},
+      "target_availability": {"target field": "__TARGET_STATUSES__"},
       "confidence": 0.9,
       "risks": []
     }
-  ]"""
+  ]""".replace("__TARGET_STATUSES__", output_statuses)
 
     prompt = f"""LOCKED SCHEMA FIELDS:
 {json.dumps(list(schema_fields or []), ensure_ascii=False)}

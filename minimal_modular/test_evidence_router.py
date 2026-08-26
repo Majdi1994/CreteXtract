@@ -12,6 +12,7 @@ from evidence_router import (
     ROUTE_TABLE_REPORTED,
     build_evidence_routing_plan,
     discover_supplementary_sources,
+    enforce_primary_route_boundaries,
     select_routed_observations,
     write_evidence_routing_artifacts,
 )
@@ -129,6 +130,82 @@ class EvidenceRouterTests(unittest.TestCase):
             allowed["decisions"][0]["target_routes"]["D"]["route"],
             ROUTE_PROFILE_RECONSTRUCTION,
         )
+
+    def test_evidence_routed_mode_authorizes_profile_queue(self):
+        specs = [make_spec(kind="figure", availability={"Cs": "derived", "D": "derived"})]
+        rows = [{"__observation_id": "obs_1", "Cs": None, "D": None}]
+        plan = build_evidence_routing_plan(
+            source_name="study.pdf",
+            source_text="Figure 1 contains the experimental profiles.",
+            observation_specs=specs,
+            rows=rows,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+        )
+        self.assertEqual(plan["queues"]["profile_reconstruction_observation_ids"], ["obs_1"])
+        self.assertTrue(
+            all(
+                item["route"] == ROUTE_PROFILE_RECONSTRUCTION
+                for item in plan["decisions"][0]["target_routes"].values()
+            )
+        )
+
+    def test_evidence_routed_primary_call_cannot_bypass_recovery_routes(self):
+        specs = [
+            make_spec(
+                "obs_1",
+                kind="figure",
+                availability={"Cs": "figure_only", "D": "derived"},
+            )
+        ]
+        rows = [{"__observation_id": "obs_1", "Cs": 0.44, "D": 2.1e-12}]
+        sanitized, audit = enforce_primary_route_boundaries(
+            rows=rows,
+            observation_specs=specs,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+        )
+        self.assertIsNone(sanitized[0]["Cs"])
+        self.assertIsNone(sanitized[0]["D"])
+        self.assertEqual(audit["rejected_cell_count"], 2)
+        plan = build_evidence_routing_plan(
+            source_name="study.pdf",
+            source_text="Figure 2 reports the profile.",
+            observation_specs=specs,
+            rows=sanitized,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+        )
+        self.assertEqual(plan["queues"]["direct_figure_observation_ids"], ["obs_1"])
+        self.assertEqual(plan["queues"]["profile_reconstruction_observation_ids"], ["obs_1"])
+
+    def test_primary_llm_cannot_self_declare_recovery_provenance(self):
+        specs = [
+            make_spec(
+                "obs_1",
+                kind="figure",
+                availability={"Cs": "figure_only", "D": "derived"},
+            )
+        ]
+        rows = [{
+            "__observation_id": "obs_1",
+            "__target_provenance": {
+                "Cs": "direct_figure_reported",
+                "D": "profile_reconstructed",
+            },
+            "Cs": 0.44,
+            "D": 2.1e-12,
+        }]
+        sanitized, audit = enforce_primary_route_boundaries(
+            rows=rows,
+            observation_specs=specs,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+        )
+        self.assertIsNone(sanitized[0]["Cs"])
+        self.assertIsNone(sanitized[0]["D"])
+        self.assertNotIn("__target_provenance", sanitized[0])
+        self.assertEqual(audit["rejected_cell_count"], 2)
 
     def test_supplementary_reference_is_reported_without_guessing(self):
         text = (

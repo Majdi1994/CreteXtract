@@ -152,7 +152,11 @@ def resolve_extraction_mode(instructions: str) -> Dict[str, Optional[str]]:
         match = re.match(r"^\s*EXTRACTION_MODE\s*[:=]\s*(.+?)\s*$", line, re.I)
         if match:
             requested = match.group(1).strip().casefold().replace("-", "_")
-            if requested in {"source_reported", "profile_reconstruction"}:
+            if requested in {
+                "source_reported",
+                "profile_reconstruction",
+                "evidence_routed",
+            }:
                 mode = requested
         method_match = re.match(r"^\s*RECONSTRUCTION_METHOD\s*[:=]\s*(.+?)\s*$", line, re.I)
         if method_match:
@@ -182,9 +186,21 @@ def _target_availability_issues(
                 issues.append(f"TARGET_NOT_NUMERICALLY_AVAILABLE:{observation.observation_id}:{target}:{status}")
             elif status == "figure_only":
                 issues.append(f"FIGURE_VALUE_RECOVERY_REQUIRED:{observation.observation_id}:{target}")
-            elif status == "derived" and extraction_mode != "profile_reconstruction":
+            elif status == "derived" and extraction_mode not in {
+                "profile_reconstruction",
+                "evidence_routed",
+            }:
                 issues.append(f"DERIVED_TARGET_NOT_ALLOWED:{observation.observation_id}:{target}")
-    if extraction_mode == "profile_reconstruction" and not reconstruction_method:
+    derived_requested = any(
+        str(value).strip().casefold() == "derived"
+        for observation in observations
+        for value in (observation.target_availability or {}).values()
+    )
+    if (
+        extraction_mode in {"profile_reconstruction", "evidence_routed"}
+        and derived_requested
+        and not reconstruction_method
+    ):
         issues.append("RECONSTRUCTION_METHOD_MISSING")
     return issues
 
@@ -346,7 +362,12 @@ def _evidence_match(item: Dict[str, Any], source_text: str) -> Tuple[bool, str, 
     stopwords = {
         "the", "and", "for", "from", "with", "into", "row", "rows", "column",
         "columns", "page", "pages", "table", "figure", "fig", "section",
-        "paragraph", "supplement", "supplementary", "series", "value", "values",
+        "paragraph", "supplement", "supplementary", "series", "value", "values", "age",
+        # Manifest locators may describe blank table cells as continuation rows
+        # under a preceding mixture header. These are structural words, not
+        # source evidence tokens. Retaining them makes an otherwise grounded
+        # locator fail solely because the source table leaves the cells blank.
+        "continuation", "under",
     }
     locator_parts = locator.split()
     informative_locator_tokens = [
@@ -360,6 +381,32 @@ def _evidence_match(item: Dict[str, Any], source_text: str) -> Tuple[bool, str, 
             informative_locator_tokens.append(f"{token}:{locator_parts[index + 1]}")
     if len(set(informative_locator_tokens)) >= 2 and locator in normalized_source:
         return True, "locator_exact", [locator]
+
+    # Converted tables retain a group label only on the first row and leave
+    # subsequent mixture cells blank. Verify continuation locators inside the
+    # explicitly named table block: the table label must exist, and at least
+    # two source-visible identity terms such as mixture and exposure time must
+    # occur within the bounded block that follows it.
+    label_parts = label.split()
+    bounded_locator_tokens = list(
+        dict.fromkeys(
+            token
+            for token in locator_parts
+            if token not in stopwords and len(token) >= 2
+        )
+    )
+    if label_parts and len(bounded_locator_tokens) >= 2:
+        source_tokens = normalized_source.split()
+        label_width = len(label_parts)
+        for position in range(0, len(source_tokens) - label_width + 1):
+            if source_tokens[position : position + label_width] != label_parts:
+                continue
+            block = set(source_tokens[position : position + 500])
+            block_matches = [
+                token for token in bounded_locator_tokens if token in block
+            ]
+            if len(block_matches) >= min(2, len(bounded_locator_tokens)):
+                return True, "label_bounded_locator_terms", sorted(block_matches)
 
     combined = _normalize_search_text(
         f"{item.get('label') or ''} {item.get('locator') or ''}"
@@ -380,7 +427,13 @@ def _evidence_match(item: Dict[str, Any], source_text: str) -> Tuple[bool, str, 
     # Paper-wide token presence is too weak for scientific grounding. Require
     # locator terms to co-occur in a bounded local span.
     required = min(3, len(unique_tokens))
-    anchor = min(unique_tokens, key=lambda token: source_tokens.count(token))
+    if len(globally_matched) < required:
+        return False, "no_local_source_match", sorted(globally_matched)
+    # LLM locators can contain transparent structural descriptors such as
+    # "age" even when the converted table exposes only the corresponding
+    # value. Anchor on a source-visible token, then require multiple locator
+    # terms to co-occur locally. Never choose an absent token as the anchor.
+    anchor = min(globally_matched, key=lambda token: source_tokens.count(token))
     for position, token in enumerate(source_tokens):
         if token != anchor:
             continue
@@ -696,6 +749,11 @@ def build_observation_manifest_prompt(
         target_manifest_rules = """8. Enumerate every distinct source-reported experimental profile eligible for the declared reconstruction method, even when its declared targets are not already reported numerically.
 9. A curve or profile with a grounded figure/series identity is source-supported evidence. Mark reconstructable targets as derived; uncertainty in later digitization or fitting is a risk, not a reason to omit the observation from this manifest.
 10. Do not shrink the experimental profile universe to the subset with already-reported fitted target values. Digitization, fitting, and threshold acceptance occur later, independently for each manifested profile."""
+    elif mode["mode"] == "evidence_routed":
+        target_manifest_rules = """8. Enumerate each distinct source-supported experimental observation when every declared target is recoverable through at least one authorized route: supplied supplementary data, table/text reporting, directly readable figure values, or deterministic profile reconstruction under the declared method.
+9. Classify each declared target independently as reported, figure_only, derived, missing, or uncertain. Mixed routes within one observation are permitted when target identity remains the same.
+10. Mark a target derived only when an experimental depth-concentration profile has a grounded figure/series identity and the declared reconstruction method can be applied. Later digitization or fitting failure is a review outcome, not permission to fabricate a value.
+11. Exclude observations whose declared target status is missing or uncertain after the full-source search. Preserve actionable supplementary-file referrals for the router without guessing a file, DOI, or URL."""
     else:
         target_manifest_rules = """8. When target fields are declared, include an observation only when every declared target is source-supported for that same observation identity.
 9. Ancillary measurements, expected ages, and conditions with a missing or uncertain declared target remain review candidates and must not enter the extraction manifest.
@@ -738,8 +796,8 @@ CARDINALITY RULES:
 6. Identify values reported only in figures as figure evidence. Do not digitize them in this phase.
 7. Every observation requires a source locator such as a table and row, figure and series, page and paragraph, or supplementary-file location.
 {target_manifest_rules}
-11. figure_only identifies a review candidate; it does not assert that a numeric value has been recovered.
-12. derived targets require profile_reconstruction mode and an explicit reconstruction method.
+12. figure_only identifies a direct-figure recovery candidate; it does not assert that a numeric value has been recovered.
+13. derived targets require profile_reconstruction or evidence_routed mode and an explicit reconstruction method.
 
 OUTPUT JSON:
 {{

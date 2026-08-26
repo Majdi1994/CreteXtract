@@ -77,6 +77,7 @@ from figure_value_recovery import recover_figure_only_targets
 from profile_reconstruction import parse_reconstruction_method, reconstruct_profile_targets
 from evidence_router import (
     build_evidence_routing_plan,
+    enforce_primary_route_boundaries,
     select_routed_observations,
     write_evidence_routing_artifacts,
 )
@@ -223,12 +224,13 @@ SOURCE_REPORTED_FAST_PATH_LIMIT_ENV = int(os.environ.get("SOURCE_REPORTED_FAST_P
 
 
 def _source_reported_fast_path_enabled(instructions: str) -> bool:
-    """Use the combined count/manifest call only under enforced router control."""
+    """Use one verified count/manifest call under enforced router control."""
+    mode = resolve_extraction_mode(instructions)["mode"]
     return bool(
         SOURCE_REPORTED_FAST_PATH_ENV
         and EVIDENCE_ROUTER_V2_ENV
         and EVIDENCE_ROUTER_V2_ENFORCE_ENV
-        and resolve_extraction_mode(instructions)["mode"] == "source_reported"
+        and mode in {"source_reported", "evidence_routed"}
     )
 
 
@@ -735,7 +737,7 @@ def main():
         if target_fields:
             input_fields = [field for field in input_fields if field not in target_fields]
         extraction_mode = resolve_extraction_mode(instructions)
-        if extraction_mode["mode"] == "profile_reconstruction":
+        if extraction_mode["mode"] in {"profile_reconstruction", "evidence_routed"}:
             parse_reconstruction_method(extraction_mode["reconstruction_method"])
         preview = schema_fields[:5]
         suffix = "..." if len(schema_fields) > 5 else ""
@@ -1508,7 +1510,17 @@ def main():
             )
         ]
         routing_plan = None
+        primary_route_boundary_audit = None
         if EVIDENCE_ROUTER_V2_ENV and observation_specs and target_fields:
+            if EVIDENCE_ROUTER_V2_ENFORCE_ENV:
+                entries, primary_route_boundary_audit = enforce_primary_route_boundaries(
+                    rows=entries,
+                    observation_specs=observation_specs,
+                    target_fields=target_fields,
+                    extraction_mode=extraction_mode["mode"],
+                )
+                if primary_route_boundary_audit["rejected_cell_count"]:
+                    quality_flags.append("PRIMARY_ROUTE_BOUNDARY_REJECTED_TARGET")
             routing_plan = build_evidence_routing_plan(
                 source_name=filename,
                 source_text=content,
@@ -1518,6 +1530,8 @@ def main():
                 extraction_mode=extraction_mode["mode"],
                 phase="pre_recovery",
             )
+            if primary_route_boundary_audit is not None:
+                routing_plan["primary_route_boundary"] = primary_route_boundary_audit
             routed_figure_candidates = select_routed_observations(
                 observation_specs,
                 routing_plan,
@@ -1567,7 +1581,10 @@ def main():
             # disabled or a controlled manifest/target declaration is absent.
             figure_candidates = legacy_figure_candidates
             reconstruction_candidates = legacy_reconstruction_candidates
-        if extraction_mode["mode"] == "profile_reconstruction" and reconstruction_candidates:
+        if (
+            extraction_mode["mode"] in {"profile_reconstruction", "evidence_routed"}
+            and reconstruction_candidates
+        ):
             try:
                 reconstruction_model = ROWCOUNT_MODEL or get_default_model_for_provider("gemini")
 
@@ -1646,6 +1663,8 @@ def main():
                 extraction_mode=extraction_mode["mode"],
                 phase="post_recovery",
             )
+            if primary_route_boundary_audit is not None:
+                final_routing_plan["primary_route_boundary"] = primary_route_boundary_audit
             write_evidence_routing_artifacts(
                 final_routing_plan,
                 os.path.join(args.output_dir, "sources"),

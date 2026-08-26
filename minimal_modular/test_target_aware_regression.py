@@ -12,6 +12,7 @@ from observation_manifest import (
     build_observation_manifest_prompt,
     manifest_incomplete_quality_flag,
     parse_observation_manifest,
+    resolve_observation_plan,
     resolve_extraction_mode,
 )
 from row_counter import (
@@ -379,6 +380,158 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertEqual(len(calls), 2)
         self.assertEqual(result.manifest_generation_mode, "separate_manifest")
         self.assertEqual(result.manifest_status, "accepted")
+
+    def test_evidence_routed_mode_resolves_and_accepts_mixed_route_manifest(self):
+        instructions = (
+            "EXTRACTION_MODE: evidence_routed\n"
+            "RECONSTRUCTION_METHOD: fick_1d_erfc; c0=0; convection_zone_mm=0; "
+            "weighting=uniform; min_points=4; min_r2=0.90\n"
+        )
+        self.assertEqual(resolve_extraction_mode(instructions)["mode"], "evidence_routed")
+        response = json.dumps({
+            "status": "accepted",
+            "row_definition": "one marine profile x age",
+            "observations": [
+                {
+                    "descriptor": "M1 tabulated pair",
+                    "dimensions": {"mix": "M1", "age": "1 year"},
+                    "evidence": {"kind": "table", "label": "Table 2", "locator": "Table 2 row M1 age 1 year"},
+                    "target_availability": {"Cs": "reported", "D": "reported"},
+                },
+                {
+                    "descriptor": "M2 plotted profile",
+                    "dimensions": {"mix": "M2", "age": "2 years"},
+                    "evidence": {"kind": "figure", "label": "Figure 3", "locator": "Figure 3 M2 age 2 years"},
+                    "target_availability": {"Cs": "figure_only", "D": "derived"},
+                },
+            ],
+        })
+        manifest = parse_observation_manifest(
+            response,
+            expected_count=2,
+            source_text="Table 2 row M1 age 1 year. Figure 3 M2 age 2 years.",
+            require_verified_evidence=True,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+            reconstruction_method=resolve_extraction_mode(instructions)["reconstruction_method"],
+        )
+        self.assertFalse(any(issue.startswith("DERIVED_TARGET_NOT_ALLOWED:") for issue in manifest.issues))
+        self.assertEqual(
+            sum(issue.startswith("FIGURE_VALUE_RECOVERY_REQUIRED:") for issue in manifest.issues),
+            1,
+        )
+
+        class CountResult:
+            winner_count = 2
+            row_descriptions = [item.to_dict() for item in manifest.observations]
+            manifest_count = 2
+            manifest_grounded_count = 2
+            manifest_coverage_complete = True
+            manifest_source_chars = 60
+            manifest_chars_analyzed = 60
+            manifest_response_truncated = False
+            manifest_status = manifest.status
+            manifest_issues = manifest.issues
+
+        plan = resolve_observation_plan(CountResult(), allow_figure_recovery=True)
+        self.assertTrue(plan["manifest_ready"])
+        self.assertEqual(len(plan["controlled_specs"]), 2)
+
+    def test_evidence_routed_counter_and_manifest_expose_all_routes(self):
+        instructions = (
+            "EXTRACTION_MODE: evidence_routed\n"
+            "RECONSTRUCTION_METHOD: fick_1d_erfc; c0=0; convection_zone_mm=0; "
+            "weighting=uniform; min_points=4; min_r2=0.90"
+        )
+        counter = build_row_counting_prompt(
+            instructions,
+            "Table 1, Figure 2, and chloride profiles.",
+            target_fields=["Cs", "D"],
+            inline_manifest=True,
+        )
+        self.assertIn("EVIDENCE-ROUTED MODE", counter)
+        self.assertIn("EVIDENCE-ROUTED FAST PATH", counter)
+        self.assertIn("reported|figure_only|derived|missing|uncertain", counter)
+        manifest = build_observation_manifest_prompt(
+            instructions=instructions,
+            pdf_text="Table 1, Figure 2, and chloride profiles.",
+            expected_count=3,
+            row_definition="one profile x age",
+            target_fields=["Cs", "D"],
+        )
+        self.assertIn("supplied supplementary data", manifest)
+        self.assertIn("Mixed routes within one observation", manifest)
+        self.assertIn("profile_reconstruction or evidence_routed mode", manifest)
+
+    def test_evidence_routed_inline_manifest_completes_in_one_call(self):
+        calls = []
+        payload = {
+            "status": "accepted",
+            "candidates": [{"id": "A", "count": 1, "logic": "one profile x age"}],
+            "pick": {"winner_id": "A", "reasoning": "matches"},
+            "row_definition": "one profile x age",
+            "has_more": False,
+            "observations": [{
+                "descriptor": "M1 at one year",
+                "dimensions": {"mix": "M1", "age": "1 year"},
+                "evidence": [{"kind": "figure", "label": "Figure 2", "locator": "Figure 2 M1 age 1 year"}],
+                "target_availability": {"Cs": "derived", "D": "derived"},
+            }],
+        }
+
+        def fake_llm(**kwargs):
+            calls.append(kwargs)
+            return {"choices": [{"message": {"content": json.dumps(payload)}}], "_finish_reason": "stop"}
+
+        result = run_row_counting_phase(
+            pdf_text="Figure 2 M1 age 1 year shows the experimental profile.",
+            instructions=(
+                "EXTRACTION_MODE: evidence_routed\n"
+                "RECONSTRUCTION_METHOD: fick_1d_erfc; c0=0; convection_zone_mm=0; "
+                "weighting=uniform; min_points=4; min_r2=0.90"
+            ),
+            llm_call_fn=fake_llm,
+            config=RowCountingConfig(
+                manifest_enabled=True,
+                manifest_retries=0,
+                inline_manifest=True,
+                inline_manifest_limit=30,
+            ),
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(result.manifest_generation_mode, "counter_inline")
+        self.assertEqual(result.manifest_status, "accepted")
+
+    def test_continuation_locator_is_grounded_by_table_group_and_age(self):
+        response = json.dumps({
+            "status": "accepted",
+            "row_definition": "one mixture x age",
+            "observations": [{
+                "descriptor": "PC Control at one year",
+                "dimensions": {"mix": "PC Control", "age": "1 year"},
+                "evidence": [{
+                    "kind": "table",
+                    "label": "Table 4",
+                    "locator": "Table 4, continuation row, age 1 year (under PC Control)",
+                }],
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            }],
+        })
+        source = (
+            "Table 4 Best fit values PC Control 6 months 9.5 0.35 "
+            "1 year 3.0 0.69 2 years 7.6 0.38"
+        )
+        manifest = parse_observation_manifest(
+            response,
+            expected_count=1,
+            source_text=source,
+            require_verified_evidence=True,
+            target_fields=["Cs", "D"],
+            extraction_mode="source_reported",
+        )
+        self.assertTrue(manifest.complete)
+        self.assertEqual(manifest.grounded_count, 1)
 
     def test_manifest_excludes_incomplete_target_conditions(self):
         prompt = build_observation_manifest_prompt(
