@@ -78,6 +78,9 @@ def parse_reconstruction_method(method: Optional[str]) -> Dict[str, Any]:
         "digitization": values.get("digitization", "reported_coordinates").casefold(),
         "coordinate_uncertainty": float(values.get("coordinate_uncertainty", "2")),
         "max_d_relative_span": float(values.get("max_d_relative_span", "1")),
+        "max_panel_d_relative_difference": float(
+            values.get("max_panel_d_relative_difference", "0.50")
+        ),
         "prefer_reported_cs": values.get("prefer_reported_cs", "true").casefold() in {"1", "true", "yes"},
     }
     if config["convection_zone_mm"] < 0 or config["min_points"] < 4:
@@ -90,6 +93,8 @@ def parse_reconstruction_method(method: Optional[str]) -> Dict[str, Any]:
         raise ValueError("coordinate_uncertainty must be nonnegative")
     if config["max_d_relative_span"] < 0:
         raise ValueError("max_d_relative_span must be nonnegative")
+    if config["max_panel_d_relative_difference"] < 0:
+        raise ValueError("max_panel_d_relative_difference must be nonnegative")
     return config
 
 
@@ -143,8 +148,8 @@ def calibrated_profile_points(profile: Mapping[str, Any]) -> Tuple[List[float], 
         combined.extend(zip(depths, chlorides))
     if not combined:
         return [], []
-    # The prompt assigns non-overlapping depth ranges to zoomed and full-profile
-    # panels. Retain the first coordinate when rounding reveals a duplicate.
+    # Panels may overlap because each panel is fitted independently before any
+    # combined fit. Retain the zoomed-panel coordinate at duplicated depths.
     unique: Dict[float, Tuple[float, float]] = {}
     for depth, chloride in combined:
         unique.setdefault(round(depth, 6), (depth, chloride))
@@ -216,6 +221,82 @@ def fit_digitization_sensitivity(
             "cs_max": max(cs_values),
         },
     }
+
+
+def fit_calibrated_panels(
+    profile: Mapping[str, Any],
+    age_years: float,
+    config: Mapping[str, Any],
+    fixed_cs: Optional[float] = None,
+) -> Dict[str, Any]:
+    """Fit calibrated panels independently and combine only concordant estimates."""
+    source_segments = profile.get("calibrated_segments")
+    if not isinstance(source_segments, list) or len(source_segments) <= 1:
+        fit = fit_digitization_sensitivity(profile, age_years, config, fixed_cs=fixed_cs)
+        fit["panel_fit_strategy"] = "single_panel"
+        fit["panel_fits"] = []
+        return fit
+
+    panel_records: List[Dict[str, Any]] = []
+    valid: List[Tuple[int, Dict[str, Any]]] = []
+    for index, source_segment in enumerate(source_segments):
+        descriptor = {
+            "panel_index": index,
+            "figure": source_segment.get("figure"),
+            "page": source_segment.get("page"),
+            "depth_selection": source_segment.get("depth_selection"),
+        }
+        segment_profile = {**dict(profile), "calibrated_segments": [dict(source_segment)]}
+        try:
+            panel_fit = fit_digitization_sensitivity(
+                segment_profile, age_years, config, fixed_cs=fixed_cs,
+            )
+            span = panel_fit["digitization_sensitivity"]["d_relative_span"]
+            if panel_fit["r2"] is None or panel_fit["r2"] < config["min_r2"]:
+                raise ValueError(f"Panel fit R2 {panel_fit['r2']} is below {config['min_r2']}")
+            if span > config["max_d_relative_span"]:
+                raise ValueError(
+                    f"Panel D sensitivity span {span:.3f} exceeds "
+                    f"{config['max_d_relative_span']:.3f}"
+                )
+            panel_records.append({**descriptor, **panel_fit, "status": "valid"})
+            valid.append((index, panel_fit))
+        except Exception as exc:
+            panel_records.append({**descriptor, "status": "rejected", "reason": str(exc)})
+
+    if not valid:
+        raise ValueError("No calibrated panel produced a valid independent fit")
+
+    panel_d = [fit["d"] for _, fit in valid]
+    median_d = float(np.median(panel_d))
+    relative_difference = (
+        (max(panel_d) - min(panel_d)) / median_d if len(panel_d) > 1 and median_d else 0.0
+    )
+    tolerance = float(config["max_panel_d_relative_difference"])
+    if len(valid) > 1 and relative_difference <= tolerance:
+        selected = fit_digitization_sensitivity(profile, age_years, config, fixed_cs=fixed_cs)
+        selected["panel_fit_strategy"] = "panel_consensus_combined"
+        selected_indexes = [index for index, _ in valid]
+    else:
+        selected_index, selected_fit = max(
+            valid,
+            key=lambda item: (
+                float(item[1].get("r2") or -math.inf),
+                -float(item[1]["digitization_sensitivity"]["d_relative_span"]),
+                int(item[1].get("n_points") or 0),
+            ),
+        )
+        selected = dict(selected_fit)
+        selected["panel_fit_strategy"] = (
+            "single_valid_panel" if len(valid) == 1 else "panel_disagreement_selected"
+        )
+        selected_indexes = [selected_index]
+
+    selected["panel_fits"] = panel_records
+    selected["panel_d_relative_difference"] = relative_difference
+    selected["max_panel_d_relative_difference"] = tolerance
+    selected["selected_panel_indexes"] = selected_indexes
+    return selected
 
 
 def fit_fick_profile(
@@ -381,7 +462,7 @@ def build_profile_digitization_prompt(
         })
     if method_config.get("digitization") == "calibrated_coordinates":
         digitization_contract = """"calibrated_segments":[{"figure":"Figure label","page":number_or_null,
-"depth_selection":"explicit non-overlapping physical depth interval",
+"depth_selection":"explicit physical depth interval represented by this panel",
 "axis_calibration":{"coordinate_system":"normalized_0_1000",
 "plot_bounds":{"left":number,"right":number,"top":number,"bottom":number},
 "x_axis":{"min":number,"max":number,"scale":"linear","unit":"cm|mm","to_mm":number},
@@ -392,8 +473,9 @@ def build_profile_digitization_prompt(
 4. Return measured marker centres as u,v coordinates. Exclude fitted curves and error-bar caps.
 5. State the exact marker, colour, line style, mixture, surface, and age used to identify the series.
 6. Return unreadable when plot bounds, axes, units, series identity, or marker centres are ambiguous.
-7. When the same profile appears in a zoomed near-surface panel and a full-depth panel, use the zoomed panel for retained points through 10 mm and the full-depth panel for points above 10 mm. Declare non-overlapping depth_selection intervals and avoid duplicate markers.
-8. Do not return estimated physical point values. Do not fit Cs or D and do not interpolate points."""
+7. When the same profile appears in a zoomed near-surface panel and a full-depth panel, return both panels as separate calibrated_segments. For the zoomed panel, return every visible measured marker through 10 mm. For the full-depth panel, return every visible measured marker from the declared convection_zone_mm to the maximum plotted depth. Panel intervals may overlap because the reconstruction engine fits panels independently before any combined fit.
+8. Do not copy a marker from one panel into another panel. Include only markers visibly plotted in that panel.
+9. Do not return estimated physical point values. Do not fit Cs or D and do not interpolate points."""
     else:
         digitization_contract = '"points":[{"depth":number,"chloride":number}]'
         digitization_rules = """2. Return measured markers only and preserve the plotted precision.
@@ -501,7 +583,7 @@ def reconstruct_profile_targets(
                             reported_cs = float(row[cs_field])
                         except (TypeError, ValueError):
                             reported_cs = None
-                    fit = fit_digitization_sensitivity(
+                    fit = fit_calibrated_panels(
                         profile, float(profile.get("age_years")), config, fixed_cs=reported_cs,
                     )
                     fit.setdefault("fit_strategy", "joint_cs_d")

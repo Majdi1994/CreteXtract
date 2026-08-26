@@ -9,6 +9,8 @@ from profile_reconstruction import (
     fit_fick_profile,
     fit_fick_profile_fixed_cs,
     fit_digitization_sensitivity,
+    fit_calibrated_panels,
+    build_profile_digitization_prompt,
     parse_reconstruction_method,
     reconstruct_profile_targets,
 )
@@ -19,6 +21,61 @@ CALIBRATED_METHOD = METHOD + "; digitization=calibrated_coordinates; coordinate_
 
 
 class ProfileReconstructionTests(unittest.TestCase):
+    def test_multipanel_prompt_preserves_full_depth_identifiability(self):
+        prompt = build_profile_digitization_prompt(
+            [{"id": "obs1", "target_availability": {"Cs": "derived", "D": "derived"}}],
+            [{"__observation_id": "obs1", "Cs": None, "D": None}],
+            ["Cs", "D"],
+            parse_reconstruction_method(CALIBRATED_METHOD),
+        )
+        self.assertIn("full-depth panel", prompt)
+        self.assertIn("from the declared convection_zone_mm", prompt)
+        self.assertIn("Panel intervals may overlap", prompt)
+
+    @staticmethod
+    def _calibrated_segment(depths, chlorides, figure):
+        return {
+            "figure": figure,
+            "axis_calibration": {
+                "plot_bounds": {"left": 100, "right": 600, "top": 200, "bottom": 700},
+                "x_axis": {"min": 0, "max": 50, "scale": "linear", "to_mm": 1},
+                "y_axis": {"min": 0, "max": 1, "scale": "linear"},
+            },
+            "coordinate_points": [
+                {"u": 100 + depth / 50 * 500, "v": 200 + (1 - chloride) * 500}
+                for depth, chloride in zip(depths, chlorides)
+            ],
+        }
+
+    def test_concordant_panels_are_combined(self):
+        config = parse_reconstruction_method(CALIBRATED_METHOD)
+        cs, d, age = 0.8, 2e-12, 5.0
+        first_depths = np.array([0, 5, 10, 15, 20], dtype=float)
+        second_depths = np.array([12, 18, 25, 35, 45], dtype=float)
+        make_y = lambda x: cs * erfc((x / 1000) / (2 * np.sqrt(d * age * 365 * 24 * 3600)))
+        profile = {"calibrated_segments": [
+            self._calibrated_segment(first_depths, make_y(first_depths), "Figure 2"),
+            self._calibrated_segment(second_depths, make_y(second_depths), "Figure 1"),
+        ]}
+        fit = fit_calibrated_panels(profile, age, config)
+        self.assertEqual(fit["panel_fit_strategy"], "panel_consensus_combined")
+        self.assertEqual(fit["selected_panel_indexes"], [0, 1])
+
+    def test_discordant_panels_are_not_combined(self):
+        config = parse_reconstruction_method(CALIBRATED_METHOD)
+        cs, age = 0.8, 5.0
+        depths = np.array([0, 5, 10, 15, 20, 30], dtype=float)
+        chloride_a = cs * erfc((depths / 1000) / (2 * np.sqrt(1e-12 * age * 365 * 24 * 3600)))
+        chloride_b = cs * erfc((depths / 1000) / (2 * np.sqrt(5e-12 * age * 365 * 24 * 3600)))
+        profile = {"calibrated_segments": [
+            self._calibrated_segment(depths, chloride_a, "Figure 2"),
+            self._calibrated_segment(depths, chloride_b, "Figure 1"),
+        ]}
+        fit = fit_calibrated_panels(profile, age, config)
+        self.assertEqual(fit["panel_fit_strategy"], "panel_disagreement_selected")
+        self.assertEqual(len(fit["selected_panel_indexes"]), 1)
+        self.assertGreater(fit["panel_d_relative_difference"], 0.5)
+
     def test_fixed_reported_cs_recovers_d_without_overwriting_cs(self):
         cs, d, age = 0.62, 2.4e-12, 5.0
         depth = np.array([0, 5, 10, 15, 20, 30], dtype=float)
