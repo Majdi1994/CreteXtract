@@ -1,5 +1,7 @@
 import os
+import json
 import sys
+import tempfile
 import types
 import unittest
 from dataclasses import dataclass
@@ -14,9 +16,12 @@ try:
 except ImportError:
     sys.modules["requests"] = types.ModuleType("requests")
 
+import llm_client
 from validation.ai_report_generator import build_ai_report_prompt, generate_ai_report
 from validation.cell_scoring import compute_cell_scores
 from validation.error_classifier import classify_errors
+from validation.enhanced_validation import _load_schema_context
+from validation.objective_assessment import generate_objective_assessment
 from validation.row_count_validator import RowCountValidationReport
 from validation.source_grounding import (
     CellGroundingResult,
@@ -53,7 +58,112 @@ class _FakeSpace:
         return None
 
 
+class _DirectRatioSpace(_FakeSpace):
+    def __init__(self):
+        self.all_words = [
+            _Word("Table"),
+            _Word("1"),
+            _Word("water-to-binder"),
+            _Word("ratio"),
+            _Word("0.66"),
+            _Word("0.54"),
+            _Word("0.48"),
+        ]
+
+
 class GroundingV2Tests(unittest.TestCase):
+    @patch("llm_client.call_gemini_api")
+    def test_per_call_timeout_overrides_extraction_scale_timeout(self, gemini_call):
+        gemini_call.return_value = {"choices": [{"message": {"content": "{}"}}]}
+        llm_client.call_openai(
+            system_prompt="system",
+            user_prompt="user",
+            use_cache=False,
+            provider="gemini",
+            timeout_seconds=60,
+        )
+        self.assertEqual(gemini_call.call_args.args[3], 60)
+
+    def test_schema_context_loader_returns_field_roles(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with open(
+                os.path.join(directory, "schema_mapping.json"),
+                "w",
+                encoding="utf-8",
+            ) as handle:
+                json.dump({
+                    "fieldDefs": [{"name": "w_b", "description": "Water/binder ratio"}],
+                    "inputFields": ["w_b"],
+                    "targetFields": ["Cs", "D"],
+                }, handle)
+            context = _load_schema_context(directory)
+        self.assertEqual(context["field_definitions"]["w_b"], "Water/binder ratio")
+        self.assertEqual(context["input_fields"], ["w_b"])
+        self.assertEqual(context["target_fields"], ["Cs", "D"])
+
+    @patch("validation.source_grounding.os.path.isfile", return_value=True)
+    @patch("validation.source_grounding.UnifiedCoordinateSpace", _DirectRatioSpace)
+    def test_recalculated_ratio_conflicting_with_direct_source_value_is_hard_error(
+        self, _isfile
+    ):
+        rows = [{
+            "w_b": "0.6597",
+            "__source": "11.pdf",
+            "__evidence_ids": ["Table 1"],
+            "__provenance_class": "direct_table",
+        }]
+        grounding = run_source_grounding(
+            rows,
+            ["11.pdf"],
+            field_definitions={"w_b": "Water-to-binder ratio."},
+            verbose=False,
+        )
+        cell = grounding.per_cell[0]
+        self.assertEqual(cell.grounding_status, "direct_value_conflict")
+        self.assertEqual(cell.direct_value_candidates, ["0.66", "0.54", "0.48"])
+        self.assertFalse(cell.found_in_pdf)
+
+        errors = classify_errors(None, grounding, None, verbose=False)
+        self.assertEqual(errors.error_counts["DIRECT_VALUE_CONFLICT"], 1)
+        self.assertEqual(errors.error_counts["NOT_FOUND_IN_SOURCE"], 0)
+
+        scoring = compute_cell_scores(
+            rows,
+            grounding_report=grounding,
+            error_report=errors,
+            schema_fields=["w_b"],
+            verbose=False,
+        )
+        self.assertEqual(scoring.table_score, 0.0)
+        self.assertIn("DIRECT_VALUE_CONFLICT", scoring.cell_scores[0].penalties[0])
+
+    @patch("validation.source_grounding.os.path.isfile", return_value=True)
+    @patch("validation.source_grounding.UnifiedCoordinateSpace", _FakeSpace)
+    def test_declared_ratio_is_complete_only_with_verified_operand_provenance(
+        self, _isfile
+    ):
+        report = run_source_grounding(
+            [{
+                "Rf": "0.3015",
+                "__source": "11.pdf",
+                "__evidence_ids": ["Table 1"],
+                "__provenance_class": "direct_table",
+                "__operand_evidence": {
+                    "Rf": {
+                        "fly_ash_mass": {"value": 120, "source_verified": True},
+                        "binder_mass": {"value": 398, "source_verified": True},
+                    }
+                },
+            }],
+            ["11.pdf"],
+            field_definitions={"Rf": "Fly-ash mass divided by binder mass."},
+            verbose=False,
+        )
+        cell = report.per_cell[0]
+        self.assertEqual(cell.grounding_status, "authorized_transformation")
+        self.assertTrue(cell.provenance_complete)
+        self.assertEqual(cell.evidence_type, "verified_operands_plus_schema_formula")
+
     @patch("validation.source_grounding.os.path.isfile", return_value=True)
     @patch("validation.source_grounding.UnifiedCoordinateSpace", _FakeSpace)
     def test_authorized_transformations_are_not_hallucinations(self, _isfile):
@@ -204,6 +314,40 @@ class GroundingV2Tests(unittest.TestCase):
         self.assertEqual(report.narrative_model_score, 12)
         self.assertEqual(report.data_completeness, "83% effective coverage")
         self.assertIn("not benchmarked", report.row_count_accuracy)
+
+    @patch("validation.ai_report_generator.call_openai")
+    def test_disabled_ai_narrative_makes_no_network_call(self, call_openai):
+        report = generate_ai_report(
+            total_rows=18,
+            total_columns=12,
+            accepted_rows=18,
+            rejected_rows=0,
+            grounding_score=0.98,
+            row_count_accuracy=1.0,
+            avg_coverage=0.83,
+            avg_outlier_rate=0.0,
+            error_counts={"DIRECT_VALUE_CONFLICT": 3},
+            validation_pass_rate=1.0,
+            enable_llm=False,
+            verbose=False,
+        )
+        call_openai.assert_not_called()
+        self.assertFalse(report.narrative_enabled)
+        self.assertIn("disabled", report.summary)
+
+    @patch("validation.objective_assessment.call_openai")
+    def test_disabled_objective_assessment_makes_no_network_call(self, call_openai):
+        report = generate_objective_assessment(
+            extracted_data=[{"Cs": 0.35, "D": 9.5e-12}],
+            output_dir="/unused/exports/run-id",
+            run_id="run-id",
+            schema_columns=["Cs", "D"],
+            enable_llm=False,
+            verbose=False,
+        )
+        call_openai.assert_not_called()
+        self.assertFalse(report.llm_enabled)
+        self.assertEqual(report.assessment_method, "disabled_optional_advisory")
 
 
 if __name__ == "__main__":

@@ -25,6 +25,7 @@ PENALTY_NOT_FOUND_IN_SOURCE = 30
 PENALTY_CONSTRAINT_ERROR = 40
 PENALTY_CONSTRAINT_WARNING = 10
 PENALTY_OUTLIER = 20
+PENALTY_DIRECT_VALUE_CONFLICT = 100
 
 
 @dataclass
@@ -230,14 +231,20 @@ def compute_cell_scores(
                 blank_reason = None
                 # Check source grounding
                 found_in_source = grounding_lookup.get((row_idx, col))
-                if found_in_source is False:
+                errors = error_lookup.get((row_idx, col), [])
+                has_direct_conflict = "DIRECT_VALUE_CONFLICT" in errors
+                if found_in_source is False and not has_direct_conflict:
                     score -= PENALTY_NOT_FOUND_IN_SOURCE
                     penalties.append(f"NOT_FOUND_IN_SOURCE (-{PENALTY_NOT_FOUND_IN_SOURCE})")
                 
                 # Check errors
-                errors = error_lookup.get((row_idx, col), [])
                 for err_type in errors:
-                    if err_type == "OUTLIER":
+                    if err_type == "DIRECT_VALUE_CONFLICT":
+                        score -= PENALTY_DIRECT_VALUE_CONFLICT
+                        penalties.append(
+                            f"DIRECT_VALUE_CONFLICT (-{PENALTY_DIRECT_VALUE_CONFLICT})"
+                        )
+                    elif err_type == "OUTLIER":
                         score -= PENALTY_OUTLIER
                         penalties.append(f"OUTLIER (-{PENALTY_OUTLIER})")
                     elif err_type == "SCHEMA_VIOLATION":

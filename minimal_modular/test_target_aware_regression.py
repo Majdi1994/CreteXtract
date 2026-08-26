@@ -1,6 +1,7 @@
 """Regression tests for target-aware cardinality and validation semantics."""
 
 import pathlib
+import json
 import sys
 import types
 import unittest
@@ -12,7 +13,16 @@ from observation_manifest import (
     parse_observation_manifest,
     resolve_extraction_mode,
 )
-from row_counter import build_row_counting_prompt, extract_counting_rules
+from row_counter import (
+    RowCountingConfig,
+    build_row_counting_prompt,
+    extract_counting_rules,
+    run_row_counting_phase,
+)
+from prompt_builder import (
+    synthesize_constrained_extraction_prompt,
+    synthesize_extraction_prompt,
+)
 from row_integrity import parse_schema_role_directives, scan_rows
 # Load the validation modules without executing validation/__init__.py, whose
 # optional reporting imports require provider dependencies irrelevant to these
@@ -108,6 +118,141 @@ class TargetAwareRegressionTests(unittest.TestCase):
         )
         self.assertIn('["cs", "d"]', prompt)
         self.assertIn("every declared target", prompt)
+
+    def test_all_extraction_prompts_enforce_literal_source_precedence(self):
+        schema = {"fields": [{"name": "w_b", "type": "number"}]}
+        regular = synthesize_extraction_prompt(
+            schema, "Extract the reported values.", "Table 1 water/binder ratio 0.66"
+        )
+        constrained = synthesize_constrained_extraction_prompt(
+            schema,
+            "Extract the reported values.",
+            "Table 1 water/binder ratio 0.66",
+            row_count=1,
+            row_descriptions=None,
+        )
+        for prompt in (regular, constrained):
+            self.assertIn("SOURCE-VALUE PRECEDENCE", prompt)
+            self.assertIn("explicit field value has higher precedence", prompt)
+            self.assertIn("Do not recompute or replace a reported ratio", prompt)
+
+    def test_source_reported_counter_accepts_verified_inline_manifest_in_one_call(self):
+        calls = []
+        response_payload = {
+            "status": "accepted",
+            "candidates": [{
+                "id": "A",
+                "count": 1,
+                "logic": "one mixture x age with reported Cs and D",
+            }],
+            "pick": {"winner_id": "A", "reasoning": "matches the rules"},
+            "row_definition": "one mixture x age with reported Cs and D",
+            "has_more": False,
+            "observations": [{
+                "id": "PC-1y",
+                "descriptor": "PC at one year",
+                "dimensions": {"mixture": "PC", "age": "1 year"},
+                "evidence": [{
+                    "kind": "table",
+                    "label": "Table 1",
+                    "locator": "Table 1 row PC at 1 year",
+                }],
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            }],
+        }
+
+        def fake_llm(**kwargs):
+            calls.append(kwargs)
+            return {
+                "choices": [{"message": {"content": json.dumps(response_payload)}}],
+                "_finish_reason": "stop",
+            }
+
+        result = run_row_counting_phase(
+            pdf_text="Table 1 row PC at 1 year reports Cs and D.",
+            instructions="EXTRACTION_MODE: source_reported",
+            llm_call_fn=fake_llm,
+            config=RowCountingConfig(
+                manifest_enabled=True,
+                manifest_retries=1,
+                inline_manifest=True,
+                inline_manifest_limit=30,
+            ),
+            schema_fields=["mixture", "age", "Cs", "D"],
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(result.manifest_generation_mode, "counter_inline")
+        self.assertEqual(result.manifest_status, "accepted")
+        self.assertEqual(result.manifest_count, 1)
+        self.assertIn("SOURCE-REPORTED FAST PATH", calls[0]["user_prompt"])
+
+    def test_profile_counter_never_receives_source_reported_fast_path_by_default(self):
+        prompt = build_row_counting_prompt(
+            "EXTRACTION_MODE: profile_reconstruction\n"
+            "RECONSTRUCTION_METHOD: fick_1d_erfc",
+            "Figure 1 reports profiles.",
+            inline_manifest=False,
+        )
+        self.assertNotIn("SOURCE-REPORTED FAST PATH", prompt)
+        self.assertNotIn('"observations"', prompt)
+
+    def test_invalid_inline_manifest_falls_back_to_existing_manifest_call(self):
+        calls = []
+        counter_payload = {
+            "status": "accepted",
+            "candidates": [{
+                "id": "A", "count": 1, "logic": "one mixture x age",
+            }],
+            "pick": {"winner_id": "A", "reasoning": "matches"},
+            "row_definition": "one mixture x age",
+            "has_more": False,
+            "observations": [{
+                "descriptor": "PC at one year",
+                "dimensions": {"mixture": "PC", "age": "1 year"},
+                "evidence": [{"kind": "table", "locator": "row never"}],
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            }],
+        }
+        manifest_payload = {
+            "status": "accepted",
+            "has_more": False,
+            "row_definition": "one mixture x age",
+            "observations": [{
+                "descriptor": "PC at one year",
+                "dimensions": {"mixture": "PC", "age": "1 year"},
+                "evidence": [{
+                    "kind": "table",
+                    "label": "Table 1",
+                    "locator": "Table 1 row PC at 1 year",
+                }],
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            }],
+        }
+
+        def fake_llm(**kwargs):
+            calls.append(kwargs)
+            payload = counter_payload if len(calls) == 1 else manifest_payload
+            return {
+                "choices": [{"message": {"content": json.dumps(payload)}}],
+                "_finish_reason": "stop",
+            }
+
+        result = run_row_counting_phase(
+            pdf_text="Table 1 row PC at 1 year reports Cs and D.",
+            instructions="EXTRACTION_MODE: source_reported",
+            llm_call_fn=fake_llm,
+            config=RowCountingConfig(
+                manifest_enabled=True,
+                manifest_retries=0,
+                inline_manifest=True,
+                inline_manifest_limit=30,
+            ),
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(result.manifest_generation_mode, "separate_manifest")
+        self.assertEqual(result.manifest_status, "accepted")
 
     def test_manifest_excludes_incomplete_target_conditions(self):
         prompt = build_observation_manifest_prompt(

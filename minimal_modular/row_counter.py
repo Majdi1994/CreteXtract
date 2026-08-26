@@ -50,6 +50,7 @@ class RowCountResult:
     manifest_response_truncated: Optional[bool] = None
     raw_manifest_response_text: Optional[str] = None
     raw_manifest_parsed_json: Optional[Dict[str, Any]] = None
+    manifest_generation_mode: Optional[str] = None
 
 
 @dataclass
@@ -62,6 +63,8 @@ class RowCountingConfig:
     manifest_enabled: bool = True
     manifest_retries: int = 1
     manifest_enforce_expected_count: bool = False
+    inline_manifest: bool = False
+    inline_manifest_limit: int = 30
 
 
 COUNTER_SYSTEM_PROMPT = """You are a scientific data structure analyst specialized in concrete research papers.
@@ -79,7 +82,10 @@ def build_row_counting_prompt(
     instructions: str,
     pdf_text: str,
     max_candidates: int = 5,
+    schema_fields: Optional[List[str]] = None,
     target_fields: Optional[List[str]] = None,
+    inline_manifest: bool = False,
+    inline_manifest_limit: int = 30,
 ) -> str:
     """Build the prompt for row counting with multiple hypothesis candidates."""
     counting_rules = extract_counting_rules(instructions)
@@ -94,7 +100,41 @@ def build_row_counting_prompt(
         target_counting_rule = """- When target fields are declared, count only observations for which every declared target is source-supported for the same observation identity.
 - Exclude conditions that report ancillary measurements but do not report the complete declared target set."""
 
-    prompt = f"""DECLARED TARGET FIELDS:
+    inline_manifest_task = ""
+    inline_manifest_output = ""
+    if inline_manifest:
+        inline_manifest_task = f"""
+
+SOURCE-REPORTED FAST PATH:
+- After selecting the winning candidate, if its count is at most {int(inline_manifest_limit)},
+  enumerate every winning observation in the SAME JSON response.
+- Use exact, source-visible table/text locators (for example table label + actual row label).
+  Generic locators such as "row 1" or "observation 1" are invalid.
+- Include every locked schema identity dimension needed to distinguish rows.
+- For every declared target field, state reported, figure_only, missing, or uncertain.
+- Set has_more=false only after all winning observations have been enumerated.
+- If the winner exceeds {int(inline_manifest_limit)} observations, return an empty observations
+  array and set has_more=true; the bounded manifest workflow will enumerate them later.
+"""
+        inline_manifest_output = """,
+  "row_definition": "<copy the winning candidate's definition of one row>",
+  "has_more": false,
+  "observations": [
+    {
+      "id": "source label",
+      "descriptor": "concise unique observation",
+      "dimensions": {"dimension": "source-reported value"},
+      "evidence": [{"kind": "table|text|supplement|figure", "label": "Table 1", "locator": "Table 1, row PC, age 1 year"}],
+      "target_availability": {"target field": "reported|figure_only|missing|uncertain"},
+      "confidence": 0.9,
+      "risks": []
+    }
+  ]"""
+
+    prompt = f"""LOCKED SCHEMA FIELDS:
+{json.dumps(list(schema_fields or []), ensure_ascii=False)}
+
+DECLARED TARGET FIELDS:
 {json.dumps(list(target_fields or []), ensure_ascii=False)}
 
 COUNTING RULES FROM EXTRACTION INSTRUCTIONS:
@@ -123,6 +163,7 @@ IMPORTANT:
 - If the paper contains multiple tests, you must prefer the candidate aligned with the target durability mechanism/coefficient implied by the instructions.
 - If values are only in figures, flag that clearly and reduce extractability.
 - Be consistent: the same paper structure and instructions should lead to the same winning candidate across runs; prefer the candidate that best matches the counting rules verbatim.
+{inline_manifest_task}
 
 OUTPUT FORMAT (JSON only, no other text):
 {{
@@ -143,7 +184,7 @@ OUTPUT FORMAT (JSON only, no other text):
   "pick": {{
     "winner_id": "A",
     "reasoning": "<why this candidate's definition matches the counting rules best>"
-  }}
+  }}{inline_manifest_output}
 }}
 
 If the source is not eligible for extraction, return:
@@ -249,7 +290,10 @@ def run_row_counting_phase(
         instructions,
         pdf_text,
         max_candidates=max_candidates,
+        schema_fields=schema_fields,
         target_fields=target_fields,
+        inline_manifest=config.inline_manifest,
+        inline_manifest_limit=config.inline_manifest_limit,
     )
 
     try:
@@ -336,7 +380,52 @@ def run_row_counting_phase(
         raw_llm_parsed_json=parsed
     )
 
-    if config.manifest_enabled:
+    inline_manifest = None
+    if (
+        config.manifest_enabled
+        and config.inline_manifest
+        and result.winner_count <= max(1, int(config.inline_manifest_limit))
+        and len(pdf_text) <= 150000
+        and parsed.get("has_more") is False
+        and isinstance(parsed.get("observations"), list)
+    ):
+        from observation_manifest import parse_observation_manifest, resolve_extraction_mode
+
+        finish_reason = response.get("_finish_reason")
+        if not finish_reason:
+            choices = response.get("choices") or []
+            if choices:
+                finish_reason = choices[0].get("finish_reason")
+        response_truncated = str(finish_reason or "") in {
+            "length", "max_tokens", "MAX_TOKENS", "FINISH_REASON_MAX_TOKENS"
+        }
+        mode = resolve_extraction_mode(instructions)
+        try:
+            inline_manifest = parse_observation_manifest(
+                json.dumps(parsed, ensure_ascii=False),
+                expected_count=result.winner_count,
+                source_text=pdf_text,
+                require_verified_evidence=True,
+                coverage_complete=True,
+                source_chars=len(pdf_text),
+                chars_analyzed=len(pdf_text),
+                response_truncated=response_truncated,
+                target_fields=target_fields,
+                extraction_mode=mode["mode"],
+                reconstruction_method=mode["reconstruction_method"],
+            )
+        except Exception as exc:
+            print(f"      → Inline manifest rejected during parsing: {exc}")
+            inline_manifest = None
+
+    if inline_manifest is not None and inline_manifest.complete:
+        manifest = inline_manifest
+        result.manifest_generation_mode = "counter_inline"
+        print(
+            f"      → Accepted inline observation manifest: "
+            f"{manifest.manifest_count}/{result.winner_count}"
+        )
+    elif config.manifest_enabled:
         from observation_manifest import run_observation_manifest_phase
 
         print(f"      → Enumerating {result.winner_count} source-grounded observations")
@@ -352,6 +441,9 @@ def run_row_counting_phase(
             max_retries=config.manifest_retries,
             enforce_expected_count=config.manifest_enforce_expected_count,
         )
+        result.manifest_generation_mode = "separate_manifest"
+
+    if config.manifest_enabled:
         result.row_descriptions = [observation.to_dict() for observation in manifest.observations]
         result.manifest_status = manifest.status
         result.manifest_count = manifest.manifest_count
@@ -395,6 +487,7 @@ def save_row_counting_result(
         "manifest_source_chars": result.manifest_source_chars,
         "manifest_chars_analyzed": result.manifest_chars_analyzed,
         "manifest_response_truncated": result.manifest_response_truncated,
+        "manifest_generation_mode": result.manifest_generation_mode,
         "observations": result.row_descriptions,
         "all_counts": result.all_counts,
         "candidates": {

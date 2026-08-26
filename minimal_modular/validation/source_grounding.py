@@ -31,6 +31,8 @@ class CellGroundingResult:
     literal_match: bool = False
     provenance_complete: bool = False
     transformation: Optional[str] = None
+    direct_value_candidates: List[str] = field(default_factory=list)
+    operand_evidence: Dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass
@@ -153,6 +155,73 @@ def _has_row_evidence(row: Dict[str, Any]) -> bool:
     return bool(evidence_ids) and bool(provenance_class)
 
 
+_DIRECT_RATIO_COLUMNS = {
+    "w/b",
+    "w_b",
+    "wb",
+    "water/binder",
+    "water_binder_ratio",
+    "water-to-binder ratio",
+}
+_DIRECT_RATIO_LABEL_RE = re.compile(
+    r"(?:water\s*(?:(?:-|/)?\s*to\s*(?:-|/)?|/|-)\s*"
+    r"(?:binder|cementitious(?:\s+materials?)?)"
+    r"(?:\s+ratio)?|w\s*/\s*b)"
+    r"[^0-9]{0,80}"
+    r"(0?\.\d{2,8}(?:(?:\s+|[,;]\s*)0?\.\d{2,8}){0,23})",
+    re.IGNORECASE,
+)
+_DECIMAL_RE = re.compile(r"(?<![\d.])0?\.\d{2,8}(?![\d.])")
+
+
+def _direct_reported_numeric_candidates(column: str, source_text: str) -> List[str]:
+    """Return numeric values explicitly printed after a direct ratio label.
+
+    This is intentionally conservative.  It only activates for recognized
+    water/binder field names and requires an explicit source label followed by
+    a compact run of decimal values, as occurs in a table header or row.
+    """
+    if column.strip().casefold() not in _DIRECT_RATIO_COLUMNS:
+        return []
+    candidates: List[str] = []
+    for match in _DIRECT_RATIO_LABEL_RE.finditer(source_text or ""):
+        for value in _DECIMAL_RE.findall(match.group(1)):
+            normalized = value.lstrip("0") or "0"
+            if normalized.startswith("."):
+                normalized = "0" + normalized
+            if normalized not in candidates:
+                candidates.append(normalized)
+    return candidates
+
+
+def _numeric_matches_any(value: Any, candidates: List[str]) -> bool:
+    try:
+        numeric = float(str(value).strip().replace(",", "."))
+    except (TypeError, ValueError):
+        return False
+    for candidate in candidates:
+        try:
+            if math.isclose(numeric, float(candidate), rel_tol=1e-9, abs_tol=1e-12):
+                return True
+        except (TypeError, ValueError):
+            continue
+    return False
+
+
+def _operand_evidence_for_column(row: Dict[str, Any], column: str) -> Dict[str, Any]:
+    """Read optional operand-level provenance without requiring it from legacy rows."""
+    evidence = row.get("__operand_evidence")
+    if not isinstance(evidence, dict):
+        return {}
+    if isinstance(evidence.get(column), dict):
+        return dict(evidence[column])
+    normalized = column.strip().casefold()
+    for key, value in evidence.items():
+        if str(key).strip().casefold() == normalized and isinstance(value, dict):
+            return dict(value)
+    return {}
+
+
 def _classify_nonliteral_cell(
     row_idx: int,
     column: str,
@@ -166,6 +235,24 @@ def _classify_nonliteral_cell(
     normalized_column = column.strip().lower()
     has_row_evidence = _has_row_evidence(row)
     description_lower = description.lower()
+    direct_candidates = _direct_reported_numeric_candidates(column, source_text)
+    if direct_candidates and not _numeric_matches_any(value, direct_candidates):
+        return CellGroundingResult(
+            row=row_idx,
+            column=column,
+            value=str(value),
+            found_in_pdf=False,
+            page=None,
+            hallucination_probability=1.0,
+            reason=(
+                "Extracted value conflicts with explicit source-reported values "
+                f"for this field: {', '.join(direct_candidates)}"
+            ),
+            grounding_status="direct_value_conflict",
+            evidence_type="explicit_field_values",
+            provenance_complete=False,
+            direct_value_candidates=direct_candidates,
+        )
 
     if normalized_column in _REFERENCE_COLUMNS:
         tokens = _meaningful_reference_tokens(value)
@@ -225,6 +312,12 @@ def _classify_nonliteral_cell(
 
     declared_ratio = "divided by" in description_lower or "ratio" in description_lower
     if declared_ratio and has_row_evidence:
+        operand_evidence = _operand_evidence_for_column(row, column)
+        operands_complete = bool(operand_evidence) and all(
+            bool(item.get("source_verified"))
+            for item in operand_evidence.values()
+            if isinstance(item, dict)
+        ) and all(isinstance(item, dict) for item in operand_evidence.values())
         return CellGroundingResult(
             row=row_idx,
             column=column,
@@ -233,13 +326,26 @@ def _classify_nonliteral_cell(
             page=None,
             hallucination_probability=0.1,
             reason=(
-                "Schema declares a transformation and the row has source evidence, "
+                "Schema declares a transformation and every operand has verified provenance"
+                if operands_complete
+                else "Schema declares a transformation and the row has source evidence, "
                 "but operand-level provenance was not recorded"
             ),
-            grounding_status="declared_transformation",
-            evidence_type="row_locator_plus_schema_formula",
-            provenance_complete=False,
-            transformation="schema-declared ratio; operands not linked",
+            grounding_status=(
+                "authorized_transformation" if operands_complete else "declared_transformation"
+            ),
+            evidence_type=(
+                "verified_operands_plus_schema_formula"
+                if operands_complete
+                else "row_locator_plus_schema_formula"
+            ),
+            provenance_complete=operands_complete,
+            transformation=(
+                "schema-declared ratio with verified operands"
+                if operands_complete
+                else "schema-declared ratio; operands not linked"
+            ),
+            operand_evidence=operand_evidence,
         )
 
     if has_row_evidence:
@@ -392,7 +498,10 @@ def run_source_grounding(
         cells_direct=status_counts.get("direct_literal", 0),
         cells_transformed=cells_transformed,
         cells_contextual=cells_contextual,
-        cells_unresolved=status_counts.get("unresolved", 0),
+        cells_unresolved=(
+            status_counts.get("unresolved", 0)
+            + status_counts.get("direct_value_conflict", 0)
+        ),
         literal_cells_not_found=literal_cells_not_found,
         status_counts=status_counts,
     )

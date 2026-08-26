@@ -595,7 +595,8 @@ def call_openai(
     cache_write_only: bool = False,
     provider: Optional[str] = None,
     model_override: Optional[str] = None,
-    temperature: Optional[float] = None
+    temperature: Optional[float] = None,
+    timeout_seconds: Optional[int] = None,
 ) -> dict:
     """
     Call LLM API (OpenAI, Gemini, Anthropic, or DeepSeek) with caching.
@@ -606,6 +607,8 @@ def call_openai(
         use_cache: Whether to use cached results (default: True)
         cache_write_only: If True, skip cache reads but still write results to cache
         provider: Override provider ("openai", "gemini", "anthropic", or "deepseek")
+        timeout_seconds: Optional per-call timeout override.  Validation advisory
+            calls use this to avoid inheriting extraction-scale timeouts.
         
     Returns:
         API response dict in OpenAI format
@@ -631,6 +634,8 @@ def call_openai(
         timeout = DEEPSEEK_TIMEOUT_SECONDS
     else:
         raise ValueError(f"Unknown provider: {active_provider}. Use 'openai', 'gemini', 'anthropic', or 'deepseek'")
+    if timeout_seconds is not None:
+        timeout = max(1, int(timeout_seconds))
     
     # Check cache first (cache key includes provider and temperature when set)
     # Skip cache read if cache_write_only is True

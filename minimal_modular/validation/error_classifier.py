@@ -19,6 +19,7 @@ from .row_count_validator import RowCountValidationReport
 
 
 class ErrorType(Enum):
+    DIRECT_VALUE_CONFLICT = "DIRECT_VALUE_CONFLICT"
     NOT_FOUND_IN_SOURCE = "NOT_FOUND_IN_SOURCE"
     OUTLIER = "OUTLIER"
     SCHEMA_VIOLATION = "SCHEMA_VIOLATION"
@@ -80,6 +81,7 @@ def classify_errors(
     
     per_cell_errors: List[CellError] = []
     error_counts: Dict[str, int] = {
+        ErrorType.DIRECT_VALUE_CONFLICT.value: 0,
         ErrorType.NOT_FOUND_IN_SOURCE.value: 0,
         ErrorType.OUTLIER.value: 0,
         ErrorType.SCHEMA_VIOLATION.value: 0,
@@ -90,6 +92,17 @@ def classify_errors(
     
     if grounding_report:
         for cell in grounding_report.per_cell:
+            if cell.grounding_status == "direct_value_conflict":
+                per_cell_errors.append(CellError(
+                    row=cell.row,
+                    column=cell.column,
+                    value=cell.value,
+                    error_type=ErrorType.DIRECT_VALUE_CONFLICT.value,
+                    rule_id="R_E_DIRECT_VALUE_PRECEDENCE",
+                    message=cell.reason,
+                ))
+                error_counts[ErrorType.DIRECT_VALUE_CONFLICT.value] += 1
+                continue
             if not cell.found_in_pdf:
                 per_cell_errors.append(CellError(
                     row=cell.row,

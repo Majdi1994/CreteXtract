@@ -94,6 +94,9 @@ class EnhancedValidationReport:
     effective_coverage: float = 0.0
     intentional_blank_cells: int = 0
     accuracy_scored_cells: int = 0
+    ai_narrative_enabled: bool = False
+    objective_assessment_enabled: bool = False
+    validation_advisory_timeout_seconds: int = 60
     
     def to_dict(self) -> Dict[str, Any]:
         result = asdict(self)
@@ -129,6 +132,13 @@ def _load_schema_context(output_dir: str) -> Dict[str, Any]:
         "input_fields": data.get("inputFields", []),
         "target_fields": data.get("targetFields", []),
     }
+
+
+def _env_enabled(name: str, default: bool = False) -> bool:
+    value = os.environ.get(name)
+    if value is None:
+        return default
+    return value.strip().casefold() in {"1", "true", "yes", "on"}
 
 
 def run_enhanced_validation(
@@ -308,6 +318,14 @@ def run_enhanced_validation(
         c for c, m in column_metrics_report.columns.items() 
         if m.outlier_rate > 0.1
     ]
+    ai_narrative_enabled = _env_enabled("ENABLE_AI_VALIDATION_NARRATIVE", False)
+    objective_assessment_enabled = _env_enabled("ENABLE_OBJECTIVE_ASSESSMENT", False)
+    try:
+        advisory_timeout = max(
+            1, int(os.environ.get("VALIDATION_ADVISORY_TIMEOUT_SECONDS", "60"))
+        )
+    except ValueError:
+        advisory_timeout = 60
     
     ai_report = generate_ai_report(
         total_rows=total_rows,
@@ -327,7 +345,9 @@ def run_enhanced_validation(
         provenance_completeness_score=grounding_report.provenance_completeness_score,
         grounding_status_counts=grounding_report.status_counts,
         intentional_block_metadata_columns=["Ref", "Reference", "citation"],
-        verbose=verbose
+        verbose=verbose,
+        enable_llm=ai_narrative_enabled,
+        timeout_seconds=advisory_timeout,
     )
     save_ai_report(
         ai_report,
@@ -342,7 +362,9 @@ def run_enhanced_validation(
         output_dir=output_dir,
         run_id=run_id,
         schema_columns=schema_fields,
-        verbose=verbose
+        verbose=verbose,
+        enable_llm=objective_assessment_enabled,
+        timeout_seconds=advisory_timeout,
     )
     save_objective_assessment(
         objective_report,
@@ -375,6 +397,9 @@ def run_enhanced_validation(
         effective_coverage=scoring_report.coverage_score,
         intentional_blank_cells=scoring_report.intentional_blank_cells,
         accuracy_scored_cells=scoring_report.scored_cells,
+        ai_narrative_enabled=ai_narrative_enabled,
+        objective_assessment_enabled=objective_assessment_enabled,
+        validation_advisory_timeout_seconds=advisory_timeout,
     )
     
     enhanced_report_path = os.path.join(validation_dir, "enhanced_report.json")
@@ -385,7 +410,12 @@ def run_enhanced_validation(
         print("\n" + "=" * 80)
         print("ENHANCED VALIDATION COMPLETE")
         print("=" * 80)
-        print(f"  AI Quality Score: {ai_report.overall_quality_score}/100")
+        score_label = (
+            "AI-assisted Quality Score"
+            if ai_narrative_enabled
+            else "Deterministic Quality Score"
+        )
+        print(f"  {score_label}: {ai_report.overall_quality_score}/100")
         print(f"  Objective Grade: {objective_report.data_quality_grade}")
         print(f"  Table Score: {scoring_report.table_score:.1f}/100")
         print(f"  Evidence Support: {grounding_report.grounding_score:.1%}")

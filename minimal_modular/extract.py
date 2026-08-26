@@ -152,6 +152,7 @@ def _attach_observation_manifest(
     row_count_result.manifest_response_truncated = manifest.response_truncated
     row_count_result.raw_manifest_response_text = manifest.raw_response_text
     row_count_result.raw_manifest_parsed_json = manifest.raw_parsed_json
+    row_count_result.manifest_generation_mode = "separate_manifest"
     return row_count_result
 
 
@@ -216,6 +217,18 @@ DURABILITY_EXPERT_PROFILE_ENV = os.environ.get("DURABILITY_EXPERT_PROFILE", "").
 # flag off, the legacy manifest-status candidate selection below is preserved.
 EVIDENCE_ROUTER_V2_ENV = os.environ.get("EVIDENCE_ROUTER_V2", "0").strip().lower() in {"1", "true", "yes"}
 EVIDENCE_ROUTER_V2_ENFORCE_ENV = os.environ.get("EVIDENCE_ROUTER_V2_ENFORCE", "0").strip().lower() in {"1", "true", "yes"}
+SOURCE_REPORTED_FAST_PATH_ENV = os.environ.get("SOURCE_REPORTED_FAST_PATH", "1").strip().lower() in {"1", "true", "yes"}
+SOURCE_REPORTED_FAST_PATH_LIMIT_ENV = int(os.environ.get("SOURCE_REPORTED_FAST_PATH_LIMIT", "30"))
+
+
+def _source_reported_fast_path_enabled(instructions: str) -> bool:
+    """Use the combined count/manifest call only under enforced router control."""
+    return bool(
+        SOURCE_REPORTED_FAST_PATH_ENV
+        and EVIDENCE_ROUTER_V2_ENV
+        and EVIDENCE_ROUTER_V2_ENFORCE_ENV
+        and resolve_extraction_mode(instructions)["mode"] == "source_reported"
+    )
 
 
 def _load_durability_expert_profile() -> dict:
@@ -967,6 +980,8 @@ def main():
                     manifest_enabled=ENABLE_OBSERVATION_MANIFEST_ENV,
                     manifest_retries=OBSERVATION_MANIFEST_RETRIES_ENV,
                     manifest_enforce_expected_count=False,
+                    inline_manifest=_source_reported_fast_path_enabled(instructions),
+                    inline_manifest_limit=SOURCE_REPORTED_FAST_PATH_LIMIT_ENV,
                 )
                 
                 row_count_result = run_row_counting_phase(

@@ -19,6 +19,21 @@ CONSTRAINED_SYSTEM_PROMPT = (
 )
 
 
+SOURCE_VALUE_PRECEDENCE_RULES = [
+    "SOURCE-VALUE PRECEDENCE:",
+    "  - Copy an explicitly reported value for a schema field exactly as printed in the source.",
+    "  - An explicit field value has higher precedence than a value recalculated from component quantities.",
+    "  - Do not recompute or replace a reported ratio, coefficient, concentration, duration, temperature, or target because its displayed operands imply a different rounded value.",
+    "  - Perform a deterministic calculation only when the direct field value is absent and the extraction instructions explicitly authorize that calculation.",
+]
+
+
+def _append_source_value_precedence(lines: List[str]) -> None:
+    """Add domain-independent literal-over-derived evidence precedence."""
+    lines.append("")
+    lines.extend(SOURCE_VALUE_PRECEDENCE_RULES)
+
+
 def record_evidence_windowing_audit(
     audit: Dict[str, Any],
     audits: list,
@@ -307,6 +322,7 @@ def synthesize_extraction_prompt(
         lines.append(instructions.strip())
     else:
         lines.append("(No specific instructions provided - extract all relevant data)")
+    _append_source_value_precedence(lines)
     lines.append("")
     lines.append("=" * 70)
     lines.append("")
@@ -415,6 +431,7 @@ def synthesize_constrained_extraction_prompt(
         lines.append("  - Copy each observation ID exactly; do not create or renumber IDs")
         lines.append("  - Do not reuse values from one observation for another observation")
         lines.append("  - Evidence locators guide extraction; they do not authorize interpolation")
+    _append_source_value_precedence(lines)
     lines.append("")
     lines.append("=" * 70)
     lines.append("")

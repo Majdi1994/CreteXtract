@@ -41,6 +41,7 @@ class AIValidationReport:
     summary: str
     score_method: str = "deterministic_validation_v2"
     narrative_model_score: Optional[int] = None
+    narrative_enabled: bool = True
     
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -53,6 +54,7 @@ class AIValidationReport:
             "summary": self.summary,
             "score_method": self.score_method,
             "narrative_model_score": self.narrative_model_score,
+            "narrative_enabled": self.narrative_enabled,
         }
 
 
@@ -199,7 +201,9 @@ def generate_ai_report(
     provenance_completeness_score: Optional[float] = None,
     grounding_status_counts: Optional[Dict[str, int]] = None,
     intentional_block_metadata_columns: Optional[List[str]] = None,
-    verbose: bool = True
+    verbose: bool = True,
+    enable_llm: bool = True,
+    timeout_seconds: Optional[int] = None,
 ) -> AIValidationReport:
     """
     Generate AI validation report using LLM.
@@ -222,7 +226,11 @@ def generate_ai_report(
         print(f"      Validation pass rate: {validation_pass_rate:.1%}")
         print(f"      Avg coverage: {avg_coverage:.1%}, Avg outlier rate: {avg_outlier_rate:.1%}")
         print(f"      Error counts: {error_counts}")
-        print("  → Calling LLM for quality assessment...")
+        print(
+            "  → Calling LLM for optional quality narrative..."
+            if enable_llm
+            else "  → Optional LLM narrative disabled; using deterministic report"
+        )
     
     prompt = build_ai_report_prompt(
         total_rows=total_rows,
@@ -257,6 +265,28 @@ def generate_ai_report(
         + provenance_score * 25
     ))
     deterministic_score = min(100, max(0, deterministic_score))
+
+    if not enable_llm:
+        return AIValidationReport(
+            overall_quality_score=deterministic_score,
+            data_completeness=f"{avg_coverage:.0%} effective coverage",
+            grounding_confidence=(
+                f"{grounding_score:.0%} evidence support; "
+                f"{provenance_score:.0%} cell-level provenance complete"
+            ),
+            row_count_accuracy=f"{row_count_accuracy:.0%} internal agreement; not benchmarked",
+            issues=[],
+            recommendations=[
+                "Review deterministic validation artifacts and any flagged cells."
+            ],
+            summary=(
+                f"Deterministic validation score: {deterministic_score}/100. "
+                "Optional LLM narrative was disabled."
+            ),
+            score_method="deterministic_validation_v2",
+            narrative_model_score=None,
+            narrative_enabled=False,
+        )
     
     try:
         if verbose:
@@ -266,7 +296,8 @@ def generate_ai_report(
             system_prompt=AI_REPORT_SYSTEM_PROMPT,
             user_prompt=prompt,
             use_cache=False,  # Don't use cache for AI reports - always fresh analysis
-            provider=VALIDATION_LLM_PROVIDER
+            provider=VALIDATION_LLM_PROVIDER,
+            timeout_seconds=timeout_seconds,
         )
         
         # Extract text content from LLM response
@@ -332,6 +363,7 @@ def generate_ai_report(
             summary=parsed.get("summary", "AI analysis could not be completed."),
             score_method="deterministic_validation_v2",
             narrative_model_score=parsed.get("overall_quality_score"),
+            narrative_enabled=True,
         )
         
         if verbose:
@@ -363,6 +395,7 @@ def generate_ai_report(
             summary=f"Deterministic validation score: {deterministic_score}/100. Manual review recommended.",
             score_method="deterministic_validation_v2",
             narrative_model_score=None,
+            narrative_enabled=True,
         )
 
 
@@ -395,4 +428,5 @@ def load_ai_report(input_path: str) -> Optional[AIValidationReport]:
         summary=data.get("summary", ""),
         score_method=data.get("score_method", "legacy_or_unknown"),
         narrative_model_score=data.get("narrative_model_score"),
+        narrative_enabled=data.get("narrative_enabled", True),
     )
