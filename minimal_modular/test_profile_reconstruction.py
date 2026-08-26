@@ -5,16 +5,90 @@ import numpy as np
 from scipy.special import erfc
 
 from profile_reconstruction import (
+    calibrated_profile_points,
     fit_fick_profile,
+    fit_digitization_sensitivity,
     parse_reconstruction_method,
     reconstruct_profile_targets,
 )
 
 
 METHOD = "fick_1d_erfc; c0=0; convection_zone_mm=0; weighting=uniform; min_points=4; min_r2=0.90"
+CALIBRATED_METHOD = METHOD + "; digitization=calibrated_coordinates; coordinate_uncertainty=2; max_d_relative_span=0.50"
 
 
 class ProfileReconstructionTests(unittest.TestCase):
+    def test_calibrated_coordinates_convert_to_physical_values(self):
+        profile = {
+            "axis_calibration": {
+                "plot_bounds": {"left": 100, "right": 600, "top": 200, "bottom": 700},
+                "x_axis": {"min": 0, "max": 5, "scale": "linear", "to_mm": 10},
+                "y_axis": {"min": 0, "max": 1, "scale": "linear"},
+            },
+            "coordinate_points": [
+                {"u": 100, "v": 200},
+                {"u": 350, "v": 450},
+                {"u": 600, "v": 700},
+            ],
+        }
+        depths, chlorides = calibrated_profile_points(profile)
+        self.assertEqual(depths, [0.0, 25.0, 50.0])
+        self.assertEqual(chlorides, [1.0, 0.5, 0.0])
+
+    def test_calibrated_reconstruction_records_digitization_sensitivity(self):
+        config = parse_reconstruction_method(CALIBRATED_METHOD)
+        cs, d, age = 0.8, 2e-12, 5.0
+        depths = np.array([0, 5, 10, 15, 20, 30], dtype=float)
+        chlorides = cs * erfc((depths / 1000) / (2 * np.sqrt(d * age * 365 * 24 * 3600)))
+        profile = {
+            "axis_calibration": {
+                "plot_bounds": {"left": 100, "right": 600, "top": 200, "bottom": 700},
+                "x_axis": {"min": 0, "max": 50, "scale": "linear", "to_mm": 1},
+                "y_axis": {"min": 0, "max": 1, "scale": "linear"},
+            },
+            "coordinate_points": [
+                {"u": 100 + depth / 50 * 500, "v": 200 + (1 - chloride) * 500}
+                for depth, chloride in zip(depths, chlorides)
+            ],
+        }
+        fit = fit_digitization_sensitivity(profile, age, config)
+        self.assertGreater(fit["r2"], 0.999)
+        self.assertIn("d_relative_span", fit["digitization_sensitivity"])
+        self.assertEqual(fit["digitization_sensitivity"]["successful_perturbations"], 7)
+
+    def test_calibrated_mode_records_converted_point_audit(self):
+        rows = [{"Cs": None, "D": None, "__observation_id": "obs1"}]
+        observations = [{"id": "obs1", "target_availability": {"Cs": "derived", "D": "derived"}}]
+        cs, d, age = 0.8, 2e-12, 5.0
+        depths = np.array([0, 5, 10, 15, 20, 30], dtype=float)
+        chlorides = cs * erfc((depths / 1000) / (2 * np.sqrt(d * age * 365 * 24 * 3600)))
+        profile = {
+            "observation_id": "obs1",
+            "age_years": age,
+            "status": "digitized",
+            "axis_calibration": {
+                "plot_bounds": {"left": 100, "right": 600, "top": 200, "bottom": 700},
+                "x_axis": {"min": 0, "max": 50, "scale": "linear", "to_mm": 1},
+                "y_axis": {"min": 0, "max": 1, "scale": "linear"},
+            },
+            "coordinate_points": [
+                {"u": 100 + depth / 50 * 500, "v": 200 + (1 - chloride) * 500}
+                for depth, chloride in zip(depths, chlorides)
+            ],
+        }
+
+        def fake_call(**kwargs):
+            import json
+            return {"choices": [{"message": {"content": json.dumps({"profiles": [profile]})}}]}
+
+        result, audit = reconstruct_profile_targets(
+            "x.pdf", rows, observations, ["Cs", "D"], CALIBRATED_METHOD, fake_call,
+        )
+        self.assertEqual(audit["successful_profiles"], 1)
+        point_audit = result[0]["__profile_reconstruction"]["calibrated_points"]
+        self.assertEqual(len(point_audit), 6)
+        self.assertTrue(all("retained_for_fit" in point for point in point_audit))
+
     def test_requires_all_method_assumptions(self):
         with self.assertRaises(ValueError):
             parse_reconstruction_method("fick_1d_erfc")

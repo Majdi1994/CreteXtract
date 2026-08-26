@@ -75,12 +75,113 @@ def parse_reconstruction_method(method: Optional[str]) -> Dict[str, Any]:
         "weighting": weighting,
         "min_points": int(values["min_points"]),
         "min_r2": float(values["min_r2"]),
+        "digitization": values.get("digitization", "reported_coordinates").casefold(),
+        "coordinate_uncertainty": float(values.get("coordinate_uncertainty", "2")),
+        "max_d_relative_span": float(values.get("max_d_relative_span", "1")),
     }
     if config["convection_zone_mm"] < 0 or config["min_points"] < 4:
         raise ValueError("convection_zone_mm must be nonnegative and min_points must be at least 4")
     if not 0 <= config["min_r2"] <= 1:
         raise ValueError("min_r2 must be between 0 and 1")
+    if config["digitization"] not in {"reported_coordinates", "calibrated_coordinates"}:
+        raise ValueError("digitization must be reported_coordinates or calibrated_coordinates")
+    if config["coordinate_uncertainty"] < 0:
+        raise ValueError("coordinate_uncertainty must be nonnegative")
+    if config["max_d_relative_span"] < 0:
+        raise ValueError("max_d_relative_span must be nonnegative")
     return config
+
+
+def calibrated_profile_points(profile: Mapping[str, Any]) -> Tuple[List[float], List[float]]:
+    """Convert auditable normalized plot coordinates to physical axis values."""
+    calibration = profile.get("axis_calibration") or {}
+    plot = calibration.get("plot_bounds") or {}
+    x_axis = calibration.get("x_axis") or {}
+    y_axis = calibration.get("y_axis") or {}
+    required_plot = ("left", "right", "top", "bottom")
+    if any(key not in plot for key in required_plot):
+        raise ValueError("Calibrated digitization requires complete plot bounds")
+    if any(key not in x_axis for key in ("min", "max")) or any(
+        key not in y_axis for key in ("min", "max")
+    ):
+        raise ValueError("Calibrated digitization requires x and y axis bounds")
+    left, right = float(plot["left"]), float(plot["right"])
+    top, bottom = float(plot["top"]), float(plot["bottom"])
+    if not right > left or not bottom > top:
+        raise ValueError("Invalid calibrated plot bounds")
+    if str(x_axis.get("scale") or "linear").casefold() != "linear" or str(
+        y_axis.get("scale") or "linear"
+    ).casefold() != "linear":
+        raise ValueError("Only linear calibrated axes are currently validated")
+    x_min, x_max = float(x_axis["min"]), float(x_axis["max"])
+    y_min, y_max = float(y_axis["min"]), float(y_axis["max"])
+    if not x_max > x_min or not y_max > y_min:
+        raise ValueError("Invalid calibrated axis limits")
+    points = profile.get("coordinate_points") or []
+    depths, chlorides = [], []
+    for point in points:
+        u, v = float(point["u"]), float(point["v"])
+        if not left <= u <= right or not top <= v <= bottom:
+            raise ValueError("Digitized coordinate lies outside calibrated plot bounds")
+        x_value = x_min + ((u - left) / (right - left)) * (x_max - x_min)
+        y_value = y_max - ((v - top) / (bottom - top)) * (y_max - y_min)
+        depths.append(x_value * float(x_axis.get("to_mm") or 1.0))
+        chlorides.append(y_value)
+    return depths, chlorides
+
+
+def fit_digitization_sensitivity(
+    profile: Mapping[str, Any],
+    age_years: float,
+    config: Mapping[str, Any],
+) -> Dict[str, Any]:
+    """Quantify parameter stability under deterministic coordinate perturbations."""
+    calibration = profile.get("axis_calibration") or {}
+    plot = calibration.get("plot_bounds") or {}
+    base_points = profile.get("coordinate_points") or []
+    uncertainty = float(profile.get("coordinate_uncertainty") or config["coordinate_uncertainty"])
+    fits = []
+    # Alternating offsets probe point-location sensitivity without changing the axis calibration.
+    patterns = ((0, 0), (-1, 0), (1, 0), (0, -1), (0, 1), (-1, -1), (1, 1))
+    for x_sign, y_sign in patterns:
+        perturbed = dict(profile)
+        coordinates = []
+        for index, point in enumerate(base_points):
+            alternating = -1 if index % 2 else 1
+            u = float(point["u"]) + x_sign * uncertainty * alternating
+            v = float(point["v"]) + y_sign * uncertainty * alternating
+            u = min(float(plot["right"]), max(float(plot["left"]), u))
+            v = min(float(plot["bottom"]), max(float(plot["top"]), v))
+            coordinates.append({**point, "u": u, "v": v})
+        perturbed["coordinate_points"] = coordinates
+        depths, chlorides = calibrated_profile_points(perturbed)
+        try:
+            fits.append(fit_fick_profile(
+                depths, chlorides, age_years,
+                c0=config["c0"],
+                convection_zone_mm=config["convection_zone_mm"],
+                min_points=config["min_points"],
+            ))
+        except ValueError:
+            continue
+    if not fits:
+        raise ValueError("No digitization-uncertainty perturbation produced a valid fit")
+    d_values = [fit["d"] for fit in fits]
+    cs_values = [fit["cs"] for fit in fits]
+    base = fits[0]
+    d_relative_span = (max(d_values) - min(d_values)) / base["d"] if base["d"] else math.inf
+    return {
+        **base,
+        "digitization_sensitivity": {
+            "coordinate_uncertainty": uncertainty,
+            "successful_perturbations": len(fits),
+            "d_min": min(d_values),
+            "d_max": max(d_values),
+            "d_relative_span": d_relative_span,
+            "cs_min": min(cs_values),
+            "cs_max": max(cs_values),
+        },
+    }
 
 
 def fit_fick_profile(
@@ -176,6 +277,25 @@ def build_profile_digitization_prompt(
             "evidence": observation.get("evidence") or [],
             "current_row": row_by_id.get(observation_id, {}),
         })
+    if method_config.get("digitization") == "calibrated_coordinates":
+        digitization_contract = """"axis_calibration":{"coordinate_system":"normalized_0_1000",
+"plot_bounds":{"left":number,"right":number,"top":number,"bottom":number},
+"x_axis":{"min":number,"max":number,"scale":"linear","unit":"cm|mm","to_mm":number},
+"y_axis":{"min":number,"max":number,"scale":"linear","unit":"chloride unit"}},
+"coordinate_points":[{"u":number,"v":number,"marker":"visible marker description"}]"""
+        digitization_rules = """2. Use a normalized 0 to 1000 coordinate system over the complete rendered page.
+3. Calibrate each panel from the visible plot rectangle and labelled axis limits.
+4. Return measured marker centres as u,v coordinates. Exclude fitted curves and error-bar caps.
+5. State the exact marker, colour, line style, mixture, surface, and age used to identify the series.
+6. Return unreadable when plot bounds, axes, units, series identity, or marker centres are ambiguous.
+7. Do not return estimated physical point values. Do not fit Cs or D and do not interpolate points."""
+    else:
+        digitization_contract = '"points":[{"depth":number,"chloride":number}]'
+        digitization_rules = """2. Return measured markers only and preserve the plotted precision.
+3. Convert depth to mm only when the source unit is explicit.
+4. Preserve the chloride numerical basis; declare its unit.
+5. Return unreadable when series identity, axes, units, or markers are ambiguous.
+6. Do not fit Cs or D and do not interpolate points."""
     return f"""TARGET FIELDS:\n{json.dumps(list(target_fields), ensure_ascii=False)}
 
 AUTHORIZED METHOD:\n{json.dumps(dict(method_config), ensure_ascii=False)}
@@ -185,17 +305,14 @@ PROFILE OBSERVATIONS:\n{json.dumps(candidates, ensure_ascii=False, default=str)}
 Return JSON only:
 {{"profiles":[{{"observation_id":"exact supplied ID","age_years":number,
 "depth_unit":"mm","chloride_unit":"same numeric basis required for Cs",
-"points":[{{"depth":number,"chloride":number}}],"figure":"Figure label",
+{digitization_contract},
+"figure":"Figure label",
 "page":number_or_null,"series":"series label","confidence":0_to_1,
 "status":"digitized|unreadable","reason":"source-based reason"}}]}}
 
 Rules:
 1. Return every supplied observation_id exactly once.
-2. Return measured markers only and preserve the plotted precision.
-3. Convert depth to mm only when the source unit is explicit.
-4. Preserve the chloride numerical basis; declare its unit.
-5. Return unreadable when series identity, axes, units, or markers are ambiguous.
-6. Do not fit Cs or D and do not interpolate points.
+{digitization_rules}
 """
 
 
@@ -272,15 +389,35 @@ def reconstruct_profile_targets(
         fit_record: Dict[str, Any] = {"observation_id": observation_id, "status": "not_requested"}
         if profile and str(profile.get("status") or "").casefold() == "digitized":
             try:
-                points = profile.get("points") or []
-                fit = fit_fick_profile(
-                    [point.get("depth") for point in points],
-                    [point.get("chloride") for point in points],
-                    float(profile.get("age_years")),
-                    c0=config["c0"],
-                    convection_zone_mm=config["convection_zone_mm"],
-                    min_points=config["min_points"],
-                )
+                if config["digitization"] == "calibrated_coordinates":
+                    fit = fit_digitization_sensitivity(
+                        profile, float(profile.get("age_years")), config,
+                    )
+                    calibrated_depths, calibrated_chlorides = calibrated_profile_points(profile)
+                    fit["calibrated_points"] = [
+                        {
+                            "depth_mm": depth,
+                            "chloride": chloride,
+                            "retained_for_fit": depth >= config["convection_zone_mm"],
+                        }
+                        for depth, chloride in zip(calibrated_depths, calibrated_chlorides)
+                    ]
+                    if fit["digitization_sensitivity"]["d_relative_span"] > config["max_d_relative_span"]:
+                        raise ValueError(
+                            "Diffusion coefficient is unstable under the declared digitization "
+                            f"uncertainty: relative span {fit['digitization_sensitivity']['d_relative_span']:.3f} "
+                            f"> {config['max_d_relative_span']:.3f}"
+                        )
+                else:
+                    points = profile.get("points") or []
+                    fit = fit_fick_profile(
+                        [point.get("depth") for point in points],
+                        [point.get("chloride") for point in points],
+                        float(profile.get("age_years")),
+                        c0=config["c0"],
+                        convection_zone_mm=config["convection_zone_mm"],
+                        min_points=config["min_points"],
+                    )
                 if fit["r2"] is None or fit["r2"] < config["min_r2"]:
                     raise ValueError(
                         f"Profile fit R2 {fit['r2']} is below the declared minimum {config['min_r2']}"
