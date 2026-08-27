@@ -727,6 +727,7 @@ def build_observation_manifest_prompt(
     target_fields: Optional[Sequence[str]] = None,
     enforce_expected_count: bool = True,
     *,
+    row_count_reasoning: str = "",
     segment_index: int = 1,
     segment_total: int = 1,
     segment_start: int = 0,
@@ -781,6 +782,9 @@ EXTRACTION INSTRUCTIONS:
 SELECTED ROW DEFINITION:
 {row_definition or "Derive one explicit observation definition from the instructions."}
 
+COUNTER'S SOURCE-DERIVED UNIVERSE RATIONALE:
+{row_count_reasoning or "(No additional source-derived universe rationale supplied.)"}
+
 SOURCE WINDOW {segment_index} OF {segment_total} (characters {segment_start}:{end}):
 {pdf_text}
 
@@ -803,6 +807,8 @@ CARDINALITY RULES:
 {target_manifest_rules}
 12. figure_only identifies a direct-figure recovery candidate; it does not assert that a numeric value has been recovered.
 13. derived targets require profile_reconstruction or evidence_routed mode and an explicit reconstruction method.
+14. When the counter rationale lists exact source-visible dimension values, do not introduce a new mixture, age, zone, treatment, or method absent from both that rationale and the source.
+15. Repeated appearances of the same experimental identity across figures or tables are corroborating evidence for one observation, not separate rows.
 
 OUTPUT JSON:
 {{
@@ -851,7 +857,7 @@ def _observation_summary(observation: ObservationSpec) -> Dict[str, Any]:
 def resolve_observation_plan(
     row_count_result: Any,
     *,
-    allow_grounded_count_revision: bool = True,
+    allow_grounded_count_revision: bool = False,
     allow_figure_recovery: bool = False,
 ) -> Dict[str, Any]:
     """Choose a controlled manifest plan without allowing partial shrinkage."""
@@ -955,6 +961,7 @@ def run_observation_manifest_phase(
     use_cache: bool = True,
     max_retries: int = 1,
     enforce_expected_count: bool = False,
+    row_count_reasoning: str = "",
 ) -> ObservationManifest:
     """Enumerate and verify a complete source manifest using bounded responses."""
     window_chars = int(os.environ.get("OBSERVATION_MANIFEST_WINDOW_CHARS", DEFAULT_SOURCE_WINDOW_CHARS))
@@ -994,6 +1001,7 @@ def run_observation_manifest_phase(
                 expected_count=expected_count, row_definition=row_definition,
                 schema_fields=schema_fields, target_fields=target_fields,
                 enforce_expected_count=enforce_expected_count,
+                row_count_reasoning=row_count_reasoning,
                 segment_index=segment["index"], segment_total=len(segments),
                 segment_start=segment["start"], segment_end=segment["end"],
                 page_number=page_number, page_size=page_size,

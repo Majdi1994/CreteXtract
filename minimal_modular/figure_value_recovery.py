@@ -33,8 +33,12 @@ def _normalize_recovered_value(field: str, payload: Any) -> Tuple[Optional[float
         multiplier_evidence = str(payload.get("multiplier_evidence") or "").strip()
         if not isinstance(source_value, (int, float)) or not isinstance(multiplier, (int, float)):
             return None, {"status": "rejected", "reason": "missing_numeric_source_value_or_multiplier"}
-        if not source_unit or not multiplier_evidence:
-            return None, {"status": "rejected", "reason": "missing_source_unit_or_multiplier_evidence"}
+        if not source_unit:
+            return None, {"status": "rejected", "reason": "missing_source_unit"}
+        if not multiplier_evidence and float(multiplier) != 1.0:
+            return None, {"status": "rejected", "reason": "missing_multiplier_evidence"}
+        if not multiplier_evidence:
+            multiplier_evidence = "unity multiplier explicitly supplied; no scale conversion applied"
         normalized = float(source_value) * float(multiplier)
         record = {
             "status": "normalized",
@@ -201,3 +205,58 @@ def recover_figure_only_targets(
         "raw_response_text": response_text,
     }
     return output, audit
+
+
+def recover_figure_only_targets_batched(
+    pdf_path: str,
+    rows: Sequence[Dict[str, Any]],
+    observations: Sequence[Dict[str, Any]],
+    target_fields: Sequence[str],
+    document_call_fn: Callable[..., Dict[str, Any]],
+    batch_size: int = 50,
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any]]:
+    """Recover large figure workloads in bounded calls and combine their audits."""
+    target_names = {str(field).casefold() for field in target_fields}
+    candidates = []
+    for observation in observations:
+        availability = {
+            str(key).casefold(): str(value).casefold()
+            for key, value in (observation.get("target_availability") or {}).items()
+        }
+        if any(availability.get(field) == "figure_only" for field in target_names):
+            candidates.append(observation)
+
+    size = max(1, int(batch_size))
+    current_rows = [dict(row) for row in rows]
+    batch_audits: List[Dict[str, Any]] = []
+    for start in range(0, len(candidates), size):
+        batch = candidates[start:start + size]
+        current_rows, batch_audit = recover_figure_only_targets(
+            pdf_path=pdf_path,
+            rows=current_rows,
+            observations=batch,
+            target_fields=target_fields,
+            document_call_fn=document_call_fn,
+        )
+        batch_audits.append(batch_audit)
+
+    audit = {
+        "mode": "source_reported_figure_recovery_batched",
+        "profile_fitting_authorized": False,
+        "candidate_observations": len(candidates),
+        "batch_size": size,
+        "batch_count": len(batch_audits),
+        "recovered_cells": sum(int(item.get("recovered_cells") or 0) for item in batch_audits),
+        "recoveries": [
+            recovery
+            for item in batch_audits
+            for recovery in (item.get("recoveries") or [])
+        ],
+        "normalization_records": [
+            record
+            for item in batch_audits
+            for record in (item.get("normalization_records") or [])
+        ],
+        "batches": batch_audits,
+    }
+    return current_rows, audit

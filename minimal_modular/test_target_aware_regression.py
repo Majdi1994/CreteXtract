@@ -463,6 +463,18 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertIn("Mixed routes within one observation", manifest)
         self.assertIn("profile_reconstruction or evidence_routed mode", manifest)
 
+    def test_manifest_preserves_counter_source_universe_rationale(self):
+        prompt = build_observation_manifest_prompt(
+            instructions="EXTRACTION_MODE: evidence_routed",
+            pdf_text="Figures 7 and 12 repeat the same 10-year profiles.",
+            expected_count=72,
+            row_definition="one mixture x zone x age",
+            row_count_reasoning="Six mixes, two zones, six unique ages; Figure 12 repeats Figure 7.",
+        )
+        self.assertIn("COUNTER'S SOURCE-DERIVED UNIVERSE RATIONALE", prompt)
+        self.assertIn("Six mixes, two zones, six unique ages", prompt)
+        self.assertIn("corroborating evidence for one observation", prompt)
+
     def test_evidence_routed_inline_manifest_completes_in_one_call(self):
         calls = []
         payload = {

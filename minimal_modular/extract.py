@@ -73,7 +73,7 @@ from observation_manifest import (
 from cardinality_recovery import reconcile_manifest_rows, write_cardinality_artifacts
 from evidence_graph import build_evidence_graph, write_evidence_graph
 from durability_expert import DurabilityExpert, write_expert_report
-from figure_value_recovery import recover_figure_only_targets
+from figure_value_recovery import recover_figure_only_targets_batched
 from profile_reconstruction import parse_reconstruction_method, reconstruct_profile_targets
 from evidence_router import (
     build_evidence_routing_plan,
@@ -142,6 +142,7 @@ def _attach_observation_manifest(
         use_cache=use_cache,
         max_retries=OBSERVATION_MANIFEST_RETRIES_ENV,
         enforce_expected_count=enforce_expected_count,
+        row_count_reasoning=row_count_result.judge_reasoning,
     )
     row_count_result.row_descriptions = [item.to_dict() for item in manifest.observations]
     row_count_result.manifest_status = manifest.status
@@ -214,6 +215,10 @@ if MANIFEST_FAILURE_POLICY_ENV not in {"review", "fail"}:
 ENABLE_EVIDENCE_GRAPH_ENV = os.environ.get("ENABLE_EVIDENCE_GRAPH", "1").strip().lower() in {"1", "true", "yes"}
 ENABLE_DURABILITY_EXPERT_ENV = os.environ.get("ENABLE_DURABILITY_EXPERT", "1").strip().lower() in {"1", "true", "yes"}
 ENABLE_FIGURE_VALUE_RECOVERY_ENV = os.environ.get("ENABLE_FIGURE_VALUE_RECOVERY", "1").strip().lower() in {"1", "true", "yes"}
+FIGURE_RECOVERY_BATCH_SIZE_ENV = max(1, int(os.environ.get("FIGURE_RECOVERY_BATCH_SIZE", "50")))
+ALLOW_GROUNDED_MANIFEST_COUNT_REVISION_ENV = os.environ.get(
+    "ALLOW_GROUNDED_MANIFEST_COUNT_REVISION", "0"
+).strip().lower() in {"1", "true", "yes"}
 DURABILITY_EXPERT_PROFILE_ENV = os.environ.get("DURABILITY_EXPERT_PROFILE", "").strip()
 # The v2 router is opt-in until shadow/canary equivalence gates pass.  With the
 # flag off, the legacy manifest-status candidate selection below is preserved.
@@ -1063,7 +1068,10 @@ def main():
             total_rows = row_count_result.winner_count
             observation_plan = resolve_observation_plan(
                 row_count_result,
-                allow_grounded_count_revision=not oracle_override_used,
+                allow_grounded_count_revision=(
+                    ALLOW_GROUNDED_MANIFEST_COUNT_REVISION_ENV
+                    and not oracle_override_used
+                ),
                 allow_figure_recovery=ENABLE_FIGURE_VALUE_RECOVERY_ENV,
             )
             candidate_observation_specs = observation_plan["candidate_specs"]
@@ -1631,12 +1639,13 @@ def main():
                         **kwargs,
                     )
 
-                entries, figure_audit = recover_figure_only_targets(
+                entries, figure_audit = recover_figure_only_targets_batched(
                     pdf_path=filepath,
                     rows=entries,
                     observations=figure_candidates,
                     target_fields=target_fields,
                     document_call_fn=_document_call,
+                    batch_size=FIGURE_RECOVERY_BATCH_SIZE_ENV,
                 )
                 figure_audit_path = os.path.join(
                     args.output_dir,

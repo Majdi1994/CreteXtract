@@ -1,7 +1,10 @@
 import math
 import unittest
 
-from figure_value_recovery import recover_figure_only_targets
+from figure_value_recovery import (
+    recover_figure_only_targets,
+    recover_figure_only_targets_batched,
+)
 
 
 class FigureValueRecoveryTests(unittest.TestCase):
@@ -90,6 +93,66 @@ class FigureValueRecoveryTests(unittest.TestCase):
         )
         self.assertIsNone(recovered[0]["d"])
         self.assertEqual(audit["normalization_records"][0]["status"], "quarantined")
+
+    def test_accepts_unity_multiplier_without_redundant_scale_evidence(self):
+        rows = [{"cs": None, "__observation_id": "obs_1"}]
+        observations = [{"id": "obs_1", "target_availability": {"cs": "figure_only"}}]
+
+        def fake_call(**kwargs):
+            return {"choices": [{"message": {"content": (
+                '{"recoveries":[{"observation_id":"obs_1","values":{"cs":{'
+                '"source_value":0.3,"source_multiplier":1,'
+                '"source_unit":"% W concrete","multiplier_evidence":""}},'
+                '"figure":"Figure 4","status":"recovered"}]}'
+            )}}]}
+
+        recovered, audit = recover_figure_only_targets(
+            "unused.pdf", rows, observations, ["cs"], fake_call
+        )
+        self.assertEqual(recovered[0]["cs"], 0.3)
+        record = audit["normalization_records"][0]
+        self.assertEqual(record["status"], "normalized")
+        self.assertIn("unity multiplier", record["multiplier_evidence"])
+
+    def test_batches_large_figure_recovery_workloads(self):
+        rows = [
+            {"cs": None, "__observation_id": f"obs_{index}"}
+            for index in range(1, 6)
+        ]
+        observations = [
+            {"id": f"obs_{index}", "target_availability": {"cs": "figure_only"}}
+            for index in range(1, 6)
+        ]
+        calls = []
+
+        def fake_call(**kwargs):
+            calls.append(kwargs)
+            prompt = kwargs["user_prompt"]
+            ids = [
+                f"obs_{index}" for index in range(1, 6)
+                if f'"observation_id": "obs_{index}"' in prompt
+            ]
+            payload = {
+                "recoveries": [
+                    {
+                        "observation_id": observation_id,
+                        "values": {"cs": 0.1 * position},
+                        "figure": "Figure 1",
+                        "status": "recovered",
+                    }
+                    for position, observation_id in enumerate(ids, start=1)
+                ]
+            }
+            return {"choices": [{"message": {"content": __import__("json").dumps(payload)}}]}
+
+        recovered, audit = recover_figure_only_targets_batched(
+            "unused.pdf", rows, observations, ["cs"], fake_call, batch_size=2
+        )
+        self.assertEqual(len(calls), 3)
+        self.assertEqual(audit["batch_count"], 3)
+        self.assertEqual(audit["candidate_observations"], 5)
+        self.assertEqual(audit["recovered_cells"], 5)
+        self.assertTrue(all(row["cs"] is not None for row in recovered))
 
 
 if __name__ == "__main__":

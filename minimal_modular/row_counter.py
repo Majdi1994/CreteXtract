@@ -464,6 +464,7 @@ def run_row_counting_phase(
             use_cache=use_cache,
             max_retries=config.manifest_retries,
             enforce_expected_count=config.manifest_enforce_expected_count,
+            row_count_reasoning=result.judge_reasoning,
         )
         result.manifest_generation_mode = "separate_manifest"
 
