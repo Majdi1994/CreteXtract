@@ -13,6 +13,7 @@ from observation_manifest import (
     manifest_incomplete_quality_flag,
     parse_observation_manifest,
     resolve_observation_plan,
+    reconstruction_is_authorized,
     resolve_extraction_mode,
 )
 from row_counter import (
@@ -25,7 +26,11 @@ from prompt_builder import (
     synthesize_constrained_extraction_prompt,
     synthesize_extraction_prompt,
 )
-from row_integrity import parse_schema_role_directives, scan_rows
+from row_integrity import (
+    parse_integrity_policy,
+    parse_schema_role_directives,
+    scan_rows,
+)
 # Load the validation modules without executing validation/__init__.py, whose
 # optional reporting imports require provider dependencies irrelevant to these
 # deterministic rule-engine tests.
@@ -593,6 +598,31 @@ class TargetAwareRegressionTests(unittest.TestCase):
         )
         self.assertEqual(resolved["mode"], "profile_reconstruction")
         self.assertIn("least-squares", resolved["reconstruction_method"])
+
+    def test_evidence_routed_mode_authorizes_declared_reconstruction(self):
+        resolved = resolve_extraction_mode(
+            "EXTRACTION_MODE: evidence_routed\n"
+            "RECONSTRUCTION_METHOD: fick_1d_erfc; min_points=4"
+        )
+        self.assertEqual(resolved["mode"], "evidence_routed")
+        self.assertTrue(
+            reconstruction_is_authorized(
+                resolved["mode"], resolved["reconstruction_method"]
+            )
+        )
+
+    def test_integrity_controls_require_explicit_directives(self):
+        self.assertEqual(
+            parse_integrity_policy("Remove duplicates in the final discussion."),
+            {"remove_exact_duplicates": False, "require_complete_targets": False},
+        )
+        self.assertEqual(
+            parse_integrity_policy(
+                "DUPLICATE_POLICY=remove_canonical_exact_duplicates\n"
+                "VALIDATED_TARGET_POLICY=require_complete_targets"
+            ),
+            {"remove_exact_duplicates": True, "require_complete_targets": True},
+        )
 
     def test_figure_only_targets_require_a_separate_recovery_stage(self):
         response = '{"status":"accepted","row_definition":"one profile","observations":[' \

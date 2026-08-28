@@ -222,6 +222,34 @@ def parse_schema_role_directives(
     return declared
 
 
+def parse_integrity_policy(instructions: str) -> Dict[str, bool]:
+    """Parse explicit duplicate and validated-target controls from a prompt."""
+    policy = {
+        "remove_exact_duplicates": False,
+        "require_complete_targets": False,
+    }
+    for line in (instructions or "").splitlines():
+        duplicate_match = re.match(
+            r"^\s*DUPLICATE_POLICY\s*[:=]\s*(.+?)\s*$", line, re.I
+        )
+        if duplicate_match:
+            value = duplicate_match.group(1).strip().casefold().replace("-", "_")
+            policy["remove_exact_duplicates"] = value in {
+                "remove_canonical_exact_duplicates",
+                "remove_exact_duplicates",
+            }
+        target_match = re.match(
+            r"^\s*VALIDATED_TARGET_POLICY\s*[:=]\s*(.+?)\s*$", line, re.I
+        )
+        if target_match:
+            value = target_match.group(1).strip().casefold().replace("-", "_")
+            policy["require_complete_targets"] = value in {
+                "require_complete_targets",
+                "require_complete_pair",
+            }
+    return policy
+
+
 def _identity_fields(schema_fields: Sequence[str]) -> List[str]:
     fields: List[str] = []
     for field in schema_fields:

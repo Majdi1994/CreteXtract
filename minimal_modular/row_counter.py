@@ -48,6 +48,11 @@ class RowCountResult:
     manifest_source_chars: Optional[int] = None
     manifest_chars_analyzed: Optional[int] = None
     manifest_response_truncated: Optional[bool] = None
+    manifest_raw_observation_count: Optional[int] = None
+    manifest_identity_aliases_collapsed: Optional[int] = None
+    manifest_scope_excluded_count: Optional[int] = None
+    manifest_scope_unresolved_count: Optional[int] = None
+    manifest_excluded_observations: List[Dict[str, Any]] = field(default_factory=list)
     raw_manifest_response_text: Optional[str] = None
     raw_manifest_parsed_json: Optional[Dict[str, Any]] = None
     manifest_generation_mode: Optional[str] = None
@@ -478,6 +483,11 @@ def run_row_counting_phase(
         result.manifest_source_chars = manifest.source_chars
         result.manifest_chars_analyzed = manifest.chars_analyzed
         result.manifest_response_truncated = manifest.response_truncated
+        result.manifest_raw_observation_count = manifest.raw_observation_count
+        result.manifest_identity_aliases_collapsed = manifest.identity_aliases_collapsed
+        result.manifest_scope_excluded_count = manifest.scope_excluded_count
+        result.manifest_scope_unresolved_count = manifest.scope_unresolved_count
+        result.manifest_excluded_observations = list(manifest.excluded_observations)
         result.raw_manifest_response_text = manifest.raw_response_text
         result.raw_manifest_parsed_json = manifest.raw_parsed_json
         print(
@@ -513,6 +523,11 @@ def save_row_counting_result(
         "manifest_chars_analyzed": result.manifest_chars_analyzed,
         "manifest_response_truncated": result.manifest_response_truncated,
         "manifest_generation_mode": result.manifest_generation_mode,
+        "manifest_raw_observation_count": result.manifest_raw_observation_count,
+        "manifest_identity_aliases_collapsed": result.manifest_identity_aliases_collapsed,
+        "manifest_scope_excluded_count": result.manifest_scope_excluded_count,
+        "manifest_scope_unresolved_count": result.manifest_scope_unresolved_count,
+        "manifest_excluded_observations": result.manifest_excluded_observations,
         "observations": result.row_descriptions,
         "all_counts": result.all_counts,
         "candidates": {

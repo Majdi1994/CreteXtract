@@ -58,6 +58,7 @@ from normalizer import normalize_entries, prune_empty_rows
 from cache_utils import get_cache_stats, clear_cache, set_cache_user, set_cache_flags
 from csv_utils import ensure_output_dirs, write_csv_entries
 from row_integrity import (
+    parse_integrity_policy,
     parse_schema_role_directives,
     resolve_input_fields,
     resolve_target_fields,
@@ -69,6 +70,8 @@ from observation_manifest import (
     resolve_observation_plan,
     resolve_extraction_mode,
     manifest_incomplete_quality_flag,
+    reconstruction_is_authorized,
+    resolve_manifest_failure_policy,
 )
 from cardinality_recovery import reconcile_manifest_rows, write_cardinality_artifacts
 from evidence_graph import build_evidence_graph, write_evidence_graph
@@ -153,6 +156,11 @@ def _attach_observation_manifest(
     row_count_result.manifest_source_chars = manifest.source_chars
     row_count_result.manifest_chars_analyzed = manifest.chars_analyzed
     row_count_result.manifest_response_truncated = manifest.response_truncated
+    row_count_result.manifest_raw_observation_count = manifest.raw_observation_count
+    row_count_result.manifest_identity_aliases_collapsed = manifest.identity_aliases_collapsed
+    row_count_result.manifest_scope_excluded_count = manifest.scope_excluded_count
+    row_count_result.manifest_scope_unresolved_count = manifest.scope_unresolved_count
+    row_count_result.manifest_excluded_observations = list(manifest.excluded_observations)
     row_count_result.raw_manifest_response_text = manifest.raw_response_text
     row_count_result.raw_manifest_parsed_json = manifest.raw_parsed_json
     row_count_result.manifest_generation_mode = "separate_manifest"
@@ -290,6 +298,7 @@ def run_validation_postprocess(
     run_id: str = None,
     input_fields: list = None,
     target_fields: list = None,
+    remove_exact_duplicates: bool = False,
 ):
     """Run validation post-processing on extracted data.
     
@@ -351,6 +360,7 @@ def run_validation_postprocess(
                 input_fields=input_fields,
                 target_fields=target_fields,
                 require_complete_targets=True,
+                remove_exact_duplicates=remove_exact_duplicates,
             )
             accepted_df = pd.DataFrame(
                 accepted_integrity.rows,
@@ -742,7 +752,13 @@ def main():
         if target_fields:
             input_fields = [field for field in input_fields if field not in target_fields]
         extraction_mode = resolve_extraction_mode(instructions)
-        if extraction_mode["mode"] in {"profile_reconstruction", "evidence_routed"}:
+        integrity_policy = parse_integrity_policy(instructions)
+        manifest_failure_policy = resolve_manifest_failure_policy(
+            instructions, default=MANIFEST_FAILURE_POLICY_ENV
+        )
+        if reconstruction_is_authorized(
+            str(extraction_mode["mode"]), extraction_mode["reconstruction_method"]
+        ):
             parse_reconstruction_method(extraction_mode["reconstruction_method"])
         preview = schema_fields[:5]
         suffix = "..." if len(schema_fields) > 5 else ""
@@ -768,6 +784,8 @@ def main():
                     "targetFields": target_fields,
                     "extractionMode": extraction_mode["mode"],
                     "reconstructionMethod": extraction_mode["reconstruction_method"],
+                    "integrityPolicy": integrity_policy,
+                    "manifestFailurePolicy": manifest_failure_policy,
                 },
                 f,
                 ensure_ascii=False,
@@ -844,7 +862,8 @@ def main():
         tlog("="*80)
         run_validation_postprocess(all_entries, args.validation_config, args.output_dir, schema_fields,
                                    pdfs_dir=args.pdfs, run_id=os.path.basename(args.output_dir),
-                                   input_fields=input_fields, target_fields=target_fields)
+                                   input_fields=input_fields, target_fields=target_fields,
+                                   remove_exact_duplicates=integrity_policy["remove_exact_duplicates"])
         tlog("="*80)
         
         show_cache_stats()
@@ -1062,6 +1081,8 @@ def main():
         evidence_routing_summary = None
         manifest_ready = False
         counter_revised_by_manifest = False
+        cardinality_revision_direction = "none"
+        cardinality_revision_accounting = {}
         manifest_incomplete = False
         
         if row_count_result and row_count_result.winner_count > 0:
@@ -1079,6 +1100,8 @@ def main():
             observation_specs = observation_plan["controlled_specs"]
             planned_rows = observation_plan["planned_rows"]
             counter_revised_by_manifest = observation_plan["counter_revised"]
+            cardinality_revision_direction = observation_plan.get("revision_direction", "none")
+            cardinality_revision_accounting = observation_plan.get("revision_accounting", {})
             expected_row_count = planned_rows
             manifest_incomplete = bool(
                 ENABLE_OBSERVATION_MANIFEST_ENV
@@ -1091,17 +1114,18 @@ def main():
                     "      [REVIEW] Full-source grounded manifest revised the preliminary "
                     f"row-count hypothesis from {total_rows} to {planned_rows}"
                 )
-            if candidate_observation_specs and not manifest_ready:
+            if (candidate_observation_specs or manifest_incomplete) and not manifest_ready:
                 quality_flags.append(manifest_incomplete_quality_flag(
                     row_count_result.manifest_count,
                     total_rows,
                 ))
+                row_count_mismatch = True
                 print(
                     "      [WARNING] Observation manifest is incomplete "
                     f"({row_count_result.manifest_count}/{total_rows}, status="
                     f"{row_count_result.manifest_status}); it will NOT shrink the extraction plan"
                 )
-                if MANIFEST_FAILURE_POLICY_ENV == "fail":
+                if manifest_failure_policy == "fail":
                     quality_flags.append("CARDINALITY_INCOMPLETE_FAIL_CLOSED")
                     blocked_metadata = {
                         "filename": filename,
@@ -1269,7 +1293,7 @@ def main():
                                     reconciliation = reconcile_manifest_rows(recovery_candidates, chunk_specs)
 
                                 chunk_entries = _enrich_manifest_metadata(
-                                    reconciliation.all_rows,
+                                    reconciliation.rows,
                                     chunk_specs,
                                 )
                                 source_cardinality_summaries.append(reconciliation.summary)
@@ -1413,7 +1437,7 @@ def main():
                                 recovery_candidates = reconciliation.all_rows + recovery_result.entries
                                 reconciliation = reconcile_manifest_rows(recovery_candidates, observation_specs)
 
-                            entries = _enrich_manifest_metadata(reconciliation.all_rows, observation_specs)
+                            entries = _enrich_manifest_metadata(reconciliation.rows, observation_specs)
                             source_cardinality_summaries.append(reconciliation.summary)
                             write_cardinality_artifacts(
                                 reconciliation,
@@ -1589,10 +1613,9 @@ def main():
             # disabled or a controlled manifest/target declaration is absent.
             figure_candidates = legacy_figure_candidates
             reconstruction_candidates = legacy_reconstruction_candidates
-        if (
-            extraction_mode["mode"] in {"profile_reconstruction", "evidence_routed"}
-            and reconstruction_candidates
-        ):
+        if reconstruction_is_authorized(
+            str(extraction_mode["mode"]), extraction_mode["reconstruction_method"]
+        ) and reconstruction_candidates:
             try:
                 reconstruction_model = ROWCOUNT_MODEL or get_default_model_for_provider("gemini")
 
@@ -1696,6 +1719,7 @@ def main():
             source_hint=filename,
             input_fields=input_fields,
             target_fields=target_fields,
+            remove_exact_duplicates=integrity_policy["remove_exact_duplicates"],
         )
         entries = source_integrity.rows
         write_integrity_artifacts(
@@ -1801,6 +1825,8 @@ def main():
             "row_count": row_count_result.winner_count if row_count_result else None,
             "planned_row_count": expected_row_count,
             "row_count_revised_by_manifest": counter_revised_by_manifest,
+            "row_count_revision_direction": cardinality_revision_direction,
+            "row_count_revision_accounting": cardinality_revision_accounting,
             "row_count_logic": row_count_result.winner_logic if row_count_result else None,
             "row_count_reasoning": row_count_result.judge_reasoning if row_count_result else None,
             "all_candidates": {
@@ -1830,6 +1856,22 @@ def main():
             "manifest_source_chars": row_count_result.manifest_source_chars if row_count_result else None,
             "manifest_chars_analyzed": row_count_result.manifest_chars_analyzed if row_count_result else None,
             "manifest_response_truncated": row_count_result.manifest_response_truncated if row_count_result else None,
+            "manifest_raw_observation_count": row_count_result.manifest_raw_observation_count if row_count_result else None,
+            "manifest_identity_aliases_collapsed": row_count_result.manifest_identity_aliases_collapsed if row_count_result else None,
+            "manifest_scope_excluded_count": row_count_result.manifest_scope_excluded_count if row_count_result else None,
+            "manifest_scope_unresolved_count": row_count_result.manifest_scope_unresolved_count if row_count_result else None,
+            "candidate_rows_returned": sum(
+                int(summary.get("raw_rows_preserved", 0))
+                for summary in source_cardinality_summaries
+            ),
+            "identity_resolved_rows": sum(
+                int(summary.get("resolved_rows", 0))
+                for summary in source_cardinality_summaries
+            ),
+            "identity_review_rows": sum(
+                int(summary.get("review_rows", 0))
+                for summary in source_cardinality_summaries
+            ),
             "cardinality_reconciliation": source_cardinality_summaries,
             "evidence_windowing": source_windowing_audits,
             "row_integrity": source_integrity.summary,
@@ -1890,6 +1932,7 @@ def main():
         schema_fields,
         input_fields=input_fields,
         target_fields=target_fields,
+        remove_exact_duplicates=integrity_policy["remove_exact_duplicates"],
     )
     final_entries = final_integrity.rows
     write_integrity_artifacts(final_integrity, args.output_dir, stem="row_integrity")
@@ -1930,7 +1973,8 @@ def main():
         print("="*80)
         run_validation_postprocess(all_entries, args.validation_config, args.output_dir, schema_fields,
                                    pdfs_dir=args.pdfs, run_id=os.path.basename(args.output_dir),
-                                   input_fields=input_fields, target_fields=target_fields)
+                                   input_fields=input_fields, target_fields=target_fields,
+                                   remove_exact_duplicates=integrity_policy["remove_exact_duplicates"])
         print("="*80)
     elif args.validation_config and len(all_entries) == 0:
         print(f"\n[5/5] Skipping validation (no data extracted)")

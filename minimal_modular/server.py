@@ -1930,6 +1930,19 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                         return
 
                     review_sources = []
+                    source_status_counts = {}
+                    cardinality_totals = {
+                        "preliminary_rows": 0,
+                        "raw_manifest_observations": 0,
+                        "identity_aliases_collapsed": 0,
+                        "scope_excluded": 0,
+                        "scope_unresolved": 0,
+                        "controlled_manifest_rows": 0,
+                        "candidate_rows_returned": 0,
+                        "identity_resolved_rows": 0,
+                        "identity_review_rows": 0,
+                        "exported_rows": entries_count,
+                    }
                     source_metadata_dir = os.path.join(output_dir, "sources")
                     if os.path.isdir(source_metadata_dir):
                         for metadata_name in sorted(os.listdir(source_metadata_dir)):
@@ -1940,6 +1953,26 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                                 with open(metadata_path, "r", encoding="utf-8") as handle:
                                     metadata = json.load(handle)
                                 source_status = str(metadata.get("status") or "").strip()
+                                source_status_counts[source_status or "unknown"] = (
+                                    source_status_counts.get(source_status or "unknown", 0) + 1
+                                )
+                                for total_key, metadata_key in (
+                                    ("preliminary_rows", "row_count"),
+                                    ("raw_manifest_observations", "manifest_raw_observation_count"),
+                                    ("identity_aliases_collapsed", "manifest_identity_aliases_collapsed"),
+                                    ("scope_excluded", "manifest_scope_excluded_count"),
+                                    ("scope_unresolved", "manifest_scope_unresolved_count"),
+                                    ("controlled_manifest_rows", "manifest_count"),
+                                    ("candidate_rows_returned", "candidate_rows_returned"),
+                                    ("identity_resolved_rows", "identity_resolved_rows"),
+                                    ("identity_review_rows", "identity_review_rows"),
+                                ):
+                                    try:
+                                        cardinality_totals[total_key] += int(
+                                            metadata.get(metadata_key) or 0
+                                        )
+                                    except (TypeError, ValueError):
+                                        pass
                                 source_flags = list(metadata.get("quality_flags") or [])
                                 if source_status in {"partial", "cardinality_incomplete", "empty"} or source_flags:
                                     review_sources.append({
@@ -1964,6 +1997,8 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                                 "status": completion_status,
                                 "review_required": bool(review_sources),
                                 "sources_requiring_review": review_sources,
+                                "source_status_counts": source_status_counts,
+                                "cardinality_totals": cardinality_totals,
                             },
                             handle,
                             indent=2,
@@ -6539,6 +6574,7 @@ def rerun_validation_logic(run_id):
         ]
         input_fields = []
         target_fields = []
+        remove_exact_duplicates = False
         schema_mapping_path = os.path.join(output_dir, "schema_mapping.json")
         if os.path.isfile(schema_mapping_path):
             try:
@@ -6546,6 +6582,11 @@ def rerun_validation_logic(run_id):
                     schema_mapping = json.load(handle)
                 input_fields = list(schema_mapping.get("inputFields") or [])
                 target_fields = list(schema_mapping.get("targetFields") or [])
+                remove_exact_duplicates = bool(
+                    (schema_mapping.get("integrityPolicy") or {}).get(
+                        "remove_exact_duplicates", False
+                    )
+                )
             except Exception:
                 input_fields = []
                 target_fields = []
@@ -6556,6 +6597,7 @@ def rerun_validation_logic(run_id):
             input_fields=input_fields,
             target_fields=target_fields,
             require_complete_targets=True,
+            remove_exact_duplicates=remove_exact_duplicates,
         )
         validated_data = integrity_result.rows
         write_integrity_artifacts(

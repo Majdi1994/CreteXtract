@@ -277,6 +277,59 @@ class ObservationManifestTests(unittest.TestCase):
             any(issue.startswith("MANIFEST_OVERLAP_ALIAS_COLLAPSED:") for issue in manifest.issues)
         )
 
+    def test_executable_scope_contract_excludes_only_explicit_violations(self):
+        source = "Table 1 row control and Table 1 row coated report paired targets."
+
+        def fake_llm(**kwargs):
+            observations = []
+            for row_id, treatment in (("control", "untreated"), ("coated", "coated")):
+                observations.append(
+                    {
+                        "id": row_id,
+                        "descriptor": f"M1 {row_id}",
+                        "dimensions": {
+                            "mixture_id": "M1",
+                            "exposure_zone": "tidal",
+                            "duration_id": "5 years",
+                            "profile_id": row_id,
+                        },
+                        "scope": {"surface_treatment": treatment},
+                        "evidence": {
+                            "kind": "table",
+                            "locator": f"Table 1 row {row_id}",
+                        },
+                        "target_availability": {"Cs": "reported", "D": "reported"},
+                    }
+                )
+            return {
+                "choices": [{"message": {"content": json.dumps({
+                    "status": "accepted",
+                    "has_more": False,
+                    "row_definition": "one profile",
+                    "observations": observations,
+                })}}],
+                "_finish_reason": "stop",
+            }
+
+        manifest = run_observation_manifest_phase(
+            pdf_text=source,
+            instructions=(
+                "EXTRACTION_MODE: evidence_routed\n"
+                "RECONSTRUCTION_METHOD: fick_1d_erfc\n"
+                "TARGET_FIELDS: Cs,D\n"
+                "IDENTITY_REQUIRED_DIMENSIONS=mixture_id,exposure_zone,duration_id,profile_id\n"
+                'SCOPE_CONTRACT_JSON={"surface_treatment":{"allowed":["untreated"]}}'
+            ),
+            expected_count=2,
+            row_definition="one profile",
+            llm_call_fn=fake_llm,
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(manifest.raw_observation_count, 2)
+        self.assertEqual(manifest.manifest_count, 1)
+        self.assertEqual(manifest.scope_excluded_count, 1)
+        self.assertEqual(manifest.scope_unresolved_count, 0)
+
     def test_partial_manifest_never_shrinks_full_counter_plan(self):
         result = SimpleNamespace(
             winner_count=30,
@@ -314,6 +367,57 @@ class ObservationManifestTests(unittest.TestCase):
         self.assertTrue(plan["counter_revised"])
         self.assertEqual(plan["planned_rows"], 7)
         self.assertEqual(len(plan["controlled_specs"]), 7)
+
+    def test_fully_accounted_scope_and_alias_controls_can_revise_count_downward(self):
+        specs = [observation("obs_1"), observation("obs_2", "M2 at one year")]
+        result = SimpleNamespace(
+            winner_count=7,
+            row_descriptions=specs,
+            manifest_status="partial",
+            manifest_count=2,
+            manifest_issues=[
+                "MANIFEST_COUNT_MISMATCH:expected=7,actual=2",
+                "MANIFEST_IDENTITY_ALIASES_COLLAPSED:count=3",
+                "OUT_OF_SCOPE_OBSERVATION_EXCLUDED:declared_id=x,fields=treatment",
+            ],
+            manifest_grounded_count=2,
+            manifest_coverage_complete=True,
+            manifest_source_chars=1000,
+            manifest_chars_analyzed=1000,
+            manifest_response_truncated=False,
+            manifest_raw_observation_count=7,
+            manifest_identity_aliases_collapsed=3,
+            manifest_scope_excluded_count=2,
+            manifest_scope_unresolved_count=0,
+        )
+        plan = resolve_observation_plan(result, allow_grounded_count_revision=True)
+        self.assertTrue(plan["manifest_ready"])
+        self.assertEqual(plan["planned_rows"], 2)
+        self.assertEqual(plan["revision_direction"], "down")
+
+    def test_unresolved_scope_blocks_downward_revision(self):
+        specs = [observation("obs_1"), observation("obs_2", "M2 at one year")]
+        result = SimpleNamespace(
+            winner_count=3,
+            row_descriptions=specs,
+            manifest_status="partial",
+            manifest_count=2,
+            manifest_issues=[
+                "MANIFEST_COUNT_MISMATCH:expected=3,actual=2",
+                "SCOPE_VALUE_MISSING:declared_id=x,fields=treatment",
+            ],
+            manifest_grounded_count=2,
+            manifest_coverage_complete=True,
+            manifest_source_chars=1000,
+            manifest_chars_analyzed=1000,
+            manifest_response_truncated=False,
+            manifest_raw_observation_count=3,
+            manifest_identity_aliases_collapsed=0,
+            manifest_scope_excluded_count=0,
+            manifest_scope_unresolved_count=1,
+        )
+        plan = resolve_observation_plan(result, allow_grounded_count_revision=True)
+        self.assertFalse(plan["manifest_ready"])
 
     def test_ground_truth_oracle_count_is_never_revised_by_manifest(self):
         specs = [observation(f"obs_{index}", f"mix {index}") for index in range(7)]
@@ -371,7 +475,7 @@ class ObservationManifestTests(unittest.TestCase):
         self.assertEqual(manifest.manifest_count, 1)
         self.assertIn("MANIFEST_COUNT_MISMATCH:expected=3,actual=1", manifest.issues)
 
-    def test_repeated_manifest_signatures_are_flagged_but_preserved(self):
+    def test_repeated_evidence_aliases_are_collapsed(self):
         item = {
             "descriptor": "physical replicate",
             "dimensions": {"mixture": "M1", "age": 28},
@@ -381,8 +485,30 @@ class ObservationManifestTests(unittest.TestCase):
             json.dumps({"status": "accepted", "observations": [item, item]}),
             expected_count=2,
         )
+        self.assertEqual(manifest.manifest_count, 1)
+        self.assertEqual(manifest.identity_aliases_collapsed, 1)
+        self.assertTrue(
+            any(
+                issue.startswith("MANIFEST_IDENTITY_ALIASES_COLLAPSED:")
+                for issue in manifest.issues
+            )
+        )
+
+    def test_explicit_replicate_dimension_preserves_distinct_observations(self):
+        base = {
+            "descriptor": "physical replicate",
+            "dimensions": {"mixture": "M1", "age": 28, "replicate": 1},
+            "evidence": {"kind": "table", "locator": "Table 1 row M1 replicate 1"},
+        }
+        second = json.loads(json.dumps(base))
+        second["dimensions"]["replicate"] = 2
+        second["evidence"]["locator"] = "Table 1 row M1 replicate 2"
+        manifest = parse_observation_manifest(
+            json.dumps({"status": "accepted", "observations": [base, second]}),
+            expected_count=2,
+        )
         self.assertEqual(manifest.manifest_count, 2)
-        self.assertTrue(any(issue.startswith("REPEATED_MANIFEST_SIGNATURE:") for issue in manifest.issues))
+        self.assertEqual(manifest.identity_aliases_collapsed, 0)
 
 
 class CardinalityRecoveryTests(unittest.TestCase):

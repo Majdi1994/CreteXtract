@@ -40,6 +40,7 @@ class ObservationSpec:
     observation_id: str
     descriptor: str
     dimensions: Dict[str, Any] = field(default_factory=dict)
+    scope: Dict[str, Any] = field(default_factory=dict)
     evidence: List[Dict[str, Any]] = field(default_factory=list)
     target_availability: Dict[str, str] = field(default_factory=dict)
     confidence: Optional[float] = None
@@ -56,6 +57,7 @@ class ObservationSpec:
             "declared_id": self.declared_id,
             "desc": self.descriptor,
             "dimensions": self.dimensions,
+            "scope": self.scope,
             "evidence": self.evidence,
             "target_availability": self.target_availability,
             "confidence": self.confidence,
@@ -80,6 +82,11 @@ class ObservationManifest:
     segments_scanned: int = 0
     segments_total: int = 0
     evidence_verification_required: bool = True
+    raw_observation_count: int = 0
+    identity_aliases_collapsed: int = 0
+    scope_excluded_count: int = 0
+    scope_unresolved_count: int = 0
+    excluded_observations: List[Dict[str, Any]] = field(default_factory=list)
 
     @property
     def manifest_count(self) -> int:
@@ -125,6 +132,13 @@ class ObservationManifest:
                 "response_truncated": self.response_truncated,
             },
             "evidence_verification_required": self.evidence_verification_required,
+            "cardinality_controls": {
+                "raw_observation_count": self.raw_observation_count,
+                "identity_aliases_collapsed": self.identity_aliases_collapsed,
+                "scope_excluded_count": self.scope_excluded_count,
+                "scope_unresolved_count": self.scope_unresolved_count,
+            },
+            "excluded_observations": self.excluded_observations,
             "observations": [observation.to_dict() for observation in self.observations],
             "raw_llm_response_text": self.raw_response_text,
             "raw_llm_parsed_json": self.raw_parsed_json,
@@ -164,6 +178,65 @@ def resolve_extraction_mode(instructions: str) -> Dict[str, Optional[str]]:
     return {"mode": mode, "reconstruction_method": method}
 
 
+def reconstruction_is_authorized(
+    extraction_mode: str, reconstruction_method: Optional[str]
+) -> bool:
+    """Return whether deterministic profile reconstruction has explicit authority."""
+    return bool(
+        extraction_mode in {"profile_reconstruction", "evidence_routed"}
+        and reconstruction_method
+    )
+
+
+def resolve_manifest_failure_policy(instructions: str, default: str = "review") -> str:
+    """Resolve a prompt-level fail/review policy without reading scientific prose."""
+    policy = default if default in {"review", "fail"} else "review"
+    for line in (instructions or "").splitlines():
+        match = re.match(
+            r"^\s*MANIFEST_FAILURE_POLICY\s*[:=]\s*(review|fail)\s*$",
+            line,
+            re.I,
+        )
+        if match:
+            policy = match.group(1).casefold()
+    return policy
+
+
+def resolve_scope_contract(instructions: str) -> Dict[str, Dict[str, Any]]:
+    """Parse an explicit JSON scope contract from a single control line."""
+    for line in (instructions or "").splitlines():
+        match = re.match(r"^\s*SCOPE_CONTRACT_JSON\s*[:=]\s*(\{.*\})\s*$", line, re.I)
+        if not match:
+            continue
+        try:
+            parsed = json.loads(match.group(1))
+        except json.JSONDecodeError as exc:
+            raise ValueError(f"Invalid SCOPE_CONTRACT_JSON: {exc}") from exc
+        if not isinstance(parsed, dict):
+            raise ValueError("SCOPE_CONTRACT_JSON must be a JSON object")
+        return {
+            _clean_text(key).casefold(): value
+            for key, value in parsed.items()
+            if _clean_text(key) and isinstance(value, dict)
+        }
+    return {}
+
+
+def resolve_identity_requirements(instructions: str) -> List[str]:
+    """Parse required semantic-identity dimensions from an explicit control line."""
+    for line in (instructions or "").splitlines():
+        match = re.match(
+            r"^\s*IDENTITY_REQUIRED_DIMENSIONS\s*[:=]\s*(.+?)\s*$", line, re.I
+        )
+        if match:
+            return [
+                _clean_text(value).casefold()
+                for value in match.group(1).split(",")
+                if _clean_text(value)
+            ]
+    return []
+
+
 def _target_availability_issues(
     observations: Sequence[ObservationSpec],
     target_fields: Optional[Sequence[str]],
@@ -186,10 +259,9 @@ def _target_availability_issues(
                 issues.append(f"TARGET_NOT_NUMERICALLY_AVAILABLE:{observation.observation_id}:{target}:{status}")
             elif status == "figure_only":
                 issues.append(f"FIGURE_VALUE_RECOVERY_REQUIRED:{observation.observation_id}:{target}")
-            elif status == "derived" and extraction_mode not in {
-                "profile_reconstruction",
-                "evidence_routed",
-            }:
+            elif status == "derived" and not reconstruction_is_authorized(
+                extraction_mode, reconstruction_method
+            ):
                 issues.append(f"DERIVED_TARGET_NOT_ALLOWED:{observation.observation_id}:{target}")
     derived_requested = any(
         str(value).strip().casefold() == "derived"
@@ -231,6 +303,22 @@ def _normalized_mapping(value: Any) -> Dict[str, Any]:
     if not isinstance(value, dict):
         return {}
     return {_clean_text(key): item for key, item in value.items() if _clean_text(key)}
+
+
+def _normalized_identity_value(value: Any) -> Any:
+    """Normalize identity dimensions without turning provenance into identity."""
+    if isinstance(value, dict):
+        return {
+            _clean_text(key).casefold(): _normalized_identity_value(item)
+            for key, item in sorted(value.items(), key=lambda pair: _clean_text(pair[0]).casefold())
+            if _clean_text(key)
+        }
+    if isinstance(value, (list, tuple, set)):
+        normalized = [_normalized_identity_value(item) for item in value]
+        return sorted(normalized, key=lambda item: json.dumps(item, sort_keys=True, default=str))
+    if isinstance(value, str):
+        return _clean_text(value).casefold()
+    return value
 
 
 def _normalize_search_text(value: Any) -> str:
@@ -477,24 +565,146 @@ def _normalized_evidence(value: Any, source_text: Optional[str] = None) -> List[
 
 
 def _identity_payload(observation: ObservationSpec) -> Dict[str, Any]:
-    evidence = [
-        {
-            "kind": _clean_text(item.get("kind")).casefold(),
-            "label": _clean_text(item.get("label")).casefold(),
-            "locator": _clean_text(item.get("locator")).casefold(),
-        }
-        for item in observation.evidence
-    ]
-    evidence.sort(key=lambda item: json.dumps(item, sort_keys=True, ensure_ascii=False))
-    return {
-        # A declared ID is an LLM transcription aid, not scientific identity.
-        # The same observation can be called "M1-1y" in one overlapping source
-        # window and "row-1" in another. Including that arbitrary label here
-        # would inflate the manifest and planned row count.
-        "descriptor": observation.descriptor.casefold(),
-        "dimensions": observation.dimensions,
-        "evidence": evidence,
+    dimensions = _normalized_identity_value(observation.dimensions)
+    # Scientific identity is independent of where the observation appears.
+    # Evidence is provenance and may legitimately include a table, figure and
+    # narrative occurrence for one profile. A descriptor is only a fallback
+    # when no structured identity dimensions were returned.
+    return (
+        {"dimensions": dimensions}
+        if dimensions
+        else {"descriptor": _clean_text(observation.descriptor).casefold()}
+    )
+
+
+def _merge_evidence(left: List[Dict[str, Any]], right: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    merged: List[Dict[str, Any]] = []
+    seen = set()
+    for item in list(left or []) + list(right or []):
+        key = json.dumps(
+            {
+                "kind": _clean_text(item.get("kind")).casefold(),
+                "label": _clean_text(item.get("label")).casefold(),
+                "locator": _clean_text(item.get("locator")).casefold(),
+            },
+            sort_keys=True,
+            ensure_ascii=False,
+        )
+        if key in seen:
+            continue
+        seen.add(key)
+        merged.append(dict(item))
+    return merged
+
+
+def _merge_observation_alias(kept: ObservationSpec, alias: ObservationSpec) -> None:
+    kept.evidence = _merge_evidence(kept.evidence, alias.evidence)
+    for field_name, value in (alias.scope or {}).items():
+        current = kept.scope.get(field_name)
+        if current is None or current == "" or current == []:
+            kept.scope[field_name] = value
+        elif _normalized_identity_value(current) != _normalized_identity_value(value):
+            kept.scope[field_name] = None
+            kept.risks.append(f"SCOPE_CONFLICT:{field_name}")
+    availability_rank = {
+        "missing": 0,
+        "uncertain": 1,
+        "derived": 2,
+        "figure_only": 3,
+        "reported": 4,
     }
+    for target, status in (alias.target_availability or {}).items():
+        current = kept.target_availability.get(target)
+        if current is None or availability_rank.get(
+            _clean_text(status).casefold(), -1
+        ) > availability_rank.get(_clean_text(current).casefold(), -1):
+            kept.target_availability[target] = status
+    kept.risks = list(dict.fromkeys(list(kept.risks or []) + list(alias.risks or [])))
+    if alias.confidence is not None:
+        kept.confidence = max(
+            alias.confidence,
+            kept.confidence if kept.confidence is not None else alias.confidence,
+        )
+
+
+def _collapse_identity_aliases(
+    observations: Sequence[ObservationSpec],
+) -> Tuple[List[ObservationSpec], List[Dict[str, Any]]]:
+    """Merge repeated evidence routes for the same semantic observation."""
+    kept: List[ObservationSpec] = []
+    by_signature: Dict[str, ObservationSpec] = {}
+    aliases: List[Dict[str, Any]] = []
+    for observation in observations:
+        signature = _signature(observation)
+        existing = by_signature.get(signature)
+        if existing is None:
+            by_signature[signature] = observation
+            kept.append(observation)
+            continue
+        aliases.append(
+            {
+                "kept_declared_id": existing.declared_id,
+                "alias_declared_id": observation.declared_id,
+                "signature": signature,
+            }
+        )
+        _merge_observation_alias(existing, observation)
+    return kept, aliases
+
+
+def _scope_value_state(value: Any, rule: Dict[str, Any]) -> str:
+    """Return eligible, excluded, or unresolved for one scope field."""
+    if value is None or value == "" or value == []:
+        return "unresolved"
+    normalized = _normalized_identity_value(value)
+    if "allowed" in rule:
+        allowed = {_normalized_identity_value(item) for item in rule.get("allowed") or []}
+        return "eligible" if normalized in allowed else "excluded"
+    if "allowed_subset" in rule:
+        allowed = {
+            _normalized_identity_value(item) for item in rule.get("allowed_subset") or []
+        }
+        values = normalized if isinstance(normalized, list) else [normalized]
+        return "eligible" if values and set(values).issubset(allowed) else "excluded"
+    try:
+        numeric = float(value)
+    except (TypeError, ValueError):
+        return "unresolved" if ("min" in rule or "max" in rule) else "eligible"
+    if "min" in rule and numeric < float(rule["min"]):
+        return "excluded"
+    if "max" in rule and numeric > float(rule["max"]):
+        return "excluded"
+    return "eligible"
+
+
+def _partition_by_scope(
+    observations: Sequence[ObservationSpec],
+    scope_contract: Dict[str, Dict[str, Any]],
+) -> Tuple[List[ObservationSpec], List[Dict[str, Any]], List[Dict[str, Any]]]:
+    eligible: List[ObservationSpec] = []
+    excluded: List[Dict[str, Any]] = []
+    unresolved: List[Dict[str, Any]] = []
+    for observation in observations:
+        excluded_fields: List[str] = []
+        unresolved_fields: List[str] = []
+        for field_name, rule in scope_contract.items():
+            state = _scope_value_state(observation.scope.get(field_name), rule)
+            if state == "excluded":
+                excluded_fields.append(field_name)
+            elif state == "unresolved":
+                unresolved_fields.append(field_name)
+        record = {
+            "observation": observation.to_dict(),
+            "excluded_fields": excluded_fields,
+            "unresolved_fields": unresolved_fields,
+        }
+        if unresolved_fields:
+            unresolved.append(record)
+        elif excluded_fields:
+            excluded.append(record)
+        else:
+            eligible.append(observation)
+    return eligible, excluded, unresolved
 
 
 def _signature(observation: ObservationSpec) -> str:
@@ -590,6 +800,10 @@ def parse_observation_manifest(
             or item.get("label")
         )
         dimensions = _normalized_mapping(item.get("dimensions"))
+        scope = {
+            _clean_text(key).casefold(): value
+            for key, value in _normalized_mapping(item.get("scope")).items()
+        }
         evidence = _normalized_evidence(item.get("evidence"), source_text=source_text)
         target_availability = {
             key: _clean_text(value)
@@ -618,6 +832,7 @@ def parse_observation_manifest(
                 declared_id=declared_id,
                 descriptor=descriptor,
                 dimensions=dimensions,
+                scope=scope,
                 evidence=evidence,
                 target_availability=target_availability,
                 confidence=confidence,
@@ -625,6 +840,10 @@ def parse_observation_manifest(
             )
         )
 
+    raw_observation_count = len(observations)
+    observations, aliases = _collapse_identity_aliases(observations)
+    if aliases:
+        issues.append(f"MANIFEST_IDENTITY_ALIASES_COLLAPSED:count={len(aliases)}")
     _assign_stable_ids(observations)
     issues.extend(_target_availability_issues(
         observations, target_fields, extraction_mode, reconstruction_method
@@ -683,6 +902,8 @@ def parse_observation_manifest(
         segments_scanned=1 if actual_chars_analyzed else 0,
         segments_total=1 if actual_source_chars else 0,
         evidence_verification_required=require_verified_evidence,
+        raw_observation_count=raw_observation_count,
+        identity_aliases_collapsed=len(aliases),
     )
 
 
@@ -764,6 +985,8 @@ def build_observation_manifest_prompt(
         target_manifest_rules = """8. When target fields are declared, include an observation only when every declared target is source-supported for that same observation identity.
 9. Ancillary measurements, expected ages, and conditions with a missing or uncertain declared target remain review candidates and must not enter the extraction manifest.
 10. For each declared target, state reported, figure_only, derived, missing, or uncertain in target_availability. Do not omit a declared target key."""
+    scope_contract = resolve_scope_contract(instructions)
+    identity_requirements = resolve_identity_requirements(instructions)
     return f"""EXTRACTION MODE:
 {mode['mode']}
 
@@ -775,6 +998,12 @@ LOCKED SCHEMA FIELDS:
 
 DECLARED TARGET FIELDS:
 {json.dumps(targets, ensure_ascii=False)}
+
+EXECUTABLE SCOPE CONTRACT:
+{json.dumps(scope_contract, ensure_ascii=False, sort_keys=True)}
+
+REQUIRED IDENTITY DIMENSIONS:
+{json.dumps(identity_requirements, ensure_ascii=False)}
 
 EXTRACTION INSTRUCTIONS:
 {instructions or "(No additional instructions provided)"}
@@ -808,7 +1037,9 @@ CARDINALITY RULES:
 12. figure_only identifies a direct-figure recovery candidate; it does not assert that a numeric value has been recovered.
 13. derived targets require profile_reconstruction or evidence_routed mode and an explicit reconstruction method.
 14. When the counter rationale lists exact source-visible dimension values, do not introduce a new mixture, age, zone, treatment, or method absent from both that rationale and the source.
-15. Repeated appearances of the same experimental identity across figures or tables are corroborating evidence for one observation, not separate rows.
+15. Evidence location is provenance, not observation identity. Repeated table, figure, caption, or prose appearances of the same experimental identity are corroborating evidence for one observation.
+16. Populate every required identity dimension using a source label. If a figure contains separately recoverable specimen/profile markers, enumerate the individual markers; do not substitute a plotted mean or summary curve.
+17. Populate every executable scope field. Use source-supported values only. Do not classify an out-of-scope object as eligible merely to match the preliminary count.
 
 OUTPUT JSON:
 {{
@@ -820,6 +1051,7 @@ OUTPUT JSON:
       "id": "source-label-if-available",
       "descriptor": "concise observation description",
       "dimensions": {{"dimension": "reported label or value"}},
+      "scope": {{"scope field": "contract value"}},
       "evidence": [{{"kind": "table|text|figure|supplement", "label": "Table 2", "locator": "row M1, column 1 year"}}],
       "target_availability": {{"target field": "reported|figure_only|derived|missing|uncertain"}},
       "confidence": 0.0,
@@ -847,6 +1079,7 @@ def _observation_summary(observation: ObservationSpec) -> Dict[str, Any]:
         "declared_id": observation.declared_id,
         "descriptor": observation.descriptor,
         "dimensions": observation.dimensions,
+        "scope": observation.scope,
         "evidence": [
             {"kind": item.get("kind"), "label": item.get("label"), "locator": item.get("locator")}
             for item in observation.evidence
@@ -884,16 +1117,49 @@ def resolve_observation_plan(
         and chars_analyzed >= source_chars
         and row_count_result.manifest_response_truncated is False
     )
-    # A blind manifest may safely expand a preliminary count when it provides
-    # additional grounded observations. It may never shrink the preliminary
-    # plan: full-source scanning proves coverage of the text, not that an LLM
-    # noticed every eligible observation in that text.
+    # A blind manifest may expand a preliminary count when it provides more
+    # grounded identities. It may shrink only when every removed candidate is
+    # accounted for by executable scope exclusion or semantic alias collapse.
     upward_revision = manifest_count > total_rows
+    downward_revision = manifest_count < total_rows
+    raw_observation_count = int(
+        getattr(row_count_result, "manifest_raw_observation_count", 0) or 0
+    )
+    identity_aliases_collapsed = int(
+        getattr(row_count_result, "manifest_identity_aliases_collapsed", 0) or 0
+    )
+    scope_excluded_count = int(
+        getattr(row_count_result, "manifest_scope_excluded_count", 0) or 0
+    )
+    scope_unresolved_count = int(
+        getattr(row_count_result, "manifest_scope_unresolved_count", 0) or 0
+    )
+    explained_downward_revision = bool(
+        downward_revision
+        and raw_observation_count == total_rows
+        and scope_unresolved_count == 0
+        and raw_observation_count
+        == manifest_count + identity_aliases_collapsed + scope_excluded_count
+    )
     manifest_issues = list(getattr(row_count_result, "manifest_issues", None) or [])
     figure_recovery_issues = [
         issue for issue in manifest_issues
         if issue.startswith("FIGURE_VALUE_RECOVERY_REQUIRED:")
     ]
+    nonblocking_control_prefixes = (
+        "MANIFEST_IDENTITY_ALIASES_COLLAPSED:",
+        "MANIFEST_OVERLAP_ALIAS_COLLAPSED:",
+        "MANIFEST_PAGINATION_ALIAS_COLLAPSED:",
+        "OUT_OF_SCOPE_OBSERVATION_EXCLUDED:",
+    )
+    figure_recovery_only_partial = bool(
+        figure_recovery_issues
+        and all(
+            issue.startswith("FIGURE_VALUE_RECOVERY_REQUIRED:")
+            or issue.startswith(nonblocking_control_prefixes)
+            for issue in manifest_issues
+        )
+    )
     count_mismatch_reported = any(
         issue.startswith("MANIFEST_COUNT_MISMATCH:") for issue in manifest_issues
     )
@@ -905,7 +1171,8 @@ def resolve_observation_plan(
         "MANIFEST_RESPONSE_TRUNCATED", "MISSING_ROW_DEFINITION",
         "TARGET_AVAILABILITY_MISSING:", "TARGET_NOT_NUMERICALLY_AVAILABLE:",
         "DERIVED_TARGET_NOT_ALLOWED:",
-        "RECONSTRUCTION_METHOD_MISSING",
+        "RECONSTRUCTION_METHOD_MISSING", "SCOPE_VALUE_MISSING:",
+        "IDENTITY_DIMENSION_MISSING:",
     )
     has_disallowed_manifest_issue = any(
         issue.startswith(disallowed_issue_prefixes) for issue in manifest_issues
@@ -916,13 +1183,19 @@ def resolve_observation_plan(
         or (
             manifest_status == "partial"
             and allow_figure_recovery
-            and bool(figure_recovery_issues)
-            and len(figure_recovery_issues) == len(manifest_issues)
+            and figure_recovery_only_partial
         )
         or (
             manifest_status == "partial"
             and allow_grounded_count_revision
             and upward_revision
+            and count_mismatch_reported
+            and not has_disallowed_manifest_issue
+        )
+        or (
+            manifest_status == "partial"
+            and allow_grounded_count_revision
+            and explained_downward_revision
             and count_mismatch_reported
             and not has_disallowed_manifest_issue
         )
@@ -933,7 +1206,10 @@ def resolve_observation_plan(
         and not has_disallowed_manifest_issue
         and (
             count_matches
-            or (allow_grounded_count_revision and upward_revision)
+            or (
+                allow_grounded_count_revision
+                and (upward_revision or explained_downward_revision)
+            )
         )
     )
     planned_rows = (
@@ -947,6 +1223,19 @@ def resolve_observation_plan(
         "controlled_specs": candidate_specs if manifest_ready else [],
         "manifest_ready": manifest_ready,
         "counter_revised": bool(manifest_ready and not count_matches),
+        "revision_direction": (
+            "up" if manifest_ready and upward_revision
+            else "down" if manifest_ready and explained_downward_revision
+            else "none"
+        ),
+        "revision_accounting": {
+            "preliminary_rows": total_rows,
+            "raw_manifest_observations": raw_observation_count,
+            "identity_aliases_collapsed": identity_aliases_collapsed,
+            "scope_excluded": scope_excluded_count,
+            "scope_unresolved": scope_unresolved_count,
+            "controlled_rows": manifest_count,
+        },
     }
 
 
@@ -971,6 +1260,8 @@ def run_observation_manifest_phase(
     page_size = max(1, int(os.environ.get("OBSERVATION_MANIFEST_PAGE_SIZE", DEFAULT_MANIFEST_PAGE_SIZE)))
     max_pages = max(1, int(os.environ.get("OBSERVATION_MANIFEST_MAX_PAGES", DEFAULT_MANIFEST_MAX_PAGES)))
     mode = resolve_extraction_mode(instructions)
+    scope_contract = resolve_scope_contract(instructions)
+    identity_requirements = resolve_identity_requirements(instructions)
     segments = segment_source_content(pdf_text, window_chars, overlap_chars)
     if not segments:
         return ObservationManifest(
@@ -990,6 +1281,9 @@ def run_observation_manifest_phase(
     coverage_complete = True
     any_truncated = False
     row_definitions: List[str] = []
+    page_aliases_collapsed = 0
+    pagination_aliases_collapsed = 0
+    overlap_aliases_collapsed = 0
 
     for segment in segments:
         prior: List[Dict[str, Any]] = []
@@ -1062,6 +1356,7 @@ def run_observation_manifest_phase(
                 break
 
             page_observations = best_page.observations
+            page_aliases_collapsed += int(best_page.identity_aliases_collapsed or 0)
             raw_pages.append({
                 "segment": segment["index"], "page": page_number,
                 "has_more": best_has_more, "observations": len(page_observations),
@@ -1071,6 +1366,14 @@ def run_observation_manifest_phase(
             for observation in page_observations:
                 signature = _signature(observation)
                 if signature in segment_prior_signatures:
+                    pagination_aliases_collapsed += 1
+                    for collected_segment, existing in collected:
+                        if (
+                            collected_segment == segment["index"]
+                            and _signature(existing) == signature
+                        ):
+                            _merge_observation_alias(existing, observation)
+                            break
                     issues.append(
                         "MANIFEST_PAGINATION_ALIAS_COLLAPSED:"
                         f"segment={segment['index']},declared_id={observation.declared_id or ''}"
@@ -1098,6 +1401,8 @@ def run_observation_manifest_phase(
                         overlap_alias = existing
                         break
                 if overlap_alias is not None:
+                    _merge_observation_alias(overlap_alias, observation)
+                    overlap_aliases_collapsed += 1
                     issues.append(
                         "MANIFEST_OVERLAP_ALIAS_COLLAPSED:"
                         f"kept={overlap_alias.declared_id or overlap_alias.observation_id},"
@@ -1128,8 +1433,52 @@ def run_observation_manifest_phase(
         else:
             coverage_complete = False
 
-    observations = [observation for _, observation in collected]
+    collected_observations = [observation for _, observation in collected]
+    observations, cross_page_aliases = _collapse_identity_aliases(collected_observations)
+    alias_count = (
+        page_aliases_collapsed
+        + pagination_aliases_collapsed
+        + overlap_aliases_collapsed
+        + len(cross_page_aliases)
+    )
+    if alias_count:
+        issues.append(f"MANIFEST_IDENTITY_ALIASES_COLLAPSED:count={alias_count}")
+
+    observations, scope_excluded, scope_unresolved = _partition_by_scope(
+        observations, scope_contract
+    )
+    for record in scope_excluded:
+        declared_id = record["observation"].get("declared_id") or ""
+        issues.append(
+            "OUT_OF_SCOPE_OBSERVATION_EXCLUDED:"
+            f"declared_id={declared_id},fields={','.join(record['excluded_fields'])}"
+        )
+    for record in scope_unresolved:
+        declared_id = record["observation"].get("declared_id") or ""
+        issues.append(
+            "SCOPE_VALUE_MISSING:"
+            f"declared_id={declared_id},fields={','.join(record['unresolved_fields'])}"
+        )
+
     _assign_stable_ids(observations)
+    for observation in observations:
+        normalized_dimensions = {
+            _clean_text(key).casefold(): value
+            for key, value in observation.dimensions.items()
+            if _clean_text(key)
+        }
+        missing_dimensions = [
+            field_name
+            for field_name in identity_requirements
+            if field_name not in normalized_dimensions
+            or normalized_dimensions.get(field_name) is None
+            or normalized_dimensions.get(field_name) == ""
+        ]
+        if missing_dimensions:
+            issues.append(
+                "IDENTITY_DIMENSION_MISSING:"
+                f"{observation.observation_id}:{','.join(missing_dimensions)}"
+            )
     issues.extend(_target_availability_issues(
         observations,
         target_fields,
@@ -1163,7 +1512,8 @@ def run_observation_manifest_phase(
         "SOURCE_COVERAGE_INCOMPLETE", "MANIFEST_RESPONSE_TRUNCATED",
         "TARGET_AVAILABILITY_MISSING:", "TARGET_NOT_NUMERICALLY_AVAILABLE:",
         "FIGURE_VALUE_RECOVERY_REQUIRED:", "DERIVED_TARGET_NOT_ALLOWED:",
-        "RECONSTRUCTION_METHOD_MISSING",
+        "RECONSTRUCTION_METHOD_MISSING", "SCOPE_VALUE_MISSING:",
+        "IDENTITY_DIMENSION_MISSING:",
     )
     status = "partial" if any(issue.startswith(blocking_prefixes) for issue in issues) else "accepted"
     chars_analyzed = 0
@@ -1193,4 +1543,14 @@ def run_observation_manifest_phase(
         response_truncated=any_truncated, segments_scanned=segments_scanned,
         segments_total=len(segments),
         evidence_verification_required=True,
+        raw_observation_count=(
+            len(observations)
+            + alias_count
+            + len(scope_excluded)
+            + len(scope_unresolved)
+        ),
+        identity_aliases_collapsed=alias_count,
+        scope_excluded_count=len(scope_excluded),
+        scope_unresolved_count=len(scope_unresolved),
+        excluded_observations=scope_excluded + scope_unresolved,
     )
