@@ -365,7 +365,25 @@ def _profile_residual_tokens(
     duration_id: Any,
 ) -> List[str]:
     """Retain profile information not already encoded by mixture, zone or age."""
-    profile = Counter(_canonical_identity_tokens(profile_id))
+    # A table/figure/page number describes where an observation was found, not
+    # what the observation scientifically is. Remove only those locator phrases
+    # before tokenization. Panel, series, marker, specimen, surface, orientation
+    # and replicate terms remain identity-bearing.
+    profile_text = _clean_text(profile_id).casefold()
+    profile_text = re.sub(
+        r"\b(?:table|tbl\.?|figure|fig\.?|page|equation|eq\.?)\s*"
+        r"(?:no\.?\s*)?\d+[a-z]?\b",
+        " ",
+        profile_text,
+        flags=re.I,
+    )
+    profile_text = re.sub(
+        r"\b(?:table|tbl|figure|fig|page|equation|eq)\b",
+        " ",
+        profile_text,
+        flags=re.I,
+    )
+    profile = Counter(_canonical_identity_tokens(profile_text))
     redundant = Counter(
         _canonical_identity_tokens(mixture_id)
         + _canonical_identity_tokens(exposure_zone)

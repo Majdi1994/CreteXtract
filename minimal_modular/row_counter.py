@@ -144,6 +144,10 @@ def build_row_counting_prompt(
 - For a continuation row whose group label is printed only once, place the group
   label in dimensions and use the exact visible continuation-row text as locator.
 - Include every locked schema identity dimension needed to distinguish rows.
+- Populate a scope object containing EVERY field in the executable scope
+  contract. Use the exact contract field names. Use a scalar for allowed rules,
+  an array for allowed_subset rules, and one numeric scalar for min/max rules.
+  Do not omit scope merely because the candidate controls say scope_applied=true.
 - For every declared target field, state {allowed_statuses}.
 - Set has_more=false only after all winning observations have been enumerated.
 - If the winner exceeds {int(inline_manifest_limit)} observations, return an empty observations
@@ -157,6 +161,7 @@ def build_row_counting_prompt(
       "id": "source label",
       "descriptor": "concise unique observation",
       "dimensions": {"dimension": "source-reported value"},
+      "scope": {"scope field": "source-supported contract value"},
       "evidence": [{"kind": "table|text|supplement|figure", "label": "Table 1", "locator": "Table 1, row PC, age 1 year"}],
       "target_availability": {"target field": "__TARGET_STATUSES__"},
       "confidence": 0.9,

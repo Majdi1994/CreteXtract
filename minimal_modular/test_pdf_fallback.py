@@ -7,6 +7,51 @@ from run_artifacts import excel_safe_value, export_status_suffix
 
 
 class PdfFallbackTests(unittest.TestCase):
+    @staticmethod
+    def _duplicated_markdown_table():
+        rows = [
+            f"| mix {index} | NWA | {2000 + index} | {index / 10:.1f} | {index / 20:.2f} |"
+            for index in range(12)
+        ]
+        rows.extend([rows[4], rows[7]])
+        return (
+            "Marine concrete chloride diffusion source conversion quality audit. " * 4
+            + "\n| mixture | aggregate | density | D | Cs |\n"
+            + "|---|---|---:|---:|---:|\n"
+            + "\n".join(rows)
+        )
+
+    def test_duplicate_audit_flags_two_repeated_numeric_rows(self):
+        audit = pdf_converter.markdown_table_duplicate_audit(
+            self._duplicated_markdown_table()
+        )
+        self.assertEqual(audit["duplicate_rows"], 2)
+        self.assertEqual(audit["suspicious_blocks"], 1)
+
+    @patch("pdf_converter.set_surya_cache")
+    @patch("pdf_converter.get_surya_cache")
+    @patch("pdf_converter._convert_with_pdftotext")
+    def test_cached_corrupt_markdown_is_replaced_by_compatible_layout(
+        self, local, cache_get, cache_set
+    ):
+        network = self._duplicated_markdown_table()
+        local_text = network.replace("|", " ").replace(
+            " mix 4   NWA   2004   0.4   0.20 ", ""
+        ).replace(" mix 7   NWA   2007   0.7   0.35 ", "")
+        cache_get.return_value = network
+        local.return_value = local_text
+        selected = pdf_converter.convert_pdf_to_text("paper.pdf", use_cache=True)
+        self.assertEqual(selected, local_text)
+        local.assert_called_once()
+        cache_set.assert_called_once_with("paper.pdf", local_text)
+
+    @patch("pdf_converter._convert_with_pdftotext", return_value="unrelated " * 80)
+    def test_suspicious_conversion_without_compatible_layout_fails_closed(self, _local):
+        with self.assertRaisesRegex(RuntimeError, "SOURCE_CONVERSION_QUALITY_FAILURE"):
+            pdf_converter._arbitrate_conversion_content(
+                "paper.pdf", self._duplicated_markdown_table()
+            )
+
     @patch("pdf_converter.set_surya_cache")
     @patch("pdf_converter.get_surya_cache", return_value=None)
     @patch("pdf_converter._convert_with_pdftotext", return_value="x" * 200)

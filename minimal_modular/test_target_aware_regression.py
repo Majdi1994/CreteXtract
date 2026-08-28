@@ -99,6 +99,19 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertEqual(result.winner_count, 0)
         self.assertIn("missing controls object", result.all_candidates["A"].error)
 
+    def test_scoped_inline_contract_requires_scope_on_every_observation(self):
+        prompt = build_row_counting_prompt(
+            (
+                "EXTRACTION_MODE: evidence_routed\n"
+                "SCOPE_CONTRACT_JSON={\"aggregate_class\":{\"allowed\":[\"normal_weight\"]},"
+                "\"binder_constituents\":{\"allowed_subset\":[\"portland_cement\"]}}"
+            ),
+            "Table 6 reports one NWA observation.",
+            inline_manifest=True,
+        )
+        self.assertIn("scope object containing EVERY field", prompt)
+        self.assertIn('"scope": {"scope field": "source-supported contract value"}', prompt)
+
     def test_scoped_manifest_excludes_reproduced_and_target_incomplete_objects(self):
         instructions = (
             "SCOPE_CONTRACT_JSON={"
@@ -318,6 +331,78 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertEqual(manifest.manifest_count, 8)
         self.assertEqual(manifest.identity_aliases_collapsed, 3)
         self.assertFalse(any(issue.startswith("FIGURE_VALUE_RECOVERY_REQUIRED:") for issue in manifest.issues))
+
+    def test_source_locator_numbers_do_not_split_scientific_identity(self):
+        common = {
+            "mixture_id": "CEM II/B-V, NWA, w/b 0.45",
+            "exposure_zone": "XS3",
+            "duration_id": "5 years",
+        }
+        observations = [
+            {
+                "id": "table-route",
+                "descriptor": "CEM II/B-V NWA, XS3, 5 years",
+                "dimensions": {
+                    **common,
+                    "profile_id": "CEM II/B-V NWA w/b 0.45 XS3 5 years Table 6",
+                },
+                "evidence": {"kind": "table", "label": "Table 6", "locator": "Table 6 CEM II/B-V NWA"},
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            },
+            {
+                "id": "figure-route",
+                "descriptor": "CEM II/B-V NWA, XS3, 5 years",
+                "dimensions": {
+                    **common,
+                    "profile_id": "CEM II/B-V NWA w/b 0.45 XS3 5 years Fig. 22",
+                },
+                "evidence": {"kind": "figure", "label": "Fig. 22", "locator": "CEM II/B-V NWA"},
+                "target_availability": {"Cs": "reported", "D": "figure_only"},
+            },
+        ]
+        manifest = parse_observation_manifest(
+            json.dumps({
+                "status": "accepted",
+                "row_definition": "one mixture, zone and duration identity",
+                "observations": observations,
+            }),
+            expected_count=1,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+            reconstruction_method="fick_1d_erfc",
+        )
+        self.assertTrue(manifest.complete)
+        self.assertEqual(manifest.manifest_count, 1)
+        self.assertEqual(manifest.identity_aliases_collapsed, 1)
+
+    def test_panel_identity_survives_source_locator_normalization(self):
+        observations = []
+        for panel in ("A", "B"):
+            observations.append({
+                "id": f"panel-{panel}",
+                "descriptor": f"M1 panel {panel}",
+                "dimensions": {
+                    "mixture_id": "M1",
+                    "exposure_zone": "XS3",
+                    "duration_id": "5 years",
+                    "profile_id": f"Figure 8 panel {panel} specimen S1",
+                },
+                "evidence": {"kind": "figure", "label": "Figure 8", "locator": f"panel {panel} specimen S1"},
+                "target_availability": {"Cs": "figure_only", "D": "derived"},
+            })
+        manifest = parse_observation_manifest(
+            json.dumps({
+                "status": "accepted",
+                "row_definition": "one panel-specific profile",
+                "observations": observations,
+            }),
+            expected_count=2,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+            reconstruction_method="fick_1d_erfc",
+        )
+        self.assertEqual(manifest.manifest_count, 2)
+        self.assertEqual(manifest.identity_aliases_collapsed, 0)
 
     def test_profile_residual_preserves_distinct_specimens(self):
         observations = []
