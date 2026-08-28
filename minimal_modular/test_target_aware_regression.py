@@ -256,6 +256,97 @@ class TargetAwareRegressionTests(unittest.TestCase):
         self.assertEqual(result.manifest_count, 8)
         self.assertEqual(result.manifest_status, "accepted")
 
+    def test_source34_table_and_figure_aliases_collapse_to_eight_identities(self):
+        table_rows = [
+            ("CEM I, NWA, w/b 0.35", "XS2", ["portland_cement"]),
+            ("CEM I, NWA, w/b 0.35", "XS3", ["portland_cement"]),
+            ("CEM I, NWA, w/b 0.45", "XS2", ["portland_cement"]),
+            ("CEM I, NWA, w/b 0.45", "XS3", ["portland_cement"]),
+            ("CEM II/A-V, NWA, w/b 0.45", "XS3", ["portland_cement", "fly_ash"]),
+            ("CEM II/B-V, NWA, w/b 0.45", "XS3", ["portland_cement", "fly_ash"]),
+            ("CEM I, NWA, w/b 0.55", "XS2", ["portland_cement"]),
+            ("CEM I, NWA, w/b 0.55", "XS3", ["portland_cement"]),
+        ]
+        observations = []
+        for index, (mixture, zone, binders) in enumerate(table_rows, 1):
+            observations.append({
+                "id": f"table-{index}",
+                "descriptor": f"{mixture}, {zone}, 5 years",
+                "dimensions": {
+                    "mixture_id": mixture,
+                    "exposure_zone": zone,
+                    "duration_id": "5 years",
+                    "profile_id": f"{mixture}, {zone}, 5 years",
+                },
+                "scope": {"binder_constituents": binders},
+                "evidence": {"kind": "table", "label": "Table 6", "locator": f"Table 6 {index}"},
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            })
+        for binder_label in ("CEM_I", "CEM_II_A_V", "CEM_II_B_V"):
+            mixture = binder_label.replace("_", " ").replace("CEM II A V", "CEM II/A-V").replace("CEM II B V", "CEM II/B-V")
+            observations.append({
+                "id": f"NWAC-{binder_label}-XS3-5y",
+                "descriptor": f"NWAC with {mixture}, w/b 0.45, XS3, 5 years",
+                "dimensions": {
+                    "mixture_id": f"NWAC, w/b 0.45, {mixture}",
+                    "exposure_zone": "XS3",
+                    "duration_id": "5 years",
+                    "profile_id": f"NWAC-{binder_label}-XS3-5y",
+                },
+                "scope": {
+                    "binder_constituents": (
+                        ["portland_cement"]
+                        if binder_label == "CEM_I"
+                        else ["portland_cement", "fly_ash"]
+                    )
+                },
+                "evidence": {"kind": "figure", "label": "Fig. 22", "locator": binder_label},
+                "target_availability": {"Cs": "table_reported", "D": "figure_only"},
+            })
+        manifest = parse_observation_manifest(
+            json.dumps({
+                "status": "accepted",
+                "row_definition": "one mixture, zone and duration identity",
+                "observations": observations,
+            }),
+            expected_count=8,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+            reconstruction_method="fick_1d_erfc",
+        )
+        self.assertTrue(manifest.complete)
+        self.assertEqual(manifest.manifest_count, 8)
+        self.assertEqual(manifest.identity_aliases_collapsed, 3)
+        self.assertFalse(any(issue.startswith("FIGURE_VALUE_RECOVERY_REQUIRED:") for issue in manifest.issues))
+
+    def test_profile_residual_preserves_distinct_specimens(self):
+        observations = []
+        for specimen in ("A", "B"):
+            observations.append({
+                "id": f"specimen-{specimen}",
+                "descriptor": f"M1 specimen {specimen}",
+                "dimensions": {
+                    "mixture_id": "CEM I, NWA, w/b 0.45",
+                    "exposure_zone": "XS3",
+                    "duration_id": "5 years",
+                    "profile_id": f"specimen {specimen}",
+                },
+                "evidence": {"kind": "table", "label": "Table 1", "locator": f"specimen {specimen}"},
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            })
+        manifest = parse_observation_manifest(
+            json.dumps({
+                "status": "accepted",
+                "row_definition": "one specimen profile",
+                "observations": observations,
+            }),
+            expected_count=2,
+            target_fields=["Cs", "D"],
+        )
+        self.assertTrue(manifest.complete)
+        self.assertEqual(manifest.manifest_count, 2)
+        self.assertEqual(manifest.identity_aliases_collapsed, 0)
+
     def test_explicit_target_directive_resolves_canonical_fields(self):
         roles = parse_schema_role_directives(
             "TARGET_FIELDS: cs, d\nINPUT_FIELDS: zone, rf, rb, w_b, rfa, rca, t_temp, csw, t_duration",

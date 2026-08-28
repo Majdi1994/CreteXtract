@@ -19,6 +19,7 @@ import hashlib
 import json
 import os
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
@@ -321,6 +322,106 @@ def _normalized_identity_value(value: Any) -> Any:
     if isinstance(value, str):
         return _clean_text(value).casefold()
     return value
+
+
+def _canonical_identity_tokens(value: Any) -> List[str]:
+    """Return order-independent tokens for a free-text identity component.
+
+    Mixture and profile labels often change word order and abbreviations across
+    a table and a figure even when both objects describe the same experiment.
+    This normalizer resolves only transparent spelling and unit aliases. It
+    retains material, numeric, exposure, specimen and replicate tokens.
+    """
+    text = _clean_text(value).casefold()
+    if not text:
+        return []
+    substitutions = (
+        (r"\bnormal[\s_-]*weight(?:ed)?(?:[\s_-]+aggregate|[\s_-]+concrete)?\b", " normalweight "),
+        (r"\bnwac?\b", " normalweight "),
+        (r"\blight[\s_-]*weight(?:ed)?(?:[\s_-]+aggregate|[\s_-]+concrete)?\b", " lightweight "),
+        (r"\blwac?\b", " lightweight "),
+        (r"\b(\d+(?:\.\d+)?)\s*(?:years?|yrs?|yr|y)\b", r" \1 year "),
+        (r"\b(\d+(?:\.\d+)?)\s*(?:months?|mos?|mo)\b", r" \1 month "),
+        (r"\b(\d+(?:\.\d+)?)\s*(?:days?|d)\b", r" \1 day "),
+    )
+    for pattern, replacement in substitutions:
+        text = re.sub(pattern, replacement, text)
+    stopwords = {"the", "and", "with", "of", "at"}
+    tokens: List[str] = []
+    for token in re.findall(r"[a-z]+|\d+(?:\.\d+)?", text):
+        if token in stopwords:
+            continue
+        if re.fullmatch(r"\d+(?:\.\d+)?", token):
+            numeric = token.rstrip("0").rstrip(".") if "." in token else token
+            token = numeric or "0"
+        tokens.append(token)
+    return sorted(tokens)
+
+
+def _profile_residual_tokens(
+    profile_id: Any,
+    mixture_id: Any,
+    exposure_zone: Any,
+    duration_id: Any,
+) -> List[str]:
+    """Retain profile information not already encoded by mixture, zone or age."""
+    profile = Counter(_canonical_identity_tokens(profile_id))
+    redundant = Counter(
+        _canonical_identity_tokens(mixture_id)
+        + _canonical_identity_tokens(exposure_zone)
+        + _canonical_identity_tokens(duration_id)
+    )
+    residual = profile - redundant
+    return sorted(residual.elements())
+
+
+def _composite_identity_alias_payload(
+    observation: ObservationSpec,
+) -> Optional[Dict[str, Any]]:
+    """Build a conservative alias key for the standard four-part identity.
+
+    profile_id contributes only residual information beyond mixture, exposure
+    and duration. A specimen, site, surface, orientation or replicate token
+    therefore remains identity-bearing, while a repeated composite label does
+    not create a second observation merely because its word order changed.
+    """
+    dimensions = {
+        _clean_text(key).casefold(): value
+        for key, value in (observation.dimensions or {}).items()
+        if _clean_text(key)
+    }
+    required = {"mixture_id", "exposure_zone", "duration_id", "profile_id"}
+    if not required.issubset(dimensions):
+        return None
+    payload: Dict[str, Any] = {
+        "mixture_id": _canonical_identity_tokens(dimensions["mixture_id"]),
+        "exposure_zone": _canonical_identity_tokens(dimensions["exposure_zone"]),
+        "duration_id": _canonical_identity_tokens(dimensions["duration_id"]),
+        "profile_residual": _profile_residual_tokens(
+            dimensions["profile_id"],
+            dimensions["mixture_id"],
+            dimensions["exposure_zone"],
+            dimensions["duration_id"],
+        ),
+    }
+    if not all(payload[field] for field in ("mixture_id", "exposure_zone", "duration_id")):
+        return None
+    payload["additional_dimensions"] = {
+        key: _normalized_identity_value(value)
+        for key, value in sorted(dimensions.items())
+        if key not in required
+    }
+    return payload
+
+
+def _composite_identity_alias_signature(
+    observation: ObservationSpec,
+) -> Optional[str]:
+    payload = _composite_identity_alias_payload(observation)
+    if payload is None:
+        return None
+    encoded = json.dumps(payload, sort_keys=True, ensure_ascii=False, default=str)
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
 
 
 def _normalize_search_text(value: Any) -> str:
@@ -635,12 +736,18 @@ def _collapse_identity_aliases(
     """Merge repeated evidence routes for the same semantic observation."""
     kept: List[ObservationSpec] = []
     by_signature: Dict[str, ObservationSpec] = {}
+    by_composite_alias: Dict[str, ObservationSpec] = {}
     aliases: List[Dict[str, Any]] = []
     for observation in observations:
         signature = _signature(observation)
         existing = by_signature.get(signature)
+        composite_alias = _composite_identity_alias_signature(observation)
+        if existing is None and composite_alias is not None:
+            existing = by_composite_alias.get(composite_alias)
         if existing is None:
             by_signature[signature] = observation
+            if composite_alias is not None:
+                by_composite_alias[composite_alias] = observation
             kept.append(observation)
             continue
         aliases.append(
@@ -648,9 +755,13 @@ def _collapse_identity_aliases(
                 "kept_declared_id": existing.declared_id,
                 "alias_declared_id": observation.declared_id,
                 "signature": signature,
+                "composite_alias_signature": composite_alias,
             }
         )
         _merge_observation_alias(existing, observation)
+        by_signature[signature] = existing
+        if composite_alias is not None:
+            by_composite_alias[composite_alias] = existing
     return kept, aliases
 
 
