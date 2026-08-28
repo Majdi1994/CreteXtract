@@ -657,17 +657,36 @@ def _scope_value_state(value: Any, rule: Dict[str, Any]) -> str:
     if value is None or value == "" or value == []:
         return "unresolved"
     normalized = _normalized_identity_value(value)
+
+    def _token(item: Any) -> str:
+        return json.dumps(
+            _normalized_identity_value(item),
+            sort_keys=True,
+            ensure_ascii=False,
+            default=str,
+        )
+
+    values = normalized if isinstance(normalized, list) else [normalized]
     if "allowed" in rule:
-        allowed = {_normalized_identity_value(item) for item in rule.get("allowed") or []}
-        return "eligible" if normalized in allowed else "excluded"
+        allowed = {_token(item) for item in rule.get("allowed") or []}
+        return (
+            "eligible"
+            if values and all(_token(item) in allowed for item in values)
+            else "excluded"
+        )
     if "allowed_subset" in rule:
-        allowed = {
-            _normalized_identity_value(item) for item in rule.get("allowed_subset") or []
-        }
-        values = normalized if isinstance(normalized, list) else [normalized]
-        return "eligible" if values and set(values).issubset(allowed) else "excluded"
+        allowed = {_token(item) for item in rule.get("allowed_subset") or []}
+        return (
+            "eligible"
+            if values and all(_token(item) in allowed for item in values)
+            else "excluded"
+        )
+    if isinstance(normalized, list):
+        if len(normalized) != 1:
+            return "unresolved"
+        normalized = normalized[0]
     try:
-        numeric = float(value)
+        numeric = float(normalized)
     except (TypeError, ValueError):
         return "unresolved" if ("min" in rule or "max" in rule) else "eligible"
     if "min" in rule and numeric < float(rule["min"]):
@@ -1039,7 +1058,7 @@ CARDINALITY RULES:
 14. When the counter rationale lists exact source-visible dimension values, do not introduce a new mixture, age, zone, treatment, or method absent from both that rationale and the source.
 15. Evidence location is provenance, not observation identity. Repeated table, figure, caption, or prose appearances of the same experimental identity are corroborating evidence for one observation.
 16. Populate every required identity dimension using a source label. If a figure contains separately recoverable specimen/profile markers, enumerate the individual markers; do not substitute a plotted mean or summary curve.
-17. Populate every executable scope field. Use source-supported values only. Do not classify an out-of-scope object as eligible merely to match the preliminary count.
+17. Populate every executable scope field. Use a scalar for allowed rules, an array for allowed_subset rules, and one numeric scalar for min/max rules. Use source-supported values only. Do not classify an out-of-scope object as eligible merely to match the preliminary count.
 
 OUTPUT JSON:
 {{

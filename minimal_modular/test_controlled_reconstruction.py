@@ -293,7 +293,11 @@ class ObservationManifestTests(unittest.TestCase):
                             "duration_id": "5 years",
                             "profile_id": row_id,
                         },
-                        "scope": {"surface_treatment": treatment},
+                        "scope": {
+                            "surface_treatment": [treatment],
+                            "binder_constituents": ["portland_cement", "fly_ash"],
+                            "nominal_exposure_years": [5],
+                        },
                         "evidence": {
                             "kind": "table",
                             "locator": f"Table 1 row {row_id}",
@@ -318,7 +322,9 @@ class ObservationManifestTests(unittest.TestCase):
                 "RECONSTRUCTION_METHOD: fick_1d_erfc\n"
                 "TARGET_FIELDS: Cs,D\n"
                 "IDENTITY_REQUIRED_DIMENSIONS=mixture_id,exposure_zone,duration_id,profile_id\n"
-                'SCOPE_CONTRACT_JSON={"surface_treatment":{"allowed":["untreated"]}}'
+                'SCOPE_CONTRACT_JSON={"surface_treatment":{"allowed":["untreated"]},'
+                '"binder_constituents":{"allowed_subset":["portland_cement","fly_ash"]},'
+                '"nominal_exposure_years":{"min":1}}'
             ),
             expected_count=2,
             row_definition="one profile",
@@ -329,6 +335,54 @@ class ObservationManifestTests(unittest.TestCase):
         self.assertEqual(manifest.manifest_count, 1)
         self.assertEqual(manifest.scope_excluded_count, 1)
         self.assertEqual(manifest.scope_unresolved_count, 0)
+
+    def test_multi_value_numeric_scope_is_unresolved(self):
+        source = "Table 1 row control reports paired targets at one and five years."
+
+        def fake_llm(**kwargs):
+            return {
+                "choices": [{"message": {"content": json.dumps({
+                    "status": "accepted",
+                    "has_more": False,
+                    "row_definition": "one profile",
+                    "observations": [{
+                        "id": "control",
+                        "descriptor": "M1 control",
+                        "dimensions": {
+                            "mixture_id": "M1",
+                            "exposure_zone": "tidal",
+                            "duration_id": "1 and 5 years",
+                            "profile_id": "control",
+                        },
+                        "scope": {"nominal_exposure_years": [1, 5]},
+                        "evidence": {
+                            "kind": "table",
+                            "locator": "Table 1 row control",
+                        },
+                        "target_availability": {"Cs": "reported", "D": "reported"},
+                    }],
+                })}}],
+                "_finish_reason": "stop",
+            }
+
+        manifest = run_observation_manifest_phase(
+            pdf_text=source,
+            instructions=(
+                "EXTRACTION_MODE: evidence_routed\n"
+                "RECONSTRUCTION_METHOD: fick_1d_erfc\n"
+                "TARGET_FIELDS: Cs,D\n"
+                "IDENTITY_REQUIRED_DIMENSIONS=mixture_id,exposure_zone,duration_id,profile_id\n"
+                'SCOPE_CONTRACT_JSON={"nominal_exposure_years":{"min":1}}'
+            ),
+            expected_count=1,
+            row_definition="one profile",
+            llm_call_fn=fake_llm,
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(manifest.manifest_count, 0)
+        self.assertEqual(manifest.scope_excluded_count, 0)
+        self.assertEqual(manifest.scope_unresolved_count, 1)
+        self.assertTrue(any(issue.startswith("SCOPE_VALUE_MISSING:") for issue in manifest.issues))
 
     def test_partial_manifest_never_shrinks_full_counter_plan(self):
         result = SimpleNamespace(
