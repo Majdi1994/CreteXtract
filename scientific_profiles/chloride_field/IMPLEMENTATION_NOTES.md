@@ -1,10 +1,10 @@
 # Runtime-control correction notes
 
-This correction addresses general runtime defects found during the 33-study diagnostic audit. It contains no study identifiers, expected row counts, or ground-truth values.
+This v0.1.3 correction is based on production commit `c044530ec77ca9689ac92acfa6946e3afbc0ad64`. It addresses general runtime defects found during the 33-study diagnostic audit and contains no study identifiers, expected row counts, or ground-truth values.
 
 ## Corrected behavior
 
-- `evidence_routed` is a recognized extraction mode and can authorize the declared deterministic profile-reconstruction method.
+- The production `evidence_routed` workflow is preserved and now shares one explicit authorization check for deterministic profile reconstruction.
 - Evidence location is removed from semantic observation identity. Repeated table, figure, caption, supplement, and prose appearances can be merged while all locators remain in provenance.
 - True repeats remain distinct only when specimen, replicate, profile, surface, orientation, or another semantic dimension is explicit.
 - A machine-readable scope contract can exclude explicitly out-of-scope observations and block unresolved scope classifications.
