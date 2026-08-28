@@ -15,6 +15,7 @@ from observation_manifest import (
     resolve_observation_plan,
     reconstruction_is_authorized,
     resolve_extraction_mode,
+    resolve_scope_contract,
 )
 from row_counter import (
     RowCountingConfig,
@@ -64,6 +65,197 @@ SCHEMA_FIELDS = [
 
 
 class TargetAwareRegressionTests(unittest.TestCase):
+    def test_scoped_counter_requires_executable_candidate_accounting(self):
+        instructions = (
+            "EXTRACTION_MODE: evidence_routed\n"
+            "SCOPE_CONTRACT_JSON={\"aggregate_class\":{\"allowed\":[\"normal_weight\"]}}"
+        )
+        prompt = build_row_counting_prompt(
+            instructions,
+            "Table 6 reports NWA and LWA observations.",
+            target_fields=["Cs", "D"],
+        )
+        self.assertIn("EXECUTABLE SCOPE CONTRACT (APPLY BEFORE COUNTING)", prompt)
+        self.assertIn("eligible_unique_complete", prompt)
+        self.assertIn("aggregate_class allows only normal_weight", prompt)
+
+        payload = {
+            "status": "accepted",
+            "candidates": [{"id": "A", "count": 34, "logic": "all Table 6 rows"}],
+            "pick": {"winner_id": "A", "reasoning": "Table 6 has 34 rows"},
+        }
+
+        def fake_llm(**kwargs):
+            return {"choices": [{"message": {"content": json.dumps(payload)}}]}
+
+        result = run_row_counting_phase(
+            pdf_text="Table 6 reports NWA and LWA observations.",
+            instructions=instructions,
+            llm_call_fn=fake_llm,
+            config=RowCountingConfig(manifest_enabled=False),
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(result.status, "failed")
+        self.assertEqual(result.winner_count, 0)
+        self.assertIn("missing controls object", result.all_candidates["A"].error)
+
+    def test_scoped_manifest_excludes_reproduced_and_target_incomplete_objects(self):
+        instructions = (
+            "SCOPE_CONTRACT_JSON={"
+            "\"aggregate_class\":{\"allowed\":[\"normal_weight\"]},"
+            "\"source_provenance\":{\"allowed\":[\"current_study\"]}}"
+        )
+        payload = {
+            "status": "accepted",
+            "row_definition": "one in-scope current-study profile",
+            "observations": [
+                {
+                    "id": "current",
+                    "descriptor": "NWA current-study profile",
+                    "dimensions": {"mixture": "NWA", "age": "5 years"},
+                    "scope": {"aggregate_class": "normal_weight", "source_provenance": "current_study"},
+                    "evidence": {"kind": "table", "label": "Table 6", "locator": "Table 6 NWA 5 years"},
+                    "target_availability": {"Cs": "reported", "D": "reported"},
+                },
+                {
+                    "id": "prior",
+                    "descriptor": "NWA profile from previous study",
+                    "dimensions": {"mixture": "NWA", "age": "3 years"},
+                    "scope": {"aggregate_class": "normal_weight", "source_provenance": "secondary_or_reproduced"},
+                    "evidence": {"kind": "figure", "label": "Figure 2", "locator": "Figure 2 NWA 3 years"},
+                    "target_availability": {"Cs": "figure_only", "D": "figure_only"},
+                },
+                {
+                    "id": "missing-d",
+                    "descriptor": "NWA profile lacking D",
+                    "dimensions": {"mixture": "NWA", "age": "1 year"},
+                    "scope": {"aggregate_class": "normal_weight", "source_provenance": "current_study"},
+                    "evidence": {"kind": "figure", "label": "Figure 3", "locator": "Figure 3 NWA 1 year"},
+                    "target_availability": {"Cs": "figure_only", "D": "missing"},
+                },
+            ],
+        }
+        manifest = parse_observation_manifest(
+            json.dumps(payload),
+            expected_count=1,
+            source_text="Table 6 NWA 5 years. Figure 2 NWA 3 years. Figure 3 NWA 1 year.",
+            require_verified_evidence=True,
+            target_fields=["Cs", "D"],
+            extraction_mode="evidence_routed",
+            reconstruction_method="fick_1d_erfc",
+            scope_contract=resolve_scope_contract(instructions),
+        )
+        self.assertTrue(manifest.complete)
+        self.assertEqual(manifest.manifest_count, 1)
+        self.assertEqual(manifest.scope_excluded_count, 1)
+        self.assertEqual(manifest.target_excluded_count, 1)
+        self.assertEqual(len(manifest.excluded_observations), 2)
+        self.assertTrue(any(issue.startswith("TARGET_UNAVAILABLE_OBSERVATION_EXCLUDED:") for issue in manifest.issues))
+
+    def test_source34_scoped_table_universe_is_eight_rows(self):
+        scope_json = (
+            '{"material_class":{"allowed":["concrete"]},'
+            '"exposure_type":{"allowed":["natural_marine"]},'
+            '"aggregate_class":{"allowed":["normal_weight"]},'
+            '"surface_treatment":{"allowed":["untreated"]},'
+            '"binder_constituents":{"allowed_subset":["portland_cement","fly_ash","ggbfs"]},'
+            '"nominal_exposure_years":{"min":1},'
+            '"source_provenance":{"allowed":["current_study"]}}'
+        )
+        instructions = (
+            "EXTRACTION_MODE: evidence_routed\n"
+            "RECONSTRUCTION_METHOD: fick_1d_erfc\n"
+            f"SCOPE_CONTRACT_JSON={scope_json}"
+        )
+        rows = [
+            ("0.35 CEM I NWA XS2", ["portland_cement"]),
+            ("0.35 CEM I NWA XS3", ["portland_cement"]),
+            ("0.45 CEM I NWA XS2", ["portland_cement"]),
+            ("0.45 CEM I NWA XS3", ["portland_cement"]),
+            ("0.45 CEM II/A-V NWA XS3", ["portland_cement", "fly_ash"]),
+            ("0.45 CEM II/B-V NWA XS3", ["portland_cement", "fly_ash"]),
+            ("0.55 CEM I NWA XS2", ["portland_cement"]),
+            ("0.55 CEM I NWA XS3", ["portland_cement"]),
+        ]
+        source = "Table 6\n" + "\n".join(
+            f"{label} 5 years D Cs" for label, _ in rows
+        )
+        observations = []
+        for index, (label, binders) in enumerate(rows, 1):
+            parts = label.split()
+            observations.append({
+                "id": f"table6-{index}",
+                "descriptor": f"{label} at 5 years",
+                "dimensions": {
+                    "mixture_id": " ".join(parts[:-1]),
+                    "exposure_zone": parts[-1],
+                    "duration_id": "5 years",
+                    "profile_id": f"{label} 5 years",
+                },
+                "scope": {
+                    "material_class": "concrete",
+                    "exposure_type": "natural_marine",
+                    "aggregate_class": "normal_weight",
+                    "surface_treatment": "untreated",
+                    "binder_constituents": binders,
+                    "nominal_exposure_years": 5,
+                    "source_provenance": "current_study",
+                },
+                "evidence": {
+                    "kind": "table",
+                    "label": "Table 6",
+                    "locator": f"Table 6 {label} 5 years",
+                },
+                "target_availability": {"Cs": "reported", "D": "reported"},
+            })
+        payload = {
+            "status": "accepted",
+            "candidates": [{
+                "id": "A",
+                "count": 8,
+                "logic": "one current-study, in-scope Table 6 NWA pair per mixture and zone",
+                "controls": {
+                    "scope_applied": True,
+                    "target_completeness_applied": True,
+                    "identity_deduplication_applied": True,
+                },
+                "accounting": {
+                    "eligible_unique_complete": 8,
+                    "scope_excluded": 26,
+                    "target_incomplete": 0,
+                    "identity_duplicates": 0,
+                },
+            }],
+            "pick": {"winner_id": "A", "reasoning": "Table 6 has eight scoped pairs"},
+            "row_definition": "one current-study, in-scope Table 6 NWA pair",
+            "has_more": False,
+            "observations": observations,
+        }
+
+        def fake_llm(**kwargs):
+            return {
+                "choices": [{"message": {"content": json.dumps(payload)}}],
+                "_finish_reason": "stop",
+            }
+
+        result = run_row_counting_phase(
+            pdf_text=source,
+            instructions=instructions,
+            llm_call_fn=fake_llm,
+            config=RowCountingConfig(
+                manifest_enabled=True,
+                manifest_retries=0,
+                inline_manifest=True,
+                inline_manifest_limit=30,
+            ),
+            target_fields=["Cs", "D"],
+        )
+        self.assertEqual(result.status, "accepted")
+        self.assertEqual(result.winner_count, 8)
+        self.assertEqual(result.manifest_generation_mode, "counter_inline")
+        self.assertEqual(result.manifest_count, 8)
+        self.assertEqual(result.manifest_status, "accepted")
+
     def test_explicit_target_directive_resolves_canonical_fields(self):
         roles = parse_schema_role_directives(
             "TARGET_FIELDS: cs, d\nINPUT_FIELDS: zone, rf, rb, w_b, rfa, rca, t_temp, csw, t_duration",

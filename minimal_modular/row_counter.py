@@ -24,6 +24,8 @@ class CounterResult:
     row_descriptions: List[Dict[str, str]]
     raw_response: Optional[str] = None
     error: Optional[str] = None
+    controls: Dict[str, bool] = field(default_factory=dict)
+    accounting: Dict[str, int] = field(default_factory=dict)
 
 
 @dataclass 
@@ -52,6 +54,7 @@ class RowCountResult:
     manifest_identity_aliases_collapsed: Optional[int] = None
     manifest_scope_excluded_count: Optional[int] = None
     manifest_scope_unresolved_count: Optional[int] = None
+    manifest_target_excluded_count: Optional[int] = None
     manifest_excluded_observations: List[Dict[str, Any]] = field(default_factory=list)
     raw_manifest_response_text: Optional[str] = None
     raw_manifest_parsed_json: Optional[Dict[str, Any]] = None
@@ -94,9 +97,10 @@ def build_row_counting_prompt(
 ) -> str:
     """Build the prompt for row counting with multiple hypothesis candidates."""
     counting_rules = extract_counting_rules(instructions)
-    from observation_manifest import resolve_extraction_mode
+    from observation_manifest import resolve_extraction_mode, resolve_scope_contract
 
     extraction_mode = resolve_extraction_mode(instructions)["mode"]
+    scope_contract = resolve_scope_contract(instructions)
     if extraction_mode == "profile_reconstruction":
         target_counting_rule = """- PROFILE RECONSTRUCTION MODE: count every distinct source-reported experimental profile that is eligible for the declared reconstruction method. The row universe is defined by experimental identities (for example mixture x surface x exposure age), not by whether the paper already reports fitted target values.
 - A profile shown only as a curve is source-supported evidence and must remain in the candidate universe even when digitization may later fail. Record that risk in extractability; do not remove the profile from the count.
@@ -166,6 +170,9 @@ def build_row_counting_prompt(
 DECLARED TARGET FIELDS:
 {json.dumps(list(target_fields or []), ensure_ascii=False)}
 
+EXECUTABLE SCOPE CONTRACT (APPLY BEFORE COUNTING):
+{json.dumps(scope_contract, ensure_ascii=False, sort_keys=True)}
+
 COUNTING RULES FROM EXTRACTION INSTRUCTIONS:
 {counting_rules if counting_rules else "(No specific counting rules provided)"}
 
@@ -188,6 +195,20 @@ DEFINITION OF ONE ROW (be explicit):
 
 IMPORTANT:
 - Under-extraction is worse than slight over-extraction, but OUT-OF-SCOPE rows are forbidden.
+- The candidate count is the number of UNIQUE, IN-SCOPE observations with a complete,
+  same-identity declared target set. It is never the raw number of table rows, plotted
+  series, ages, or experimental conditions before filtering.
+- Apply every executable scope field before proposing a count. For example, when
+  aggregate_class allows only normal_weight, every lightweight-aggregate condition is
+  excluded even when the paper reports a complete target pair for it.
+- When source_provenance allows only current_study, exclude observations explicitly
+  attributed to a previous publication or external study even if they are replotted in
+  the current PDF. They are contextual evidence, not new current-study rows.
+- Repeated table, figure, caption, and narrative appearances of one scientific identity
+  count once. A figure that repeats a complete table observation is corroboration, not a
+  new row.
+- Return explicit control and accounting fields for every candidate. A candidate without
+  those fields, or whose count differs from eligible_unique_complete, is invalid.
 {target_counting_rule}
 - If the paper contains multiple tests, you must prefer the candidate aligned with the target durability mechanism/coefficient implied by the instructions.
 - If values are only in figures, flag that clearly and reduce extractability.
@@ -202,6 +223,17 @@ OUTPUT FORMAT (JSON only, no other text):
       "id": "A",
       "count": 40,
       "logic": "<short explanation stating what one row is, e.g. one mix × one age>",
+      "controls": {{
+        "scope_applied": true,
+        "target_completeness_applied": true,
+        "identity_deduplication_applied": true
+      }},
+      "accounting": {{
+        "eligible_unique_complete": 40,
+        "scope_excluded": 0,
+        "target_incomplete": 0,
+        "identity_duplicates": 0
+      }},
       "uses_figures": false,
       "extractability": {{
         "tables_only_supported": true,
@@ -224,6 +256,8 @@ If the source is not eligible for extraction, return:
 
 CONSTRAINTS:
 - Provide at most {max_candidates} candidates.
+- Every candidate count must equal its accounting.eligible_unique_complete value.
+- Every controls value must be true.
 - Keep 'logic' concise but explicit (what is one row?).
 - Return ONLY valid JSON.
 """
@@ -257,6 +291,52 @@ def parse_row_counting_response(response_text: str) -> Dict[str, Any]:
         text = text[json_start:json_end]
 
     return json.loads(text)
+
+
+def _candidate_control_errors(candidate: Dict[str, Any], require_controls: bool) -> List[str]:
+    """Validate executable accounting attached to one count hypothesis."""
+    if not require_controls:
+        return []
+    errors: List[str] = []
+    controls = candidate.get("controls")
+    if not isinstance(controls, dict):
+        return ["missing controls object"]
+    for key in (
+        "scope_applied",
+        "target_completeness_applied",
+        "identity_deduplication_applied",
+    ):
+        if controls.get(key) is not True:
+            errors.append(f"{key} must be true")
+    accounting = candidate.get("accounting")
+    if not isinstance(accounting, dict):
+        errors.append("missing accounting object")
+        return errors
+    try:
+        declared_count = int(candidate.get("count") or 0)
+        eligible_count = int(accounting.get("eligible_unique_complete"))
+    except (TypeError, ValueError):
+        errors.append("non-integer count accounting")
+        return errors
+    if declared_count != eligible_count:
+        errors.append(
+            "count does not equal accounting.eligible_unique_complete "
+            f"({declared_count}!={eligible_count})"
+        )
+    for key in (
+        "eligible_unique_complete",
+        "scope_excluded",
+        "target_incomplete",
+        "identity_duplicates",
+    ):
+        try:
+            value = int(accounting.get(key))
+        except (TypeError, ValueError):
+            errors.append(f"accounting.{key} must be an integer")
+            continue
+        if value < 0:
+            errors.append(f"accounting.{key} must be non-negative")
+    return errors
 
 
 def make_fixed_row_count_result(count: int, source_id: str = "fixed") -> RowCountResult:
@@ -366,6 +446,9 @@ def run_row_counting_phase(
     winner_candidate = None
     all_counts: Dict[str, int] = {}
     all_candidates: Dict[str, CounterResult] = {}
+    from observation_manifest import resolve_scope_contract
+    require_controls = bool(resolve_scope_contract(instructions))
+    valid_candidate_ids: List[str] = []
 
     for c in candidates:
         cid = str(c.get('id') or '').strip()
@@ -373,6 +456,9 @@ def run_row_counting_phase(
             continue
         count_val = int(c.get('count') or 0)
         logic = str(c.get('logic') or '')
+        control_errors = _candidate_control_errors(c, require_controls)
+        controls = c.get("controls") if isinstance(c.get("controls"), dict) else {}
+        accounting = c.get("accounting") if isinstance(c.get("accounting"), dict) else {}
 
         all_counts[cid] = count_val
         all_candidates[cid] = CounterResult(
@@ -380,20 +466,48 @@ def run_row_counting_phase(
             count=count_val,
             logic=logic,
             row_descriptions=[],
-            raw_response=response_text
+            raw_response=response_text,
+            error="; ".join(control_errors) if control_errors else None,
+            controls=dict(controls),
+            accounting={
+                str(key): int(value)
+                for key, value in accounting.items()
+                if isinstance(value, (int, float)) and not isinstance(value, bool)
+            },
         )
+
+        if control_errors:
+            continue
+        valid_candidate_ids.append(cid)
 
         if cid == winner_id:
             winner_candidate = all_candidates[cid]
 
-    if winner_candidate is None and all_candidates:
-        first_key = next(iter(all_candidates.keys()))
+    if winner_candidate is None and valid_candidate_ids:
+        first_key = valid_candidate_ids[0]
         winner_id = first_key
         winner_candidate = all_candidates[first_key]
 
     if winner_candidate is None or winner_candidate.count <= 0:
-        print(f"      → RowCount produced no valid winner")
-        return None
+        reason = (
+            "ROW_COUNT_CONTROL_FAILURE: no candidate satisfied executable scope, "
+            "target-completeness, and identity-accounting controls"
+            if require_controls
+            else "ROW_COUNT_CONTROL_FAILURE: no positive candidate count"
+        )
+        print(f"      → {reason}")
+        return RowCountResult(
+            status='failed',
+            winner_id='',
+            winner_count=0,
+            winner_logic='',
+            judge_reasoning='',
+            all_counts=all_counts,
+            all_candidates=all_candidates,
+            raw_llm_response_text=response_text,
+            raw_llm_parsed_json=parsed,
+            rejection_reason=reason,
+        )
 
     judge_reasoning = str(pick.get('reasoning') or '')
 
@@ -418,7 +532,11 @@ def run_row_counting_phase(
         and parsed.get("has_more") is False
         and isinstance(parsed.get("observations"), list)
     ):
-        from observation_manifest import parse_observation_manifest, resolve_extraction_mode
+        from observation_manifest import (
+            parse_observation_manifest,
+            resolve_extraction_mode,
+            resolve_scope_contract,
+        )
 
         finish_reason = response.get("_finish_reason")
         if not finish_reason:
@@ -442,6 +560,7 @@ def run_row_counting_phase(
                 target_fields=target_fields,
                 extraction_mode=mode["mode"],
                 reconstruction_method=mode["reconstruction_method"],
+                scope_contract=resolve_scope_contract(instructions),
             )
         except Exception as exc:
             print(f"      → Inline manifest rejected during parsing: {exc}")
@@ -487,6 +606,7 @@ def run_row_counting_phase(
         result.manifest_identity_aliases_collapsed = manifest.identity_aliases_collapsed
         result.manifest_scope_excluded_count = manifest.scope_excluded_count
         result.manifest_scope_unresolved_count = manifest.scope_unresolved_count
+        result.manifest_target_excluded_count = manifest.target_excluded_count
         result.manifest_excluded_observations = list(manifest.excluded_observations)
         result.raw_manifest_response_text = manifest.raw_response_text
         result.raw_manifest_parsed_json = manifest.raw_parsed_json
@@ -527,6 +647,7 @@ def save_row_counting_result(
         "manifest_identity_aliases_collapsed": result.manifest_identity_aliases_collapsed,
         "manifest_scope_excluded_count": result.manifest_scope_excluded_count,
         "manifest_scope_unresolved_count": result.manifest_scope_unresolved_count,
+        "manifest_target_excluded_count": result.manifest_target_excluded_count,
         "manifest_excluded_observations": result.manifest_excluded_observations,
         "observations": result.row_descriptions,
         "all_counts": result.all_counts,
@@ -534,7 +655,9 @@ def save_row_counting_result(
             cid: {
                 "count": c.count,
                 "logic": c.logic,
-                "error": c.error
+                "error": c.error,
+                "controls": c.controls,
+                "accounting": c.accounting,
             }
             for cid, c in result.all_candidates.items()
         }

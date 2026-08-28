@@ -86,6 +86,7 @@ class ObservationManifest:
     identity_aliases_collapsed: int = 0
     scope_excluded_count: int = 0
     scope_unresolved_count: int = 0
+    target_excluded_count: int = 0
     excluded_observations: List[Dict[str, Any]] = field(default_factory=list)
 
     @property
@@ -137,6 +138,7 @@ class ObservationManifest:
                 "identity_aliases_collapsed": self.identity_aliases_collapsed,
                 "scope_excluded_count": self.scope_excluded_count,
                 "scope_unresolved_count": self.scope_unresolved_count,
+                "target_excluded_count": self.target_excluded_count,
             },
             "excluded_observations": self.excluded_observations,
             "observations": [observation.to_dict() for observation in self.observations],
@@ -726,6 +728,46 @@ def _partition_by_scope(
     return eligible, excluded, unresolved
 
 
+def _partition_by_target_support(
+    observations: Sequence[ObservationSpec],
+    target_fields: Optional[Sequence[str]],
+    extraction_mode: str,
+    reconstruction_method: Optional[str],
+) -> Tuple[List[ObservationSpec], List[Dict[str, Any]]]:
+    """Remove objects that cannot supply the declared same-identity target set."""
+    targets = [
+        str(field).strip().casefold()
+        for field in (target_fields or [])
+        if str(field).strip()
+    ]
+    if not targets:
+        return list(observations), []
+    eligible: List[ObservationSpec] = []
+    excluded: List[Dict[str, Any]] = []
+    for observation in observations:
+        availability = {
+            str(key).strip().casefold(): str(value).strip().casefold()
+            for key, value in (observation.target_availability or {}).items()
+        }
+        unavailable: List[str] = []
+        for target in targets:
+            state = availability.get(target)
+            if not state or state in {"missing", "uncertain"}:
+                unavailable.append(target)
+            elif state == "derived" and not reconstruction_is_authorized(
+                extraction_mode, reconstruction_method
+            ):
+                unavailable.append(target)
+        if unavailable:
+            excluded.append({
+                "observation": observation.to_dict(),
+                "unavailable_targets": unavailable,
+            })
+        else:
+            eligible.append(observation)
+    return eligible, excluded
+
+
 def _signature(observation: ObservationSpec) -> str:
     encoded = json.dumps(
         _identity_payload(observation), sort_keys=True, ensure_ascii=False, default=str
@@ -799,6 +841,7 @@ def parse_observation_manifest(
     target_fields: Optional[Sequence[str]] = None,
     extraction_mode: str = "source_reported",
     reconstruction_method: Optional[str] = None,
+    scope_contract: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> ObservationManifest:
     parsed = _parse_json_object(response_text)
     raw_observations = parsed.get("observations") or parsed.get("rows") or []
@@ -863,6 +906,30 @@ def parse_observation_manifest(
     observations, aliases = _collapse_identity_aliases(observations)
     if aliases:
         issues.append(f"MANIFEST_IDENTITY_ALIASES_COLLAPSED:count={len(aliases)}")
+    observations, scope_excluded, scope_unresolved = _partition_by_scope(
+        observations, scope_contract or {}
+    )
+    for record in scope_excluded:
+        declared_id = record["observation"].get("declared_id") or ""
+        issues.append(
+            "OUT_OF_SCOPE_OBSERVATION_EXCLUDED:"
+            f"declared_id={declared_id},fields={','.join(record['excluded_fields'])}"
+        )
+    for record in scope_unresolved:
+        declared_id = record["observation"].get("declared_id") or ""
+        issues.append(
+            "SCOPE_VALUE_MISSING:"
+            f"declared_id={declared_id},fields={','.join(record['unresolved_fields'])}"
+        )
+    observations, target_excluded = _partition_by_target_support(
+        observations, target_fields, extraction_mode, reconstruction_method
+    )
+    for record in target_excluded:
+        declared_id = record["observation"].get("declared_id") or ""
+        issues.append(
+            "TARGET_UNAVAILABLE_OBSERVATION_EXCLUDED:"
+            f"declared_id={declared_id},targets={','.join(record['unavailable_targets'])}"
+        )
     _assign_stable_ids(observations)
     issues.extend(_target_availability_issues(
         observations, target_fields, extraction_mode, reconstruction_method
@@ -901,6 +968,7 @@ def parse_observation_manifest(
         "TARGET_AVAILABILITY_MISSING:", "TARGET_NOT_NUMERICALLY_AVAILABLE:",
         "FIGURE_VALUE_RECOVERY_REQUIRED:", "DERIVED_TARGET_NOT_ALLOWED:",
         "RECONSTRUCTION_METHOD_MISSING",
+        "SCOPE_VALUE_MISSING:",
     )
     blocking = any(issue.startswith(blocking_prefixes) for issue in issues)
     status = "accepted" if requested_status == "accepted" and not blocking else "partial"
@@ -923,6 +991,10 @@ def parse_observation_manifest(
         evidence_verification_required=require_verified_evidence,
         raw_observation_count=raw_observation_count,
         identity_aliases_collapsed=len(aliases),
+        scope_excluded_count=len(scope_excluded),
+        scope_unresolved_count=len(scope_unresolved),
+        target_excluded_count=len(target_excluded),
+        excluded_observations=scope_excluded + scope_unresolved + target_excluded,
     )
 
 
@@ -1059,6 +1131,7 @@ CARDINALITY RULES:
 15. Evidence location is provenance, not observation identity. Repeated table, figure, caption, or prose appearances of the same experimental identity are corroborating evidence for one observation.
 16. Populate every required identity dimension using a source label. If a figure contains separately recoverable specimen/profile markers, enumerate the individual markers; do not substitute a plotted mean or summary curve.
 17. Populate every executable scope field. Use a scalar for allowed rules, an array for allowed_subset rules, and one numeric scalar for min/max rules. Use source-supported values only. Do not classify an out-of-scope object as eligible merely to match the preliminary count.
+18. If source_provenance is controlled, classify observations explicitly attributed to a prior publication or external study as secondary_or_reproduced. Do not emit them as current_study observations merely because the current PDF replots them.
 
 OUTPUT JSON:
 {{
@@ -1153,12 +1226,20 @@ def resolve_observation_plan(
     scope_unresolved_count = int(
         getattr(row_count_result, "manifest_scope_unresolved_count", 0) or 0
     )
+    target_excluded_count = int(
+        getattr(row_count_result, "manifest_target_excluded_count", 0) or 0
+    )
     explained_downward_revision = bool(
         downward_revision
         and raw_observation_count == total_rows
         and scope_unresolved_count == 0
         and raw_observation_count
-        == manifest_count + identity_aliases_collapsed + scope_excluded_count
+        == (
+            manifest_count
+            + identity_aliases_collapsed
+            + scope_excluded_count
+            + target_excluded_count
+        )
     )
     manifest_issues = list(getattr(row_count_result, "manifest_issues", None) or [])
     figure_recovery_issues = [
@@ -1170,6 +1251,7 @@ def resolve_observation_plan(
         "MANIFEST_OVERLAP_ALIAS_COLLAPSED:",
         "MANIFEST_PAGINATION_ALIAS_COLLAPSED:",
         "OUT_OF_SCOPE_OBSERVATION_EXCLUDED:",
+        "TARGET_UNAVAILABLE_OBSERVATION_EXCLUDED:",
     )
     figure_recovery_only_partial = bool(
         figure_recovery_issues
@@ -1253,6 +1335,7 @@ def resolve_observation_plan(
             "identity_aliases_collapsed": identity_aliases_collapsed,
             "scope_excluded": scope_excluded_count,
             "scope_unresolved": scope_unresolved_count,
+            "target_excluded": target_excluded_count,
             "controlled_rows": manifest_count,
         },
     }
@@ -1478,6 +1561,18 @@ def run_observation_manifest_phase(
             "SCOPE_VALUE_MISSING:"
             f"declared_id={declared_id},fields={','.join(record['unresolved_fields'])}"
         )
+    observations, target_excluded = _partition_by_target_support(
+        observations,
+        target_fields,
+        str(mode["mode"]),
+        mode["reconstruction_method"],
+    )
+    for record in target_excluded:
+        declared_id = record["observation"].get("declared_id") or ""
+        issues.append(
+            "TARGET_UNAVAILABLE_OBSERVATION_EXCLUDED:"
+            f"declared_id={declared_id},targets={','.join(record['unavailable_targets'])}"
+        )
 
     _assign_stable_ids(observations)
     for observation in observations:
@@ -1567,9 +1662,11 @@ def run_observation_manifest_phase(
             + alias_count
             + len(scope_excluded)
             + len(scope_unresolved)
+            + len(target_excluded)
         ),
         identity_aliases_collapsed=alias_count,
         scope_excluded_count=len(scope_excluded),
         scope_unresolved_count=len(scope_unresolved),
-        excluded_observations=scope_excluded + scope_unresolved,
+        target_excluded_count=len(target_excluded),
+        excluded_observations=scope_excluded + scope_unresolved + target_excluded,
     )

@@ -160,6 +160,7 @@ def _attach_observation_manifest(
     row_count_result.manifest_identity_aliases_collapsed = manifest.identity_aliases_collapsed
     row_count_result.manifest_scope_excluded_count = manifest.scope_excluded_count
     row_count_result.manifest_scope_unresolved_count = manifest.scope_unresolved_count
+    row_count_result.manifest_target_excluded_count = manifest.target_excluded_count
     row_count_result.manifest_excluded_observations = list(manifest.excluded_observations)
     row_count_result.raw_manifest_response_text = manifest.raw_response_text
     row_count_result.raw_manifest_parsed_json = manifest.raw_parsed_json
@@ -1029,6 +1030,57 @@ def main():
                 save_row_counting_result(row_count_result, row_counting_output_path)
                 print(f"      → Row counting result saved: {row_counting_output_path}")
 
+            if (
+                manifest_failure_policy == "fail"
+                and (
+                    row_count_result is None
+                    or row_count_result.status == "failed"
+                )
+            ):
+                failure_reason = (
+                    row_count_result.rejection_reason
+                    if row_count_result is not None
+                    else "ROW_COUNT_CONTROL_FAILURE: counter call or response parsing failed"
+                )
+                print(f"      → ✗ Source FAILED controlled row counting: {failure_reason}")
+                source_metadata = {
+                    "filename": filename,
+                    "status": "cardinality_control_failed",
+                    "row_count": 0,
+                    "row_count_logic": None,
+                    "row_count_reasoning": None,
+                    "all_candidates": (
+                        {
+                            cid: {
+                                "count": candidate.count,
+                                "logic": candidate.logic,
+                                "error": candidate.error,
+                                "controls": candidate.controls,
+                                "accounting": candidate.accounting,
+                            }
+                            for cid, candidate in row_count_result.all_candidates.items()
+                        }
+                        if row_count_result is not None
+                        else {}
+                    ),
+                    "rejection_reason": failure_reason,
+                    "validation_summary": None,
+                    "quality_flags": ["ROW_COUNT_CONTROL_FAILURE"],
+                    "extracted_rows": 0,
+                    "row_count_mismatch": False,
+                    "expected_row_count": None,
+                    "policy": "fail closed; unconstrained extraction is prohibited",
+                }
+                metadata_path = os.path.join(
+                    args.output_dir,
+                    "sources",
+                    f"{os.path.splitext(filename)[0]}_metadata.json",
+                )
+                with open(metadata_path, 'w', encoding='utf-8') as f:
+                    json.dump(source_metadata, f, indent=2, ensure_ascii=False)
+                update_progress(i, len(pdf_files), filename, "running", len(all_entries))
+                continue
+
             if row_count_result and row_count_result.status == "rejected":
                 rejection_reason = row_count_result.rejection_reason
                 rejection_path = os.path.join(
@@ -1860,6 +1912,7 @@ def main():
             "manifest_identity_aliases_collapsed": row_count_result.manifest_identity_aliases_collapsed if row_count_result else None,
             "manifest_scope_excluded_count": row_count_result.manifest_scope_excluded_count if row_count_result else None,
             "manifest_scope_unresolved_count": row_count_result.manifest_scope_unresolved_count if row_count_result else None,
+            "manifest_target_excluded_count": row_count_result.manifest_target_excluded_count if row_count_result else None,
             "candidate_rows_returned": sum(
                 int(summary.get("raw_rows_preserved", 0))
                 for summary in source_cardinality_summaries
