@@ -372,7 +372,7 @@ def _profile_residual_tokens(
     profile_text = _clean_text(profile_id).casefold()
     profile_text = re.sub(
         r"\b(?:table|tbl\.?|figure|fig\.?|page|equation|eq\.?)\s*"
-        r"(?:no\.?\s*)?\d+[a-z]?\b",
+        r"(?:no\.?\s*)?(?:[a-z]\s*)?\d+[a-z]?(?:\s*\([a-z0-9]+\))?",
         " ",
         profile_text,
         flags=re.I,
@@ -725,7 +725,20 @@ def _merge_observation_alias(kept: ObservationSpec, alias: ObservationSpec) -> N
         if current is None or current == "" or current == []:
             kept.scope[field_name] = value
         elif _normalized_identity_value(current) != _normalized_identity_value(value):
-            kept.scope[field_name] = None
+            # Binder constituents are a set-valued scope field. Preserve the
+            # conservative union across corroborating aliases: if either route
+            # names a disallowed binder, the executable allowed-subset rule will
+            # exclude the observation. Do not turn two individually eligible
+            # lists into an unresolved value merely because one route omitted a
+            # constituent.
+            if (
+                field_name == "binder_constituents"
+                and isinstance(current, list)
+                and isinstance(value, list)
+            ):
+                kept.scope[field_name] = list(dict.fromkeys(current + value))
+            else:
+                kept.scope[field_name] = None
             kept.risks.append(f"SCOPE_CONFLICT:{field_name}")
     availability_rank = {
         "missing": 0,
@@ -783,7 +796,12 @@ def _collapse_identity_aliases(
     return kept, aliases
 
 
-def _scope_value_state(value: Any, rule: Dict[str, Any]) -> str:
+def _scope_value_state(
+    value: Any,
+    rule: Dict[str, Any],
+    *,
+    field_name: str = "",
+) -> str:
     """Return eligible, excluded, or unresolved for one scope field."""
     if value is None or value == "" or value == []:
         return "unresolved"
@@ -820,7 +838,20 @@ def _scope_value_state(value: Any, rule: Dict[str, Any]) -> str:
         numeric = float(normalized)
     except (TypeError, ValueError):
         return "unresolved" if ("min" in rule or "max" in rule) else "eligible"
-    if "min" in rule and numeric < float(rule["min"]):
+    minimum = float(rule["min"]) if "min" in rule else None
+    # A 360-day campaign is the conventional short calendar representation of
+    # one year. The corpus contract explicitly keeps a reported one-year
+    # campaign when day conversion is slightly below 1.0. Bound that exception
+    # to this named field, a one-year threshold, and approximately five days;
+    # it must not relax any other numeric scope rule.
+    minimum_tolerance = float(rule.get("min_tolerance", 0) or 0)
+    if (
+        field_name == "nominal_exposure_years"
+        and minimum == 1.0
+        and "min_tolerance" not in rule
+    ):
+        minimum_tolerance = 0.014
+    if minimum is not None and numeric < minimum - minimum_tolerance:
         return "excluded"
     if "max" in rule and numeric > float(rule["max"]):
         return "excluded"
@@ -838,7 +869,11 @@ def _partition_by_scope(
         excluded_fields: List[str] = []
         unresolved_fields: List[str] = []
         for field_name, rule in scope_contract.items():
-            state = _scope_value_state(observation.scope.get(field_name), rule)
+            state = _scope_value_state(
+                observation.scope.get(field_name),
+                rule,
+                field_name=field_name,
+            )
             if state == "excluded":
                 excluded_fields.append(field_name)
             elif state == "unresolved":

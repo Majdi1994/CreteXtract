@@ -23,9 +23,9 @@ class FakeResponse:
 
 
 class FailureSafetyTests(unittest.TestCase):
-    def test_release_version_is_v0_1_8(self):
-        self.assertEqual("0.1.8", __version__)
-        self.assertEqual("v0.1.8", RELEASE_VERSION)
+    def test_release_version_is_v0_1_9(self):
+        self.assertEqual("0.1.9", __version__)
+        self.assertEqual("v0.1.9", RELEASE_VERSION)
 
     def test_curated_catalog_excludes_retired_models(self):
         values = {entry["value"] for entry in llm_client.CURATED_MODELS}

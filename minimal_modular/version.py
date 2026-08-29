@@ -1,4 +1,4 @@
 """CreteXtract release identity."""
 
-__version__ = "0.1.8"
+__version__ = "0.1.9"
 RELEASE_VERSION = f"v{__version__}"

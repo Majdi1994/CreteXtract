@@ -57,6 +57,7 @@ from response_parser import parse_llm_response, parse_json_from_text
 from normalizer import normalize_entries, prune_empty_rows
 from cache_utils import get_cache_stats, clear_cache, set_cache_user, set_cache_flags
 from csv_utils import ensure_output_dirs, write_csv_entries
+from output_serialization import write_records_json
 from row_integrity import (
     parse_integrity_policy,
     parse_schema_role_directives,
@@ -375,7 +376,7 @@ def run_validation_postprocess(
             
             clean_json = os.path.join(output_dir, "validated_data.json")
             clean_csv = os.path.join(output_dir, "validated_data.csv")
-            accepted_df.to_json(clean_json, orient='records', indent=2)
+            write_records_json(accepted_df, clean_json)
             write_csv_entries(clean_csv, accepted_df.to_dict('records'), schema_fields, mode='w')
             
             tlog(f"Validation Results:")

@@ -16,6 +16,8 @@ from typing import List, Dict, Any, Optional
 from dataclasses import dataclass, asdict
 import pandas as pd
 
+from output_serialization import write_records_json
+
 from .rule_types import ValidationConfig, RuleDefinition, RuleScope, RuleSeverity, ValidationReport
 from .rule_engine import RuleEngine
 from .validation_utils import format_summary, merge_validation_flags, create_composite_flags
@@ -220,7 +222,10 @@ def run_full_validation_pipeline(
                 accepted_rows = total_rows
             rejected_rows = total_rows - accepted_rows
             
-            df_validated.to_json(os.path.join(output_dir, "validated_data.json"), orient='records', indent=2)
+            write_records_json(
+                df_validated,
+                os.path.join(output_dir, "validated_data.json"),
+            )
             df_validated.to_csv(os.path.join(validation_dir, "validated_data.csv"), index=False)
             
             rule_pass_rate = validation_report.summary.get("overall_pass_rate", 0.0)
