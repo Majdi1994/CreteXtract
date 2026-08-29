@@ -160,25 +160,40 @@ def _arbitrate_conversion_content(
     if int(audit.get("suspicious_blocks") or 0) == 0:
         return network_content, audit
 
-    try:
-        local_content = _convert_with_pdftotext(pdf_path, timeout_seconds=timeout_seconds)
-    except Exception as exc:
-        raise RuntimeError(
-            "SOURCE_CONVERSION_QUALITY_FAILURE: converted numeric table contains "
-            "repeated rows and independent layout extraction failed"
-        ) from exc
-    if not _local_source_is_compatible(network_content, local_content):
-        raise RuntimeError(
-            "SOURCE_CONVERSION_QUALITY_FAILURE: converted numeric table contains "
-            "repeated rows and independent layout extraction was not compatible"
-        )
-    audit["selected_route"] = "pdftotext_layout"
-    print(
-        "      → Source-quality arbitration selected local layout text "
-        f"({audit['duplicate_rows']} duplicated numeric table rows detected)",
-        flush=True,
+    local_routes = (
+        (
+            "pdftotext_layout",
+            lambda: _convert_with_pdftotext(
+                pdf_path, timeout_seconds=timeout_seconds
+            ),
+        ),
+        ("pymupdf_layout", lambda: _convert_with_pymupdf(pdf_path)),
+        ("pypdf_text", lambda: _convert_with_pypdf(pdf_path)),
     )
-    return local_content, audit
+    route_errors: List[str] = []
+    for route_name, route in local_routes:
+        try:
+            local_content = route()
+        except Exception as exc:
+            route_errors.append(f"{route_name} failed: {exc}")
+            continue
+        if not _local_source_is_compatible(network_content, local_content):
+            route_errors.append(f"{route_name} was not compatible")
+            continue
+        audit["selected_route"] = route_name
+        print(
+            "      → Source-quality arbitration selected independent "
+            f"{route_name} text ({audit['duplicate_rows']} duplicated numeric "
+            "table rows detected)",
+            flush=True,
+        )
+        return local_content, audit
+
+    raise RuntimeError(
+        "SOURCE_CONVERSION_QUALITY_FAILURE: converted numeric table contains "
+        "repeated rows and no independent compatible extraction route succeeded; "
+        + "; ".join(route_errors)
+    )
 
 
 def convert_pdf_to_text(pdf_path: str, use_cache: bool = True) -> str:

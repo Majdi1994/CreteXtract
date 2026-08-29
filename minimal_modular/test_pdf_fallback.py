@@ -45,12 +45,32 @@ class PdfFallbackTests(unittest.TestCase):
         local.assert_called_once()
         cache_set.assert_called_once_with("paper.pdf", local_text)
 
-    @patch("pdf_converter._convert_with_pdftotext", return_value="unrelated " * 80)
-    def test_suspicious_conversion_without_compatible_layout_fails_closed(self, _local):
+    @patch("pdf_converter._convert_with_pypdf", side_effect=RuntimeError("no pypdf"))
+    @patch("pdf_converter._convert_with_pymupdf", return_value="unrelated " * 80)
+    @patch("pdf_converter._convert_with_pdftotext", side_effect=FileNotFoundError("pdftotext"))
+    def test_suspicious_conversion_without_compatible_layout_fails_closed(
+        self, _pdftotext, _pymupdf, _pypdf
+    ):
         with self.assertRaisesRegex(RuntimeError, "SOURCE_CONVERSION_QUALITY_FAILURE"):
             pdf_converter._arbitrate_conversion_content(
                 "paper.pdf", self._duplicated_markdown_table()
             )
+
+    @patch("pdf_converter._convert_with_pypdf")
+    @patch("pdf_converter._convert_with_pymupdf")
+    @patch("pdf_converter._convert_with_pdftotext", side_effect=FileNotFoundError("pdftotext"))
+    def test_arbitration_uses_pymupdf_when_pdftotext_is_unavailable(
+        self, _pdftotext, pymupdf, pypdf
+    ):
+        network = self._duplicated_markdown_table()
+        local_text = network.replace("|", " ")
+        pymupdf.return_value = local_text
+        selected, audit = pdf_converter._arbitrate_conversion_content(
+            "paper.pdf", network
+        )
+        self.assertEqual(selected, local_text)
+        self.assertEqual(audit["selected_route"], "pymupdf_layout")
+        pypdf.assert_not_called()
 
     @patch("pdf_converter.set_surya_cache")
     @patch("pdf_converter.get_surya_cache", return_value=None)
