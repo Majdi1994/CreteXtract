@@ -1,5 +1,7 @@
 # CreteXtract — Deployment & Code Availability
 
+> Release candidate v0.1.10 reconciles the recovered production v0.1.9 source with PR #1. Preserve the existing v0.1.0 tag. See [the deployment record](docs/releases/2026-10-27-v0.1.10.md).
+
 Concrete steps for deploy and paper-grade reliability.
 
 ---
@@ -30,6 +32,7 @@ Concrete steps for deploy and paper-grade reliability.
 
 1. **Choose host:** Vercel or Netlify.
 2. **Build:**
+   - Install command: `npm ci`, using the committed `package-lock.json`
    - Build command: `npm run build`
    - Output directory: `dist`
    - Root: `frontend` (if repo root is parent of `frontend`).

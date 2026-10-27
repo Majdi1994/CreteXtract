@@ -22,7 +22,8 @@ from werkzeug.utils import secure_filename
 import sqlite3
 
 # JWT secret key - in production, use environment variable
-JWT_SECRET = os.environ.get("JWT_SECRET", "cretextract-dev-secret-key-change-in-production")
+from runtime_security import runtime_security_settings
+JWT_SECRET, _cors_origins = runtime_security_settings(os.environ)
 JWT_EXPIRY_HOURS = 24
 
 # Import from minimal_modular
@@ -72,8 +73,7 @@ def get_llm_provider_and_model(run_llm_value: str):
 
 app = Flask(__name__)
 # In production set CORS_ORIGINS to your frontend URL(s), e.g. https://app.yourdomain.com
-_cors_origins = os.environ.get("CORS_ORIGINS", "*")
-CORS(app, supports_credentials=True, origins=_cors_origins.split(",") if _cors_origins else ["*"])
+CORS(app, supports_credentials=True, origins=_cors_origins)
 
 # Config
 UPLOAD_FOLDER = os.path.join(os.path.dirname(__file__), "uploads")
@@ -11236,4 +11236,4 @@ if __name__ == "__main__":
     port = int(os.environ.get("PORT", "5007"))
     # Disable reloader to prevent server restart when files are uploaded to uploads/ folder
     # This caused CONNECTION_RESET errors for browser file uploads
-    app.run(host="0.0.0.0", port=port, debug=True, threaded=True, use_reloader=False)
+    app.run(host="0.0.0.0", port=port, debug=False, threaded=True, use_reloader=False)
