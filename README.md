@@ -1,5 +1,11 @@
 # CreteXtract v0.1.0 — Data Collection Platform
 
+> Repository reconciliation, 2026-10-27: public production health reports `v0.1.9`.
+> This branch contains historical `v0.1.0` source and release-check repairs.
+> Recover and review the deployed source commit before merging or deploying this branch.
+> Preserve the existing `v0.1.0` tag at `7335e006c50b060c1370f5e1109c47ab6d451044`.
+> See [the release evidence and remaining gates](docs/releases/2026-10-27-reconciliation.md).
+
 Structured data extraction from PDFs and the web: schema-driven extraction, row-count control, validation, and a web UI.
 
 **Stack:** Flask backend (Python) + React/Vite frontend (TypeScript).
@@ -29,7 +35,7 @@ The health response identifies the running release through `version: "v0.1.0"` a
 cd frontend
 cp .env.example .env
 # Optional: set VITE_API_BASE_URL=http://localhost:5007 (default)
-npm install
+npm ci
 npm run build
 npm run dev
 ```
@@ -69,7 +75,7 @@ See `minimal_modular/.env.example`. Main ones:
 ## Install / run (reproducible)
 
 - **Backend:** `minimal_modular/requirements.txt`, start with `python server.py` (or `PORT=5007 python server.py`).
-- **Frontend:** `frontend/package.json`, `npm install` then `npm run build` (or `npm run dev`).
+- **Frontend:** `frontend/package.json` and `frontend/package-lock.json`, `npm ci` then `npm run build` (or `npm run dev`).
 - **Docs:** `minimal_modular/README.md` for extraction pipeline and CLI.
 
 ---
@@ -81,15 +87,16 @@ See `minimal_modular/.env.example`. Main ones:
 3. **DNS:** Point `app.yourdomain.com` → frontend, `api.yourdomain.com` → backend. Use HTTPS.
 4. **Paper-grade:** Archive a release on GitHub + Zenodo DOI. Use the "Code availability" statement in the manuscript (see below).
 
-The release identifier is defined in `minimal_modular/version.py`. Git tag `v0.1.0` must reference the reviewed production commit that returns the same version from `/health`.
+The release identifier is defined in `minimal_modular/version.py`. The existing `v0.1.0` tag is immutable historical provenance. Once production source is recovered, any changed release must receive its own version and tag after review. A health version alone does not identify the deployed source commit.
 
 ### Safe upgrade and rollback
 
-1. Create a backup branch or tag from the production commit before upgrading.
-2. Deploy a reviewed commit from `main`; do not deploy feature branches directly.
-3. Preserve the existing persistent database/volume and take its provider-level snapshot before deployment.
-4. Run `/health`, load `/config/llm-models`, and complete a one-PDF smoke test with Datalab cache reads enabled.
-5. If the smoke test fails, redeploy the recorded backup commit without modifying the persistent volume.
+1. Recover the actual deployed source commit and any uncommitted production changes; reconcile them through review before selecting a candidate.
+2. Record the current deployment artifact and take a provider-level snapshot of the persistent database and volume. Verify recovery on a copy.
+3. Revoke exposed credentials and update every active credential source. User configuration overrides global configuration, which overrides environment variables.
+4. Validate production startup settings, the frontend API URL, health, database access, authenticated provider refresh, and one cached plus one uncached single-PDF smoke test on the exact candidate.
+5. Merge and deploy only after the recorded gates pass. Use a version above the deployed version for changed release code; preserve existing tags.
+6. If post-deployment verification fails, restore the recorded current-production artifact using the verified recovery procedure. The August backup commit is not a verified rollback target for the observed `v0.1.9` deployment.
 
 The run-creation model dropdown starts with a curated offline catalog. The **Refresh latest models** control queries each configured provider through the backend, so API keys remain server-side. A successful provider refresh replaces that provider's fallback entries with its access-specific generation models. Every selected model still passes an exact endpoint preflight before Datalab processing.
 

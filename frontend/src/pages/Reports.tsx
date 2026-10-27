@@ -18,6 +18,7 @@ type LlmSummary = {
   runs: number;
   completed: number;
   failed: number;
+  aborted: number;
   totalDurationMs: number;
 };
 

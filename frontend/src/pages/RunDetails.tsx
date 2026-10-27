@@ -1421,7 +1421,7 @@ const DataDisplay = ({ data, title, onCopy }: { data: any; title?: string; onCop
               <div className="flex items-start justify-between gap-4">
                 <div className="flex-1">
                   <div className="text-sm font-medium text-foreground mb-1">
-                    {key.replace(/_/g, " ").replace(/\b\w/g, (l) => l.toUpperCase())}
+                    {key.replace(/_/g, " ").replace(/\b\w/g, (l: string) => l.toUpperCase())}
                   </div>
                   <div className="text-sm text-muted-foreground">
                     {isComplex ? (
@@ -4000,7 +4000,7 @@ export default function RunDetails() {
                                     <Button
                                       variant="ghost"
                                       size="sm"
-                                      onClick={() => window.open(s.url, "_blank")}
+                                      onClick={() => window.open(s.url || undefined, "_blank")}
                                       title="Open URL"
                                     >
                                       <ExternalLink className="h-4 w-4" />

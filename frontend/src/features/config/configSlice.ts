@@ -24,7 +24,10 @@ export const fetchConfig = createAsyncThunk<ConfigEntry[]>("config/fetch", async
   return await ConfigAPI.list();
 });
 
-export const upsertConfig = createAsyncThunk<ConfigEntry, ConfigEntry>(
+export const upsertConfig = createAsyncThunk<
+  ConfigEntry,
+  Partial<ConfigEntry> & { key: string }
+>(
   "config/upsert",
   async (entry) => {
     return await ConfigAPI.upsert(entry);

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from "lucide-react";
 import { DayPicker } from "react-day-picker";
 
 import { cn } from "@/lib/utils";
@@ -52,8 +52,13 @@ function Calendar({
         ...classNames,
       }}
       components={{
-        IconLeft: ({ ..._props }) => <ChevronLeft className="h-4 w-4" />,
-        IconRight: ({ ..._props }) => <ChevronRight className="h-4 w-4" />,
+        Chevron: ({ orientation, className }) => {
+          const iconClassName = cn("h-4 w-4", className);
+          if (orientation === "left") return <ChevronLeft className={iconClassName} />;
+          if (orientation === "up") return <ChevronUp className={iconClassName} />;
+          if (orientation === "down") return <ChevronDown className={iconClassName} />;
+          return <ChevronRight className={iconClassName} />;
+        },
       }}
       {...props}
     />

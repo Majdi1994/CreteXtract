@@ -14,11 +14,10 @@ export function EngineControls() {
 
   // Derive a high-level engine status from runs on the current page
   const runStatus: RunStatus = useMemo(() => {
-    if (runs.some((r) => r.status === "PROCESSING" || r.status === "INITIALIZING")) return "PROCESSING"
-    if (runs.some((r) => r.status === "PAUSED")) return "PAUSED"
-    if (runs.some((r) => r.status === "ENGINE_CRASHED")) return "ENGINE_CRASHED"
-    if (runs.some((r) => r.status === "FAILED")) return "FAILED"
-    if (runs.some((r) => r.status === "COMPLETED")) return "COMPLETED"
+    if (runs.some((r) => ["running", "searching", "researching", "crawling"].includes(r.status))) return "PROCESSING"
+    if (runs.some((r) => r.status === "paused")) return "PAUSED"
+    if (runs.some((r) => r.status === "failed" || r.status === "aborted")) return "FAILED"
+    if (runs.some((r) => r.status === "completed")) return "COMPLETED"
     return "IDLE"
   }, [runs])
 
@@ -41,7 +40,7 @@ export function EngineControls() {
 
   const isRunning = runStatus === "PROCESSING"
   const isPaused = runStatus === "PAUSED"
-  const canStart = runStatus === "IDLE" || runStatus === "COMPLETED" || runStatus === "FAILED" || runStatus === "ENGINE_CRASHED"
+  const canStart = runStatus === "IDLE" || runStatus === "COMPLETED" || runStatus === "FAILED"
   const canPause = runStatus === "PROCESSING"
   const canResume = runStatus === "PAUSED"
   const canStop = runStatus !== "IDLE"

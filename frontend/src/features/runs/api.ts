@@ -109,6 +109,7 @@ export type RunProgress = {
 
 export type RunExtractedDataResponse = {
   exists: boolean;
+  message?: string;
   data: any[];
   count: number;
   page?: number;
@@ -252,6 +253,8 @@ export type EnhancedValidationReport = {
     error_breakdown: Record<string, number>;
     ai_quality_score: number;
     ai_summary: string;
+    objective_grade?: string;
+    objective_narrative?: string;
     ai_report?: {
       overall_quality_score: number;
       data_completeness: string;

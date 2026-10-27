@@ -93,7 +93,7 @@ export function StatusBreakdown() {
                 tickFormatter={(v) => v.charAt(0).toUpperCase() + v.slice(1)}
               />
               <Tooltip
-                formatter={(value: number) => [value, "Runs"]}
+                formatter={(value) => [Number(value ?? 0), "Runs"]}
                 labelFormatter={(label) => `Status: ${String(label).charAt(0).toUpperCase() + String(label).slice(1)}`}
               />
               <Bar dataKey="value" name="Runs" radius={[0, 4, 4, 0]} maxBarSize={28}>

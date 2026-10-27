@@ -11047,4 +11047,4 @@ if __name__ == "__main__":
     port = int(os.environ.get("PORT", "5007"))
     # Disable reloader to prevent server restart when files are uploaded to uploads/ folder
     # This caused CONNECTION_RESET errors for browser file uploads
-    app.run(host="0.0.0.0", port=port, debug=True, threaded=True, use_reloader=False)
+    app.run(host="0.0.0.0", port=port, debug=False, threaded=True, use_reloader=False)

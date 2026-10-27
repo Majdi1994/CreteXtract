@@ -1,5 +1,11 @@
 # CreteXtract — Deployment & Code Availability
 
+> Release gate, 2026-10-27: production health reports `v0.1.9`, while this branch
+> derives from historical `v0.1.0` source. Recover the deployed commit and review
+> its source before using these deployment instructions. Existing tags must be
+> preserved. Current evidence and operator requirements are recorded in
+> [the reconciliation record](docs/releases/2026-10-27-reconciliation.md).
+
 Concrete steps for deploy and paper-grade reliability.
 
 ---
@@ -30,6 +36,7 @@ Concrete steps for deploy and paper-grade reliability.
 
 1. **Choose host:** Vercel or Netlify.
 2. **Build:**
+   - Install command: `npm ci`, using the committed `package-lock.json`
    - Build command: `npm run build`
    - Output directory: `dist`
    - Root: `frontend` (if repo root is parent of `frontend`).
