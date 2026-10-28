@@ -625,12 +625,12 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
         {/* Enhanced Validation Section (AI Analysis) */}
         {enhancedValidation?.exists && enhancedValidation.report && (
           <div className="space-y-4">
-            {/* AI Quality Score */}
+            {/* Deterministic quality score with advisory narrative */}
             <div className="border rounded-lg p-4 bg-gradient-to-r from-purple-50 to-blue-50 dark:from-purple-950/20 dark:to-blue-950/20">
               <div className="flex items-center justify-between mb-3">
                 <h3 className="font-semibold text-sm flex items-center gap-2">
                   <Activity className="h-4 w-4" />
-                  AI Quality Assessment
+                  Deterministic Validation Assessment
                 </h3>
                 <Badge variant={
                   enhancedValidation.report.ai_quality_score >= 80 ? "default" :
@@ -663,6 +663,9 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
               {enhancedValidation.report.ai_summary && (
                 <p className="text-sm text-muted-foreground mt-3">{enhancedValidation.report.ai_summary}</p>
               )}
+              <p className="text-xs text-muted-foreground mt-2">
+                Score uses deterministic rules, evidence support, internal row-count agreement, outlier checks, and provenance completeness. It is not accuracy against external ground truth.
+              </p>
             </div>
 
             {/* Objective Data Assessment */}
@@ -671,7 +674,7 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
                 <div className="flex items-center justify-between mb-3">
                   <h3 className="font-semibold text-sm flex items-center gap-2">
                     <FileText className="h-4 w-4" />
-                    Objective Data Assessment
+                    Advisory Extracted-Data Review
                   </h3>
                   <Badge variant={
                     enhancedValidation.report.objective_grade === "A" || enhancedValidation.report.objective_grade === "B" ? "default" :
@@ -694,38 +697,45 @@ const ValidationResultsTab = ({ runId }: { runId: string }) => {
             )}
 
             {/* Enhanced Metrics Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
               <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Source Grounding</div>
+                <div className="text-xs text-muted-foreground mb-1">Evidence Support</div>
                 <div className="text-xl font-bold">
                   {Math.round(enhancedValidation.report.grounding_score * 100)}%
                 </div>
                 <div className="text-xs text-muted-foreground">
-                  {enhancedValidation.report.cells_found_in_source} / {enhancedValidation.report.cells_found_in_source + enhancedValidation.report.cells_not_found} found
+                  literal, transformed, or locator-backed
                 </div>
               </div>
               <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Row Count Accuracy</div>
+                <div className="text-xs text-muted-foreground mb-1">Literal Text Match</div>
+                <div className="text-xl font-bold">
+                  {Math.round((enhancedValidation.report.literal_match_score ?? enhancedValidation.report.grounding_score) * 100)}%
+                </div>
+                <div className="text-xs text-muted-foreground">diagnostic only; not hallucination rate</div>
+              </div>
+              <div className="border rounded-lg p-3 bg-muted/30">
+                <div className="text-xs text-muted-foreground mb-1">Provenance Complete</div>
+                <div className="text-xl font-bold">
+                  {Math.round((enhancedValidation.report.provenance_completeness_score ?? enhancedValidation.report.grounding_score) * 100)}%
+                </div>
+                <div className="text-xs text-muted-foreground">
+                  cell-level evidence or authorized transform
+                </div>
+              </div>
+              <div className="border rounded-lg p-3 bg-muted/30">
+                <div className="text-xs text-muted-foreground mb-1">Effective Coverage</div>
+                <div className="text-xl font-bold">
+                  {Math.round((enhancedValidation.report.effective_coverage ?? enhancedValidation.report.avg_coverage) * 100)}%
+                </div>
+                <div className="text-xs text-muted-foreground">includes intentional block metadata</div>
+              </div>
+              <div className="border rounded-lg p-3 bg-muted/30">
+                <div className="text-xs text-muted-foreground mb-1">Internal Row Agreement</div>
                 <div className="text-xl font-bold">
                   {Math.round(enhancedValidation.report.row_count_accuracy * 100)}%
                 </div>
-                <div className="text-xs text-muted-foreground">
-                  {enhancedValidation.report.sources_with_mismatch} mismatches
-                </div>
-              </div>
-              <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Data Coverage</div>
-                <div className="text-xl font-bold">
-                  {Math.round(enhancedValidation.report.avg_coverage * 100)}%
-                </div>
-                <div className="text-xs text-muted-foreground">avg non-null</div>
-              </div>
-              <div className="border rounded-lg p-3 bg-muted/30">
-                <div className="text-xs text-muted-foreground mb-1">Total Errors</div>
-                <div className="text-xl font-bold text-red-600">
-                  {enhancedValidation.report.total_errors}
-                </div>
-                <div className="text-xs text-muted-foreground">classified</div>
+                <div className="text-xs text-muted-foreground">planning count; not GT accuracy</div>
               </div>
             </div>
 
@@ -1421,7 +1431,7 @@ const DataDisplay = ({ data, title, onCopy }: { data: any; title?: string; onCop
               <div className="flex items-start justify-between gap-4">
                 <div className="flex-1">
                   <div className="text-sm font-medium text-foreground mb-1">
-                    {key.replace(/_/g, " ").replace(/\b\w/g, (l) => l.toUpperCase())}
+                    {key.replace(/_/g, " ").replace(/\b\w/g, (l: string) => l.toUpperCase())}
                   </div>
                   <div className="text-sm text-muted-foreground">
                     {isComplex ? (
@@ -2194,6 +2204,8 @@ export default function RunDetails() {
         return "info";
       case "completed":
         return "success";
+      case "completed_with_review":
+        return "warning";
       case "failed":
         return "destructive";
       case "aborted":
@@ -2218,6 +2230,8 @@ export default function RunDetails() {
         return <Activity className="h-4 w-4 animate-pulse" />;
       case "completed":
         return <CheckCircle className="h-4 w-4" />;
+      case "completed_with_review":
+        return <AlertCircle className="h-4 w-4" />;
       case "waiting":
         return <Clock className="h-4 w-4" />;
       case "failed":
@@ -2348,7 +2362,7 @@ export default function RunDetails() {
                 Resume
               </Button>
             )}
-            {run.status !== "completed" && run.status !== "failed" && run.status !== "aborted" && (
+            {run.status !== "completed" && run.status !== "completed_with_review" && run.status !== "failed" && run.status !== "aborted" && (
               <Button variant="outline" size="sm" onClick={onStop}>
                 <Square className="h-4 w-4 mr-2" />
                 Stop
@@ -2372,7 +2386,7 @@ export default function RunDetails() {
               <Archive className="h-4 w-4 mr-2" />
               Download All
             </Button>
-            {(run.status === "failed" || run.status === "completed" || run.status === "aborted") && (
+            {(run.status === "failed" || run.status === "completed" || run.status === "completed_with_review" || run.status === "aborted") && (
               <Button variant="outline" size="sm" onClick={onRetry}>
                 <RotateCcw className="h-4 w-4 mr-2" />
                 Retry
@@ -2465,6 +2479,33 @@ export default function RunDetails() {
                   </div>
                 </div>
               )}
+            </CardContent>
+          </Card>
+        </div>
+      )}
+
+      {run.status === "completed_with_review" && (
+        <div className="px-6 pt-4">
+          <Card className="border-amber-300 bg-amber-50 dark:border-amber-800 dark:bg-amber-950/30">
+            <CardContent className="pt-4">
+              <div className="flex items-start gap-3">
+                <AlertCircle className="h-5 w-5 mt-0.5 text-amber-700 dark:text-amber-300" />
+                <div className="space-y-1">
+                  <div className="font-semibold text-amber-900 dark:text-amber-100">
+                    Extraction completed, but scientific review is required
+                  </div>
+                  <div className="text-sm text-amber-800 dark:text-amber-200">
+                    {run.qualitySummary?.sources_requiring_review?.length || 0} source(s) have cardinality,
+                    evidence, target-completeness, or duplicate-review flags. Exported rows were preserved;
+                    inspect the Sources tab and review artifacts before downstream use.
+                  </div>
+                  {run.qualitySummary?.warning && (
+                    <div className="text-xs text-amber-800 dark:text-amber-200">
+                      {run.qualitySummary.warning}
+                    </div>
+                  )}
+                </div>
+              </div>
             </CardContent>
           </Card>
         </div>
@@ -2590,7 +2631,7 @@ export default function RunDetails() {
                       </div>
                       <div className="space-y-1">
                         <div className="text-xs text-muted-foreground font-medium">Status</div>
-                        <Badge variant={run.status === "completed" ? "default" : run.status === "failed" ? "destructive" : "secondary"}>
+                        <Badge variant={run.status === "completed" ? "default" : run.status === "completed_with_review" ? "warning" : run.status === "failed" ? "destructive" : "secondary"}>
                           {run.status}
                         </Badge>
                       </div>
@@ -3814,7 +3855,7 @@ export default function RunDetails() {
                               className={`hover:!bg-transparent hover:ring-2 hover:ring-inset hover:ring-primary/50 ${
                                 s.extractionStatus === "rejected" || s.rejectionReason
                                   ? "bg-red-50 dark:bg-red-950/20" 
-                                  : s.extractionStatus === "partial" || (s.qualityFlags && s.qualityFlags.length > 0)
+                                  : s.extractionStatus === "partial" || s.extractionStatus === "cardinality_incomplete" || (s.qualityFlags && s.qualityFlags.length > 0)
                                     ? "bg-yellow-50 dark:bg-yellow-950/20"
                                     : s.extractedRows != null && s.extractedRows > 0
                                       ? "bg-green-50 dark:bg-green-950/20" 
@@ -3851,14 +3892,19 @@ export default function RunDetails() {
                                   {s.rowCount != null ? (
                                     <>
                                       <div className="flex items-center gap-2">
-                                        <span className="font-semibold text-lg">{s.rowCount}</span>
-                                        <span className="text-xs text-muted-foreground">expected</span>
+                                        <span className="font-semibold text-lg">{s.plannedRowCount ?? s.expectedRowCount ?? s.rowCount}</span>
+                                        <span className="text-xs text-muted-foreground">planned</span>
                                         {s.extractedRows != null && (
                                           <Badge 
-                                            variant={s.extractedRows === s.rowCount ? "success" : "warning"}
+                                            variant={s.extractedRows === (s.plannedRowCount ?? s.expectedRowCount ?? s.rowCount) ? "success" : "warning"}
                                             className="text-xs"
                                           >
                                             {s.extractedRows} extracted
+                                          </Badge>
+                                        )}
+                                        {s.rowCountRevisedByManifest && (
+                                          <Badge variant="outline" className="text-xs border-blue-400 text-blue-700">
+                                            preliminary {s.rowCount} → grounded {s.plannedRowCount}
                                           </Badge>
                                         )}
                                       </div>
@@ -3933,6 +3979,11 @@ export default function RunDetails() {
                                         Partial
                                       </Badge>
                                     )}
+                                    {s.extractionStatus === "cardinality_incomplete" && !s.rejectionReason && (
+                                      <Badge variant="warning" className="text-xs bg-orange-600">
+                                        Cardinality review
+                                      </Badge>
+                                    )}
                                     {s.extractionStatus === "empty" && !s.rejectionReason && (
                                       <Badge variant="secondary" className="text-xs">
                                         Empty
@@ -3962,7 +4013,7 @@ export default function RunDetails() {
                                     </Collapsible>
                                   )}
                                   {/* Validation warnings (data kept but has issues) */}
-                                  {s.validationSummary && !s.rejectionReason && (
+                                  {(s.validationSummary || (s.qualityFlags && s.qualityFlags.length > 0)) && !s.rejectionReason && (
                                     <Collapsible>
                                       <CollapsibleTrigger className="flex items-center gap-1 text-xs text-yellow-600 hover:underline cursor-pointer">
                                         <AlertCircle className="h-3 w-3" />
@@ -3970,7 +4021,69 @@ export default function RunDetails() {
                                       </CollapsibleTrigger>
                                       <CollapsibleContent className="mt-2 p-2 bg-yellow-50 dark:bg-yellow-950/30 rounded text-xs text-yellow-800 dark:text-yellow-200 max-w-md whitespace-pre-wrap">
                                         <div className="font-medium mb-1">Quality Flags: {s.qualityFlags?.join(", ") || "None"}</div>
-                                        {s.validationSummary}
+                                        {s.validationSummary || "Review the source-level cardinality and integrity artifacts before use."}
+                                      </CollapsibleContent>
+                                    </Collapsible>
+                                  )}
+                                  {Boolean(s.evidenceRouting?.supplementary_sources?.length) && (
+                                    <Collapsible>
+                                      <CollapsibleTrigger className="flex items-center gap-1 text-xs text-violet-700 hover:underline cursor-pointer">
+                                        <ExternalLink className="h-3 w-3" />
+                                        Supplementary file referenced
+                                      </CollapsibleTrigger>
+                                      <CollapsibleContent className="mt-2 p-3 bg-violet-50 dark:bg-violet-950/30 rounded text-xs max-w-md space-y-3">
+                                        <p>
+                                          This PDF refers to supplementary evidence. Download the referenced
+                                          file from the publisher or DOI below, then upload it before resuming
+                                          the affected observations. CreteXtract has not guessed any link.
+                                        </p>
+                                        {s.evidenceRouting?.supplementary_sources?.map((reference, index) => (
+                                          <div
+                                            key={reference.reference_id || `${s.id}-supplement-${index}`}
+                                            className="border-t border-violet-200 dark:border-violet-800 pt-2 space-y-1"
+                                          >
+                                            <div className="font-medium">
+                                              {reference.filename || reference.mention || `Supplementary reference ${index + 1}`}
+                                            </div>
+                                            {reference.doi && <div>DOI: {reference.doi}</div>}
+                                            {(reference.url || reference.doi) && (
+                                              <a
+                                                href={reference.url || `https://doi.org/${reference.doi}`}
+                                                target="_blank"
+                                                rel="noreferrer noopener"
+                                                className="inline-flex items-center gap-1 text-violet-700 dark:text-violet-300 underline break-all"
+                                              >
+                                                Open source reference
+                                                <ExternalLink className="h-3 w-3 shrink-0" />
+                                              </a>
+                                            )}
+                                            {reference.source_excerpt && (
+                                              <div className="text-muted-foreground break-words">
+                                                Source excerpt: {reference.source_excerpt}
+                                              </div>
+                                            )}
+                                          </div>
+                                        ))}
+                                      </CollapsibleContent>
+                                    </Collapsible>
+                                  )}
+                                  {s.manifestStatus && (
+                                    <Collapsible>
+                                      <CollapsibleTrigger className="flex items-center gap-1 text-xs text-blue-700 hover:underline cursor-pointer">
+                                        <GitGraph className="h-3 w-3" />
+                                        View evidence coverage
+                                      </CollapsibleTrigger>
+                                      <CollapsibleContent className="mt-2 p-2 bg-blue-50 dark:bg-blue-950/30 rounded text-xs max-w-md space-y-1">
+                                        <div>Manifest: {s.manifestStatus}</div>
+                                        <div>Grounded observations: {s.manifestGroundedCount ?? 0}/{s.manifestCount ?? 0}</div>
+                                        <div>
+                                          Source coverage: {s.manifestCoverageComplete ? "complete" : "incomplete"}
+                                          {s.manifestSourceChars != null && s.manifestCharsAnalyzed != null
+                                            ? ` (${s.manifestCharsAnalyzed}/${s.manifestSourceChars} characters)`
+                                            : ""}
+                                        </div>
+                                        <div>Provider response truncated: {s.manifestResponseTruncated ? "yes" : "no"}</div>
+                                        <div>Mode: {s.cardinalityMode || "unknown"}</div>
                                       </CollapsibleContent>
                                     </Collapsible>
                                   )}
@@ -4000,7 +4113,7 @@ export default function RunDetails() {
                                     <Button
                                       variant="ghost"
                                       size="sm"
-                                      onClick={() => window.open(s.url, "_blank")}
+                                      onClick={() => window.open(s.url || undefined, "_blank")}
                                       title="Open URL"
                                     >
                                       <ExternalLink className="h-4 w-4" />
@@ -4158,7 +4271,7 @@ export default function RunDetails() {
                         <Button
                           variant="outline"
                           size="sm"
-                          onClick={() => window.open(`http://localhost:5007/runs/${id}/data/download?format=json`, "_blank")}
+                          onClick={() => window.open(`/api/runs/${id}/data/download?format=json`, "_blank")}
                         >
                           <Download className="h-3 w-3 mr-1" />
                           JSON
@@ -4166,7 +4279,7 @@ export default function RunDetails() {
                         <Button
                           variant="outline"
                           size="sm"
-                          onClick={() => window.open(`http://localhost:5007/runs/${id}/data/download?format=csv`, "_blank")}
+                          onClick={() => window.open(`/api/runs/${id}/data/download?format=csv`, "_blank")}
                         >
                           <Download className="h-3 w-3 mr-1" />
                           CSV
@@ -4174,7 +4287,7 @@ export default function RunDetails() {
                         <Button
                           variant="outline"
                           size="sm"
-                          onClick={() => window.open(`http://localhost:5007/runs/${id}/data/download?format=excel`, "_blank")}
+                          onClick={() => window.open(`/api/runs/${id}/data/download?format=excel`, "_blank")}
                         >
                           <Download className="h-3 w-3 mr-1" />
                           Excel
@@ -4365,7 +4478,7 @@ export default function RunDetails() {
                   <div className="flex items-center gap-4">
                     {validationScores?.exists && validationScores.table_score !== undefined && (
                       <span className={`px-2 py-1 rounded text-sm font-medium ${validationScores.table_score >= 80 ? 'bg-green-100 text-green-700' : validationScores.table_score >= 50 ? 'bg-yellow-100 text-yellow-700' : 'bg-red-100 text-red-700'}`}>
-                        Table Score: {validationScores.table_score.toFixed(1)}/100
+                        Populated-cell checks: {validationScores.table_score.toFixed(1)}/100
                       </span>
                     )}
                     {validatedData?.exists && validatedData.count > 0 && (
@@ -4377,6 +4490,10 @@ export default function RunDetails() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
+                <p className="mb-4 text-xs text-muted-foreground">
+                  This tab is the validation-accepted subset. Every returned extraction row remains available in the raw extracted-data output, including rows flagged for scientific review.
+                  {validationScores?.score_interpretation ? ` ${validationScores.score_interpretation}.` : ""}
+                </p>
                 {!validatedData?.exists ? (
                   <div className="text-center py-8 text-muted-foreground">
                     <CheckCircle className="h-8 w-8 mx-auto mb-2 opacity-50" />

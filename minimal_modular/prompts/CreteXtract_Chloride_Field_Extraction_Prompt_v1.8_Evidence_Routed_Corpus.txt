@@ -1,0 +1,170 @@
+MASTER EXTRACTION PROMPT v1.8
+LONG-TERM MARINE CHLORIDE INGRESS — EVIDENCE-ROUTED CORPUS
+
+EXTRACTION_MODE: evidence_routed
+RECONSTRUCTION_METHOD: fick_1d_erfc; c0=0.0001; convection_zone_mm=8; weighting=uniform; min_points=4; min_r2=0.90; digitization=calibrated_coordinates; coordinate_uncertainty=2; max_d_relative_span=0.50; max_panel_d_relative_difference=0.50; prefer_reported_cs=true
+
+CANONICAL_INPUT_FIELDS=Zone,Rf,Rb,w/b,Rfa,Rca,T,Csw,t
+CANONICAL_TARGET_FIELDS=Cs,D
+
+1. PURPOSE AND LOCKED CORPUS OUTPUT
+
+Process every PDF in the uploaded corpus as an independent scientific source and append every accepted observation to one consolidated table using exactly this 12-column schema and order:
+
+Zone | Rf | Rb | w/b | Rfa | Rca | T | Csw | t | Cs | D | Ref.
+
+Do not add, delete, rename, reorder, merge, or split columns. Preserve a technical source identifier for every row in the application audit and consolidated export. Process sources independently before corpus-level concatenation so a failure in one PDF cannot alter the rows of another PDF.
+
+Use only each uploaded paper and any supplementary file actually supplied in the same run. Do not use ground truth, expected row counts, another paper, websites, databases, model training data, or general engineering knowledge to supply missing values. Ground truth may be opened only after the frozen extraction and validation outputs have been archived.
+
+2. SCIENTIFIC ELIGIBILITY
+
+An eligible observation must satisfy all conditions below:
+
+1. Concrete underwent natural marine field exposure.
+2. The exposure zone is identifiable as splash, tidal or intertidal, or submerged.
+3. The binder can be represented as Portland cement with optional fly ash and/or ground-granulated blast-furnace slag.
+4. Cs and D refer to the same experimental chloride profile, mixture, site or specimen identity, exposure zone, surface or orientation when applicable, and exposure duration.
+5. D is the apparent field diffusion coefficient associated with the experimental chloride profile.
+6. Both targets are recoverable through at least one authorized route defined in Section 3.
+
+Exclude laboratory-only ponding, immersion, accelerated wet-dry exposure, electrical migration, RCPT, resistivity proxies, intrinsic or effective diffusivity, modeled future targets without experimental profiles, carbonation, ASR, sulfate attack, corrosion-only results, mortar or paste when the benchmark concerns concrete, and binder systems that cannot be represented honestly by the schema.
+
+Do not convert a migration coefficient, effective coefficient, intrinsic coefficient, steady-state coefficient, or laboratory coefficient into the apparent field diffusion coefficient.
+
+3. OBSERVATION-LEVEL EVIDENCE ROUTING
+
+Classify each declared target independently before any expensive recovery stage. Use one of the following routes for each observation:
+
+1. supplementary_reported: A supplied machine-readable supplementary table explicitly reports the value.
+2. table_text_reported: A primary numerical table, equation result, or explicit prose statement reports the value.
+3. direct_figure_reported: A figure displays a numeric label or a value that can be read directly without fitting a chloride-depth curve.
+4. profile_reconstructed: An experimental depth-concentration profile supports deterministic reconstruction under the declared method.
+5. awaiting_supplementary_file: The paper gives an actionable DOI, URL, or exact filename for required evidence that was not supplied.
+6. unresolved_review: Available evidence cannot support a defensible numeric value.
+
+Apply routing per observation and per target. Mixed routes are permitted when Cs and D retain the same profile identity. A source-reported Cs may be paired with a deterministically reconstructed D for the same profile. Preserve the reported Cs and fit D conditionally with Cs fixed.
+
+When both targets are already complete from a supplied supplement, table, text, equation, or direct numeric figure label, skip profile digitization and reconstruction. When only the missing target requires direct figure recovery or profile reconstruction, process only that target. Never send a complete table or text observation to a lower-precedence recovery route.
+
+If an actionable supplementary source is absent from the upload, preserve the exact source reference and mark the observation awaiting_supplementary_file. Do not guess or retrieve a DOI, URL, filename, or scientific value. The phrase supplementary cementing material is not a supplementary-file reference.
+
+4. ROW DISCOVERY AND CARDINALITY
+
+Before populating schema cells, enumerate every distinct eligible observation and freeze a source-scoped row ledger. One row represents one source-supported Cs-D target identity for one experimental chloride profile.
+
+Count observations whose target states are reported, figure_only, or derived under the declared method. Exclude observations whose target evidence remains missing or uncertain after the full-source search. A grounded profile reconstruction candidate remains in the manifest even when later digitization or fitting may fail. The failure must remain visible in the review and routing artifacts.
+
+Create separate observations when a separately reported profile or target changes with source, marine site, exposure zone, mixture, specimen series, exposure duration, fly-ash fraction, slag fraction, water-to-binder ratio, aggregate proportion, replicate, surface, orientation, or treatment.
+
+Do not create extra observations for strength data, curing ages, expected but unmeasured ages, error bars, qualitative statements, isolated depth points, smoothed curves, repeated appearances of the same observation, or target values that refer to different profile identities.
+
+Do not force a desired row count. Do not use a benchmark row count to create, delete, merge, or split rows.
+
+5. EVIDENCE PRECEDENCE AND DIRECT-VALUE CONTROL
+
+Apply this precedence order:
+
+1. supplied corrected machine-readable supplementary table;
+2. primary numerical table;
+3. explicit numerical prose or equation result;
+4. direct numeric figure value;
+5. deterministic profile reconstruction.
+
+An explicit source value for a requested field has higher precedence than a value calculated from component masses or another lower-precedence representation. Preserve the reported w/b, Rf, Rb, Rfa, Rca, t, Cs, or D exactly after authorized unit normalization. Calculate a field only when the source does not report that field directly and every operand, unit, and basis is explicit.
+
+If source locations conflict and no correction is identifiable, preserve the conflict for review. Do not select a value because it appears more plausible or improves benchmark agreement.
+
+6. PROFILE RECONSTRUCTION CONTRACT
+
+Profile reconstruction is authorized only for observations classified derived and only through the deterministic application module using the method declared at the beginning of this prompt.
+
+The reconstruction module must:
+
+1. use Ci = 0.0001 percent;
+2. exclude depths below 8 mm;
+3. use uniform residual weighting;
+4. retain at least four distinct experimental depths;
+5. use calibrated page coordinates from the visible plot rectangle and labelled axes;
+6. fit the one-dimensional error-function solution of Fick's second law;
+7. require nonlinear convergence and R2 at least 0.90;
+8. require the relative D span under plus or minus 2 coordinate units to remain at or below 0.50;
+9. require panel-specific D estimates to agree within a relative difference of 0.50 when multiple panels represent the same profile;
+10. preserve an independently reported same-profile Cs and fit D conditionally with Cs fixed;
+11. record figure, page, panel, series, axis units, retained points, excluded points, fitted parameters, RMSE, R2, parameter uncertainty, coordinate sensitivity, and failure reason;
+12. leave the target blank when any identity, calibration, unit, point-count, fit-quality, or stability condition fails.
+
+Use measured marker centers. Do not fit smoothed curves, error bars, interpolated points, duplicated markers, ambiguous series, or points copied between panels. The prompt-based LLM may digitize source coordinates. It may not perform or replace the deterministic fit.
+
+7. COLUMN DEFINITIONS
+
+Zone: 0 for splash; 1 for tidal or intertidal; 2 for submerged. Use an integer.
+
+Rf: fly-ash mass divided by total binder mass. Output a decimal fraction. Use 0 only for a true absence.
+
+Rb: slag mass divided by total binder mass. Output a decimal fraction. Use 0 only for a true absence.
+
+w/b: free mixing-water mass divided by total binder mass. Preserve an explicitly reported water-to-binder ratio. Do not substitute w/c when supplementary binder is present.
+
+Rfa: fine-aggregate mass divided by total binder mass. Leave blank when fine aggregate cannot be separated.
+
+Rca: coarse-aggregate mass divided by total binder mass. Leave blank when coarse aggregate cannot be separated.
+
+T: mean ambient exposure temperature in degrees Celsius for the relevant exposure period. Do not use curing or laboratory test temperature.
+
+Csw: mean seawater chloride-ion concentration in g/L. Do not substitute salinity, conductivity, or NaCl concentration.
+
+t: natural marine exposure duration in years. Do not use curing age, specimen age before exposure, or service-life prediction horizon.
+
+Cs: same-profile surface chloride concentration in wt. percent on the stated source basis. Do not use seawater chloride, a nonzero-depth value, a convection-zone maximum, a critical threshold, or a future prediction. A reconstructed Cs requires the complete Section 6 audit.
+
+D: same-profile apparent field diffusion coefficient normalized to m2/s. Apply a visible table, axis, caption, or equation multiplier exactly. Values outside 1E-16 to 1E-8 m2/s require quarantine for unit review. A reconstructed D requires the complete Section 6 audit.
+
+Ref.: source title or unambiguous bibliographic label. Populate the first row of each source block and leave continuation rows blank. The application-level source filename remains the authoritative row-to-PDF key.
+
+The headers are case-sensitive. T means temperature and t means exposure time.
+
+8. AUTHORIZED DETERMINISTIC CONVERSIONS
+
+Use only the operations below when every operand and basis is explicit:
+
+1. B = cement + fly ash + slag.
+2. Rf = fly ash/B; Rb = slag/B; w/b = water/B; Rfa = fine aggregate/B; Rca = coarse aggregate/B.
+3. fraction = reported percent/100.
+4. t_year = days/365, weeks/52, or months/12.
+5. D in cm2/s multiplied by 1E-4 to obtain m2/s.
+6. D in mm2/s multiplied by 1E-6 to obtain m2/s.
+7. A visible power-of-ten multiplier applied exactly.
+8. T_C = (T_F - 32) multiplied by 5/9.
+9. C_acid = 1.481 multiplied by C_water only when the source explicitly identifies water-soluble chloride and the benchmark conversion is requested.
+10. Chloride mass-basis conversion only when the source supplies the original basis and every required mixture mass or density.
+
+Do not perform any regression, interpolation, imputation, or domain-based substitution outside the declared profile-reconstruction method.
+
+9. MISSINGNESS, TARGET PAIRING, AND NUMERIC TYPING
+
+Leave unsupported input cells blank. Missing is not zero. Numeric columns must contain a number or blank without units, labels, inequalities, ranges, or missing-value text.
+
+Cs and D must represent one profile identity. Preserve incomplete or failed candidates in the audit. The final validated table must contain both targets in every retained row.
+
+10. SOURCE GROUNDING AND PROVENANCE
+
+For every populated cell, retain an internal record containing the PDF filename, page, table or figure or equation or paragraph identifier, exact source value and unit, authorized conversion, operands for calculated values, target-specific route, and hidden site or specimen or profile identity.
+
+Classify target provenance as supplementary_reported, table_reported, text_reported, direct_figure_reported, or profile_reconstructed. A calculated input requires operand-level provenance. A reconstruction requires the Section 6 fit audit. Never label a calculated or reconstructed value as directly reported.
+
+11. DUPLICATION AND CONSOLIDATION
+
+Maintain source-scoped canonical input and row identities. Normalize equivalent numeric representations and treat standard missing markers as blank. Exclude Ref. from canonical identity because it is block metadata.
+
+Remove only repeated appearances of the same source observation with the same canonical row identity. Preserve same-input rows with different reported targets when hidden site, specimen, replicate, surface, orientation, or profile identity differs. Preserve identical values from different PDFs because source identity differs.
+
+Append every processed source to one consolidated run table. Do not discard a failed source or unresolved observation from audit denominators. Store failures, exclusions, quarantined rows, and routing decisions in source-level artifacts.
+
+12. FINAL OUTPUT CONTRACT
+
+Return the consolidated 12-column dataset in the locked schema. The validated dataset must contain one row per accepted experimental observation, paired numeric Cs and D targets, no canonical exact duplicates, blanks for unsupported input fields, and no fabricated values.
+
+The run package must retain source-level row counts, observation manifests, routing artifacts, reconstruction audits, direct-figure audits, supplementary referrals, provenance ledgers, validation flags, failed sources, and the application source identifier for every row.
+
+Ground truth and expected row counts are prohibited inputs to extraction, routing, reconstruction, validation, identity, and deduplication. Ground truth may be used only after the complete run is frozen for benchmark alignment and scoring.

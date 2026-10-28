@@ -37,7 +37,7 @@ export default function Exports() {
 
   const handleDownload = async (id: number) => {
     try {
-      await dispatch(downloadExport(String(id))).unwrap()
+      await dispatch(downloadExport(id)).unwrap()
       toast.success("Download started")
     } catch (e: any) {
       toast.error("Failed to initiate download", { description: e?.message })
@@ -51,7 +51,7 @@ export default function Exports() {
   const confirmDelete = async () => {
     if (deleteId == null) return
     try {
-      await dispatch(deleteExport(String(deleteId))).unwrap()
+      await dispatch(deleteExport(deleteId)).unwrap()
       toast.success("Export deleted")
     } catch (e: any) {
       toast.error("Failed to delete export", { description: e?.message })

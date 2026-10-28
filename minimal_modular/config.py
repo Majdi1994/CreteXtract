@@ -6,19 +6,19 @@ LLM_PROVIDER = os.environ.get("LLM_PROVIDER", "gemini")  # Options: "openai", "g
 # OpenAI GPT API
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "") #add your API key
 OPENAI_API_URL = "https://api.openai.com/v1/chat/completions"
-OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "gpt-5")  # Default: gpt-4o, supports gpt-5
+OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "gpt-5.6-terra")
 OPENAI_TIMEOUT_SECONDS = 600
 
 # Google Gemini API
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "") #add your API key
 GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-GEMINI_MODEL = "gemini-3-pro-preview"
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.1-pro-preview")
 GEMINI_TIMEOUT_SECONDS = 600
 
 # Anthropic Claude API
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "") #add your API key
 ANTHROPIC_API_URL = "https://api.anthropic.com/v1/messages"
-ANTHROPIC_MODEL = "claude-opus-4-5"  # Claude Opus 4.5 (most intelligent)
+ANTHROPIC_MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-opus-4-6")
 ANTHROPIC_TIMEOUT_SECONDS = 600
 ANTHROPIC_EXTENDED_THINKING = True  # Enable extended thinking for complex reasoning
 ANTHROPIC_THINKING_BUDGET = 10000  # Max tokens for thinking (billed as output tokens)
@@ -26,7 +26,7 @@ ANTHROPIC_THINKING_BUDGET = 10000  # Max tokens for thinking (billed as output t
 # DeepSeek API (OpenAI-compatible)
 DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "") #add your API key
 DEEPSEEK_API_URL = "https://api.deepseek.com/v1/chat/completions"
-DEEPSEEK_MODEL = "deepseek-reasoner"  # Options: "deepseek-chat" (V3), "deepseek-reasoner" (R1)
+DEEPSEEK_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-reasoner")
 DEEPSEEK_TIMEOUT_SECONDS = 600
 
 # Legacy compatibility
@@ -56,4 +56,4 @@ LLM_MODEL = get_llm_model()
 LLM_TIMEOUT_SECONDS = get_llm_timeout()
 
 # Surya/Datalab API for PDF conversion
-DATALAB_API_KEY = os.environ.get("DATALAB_API_KEY", "oMovdS-LvJmzCEQeazNucnXcn-o6k30bCO1Tdy6mjtc")
+DATALAB_API_KEY = os.environ.get("DATALAB_API_KEY", "")

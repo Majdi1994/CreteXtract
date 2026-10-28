@@ -8,6 +8,8 @@ pandas
 numpy
 scipy
 PyMuPDF
+html2text
+beautifulsoup4
 
 # Validation framework
 pandas>=1.5.0
@@ -22,3 +24,7 @@ sqlalchemy>=2.0.0
 
 # PDF report generation
 reportlab>=4.0.0
+
+# Production WSGI service
+gunicorn
+gevent

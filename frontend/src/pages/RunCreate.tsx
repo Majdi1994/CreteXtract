@@ -9,7 +9,7 @@ import { useNavigate, Link } from "react-router-dom";
 import { RunsAPI } from "@/features/runs/api";
 import { ConfigAPI } from "@/features/config/api";
 import { toast } from "sonner";
-import { Upload, FileArchive, Archive, Table as TableIcon, X, Play, Loader2, Search, Globe, Link as LinkIcon, CheckCircle2 } from "lucide-react";
+import { Upload, FileArchive, Archive, Table as TableIcon, X, Play, Loader2, Search, Globe, Link as LinkIcon, CheckCircle2, RefreshCw } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import {
@@ -33,11 +33,73 @@ import {
 
 // Fallback LLM list if API is unavailable. Backend exposes full list via GET /config/llm-models.
 const LLM_MODELS_FALLBACK: Record<string, { value: string; label: string }[]> = {
-  openai: [{ value: "gpt-4o", label: "GPT-4o" }],
-  gemini: [{ value: "gemini-3-pro-preview", label: "Gemini 3 Pro Preview (default)" }],
+  openai: [
+    { value: "gpt-5.6-sol", label: "GPT-5.6 Sol" },
+    { value: "gpt-5.6-terra", label: "GPT-5.6 Terra" },
+    { value: "gpt-5.6-luna", label: "GPT-5.6 Luna" },
+  ],
+  gemini: [
+    { value: "gemini-3.1-pro-preview", label: "Gemini 3.1 Pro Preview" },
+    { value: "gemini-3.7-flash", label: "Gemini 3.7 Flash" },
+    { value: "gemini-3.1-flash-lite", label: "Gemini 3.1 Flash-Lite" },
+  ],
   anthropic: [{ value: "claude-3-5-sonnet-20241022", label: "Claude 3.5 Sonnet" }],
   deepseek: [{ value: "deepseek-chat", label: "DeepSeek Chat" }],
 };
+
+type LlmModelsByProvider = Record<string, { value: string; label: string }[]>;
+
+function groupLlmModels(list: { value: string; label: string; provider: string }[]): LlmModelsByProvider {
+  const grouped: LlmModelsByProvider = { openai: [], gemini: [], anthropic: [], deepseek: [] };
+  list.forEach((model) => {
+    const provider = model.provider || "gemini";
+    if (!grouped[provider]) grouped[provider] = [];
+    grouped[provider].push({ value: model.value, label: model.label });
+  });
+  return grouped;
+}
+
+interface LlmModelPickerProps {
+  id: string;
+  label?: string;
+  value: string;
+  onChange: (value: string) => void;
+  modelsByProvider: LlmModelsByProvider;
+  refreshing: boolean;
+  refreshStatus: string;
+  onRefresh: () => void;
+}
+
+function LlmModelPicker({
+  id,
+  label,
+  value,
+  onChange,
+  modelsByProvider,
+  refreshing,
+  refreshStatus,
+  onRefresh,
+}: LlmModelPickerProps) {
+  return (
+    <div className="space-y-2">
+      <LLMSelect
+        id={id}
+        label={label}
+        value={value}
+        onChange={onChange}
+        modelsByProvider={modelsByProvider}
+        hint="The dropdown uses the live provider catalog after refresh. Every selected model is preflight-checked before Datalab."
+      />
+      <div className="flex flex-wrap items-center gap-2">
+        <Button type="button" variant="outline" size="sm" onClick={onRefresh} disabled={refreshing}>
+          {refreshing ? <Loader2 className="mr-2 h-3.5 w-3.5 animate-spin" /> : <RefreshCw className="mr-2 h-3.5 w-3.5" />}
+          Refresh latest models
+        </Button>
+        {refreshStatus && <span className="text-xs text-muted-foreground">{refreshStatus}</span>}
+      </div>
+    </div>
+  );
+}
 
 interface FileDropZoneProps {
   accept: string;
@@ -130,11 +192,16 @@ export default function RunCreate() {
   const [sourceType, setSourceType] = useState<"pdf" | "search" | "links">("pdf");
 
   const [name, setName] = useState("");
-  const [llmProvider, setLlmProvider] = useState("gemini-3-pro-preview");
+  const [llmProvider, setLlmProvider] = useState("gpt-5.6-terra");
   const [llmModelsByProvider, setLlmModelsByProvider] = useState<Record<string, { value: string; label: string }[]>>(LLM_MODELS_FALLBACK);
+  const [refreshingModels, setRefreshingModels] = useState(false);
+  const [modelCatalogStatus, setModelCatalogStatus] = useState("");
+  const [appVersion, setAppVersion] = useState("");
   const [pdfsZip, setPdfsZip] = useState<File | null>(null);
   const [excelSchema, setExcelSchema] = useState<File | null>(null);
-  const [enableRowCounting, setEnableRowCounting] = useState(false);
+  const [enableRowCounting, setEnableRowCounting] = useState(true);
+  const [canonicalInputFields, setCanonicalInputFields] = useState("");
+  const [canonicalTargetFields, setCanonicalTargetFields] = useState("");
   
   // Cache control flags
   const [cacheFlags, setCacheFlags] = useState({
@@ -171,18 +238,44 @@ export default function RunCreate() {
 
   // Fetch available LLM models from backend (user configures API keys in Config tab)
   useEffect(() => {
+    ConfigAPI.health()
+      .then((health) => setAppVersion(health.version))
+      .catch(() => { /* version remains hidden if backend health is unavailable */ });
     ConfigAPI.llmModels()
       .then((list) => {
-        const byProvider: Record<string, { value: string; label: string }[]> = { openai: [], gemini: [], anthropic: [], deepseek: [] };
-        list.forEach((m) => {
-          const p = m.provider || "gemini";
-          if (!byProvider[p]) byProvider[p] = [];
-          byProvider[p].push({ value: m.value, label: m.label });
-        });
-        setLlmModelsByProvider(byProvider);
+        setLlmModelsByProvider(groupLlmModels(list));
       })
       .catch(() => { /* keep fallback */ });
   }, []);
+
+  const refreshLlmModels = async () => {
+    setRefreshingModels(true);
+    try {
+      const result = await ConfigAPI.refreshLlmModels();
+      if (!result.models.length) throw new Error("No models were returned");
+      setLlmModelsByProvider(groupLlmModels(result.models));
+
+      const available = new Set(result.models.map((model) => model.value));
+      const preferred = result.models.find((model) => model.value === "gpt-5.6-terra")?.value ?? result.models[0].value;
+      setLlmProvider((current) => available.has(current) ? current : preferred);
+
+      const live = result.liveProviders.length ? `Live: ${result.liveProviders.join(", ")}` : "Live: none";
+      const fallback = result.fallbackProviders.length ? `Fallback: ${result.fallbackProviders.join(", ")}` : "Fallback: none";
+      setModelCatalogStatus(`${live}. ${fallback}. Checked ${new Date(result.refreshedAt).toLocaleString()}.`);
+
+      if (result.warnings.length) {
+        toast.warning(`Model catalog updated with ${result.warnings.length} provider warning(s)`);
+      } else if (result.liveProviders.length) {
+        toast.success(`Updated models from ${result.liveProviders.length} live provider catalog(s)`);
+      } else {
+        toast.info("No provider keys were available; curated models remain active");
+      }
+    } catch (err: any) {
+      toast.error("Failed to refresh model catalog: " + (err?.message || String(err)));
+    } finally {
+      setRefreshingModels(false);
+    }
+  };
 
   // When PDF ZIP is selected, read it and list PDF filenames for optional expected-row-count inputs
   useEffect(() => {
@@ -241,6 +334,8 @@ export default function RunCreate() {
         validationEnabled: !!validationPromptFile,
         validationMaxRetries,
         enableRowCounting,
+        canonicalInputFields,
+        canonicalTargetFields,
         cacheFlags,
         enableChunkedExtraction: enableChunkedExtraction ?? undefined,
         chunkSize: chunkSize ?? undefined,
@@ -387,6 +482,7 @@ export default function RunCreate() {
           <CardTitle className="flex items-center gap-2">
             <Upload className="h-5 w-5" />
             Create New Extraction Run
+            {appVersion && <span className="rounded bg-muted px-2 py-0.5 text-xs font-medium text-muted-foreground">{appVersion}</span>}
           </CardTitle>
           <CardDescription>
             Choose a source for your extraction: upload PDFs or search the web using AI.
@@ -530,11 +626,14 @@ export default function RunCreate() {
                     </div>
 
                     <div className="space-y-2">
-                      <LLMSelect
+                      <LlmModelPicker
                         id="llm"
                         value={llmProvider}
                         onChange={setLlmProvider}
                         modelsByProvider={llmModelsByProvider}
+                        refreshing={refreshingModels}
+                        refreshStatus={modelCatalogStatus}
+                        onRefresh={refreshLlmModels}
                       />
                     </div>
                   </div>
@@ -584,6 +683,37 @@ export default function RunCreate() {
                         </select>
                       </div>
                     )}
+                  </div>
+
+                  {/* Row Counting Toggle */}
+                  <div className="space-y-3 rounded-lg border p-4">
+                    <div>
+                      <Label className="text-base">Scientific row roles</Label>
+                      <p className="text-sm text-muted-foreground">
+                        Optional comma-separated locked-schema fields. Inputs define row identity;
+                        targets are preserved when they differ and are checked for completeness.
+                      </p>
+                    </div>
+                    <div className="grid gap-3 md:grid-cols-2">
+                      <div className="space-y-2">
+                        <Label htmlFor="canonicalInputFields">Canonical input fields</Label>
+                        <Input
+                          id="canonicalInputFields"
+                          placeholder="e.g. Zone, Rf, Rb, w/b, T, t"
+                          value={canonicalInputFields}
+                          onChange={(e) => setCanonicalInputFields(e.target.value)}
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <Label htmlFor="canonicalTargetFields">Target/output fields</Label>
+                        <Input
+                          id="canonicalTargetFields"
+                          placeholder="e.g. Cs, D"
+                          value={canonicalTargetFields}
+                          onChange={(e) => setCanonicalTargetFields(e.target.value)}
+                        />
+                      </div>
+                    </div>
                   </div>
 
                   {/* Row Counting Toggle */}
@@ -782,12 +912,15 @@ export default function RunCreate() {
                     </div>
 
                     <div className="space-y-2">
-                      <LLMSelect
+                      <LlmModelPicker
                         id="searchLlm"
                         label="LLM Model (for extraction)"
                         value={llmProvider}
                         onChange={setLlmProvider}
                         modelsByProvider={llmModelsByProvider}
+                        refreshing={refreshingModels}
+                        refreshStatus={modelCatalogStatus}
+                        onRefresh={refreshLlmModels}
                       />
                     </div>
                   </div>
@@ -917,12 +1050,15 @@ export default function RunCreate() {
                     </div>
 
                     <div className="space-y-2">
-                      <LLMSelect
+                      <LlmModelPicker
                         id="linksLlm"
                         label="LLM Model (for extraction)"
                         value={llmProvider}
                         onChange={setLlmProvider}
                         modelsByProvider={llmModelsByProvider}
+                        refreshing={refreshingModels}
+                        refreshStatus={modelCatalogStatus}
+                        onRefresh={refreshLlmModels}
                       />
                     </div>
                   </div>

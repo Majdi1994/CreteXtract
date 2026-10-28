@@ -1,0 +1,13 @@
+{
+  "name": "chloride-field-cs-d",
+  "version": "1.0",
+  "description": "Conservative, read-only physical sanity bounds for the 12-column chloride field schema. Bounds produce warnings only.",
+  "numeric_bounds": {
+    "w/b": {"min": 0.0, "max": 2.0, "severity": "warning"},
+    "T": {"min": -50.0, "max": 150.0, "severity": "warning"},
+    "Csw": {"min": 0.0, "severity": "warning"},
+    "t": {"min": 0.0, "severity": "warning"},
+    "Cs": {"min": 0.0, "severity": "warning"},
+    "D": {"min": 0.0, "severity": "warning"}
+  }
+}

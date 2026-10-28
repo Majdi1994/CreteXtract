@@ -5,7 +5,7 @@ export type Run = {
   id: string;
   name: string;
   sourceType?: "pdf" | "links" | "deep_research";
-  status: "waiting" | "running" | "paused" | "completed" | "failed" | "aborted" | "searching" | "researching" | "crawling";
+  status: "waiting" | "running" | "paused" | "completed" | "completed_with_review" | "failed" | "aborted" | "searching" | "researching" | "crawling";
   startDate: string;
   completedAt?: string | null;
   sourcesCount: number;
@@ -21,6 +21,8 @@ export type Run = {
   schemaFileId?: string;
   zipFileId?: string;
   enableRowCounting?: boolean;
+  canonicalInputFields?: string;
+  canonicalTargetFields?: string;
   deepResearchQuery?: string;
   deepResearchResult?: string;
   validationEnabled?: boolean;
@@ -30,6 +32,16 @@ export type Run = {
   validationPromptFileId?: string;
   enableChunkedExtraction?: boolean;
   chunkSize?: number;
+  qualitySummary?: {
+    status?: string;
+    review_required?: boolean;
+    warning?: string;
+    sources_requiring_review?: Array<{
+      filename: string;
+      status: string;
+      quality_flags: string[];
+    }>;
+  };
 };
 
 export type FileInfo = {
@@ -109,6 +121,7 @@ export type RunProgress = {
 
 export type RunExtractedDataResponse = {
   exists: boolean;
+  message?: string;
   data: any[];
   count: number;
   page?: number;
@@ -165,6 +178,8 @@ export type CreateRunPayload = {
   validationEnabled?: boolean;
   validationMaxRetries?: number;
   enableRowCounting?: boolean;
+  canonicalInputFields?: string;
+  canonicalTargetFields?: string;
   cacheFlags?: CacheFlags;
   enableChunkedExtraction?: boolean;
   chunkSize?: number;
@@ -218,6 +233,9 @@ export type CellScore = {
   penalties: string[];
   found_in_source: boolean | null;
   is_null: boolean;
+  excluded_from_accuracy?: boolean;
+  blank_reason?: string | null;
+  grounding_status?: string | null;
 };
 
 export type ValidationScoresResponse = {
@@ -226,6 +244,11 @@ export type ValidationScoresResponse = {
   table_score?: number;
   total_cells?: number;
   scored_cells?: number;
+  coverage_score?: number;
+  non_null_cells?: number;
+  intentional_blank_cells?: number;
+  missing_cells?: number;
+  score_interpretation?: string;
   row_scores?: Record<string, number>;
   column_scores?: Record<string, number>;
   cell_scores?: CellScore[];
@@ -252,6 +275,17 @@ export type EnhancedValidationReport = {
     error_breakdown: Record<string, number>;
     ai_quality_score: number;
     ai_summary: string;
+    objective_grade?: string;
+    objective_narrative?: string;
+    table_score?: number;
+    literal_match_score?: number;
+    provenance_completeness_score?: number;
+    effective_coverage?: number;
+    intentional_blank_cells?: number;
+    accuracy_scored_cells?: number;
+    grounding_metric_name?: string;
+    table_score_interpretation?: string;
+    objective_assessment_is_advisory?: boolean;
     ai_report?: {
       overall_quality_score: number;
       data_completeness: string;
@@ -260,12 +294,18 @@ export type EnhancedValidationReport = {
       issues: AIIssue[];
       recommendations: string[];
       summary: string;
+      score_method?: string;
+      narrative_model_score?: number | null;
     };
     source_grounding?: {
       grounding_score: number;
       cells_checked: number;
       cells_found: number;
       cells_not_found: number;
+      literal_match_score?: number;
+      provenance_completeness_score?: number;
+      literal_cells_not_found?: number;
+      status_counts?: Record<string, number>;
     };
   };
 };
@@ -505,7 +545,9 @@ export const RunsAPI = {
     if (payload.validationPrompt) form.append("validationPrompt", payload.validationPrompt);
     form.append("validationEnabled", String(payload.validationEnabled ?? false));
     form.append("validationMaxRetries", String(payload.validationMaxRetries ?? 3));
-    form.append("enableRowCounting", String(payload.enableRowCounting ?? false));
+    form.append("enableRowCounting", String(payload.enableRowCounting ?? true));
+    if (payload.canonicalInputFields?.trim()) form.append("canonicalInputFields", payload.canonicalInputFields.trim());
+    if (payload.canonicalTargetFields?.trim()) form.append("canonicalTargetFields", payload.canonicalTargetFields.trim());
     if (payload.expectedRowCounts) form.append("expectedRowCounts", payload.expectedRowCounts);
     if (payload.enableChunkedExtraction !== undefined) {
       form.append("enableChunkedExtraction", String(payload.enableChunkedExtraction));

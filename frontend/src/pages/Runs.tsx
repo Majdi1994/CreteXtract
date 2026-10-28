@@ -63,7 +63,7 @@ type Run = {
   id: string
   name: string
   sourceType?: "pdf" | "links" | "deep_research"
-  status: "waiting" | "running" | "completed" | "failed" | "paused" | "aborted" | "searching" | "researching" | "crawling"
+  status: "waiting" | "running" | "completed" | "completed_with_review" | "failed" | "paused" | "aborted" | "searching" | "researching" | "crawling"
   startDate: string
   completedAt?: string | null
   sourcesCount: number
@@ -120,6 +120,7 @@ export default function Runs() {
     switch (status) {
       case "running": return "info"
       case "completed": return "success"
+      case "completed_with_review": return "warning"
       case "paused": return "warning"
       case "failed": return "destructive"
       case "aborted": return "destructive"
@@ -135,6 +136,7 @@ export default function Runs() {
     switch (status) {
       case "running": return <Activity className="h-3 w-3 animate-pulse" />
       case "completed": return <CheckCircle className="h-3 w-3" />
+      case "completed_with_review": return <AlertCircle className="h-3 w-3" />
       case "paused": return <Pause className="h-3 w-3" />
       case "failed": return <AlertCircle className="h-3 w-3" />
       case "aborted": return <AlertCircle className="h-3 w-3" />
@@ -449,7 +451,7 @@ export default function Runs() {
                               <FastForward className="h-3 w-3" />
                             </Button>
                           )}
-                          {run.status !== "completed" && run.status !== "failed" && run.status !== "aborted" && (
+                          {run.status !== "completed" && run.status !== "completed_with_review" && run.status !== "failed" && run.status !== "aborted" && (
                             <Button variant="ghost" size="sm" onClick={() => onStop(run.id)}>
                               <Square className="h-3 w-3" />
                             </Button>

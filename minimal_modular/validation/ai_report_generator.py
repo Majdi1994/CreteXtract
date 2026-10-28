@@ -39,6 +39,9 @@ class AIValidationReport:
     issues: List[AIIssue]
     recommendations: List[str]
     summary: str
+    score_method: str = "deterministic_validation_v2"
+    narrative_model_score: Optional[int] = None
+    narrative_enabled: bool = True
     
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -48,7 +51,10 @@ class AIValidationReport:
             "row_count_accuracy": self.row_count_accuracy,
             "issues": [asdict(i) for i in self.issues],
             "recommendations": self.recommendations,
-            "summary": self.summary
+            "summary": self.summary,
+            "score_method": self.score_method,
+            "narrative_model_score": self.narrative_model_score,
+            "narrative_enabled": self.narrative_enabled,
         }
 
 
@@ -71,7 +77,11 @@ def build_ai_report_prompt(
     validation_pass_rate: float,
     low_coverage_columns: List[str],
     high_outlier_columns: List[str],
-    sources_with_mismatch: List[str]
+    sources_with_mismatch: List[str],
+    literal_match_score: Optional[float] = None,
+    provenance_completeness_score: Optional[float] = None,
+    grounding_status_counts: Optional[Dict[str, int]] = None,
+    intentional_block_metadata_columns: Optional[List[str]] = None,
 ) -> str:
     """Build the prompt for AI report generation."""
     
@@ -85,9 +95,11 @@ def build_ai_report_prompt(
 
 ## VALIDATION METRICS
 - Rule-based validation pass rate: {validation_pass_rate:.1%}
-- Source grounding score: {grounding_score:.1%} (% of values found in source PDFs)
-- Row count accuracy: {row_count_accuracy:.1%} (% of sources with correct row count)
-- Average column coverage: {avg_coverage:.1%}
+- Evidence-support score: {grounding_score:.1%} (literal matches, authorized transformations, or verified row locators)
+- Literal text-match rate: {(literal_match_score if literal_match_score is not None else grounding_score):.1%}
+- Cell-level provenance completeness: {(provenance_completeness_score if provenance_completeness_score is not None else grounding_score):.1%}
+- Internal row count agreement: {row_count_accuracy:.1%} (% of sources matching the model-generated planning count; this is not benchmark accuracy)
+- Effective field coverage: {avg_coverage:.1%} (reported values plus intentional block-metadata continuations)
 - Average outlier rate: {avg_outlier_rate:.1%}
 
 ## ERROR BREAKDOWN
@@ -95,6 +107,20 @@ def build_ai_report_prompt(
     for error_type, count in error_counts.items():
         if count > 0:
             prompt += f"- {error_type}: {count} errors\n"
+
+    if grounding_status_counts:
+        prompt += "\n## GROUNDING STATES\n"
+        for status, count in sorted(grounding_status_counts.items()):
+            prompt += f"- {status}: {count} cells\n"
+
+    if intentional_block_metadata_columns:
+        prompt += "\n## INTENTIONAL BLOCK METADATA\n"
+        prompt += (
+            "The following columns may be populated only on the first row of each source block; "
+            "blank continuation rows are intentional, not missing-data errors: "
+            + ", ".join(intentional_block_metadata_columns)
+            + "\n"
+        )
     
     if low_coverage_columns:
         prompt += f"\n## LOW COVERAGE COLUMNS (<50%)\n"
@@ -128,6 +154,17 @@ SCORING GUIDELINES:
 - 65-79: Usable with caution, some concerns
 - <65: Unreliable, significant issues
 
+EVIDENCE INTERPRETATION RULES:
+- A literal text miss is not proof of hallucination. Coded categories, ratios, unit-scaled values,
+  normalized scientific notation, and synthesized bibliographic labels can be valid transformations.
+- Treat `declared_transformation` and `row_evidence_only` as provenance-detail gaps, not value errors.
+- Do not penalize intentional first-row-only reference/citation blanks.
+- Do not treat optional values absent from the source as incorrect; report them only as coverage limits.
+- Do not claim monotonic, time-dependent, or causal trends unless a deterministic result proving that
+  trend is supplied above. No such trend result is supplied here.
+- Internal row-count agreement is not accuracy against external ground truth.
+- The overall score returned by you is advisory; the application uses a deterministic score.
+
 OUTPUT FORMAT (JSON only):
 {
   "overall_quality_score": 85,
@@ -160,7 +197,13 @@ def generate_ai_report(
     low_coverage_columns: Optional[List[str]] = None,
     high_outlier_columns: Optional[List[str]] = None,
     sources_with_mismatch: Optional[List[str]] = None,
-    verbose: bool = True
+    literal_match_score: Optional[float] = None,
+    provenance_completeness_score: Optional[float] = None,
+    grounding_status_counts: Optional[Dict[str, int]] = None,
+    intentional_block_metadata_columns: Optional[List[str]] = None,
+    verbose: bool = True,
+    enable_llm: bool = True,
+    timeout_seconds: Optional[int] = None,
 ) -> AIValidationReport:
     """
     Generate AI validation report using LLM.
@@ -183,7 +226,11 @@ def generate_ai_report(
         print(f"      Validation pass rate: {validation_pass_rate:.1%}")
         print(f"      Avg coverage: {avg_coverage:.1%}, Avg outlier rate: {avg_outlier_rate:.1%}")
         print(f"      Error counts: {error_counts}")
-        print("  → Calling LLM for quality assessment...")
+        print(
+            "  → Calling LLM for optional quality narrative..."
+            if enable_llm
+            else "  → Optional LLM narrative disabled; using deterministic report"
+        )
     
     prompt = build_ai_report_prompt(
         total_rows=total_rows,
@@ -198,8 +245,48 @@ def generate_ai_report(
         validation_pass_rate=validation_pass_rate,
         low_coverage_columns=low_coverage_columns or [],
         high_outlier_columns=high_outlier_columns or [],
-        sources_with_mismatch=sources_with_mismatch or []
+        sources_with_mismatch=sources_with_mismatch or [],
+        literal_match_score=literal_match_score,
+        provenance_completeness_score=provenance_completeness_score,
+        grounding_status_counts=grounding_status_counts or {},
+        intentional_block_metadata_columns=intentional_block_metadata_columns or [],
     )
+
+    provenance_score = (
+        provenance_completeness_score
+        if provenance_completeness_score is not None
+        else grounding_score
+    )
+    deterministic_score = int(round(
+        validation_pass_rate * 30
+        + grounding_score * 20
+        + row_count_accuracy * 15
+        + (1 - avg_outlier_rate) * 10
+        + provenance_score * 25
+    ))
+    deterministic_score = min(100, max(0, deterministic_score))
+
+    if not enable_llm:
+        return AIValidationReport(
+            overall_quality_score=deterministic_score,
+            data_completeness=f"{avg_coverage:.0%} effective coverage",
+            grounding_confidence=(
+                f"{grounding_score:.0%} evidence support; "
+                f"{provenance_score:.0%} cell-level provenance complete"
+            ),
+            row_count_accuracy=f"{row_count_accuracy:.0%} internal agreement; not benchmarked",
+            issues=[],
+            recommendations=[
+                "Review deterministic validation artifacts and any flagged cells."
+            ],
+            summary=(
+                f"Deterministic validation score: {deterministic_score}/100. "
+                "Optional LLM narrative was disabled."
+            ),
+            score_method="deterministic_validation_v2",
+            narrative_model_score=None,
+            narrative_enabled=False,
+        )
     
     try:
         if verbose:
@@ -209,7 +296,8 @@ def generate_ai_report(
             system_prompt=AI_REPORT_SYSTEM_PROMPT,
             user_prompt=prompt,
             use_cache=False,  # Don't use cache for AI reports - always fresh analysis
-            provider=VALIDATION_LLM_PROVIDER
+            provider=VALIDATION_LLM_PROVIDER,
+            timeout_seconds=timeout_seconds,
         )
         
         # Extract text content from LLM response
@@ -263,13 +351,19 @@ def generate_ai_report(
             ))
         
         report = AIValidationReport(
-            overall_quality_score=parsed.get("overall_quality_score", 0),
-            data_completeness=parsed.get("data_completeness", f"{avg_coverage:.0%}"),
-            grounding_confidence=parsed.get("grounding_confidence", f"{grounding_score:.0%}"),
-            row_count_accuracy=parsed.get("row_count_accuracy", f"{row_count_accuracy:.0%}"),
+            overall_quality_score=deterministic_score,
+            data_completeness=f"{avg_coverage:.0%} effective coverage",
+            grounding_confidence=(
+                f"{grounding_score:.0%} evidence support; "
+                f"{provenance_score:.0%} cell-level provenance complete"
+            ),
+            row_count_accuracy=f"{row_count_accuracy:.0%} internal agreement; not benchmarked",
             issues=issues,
             recommendations=parsed.get("recommendations", []),
-            summary=parsed.get("summary", "AI analysis could not be completed.")
+            summary=parsed.get("summary", "AI analysis could not be completed."),
+            score_method="deterministic_validation_v2",
+            narrative_model_score=parsed.get("overall_quality_score"),
+            narrative_enabled=True,
         )
         
         if verbose:
@@ -288,22 +382,20 @@ def generate_ai_report(
             print("  → Using fallback report")
             print("=" * 80)
         
-        base_score = int(
-            validation_pass_rate * 30 +
-            grounding_score * 25 +
-            avg_coverage * 20 +
-            row_count_accuracy * 15 +
-            (1 - avg_outlier_rate) * 10
-        )
-        
         return AIValidationReport(
-            overall_quality_score=min(100, max(0, base_score)),
-            data_completeness=f"{avg_coverage:.0%}",
-            grounding_confidence=f"{grounding_score:.0%}",
-            row_count_accuracy=f"{row_count_accuracy:.0%}",
+            overall_quality_score=deterministic_score,
+            data_completeness=f"{avg_coverage:.0%} effective coverage",
+            grounding_confidence=(
+                f"{grounding_score:.0%} evidence support; "
+                f"{provenance_score:.0%} cell-level provenance complete"
+            ),
+            row_count_accuracy=f"{row_count_accuracy:.0%} internal agreement; not benchmarked",
             issues=[],
             recommendations=["AI analysis unavailable - review validation results manually"],
-            summary=f"Automated quality score: {base_score}/100. Manual review recommended."
+            summary=f"Deterministic validation score: {deterministic_score}/100. Manual review recommended.",
+            score_method="deterministic_validation_v2",
+            narrative_model_score=None,
+            narrative_enabled=True,
         )
 
 
@@ -333,5 +425,8 @@ def load_ai_report(input_path: str) -> Optional[AIValidationReport]:
         row_count_accuracy=data.get("row_count_accuracy", "0%"),
         issues=issues,
         recommendations=data.get("recommendations", []),
-        summary=data.get("summary", "")
+        summary=data.get("summary", ""),
+        score_method=data.get("score_method", "legacy_or_unknown"),
+        narrative_model_score=data.get("narrative_model_score"),
+        narrative_enabled=data.get("narrative_enabled", True),
     )

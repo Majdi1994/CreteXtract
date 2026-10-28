@@ -43,6 +43,8 @@ class ObjectiveAssessmentReport:
     strengths: List[str]
     recommendations: List[str]
     detailed_narrative: str
+    assessment_method: str = "llm_advisory"
+    llm_enabled: bool = True
     
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -55,8 +57,30 @@ class ObjectiveAssessmentReport:
             "data_issues": [asdict(i) for i in self.data_issues],
             "strengths": self.strengths,
             "recommendations": self.recommendations,
-            "detailed_narrative": self.detailed_narrative
+            "detailed_narrative": self.detailed_narrative,
+            "assessment_method": self.assessment_method,
+            "llm_enabled": self.llm_enabled,
         }
+
+
+def _disabled_assessment() -> ObjectiveAssessmentReport:
+    return ObjectiveAssessmentReport(
+        data_quality_grade="?",
+        grade_justification="Optional LLM objective assessment was disabled.",
+        scientific_validity="Not assessed by an advisory LLM.",
+        completeness_assessment="Use deterministic coverage metrics.",
+        consistency_assessment="Use deterministic validation and conflict reports.",
+        key_findings=[],
+        data_issues=[],
+        strengths=[],
+        recommendations=["Review deterministic validation artifacts and flagged cells."],
+        detailed_narrative=(
+            "No advisory model call was made. This report intentionally makes no "
+            "scientific or source-grounding claims beyond deterministic checks."
+        ),
+        assessment_method="disabled_optional_advisory",
+        llm_enabled=False,
+    )
 
 
 PLATFORM_CONTEXT = """## PLATFORM CONTEXT
@@ -88,6 +112,16 @@ You are an INDEPENDENT REVIEWER performing an objective assessment of the extrac
   - Adherence to the stated extraction rules
 
 **Important:** This is NOT about interpreting validation metrics. You are looking at the actual data values and assessing their quality objectively.
+
+**Scientific limits of this review:**
+- You have not seen the source PDFs, so you cannot determine whether a value is hallucinated,
+  source-grounded, or correctly transcribed. Use "not assessable from extracted data alone".
+- Blank optional fields can mean "not reported by the source"; do not label them incorrect.
+- Reference/citation fields may intentionally be populated only on the first row of a source block.
+  Blank continuation rows must not be treated as missing citations or forward-filled.
+- Never claim a monotonic, time-dependent, dose-response, or causal trend unless every relevant
+  sequence was explicitly calculated from the supplied rows. If a trend is not proven, omit it.
+- A plausible value is not proof of correctness, and an unusual value is not proof of error.
 """
 
 
@@ -168,6 +202,12 @@ Provide an OBJECTIVE assessment of this extracted data quality. Analyze the actu
 4. **Data Patterns**: Are there suspicious patterns suggesting copy errors, hallucinations, or extraction failures?
 5. **Adherence to Mission**: Does the data follow the extraction instructions?
 
+**Required interpretation rules:**
+- Separate completeness, internal consistency, and source provenance; do not collapse them into one claim.
+- Do not recommend forward-filling reference/citation cells when the first row identifies the source block.
+- Do not recommend inventing or externally enriching optional environmental inputs absent from the paper.
+- Describe source verification as requiring PDF/ledger review; this extracted-data-only review cannot perform it.
+
 **Output JSON format:**
 ```json
 {{
@@ -213,9 +253,10 @@ def calculate_column_stats(df: pd.DataFrame) -> Dict[str, Dict[str, Any]]:
     stats = {}
     
     for col in df.columns:
-        col_stats = {
-            'null_pct': df[col].isna().mean() + (df[col].astype(str).str.lower().isin(['n.a.', 'na', 'null', '']).mean())
-        }
+        blank_mask = df[col].isna() | df[col].fillna("").astype(str).str.strip().str.lower().isin(
+            ['n.a.', 'na', 'null', 'none', '']
+        )
+        col_stats = {'null_pct': blank_mask.mean()}
         
         # Try to convert to numeric
         numeric_vals = pd.to_numeric(df[col], errors='coerce')
@@ -241,7 +282,9 @@ def generate_objective_assessment(
     output_dir: str,
     run_id: str,
     schema_columns: Optional[List[str]] = None,
-    verbose: bool = True
+    verbose: bool = True,
+    enable_llm: bool = True,
+    timeout_seconds: Optional[int] = None,
 ) -> ObjectiveAssessmentReport:
     """
     Generate objective assessment of extracted data quality.
@@ -261,11 +304,23 @@ def generate_objective_assessment(
         print("OBJECTIVE DATA ASSESSMENT")
         print("=" * 80)
         print(f"  → Analyzing {len(extracted_data)} rows of extracted data")
+    if not enable_llm:
+        if verbose:
+            print("  → Optional LLM assessment disabled; no network call made")
+        return _disabled_assessment()
     
     # Load extraction instructions
     extraction_instructions = "No extraction instructions available."
-    ipc_dir = os.path.join(os.path.dirname(output_dir), "ipc", run_id)
-    instructions_path = os.path.join(ipc_dir, "instructions.txt")
+    output_parent = os.path.dirname(output_dir)
+    application_root = os.path.dirname(output_parent)
+    instruction_candidates = [
+        os.path.join(output_parent, "ipc", run_id, "instructions.txt"),
+        os.path.join(application_root, "ipc", run_id, "instructions.txt"),
+    ]
+    instructions_path = next(
+        (path for path in instruction_candidates if os.path.exists(path)),
+        instruction_candidates[0],
+    )
     
     if os.path.exists(instructions_path):
         try:
@@ -282,15 +337,19 @@ def generate_objective_assessment(
     # Try multiple possible locations
     validation_prompt_paths = [
         os.path.join(output_dir, "validation_prompt.txt"),
-        os.path.join(os.path.dirname(output_dir), "uploads", run_id, "validation_prompt.txt"),
+        os.path.join(output_parent, "uploads", run_id, "validation_prompt.txt"),
+        os.path.join(application_root, "uploads", run_id, "validation_prompt.txt"),
     ]
     
     # Also search for any validation_prompt_*.txt file
-    uploads_dir = os.path.join(os.path.dirname(output_dir), "uploads", run_id)
-    if os.path.exists(uploads_dir):
-        for f in os.listdir(uploads_dir):
-            if f.startswith("validation_prompt") and f.endswith(".txt"):
-                validation_prompt_paths.append(os.path.join(uploads_dir, f))
+    for uploads_dir in (
+        os.path.join(output_parent, "uploads", run_id),
+        os.path.join(application_root, "uploads", run_id),
+    ):
+        if os.path.exists(uploads_dir):
+            for f in os.listdir(uploads_dir):
+                if f.startswith("validation_prompt") and f.endswith(".txt"):
+                    validation_prompt_paths.append(os.path.join(uploads_dir, f))
     
     for vp_path in validation_prompt_paths:
         if os.path.exists(vp_path):
@@ -339,7 +398,8 @@ def generate_objective_assessment(
             system_prompt="You are a scientific data quality analyst. Output ONLY valid JSON.",
             user_prompt=prompt,
             use_cache=False,  # Always fresh assessment
-            provider=ASSESSMENT_LLM_PROVIDER
+            provider=ASSESSMENT_LLM_PROVIDER,
+            timeout_seconds=timeout_seconds,
         )
         
         # Extract text content from LLM response

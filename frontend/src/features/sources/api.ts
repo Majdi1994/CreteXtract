@@ -1,5 +1,23 @@
 import { http } from "@/lib/http";
 
+export type SupplementarySourceReference = {
+  reference_id?: string;
+  mention?: string;
+  doi?: string | null;
+  url?: string | null;
+  filename?: string | null;
+  source_excerpt?: string;
+  source_verified?: boolean;
+  actionable_reference?: boolean;
+};
+
+export type EvidenceRoutingSummary = {
+  enabled: boolean;
+  pre_recovery?: Record<string, unknown>;
+  post_recovery?: Record<string, unknown>;
+  supplementary_sources?: SupplementarySourceReference[];
+};
+
 export type Source = {
   id: string;
   runId: string;
@@ -20,10 +38,23 @@ export type Source = {
   rejectionReason?: string | null;  // LLM early rejection (paper unsuitable)
   validationSummary?: string | null;  // Quality issues (data kept but flagged)
   qualityFlags?: string[];  // e.g., ["ROW_COUNT_MISMATCH", "VALIDATION_INCOMPLETE"]
-  extractionStatus?: "rejected" | "partial" | "done" | "empty" | null;
+  extractionStatus?: "rejected" | "partial" | "cardinality_incomplete" | "done" | "empty" | null;
   extractedRows?: number | null;
   rowCountMismatch?: boolean;
   expectedRowCount?: number | null;
+  plannedRowCount?: number | null;
+  rowCountRevisedByManifest?: boolean;
+  cardinalityMode?: "oracle_override" | "blind_manifest" | "blind_count_only" | "unconstrained" | null;
+  manifestStatus?: string | null;
+  manifestCount?: number | null;
+  manifestGroundedCount?: number | null;
+  manifestCoverageComplete?: boolean | null;
+  manifestSourceChars?: number | null;
+  manifestCharsAnalyzed?: number | null;
+  manifestResponseTruncated?: boolean | null;
+  cardinalityReconciliation?: Array<Record<string, unknown>>;
+  evidenceRouting?: EvidenceRoutingSummary | null;
+  rowIntegrity?: Record<string, unknown> | null;
 };
 
 export type SourcePreview = {

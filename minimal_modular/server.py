@@ -22,7 +22,8 @@ from werkzeug.utils import secure_filename
 import sqlite3
 
 # JWT secret key - in production, use environment variable
-JWT_SECRET = os.environ.get("JWT_SECRET", "cretextract-dev-secret-key-change-in-production")
+from runtime_security import runtime_security_settings
+JWT_SECRET, _cors_origins = runtime_security_settings(os.environ)
 JWT_EXPIRY_HOURS = 24
 
 # Import from minimal_modular
@@ -34,7 +35,15 @@ from config import (
     DEEPSEEK_API_KEY, DATALAB_API_KEY,
     OPENAI_MODEL, GEMINI_MODEL, ANTHROPIC_MODEL, DEEPSEEK_MODEL
 )
-from llm_client import get_provider_for_model, MODEL_REGISTRY
+from llm_client import (
+    get_provider_for_model,
+    decode_model_value,
+    encode_model_value,
+    discover_models_for_provider,
+    MODEL_REGISTRY,
+    CURATED_MODELS,
+)
+from version import __version__, RELEASE_VERSION
 
 
 def get_llm_provider_and_model(run_llm_value: str):
@@ -44,14 +53,18 @@ def get_llm_provider_and_model(run_llm_value: str):
     """
     if not run_llm_value:
         run_llm_value = LLM_PROVIDER
+    discovered = decode_model_value(run_llm_value)
+    if discovered:
+        return discovered
     provider = get_provider_for_model(run_llm_value)
     if provider:
         return (provider, run_llm_value)  # value is a model id
     # Legacy: value is a provider name (e.g. "gemini")
     provider = run_llm_value
     defaults = {"openai": OPENAI_MODEL, "gemini": GEMINI_MODEL, "anthropic": ANTHROPIC_MODEL, "deepseek": DEEPSEEK_MODEL}
-    model = defaults.get(provider, GEMINI_MODEL)
-    return (provider, model)
+    if provider in defaults:
+        return (provider, defaults[provider])
+    raise ValueError(f"Unknown or unavailable LLM model/provider: {run_llm_value}")
 
 
 # ============================================================================
@@ -60,8 +73,7 @@ def get_llm_provider_and_model(run_llm_value: str):
 
 app = Flask(__name__)
 # In production set CORS_ORIGINS to your frontend URL(s), e.g. https://app.yourdomain.com
-_cors_origins = os.environ.get("CORS_ORIGINS", "*")
-CORS(app, supports_credentials=True, origins=_cors_origins.split(",") if _cors_origins else ["*"])
+CORS(app, supports_credentials=True, origins=_cors_origins)
 
 # Config
 UPLOAD_FOLDER = os.path.join(os.path.dirname(__file__), "uploads")
@@ -254,6 +266,7 @@ def init_db():
         "ALTER TABLE runs ADD COLUMN cache_flags TEXT",
         "ALTER TABLE runs ADD COLUMN enable_chunked_extraction INTEGER",
         "ALTER TABLE runs ADD COLUMN chunk_size INTEGER",
+        "ALTER TABLE runs ADD COLUMN error_message TEXT",
     ]:
         try:
             cur.execute(stmt)
@@ -1033,10 +1046,10 @@ def seed_default_config():
         },
         {
             "key": "ENABLE_ROW_COUNTING",
-            "value": "false",
+            "value": "true",
             "value_type": "boolean",
             "input_type": "switch",
-            "default_value": "false",
+            "default_value": "true",
             "category": "extraction",
             "description": "Enable row counting pre-analysis phase before extraction",
             "display_order": 11
@@ -1580,7 +1593,7 @@ def _finalize_execution(execution_id: str, ipc_dir: str, status: str, entries_co
 
 def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output_dir: str, 
                              instructions: str = "", llm_provider: str = "openai",
-                             enable_row_counting: bool = False, user_id: str = None,
+                             enable_row_counting: bool = True, user_id: str = None,
                              validation_prompt_path: str = None, validation_enabled: bool = False,
                              validation_max_retries: int = 0,
                              cache_flags: dict = None,
@@ -1618,17 +1631,20 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
         if new_status in ("completed", "failed", "aborted"):
             if entries_count is not None:
                 cur.execute(
-                    "UPDATE runs SET status = ?, data_entries_count = ?, completed_at = ? WHERE id = ?",
-                    (new_status, entries_count, now_iso, run_id),
+                    "UPDATE runs SET status = ?, data_entries_count = ?, completed_at = ?, error_message = ? WHERE id = ?",
+                    (new_status, entries_count, now_iso, error_message, run_id),
                 )
             else:
-                cur.execute("UPDATE runs SET status = ?, completed_at = ? WHERE id = ?", (new_status, now_iso, run_id))
+                cur.execute(
+                    "UPDATE runs SET status = ?, completed_at = ?, error_message = ? WHERE id = ?",
+                    (new_status, now_iso, error_message, run_id),
+                )
         else:
             if entries_count is not None:
-                cur.execute("UPDATE runs SET status = ?, data_entries_count = ? WHERE id = ?",
+                cur.execute("UPDATE runs SET status = ?, data_entries_count = ?, error_message = NULL WHERE id = ?",
                            (new_status, entries_count, run_id))
             else:
-                cur.execute("UPDATE runs SET status = ? WHERE id = ?", (new_status, run_id))
+                cur.execute("UPDATE runs SET status = ?, error_message = NULL WHERE id = ?", (new_status, run_id))
         conn.commit()
         conn.close()
     
@@ -1803,7 +1819,14 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
         
         # Set environment for LLM provider and model (one LLM for the whole run)
         env = os.environ.copy()
-        provider, model = get_llm_provider_and_model(llm_provider)
+        try:
+            provider, model = get_llm_provider_and_model(llm_provider)
+        except Exception as exc:
+            error_msg = str(exc)
+            update_run_status(run_id, "failed", error_message=error_msg, entries_count=0)
+            _finalize_execution(execution_id, run_ipc_dir, "failed", 0, error_msg)
+            log_message(f"Extraction model configuration error: {error_msg}", "ERROR", run_id)
+            return
         env["LLM_PROVIDER"] = provider
         env["ROWCOUNT_PROVIDER"] = provider
         env["ROWCOUNT_MODEL"] = model
@@ -1895,6 +1918,92 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                                 entries_count = len(data) if isinstance(data, list) else 0
                         except:
                             pass
+
+                    if entries_count == 0:
+                        error_msg = (
+                            "Extraction produced zero rows. The run was failed to prevent provider, "
+                            "schema, or prompt errors from being reported as success."
+                        )
+                        update_run_status(run_id, "failed", error_message=error_msg, entries_count=0)
+                        _finalize_execution(execution_id, run_ipc_dir, "failed", 0, error_msg)
+                        log_message(error_msg, "ERROR", run_id)
+                        return
+
+                    review_sources = []
+                    source_status_counts = {}
+                    cardinality_totals = {
+                        "preliminary_rows": 0,
+                        "raw_manifest_observations": 0,
+                        "identity_aliases_collapsed": 0,
+                        "scope_excluded": 0,
+                        "scope_unresolved": 0,
+                        "controlled_manifest_rows": 0,
+                        "candidate_rows_returned": 0,
+                        "identity_resolved_rows": 0,
+                        "identity_review_rows": 0,
+                        "exported_rows": entries_count,
+                    }
+                    source_metadata_dir = os.path.join(output_dir, "sources")
+                    if os.path.isdir(source_metadata_dir):
+                        for metadata_name in sorted(os.listdir(source_metadata_dir)):
+                            if not metadata_name.endswith("_metadata.json"):
+                                continue
+                            metadata_path = os.path.join(source_metadata_dir, metadata_name)
+                            try:
+                                with open(metadata_path, "r", encoding="utf-8") as handle:
+                                    metadata = json.load(handle)
+                                source_status = str(metadata.get("status") or "").strip()
+                                source_status_counts[source_status or "unknown"] = (
+                                    source_status_counts.get(source_status or "unknown", 0) + 1
+                                )
+                                for total_key, metadata_key in (
+                                    ("preliminary_rows", "row_count"),
+                                    ("raw_manifest_observations", "manifest_raw_observation_count"),
+                                    ("identity_aliases_collapsed", "manifest_identity_aliases_collapsed"),
+                                    ("scope_excluded", "manifest_scope_excluded_count"),
+                                    ("scope_unresolved", "manifest_scope_unresolved_count"),
+                                    ("controlled_manifest_rows", "manifest_count"),
+                                    ("candidate_rows_returned", "candidate_rows_returned"),
+                                    ("identity_resolved_rows", "identity_resolved_rows"),
+                                    ("identity_review_rows", "identity_review_rows"),
+                                ):
+                                    try:
+                                        cardinality_totals[total_key] += int(
+                                            metadata.get(metadata_key) or 0
+                                        )
+                                    except (TypeError, ValueError):
+                                        pass
+                                source_flags = list(metadata.get("quality_flags") or [])
+                                if source_status in {"partial", "cardinality_incomplete", "empty"} or source_flags:
+                                    review_sources.append({
+                                        "filename": metadata.get("filename") or metadata_name,
+                                        "status": source_status,
+                                        "quality_flags": source_flags,
+                                    })
+                            except Exception:
+                                review_sources.append({
+                                    "filename": metadata_name,
+                                    "status": "metadata_unreadable",
+                                    "quality_flags": ["SOURCE_METADATA_UNREADABLE"],
+                                })
+                    completion_status = "completed_with_review" if review_sources else "completed"
+                    with open(
+                        os.path.join(output_dir, "run_quality_summary.json"),
+                        "w",
+                        encoding="utf-8",
+                    ) as handle:
+                        json.dump(
+                            {
+                                "status": completion_status,
+                                "review_required": bool(review_sources),
+                                "sources_requiring_review": review_sources,
+                                "source_status_counts": source_status_counts,
+                                "cardinality_totals": cardinality_totals,
+                            },
+                            handle,
+                            indent=2,
+                            ensure_ascii=False,
+                        )
                     
                     # Parse validation results if validation was enabled
                     validation_pass_rate = None
@@ -1920,16 +2029,22 @@ def spawn_extraction_process(run_id: str, pdfs_dir: str, excel_path: str, output
                     now_iso = datetime.now(timezone.utc).isoformat()
                     cur.execute("""
                         UPDATE runs SET status = ?, data_entries_count = ?,
-                        validation_pass_rate = ?, validation_accepted_count = ?, validation_rejected_count = ?, completed_at = ?
+                        validation_pass_rate = ?, validation_accepted_count = ?, validation_rejected_count = ?,
+                        completed_at = ?, error_message = NULL
                         WHERE id = ?
-                    """, ("completed", entries_count, validation_pass_rate, validation_accepted, validation_rejected, now_iso, run_id))
+                    """, (completion_status, entries_count, validation_pass_rate, validation_accepted, validation_rejected, now_iso, run_id))
                     conn.commit()
                     conn.close()
                     
                     # Import API calls from JSONL and update execution history
-                    _finalize_execution(execution_id, run_ipc_dir, "completed", entries_count, None)
+                    _finalize_execution(execution_id, run_ipc_dir, completion_status, entries_count, None)
                     
-                    log_message(f"Extraction completed: {entries_count} entries", "INFO", run_id)
+                    log_message(
+                        f"Extraction {completion_status}: {entries_count} entries; "
+                        f"{len(review_sources)} source(s) require review",
+                        "WARNING" if review_sources else "INFO",
+                        run_id,
+                    )
                 else:
                     # Read stderr for error message
                     error_msg = ""
@@ -2541,7 +2656,24 @@ def get_run(run_id):
         "cacheFlags": cache_flags,
         "extractionPromptFileId": run.get("extraction_prompt_file_id"),
         "validationPromptFileId": run.get("validation_prompt_file_id"),
+        "errorMessage": run.get("error_message"),
     }
+
+    quality_summary_path = (
+        os.path.join(run["output_dir"], "run_quality_summary.json")
+        if run.get("output_dir")
+        else None
+    )
+    if quality_summary_path and os.path.isfile(quality_summary_path):
+        try:
+            with open(quality_summary_path, "r", encoding="utf-8") as handle:
+                result["qualitySummary"] = json.load(handle)
+        except Exception:
+            result["qualitySummary"] = {
+                "review_required": True,
+                "sources_requiring_review": [],
+                "warning": "Run quality summary could not be read.",
+            }
     
     return jsonify(result)
 
@@ -2672,7 +2804,9 @@ def create_run():
         llm_model_or_provider = request.form.get("llmProvider", LLM_PROVIDER)
         # Store user's choice as-is (model id e.g. gemini-3-pro-preview) so the same LLM is used for the whole run
         llm_provider = llm_model_or_provider
-        enable_row_counting = request.form.get("enableRowCounting", "false").lower() == "true"
+        enable_row_counting = request.form.get("enableRowCounting", "true").lower() == "true"
+        canonical_input_fields = request.form.get("canonicalInputFields", "").strip()
+        canonical_target_fields = request.form.get("canonicalTargetFields", "").strip()
         validation_enabled = request.form.get("validationEnabled", "false").lower() == "true"
         validation_max_retries = int(request.form.get("validationMaxRetries", "0"))
         # Chunking settings (null = use global config)
@@ -2746,6 +2880,13 @@ def create_run():
         if extraction_prompt_path and os.path.exists(extraction_prompt_path):
             with open(extraction_prompt_path, "r", encoding="utf-8") as f:
                 prompt = f.read()
+        role_directives = []
+        if canonical_input_fields:
+            role_directives.append(f"CANONICAL_INPUT_FIELDS={canonical_input_fields}")
+        if canonical_target_fields:
+            role_directives.append(f"CANONICAL_TARGET_FIELDS={canonical_target_fields}")
+        if role_directives:
+            prompt = prompt.rstrip() + "\n\nSCHEMA ROLE CONTROL LINES:\n" + "\n".join(role_directives) + "\n"
         
         # Register individual PDFs
         for pdf_file in os.listdir(pdfs_dir):
@@ -6237,7 +6378,7 @@ def run_validation_only(run_id):
     
     # Only allow validation on completed runs
     run_status = row["status"]
-    if run_status != "completed":
+    if run_status not in {"completed", "completed_with_review"}:
         conn.close()
         return jsonify({"error": f"Cannot validate run with status '{run_status}'. Only completed runs can be validated."}), 400
     
@@ -6413,27 +6554,81 @@ def rerun_validation_logic(run_id):
             row_flags_df.insert(0, "row_index", range(len(row_flags_df)))
             row_flags_df.to_csv(os.path.join(validation_dir, "row_flags.csv"), index=False)
         
-        # Save validated data (non-destructive: keep all rows)
+        # Save accepted validated data and remove only canonical exact
+        # duplicates.  Same-input rows with different values remain available
+        # for scientific review in the integrity report.
         error_rules = [r for r in report.all_results if r.severity == RuleSeverity.ERROR]
         failed_rows = set()
         if error_rules:
             for r in error_rules:
                 if not r.passed:
                     failed_rows.update(r.affected_rows)
-        accepted_rows = len(extracted_data) - len(failed_rows)
+
+        accepted_data = [
+            record for index, record in enumerate(extracted_data)
+            if index not in failed_rows
+        ]
+        schema_fields = [
+            key for key in (accepted_data[0].keys() if accepted_data else [])
+            if not key.startswith("__") and key != "row_accept_candidate"
+        ]
+        input_fields = []
+        target_fields = []
+        remove_exact_duplicates = False
+        schema_mapping_path = os.path.join(output_dir, "schema_mapping.json")
+        if os.path.isfile(schema_mapping_path):
+            try:
+                with open(schema_mapping_path, "r", encoding="utf-8") as handle:
+                    schema_mapping = json.load(handle)
+                input_fields = list(schema_mapping.get("inputFields") or [])
+                target_fields = list(schema_mapping.get("targetFields") or [])
+                remove_exact_duplicates = bool(
+                    (schema_mapping.get("integrityPolicy") or {}).get(
+                        "remove_exact_duplicates", False
+                    )
+                )
+            except Exception:
+                input_fields = []
+                target_fields = []
+        from row_integrity import scan_rows, write_integrity_artifacts
+        integrity_result = scan_rows(
+            accepted_data,
+            schema_fields,
+            input_fields=input_fields,
+            target_fields=target_fields,
+            require_complete_targets=True,
+            remove_exact_duplicates=remove_exact_duplicates,
+        )
+        validated_data = integrity_result.rows
+        write_integrity_artifacts(
+            integrity_result,
+            validation_dir,
+            stem="validated_row_integrity",
+        )
+        accepted_rows = len(validated_data)
         
         with open(os.path.join(validation_dir, "validated_data.json"), "w", encoding="utf-8") as f:
-            json.dump(extracted_data, f, indent=2, default=str)
+            json.dump(validated_data, f, indent=2, default=str)
         
-        validated_df = pd.DataFrame(extracted_data)
+        validated_df = pd.DataFrame(validated_data)
         validated_df.to_csv(os.path.join(validation_dir, "validated_data.csv"), index=False)
         
         # Generate summary
+        target_completeness = integrity_result.summary["target_completeness_pct"]
+        target_completeness_text = (
+            "not configured" if target_completeness is None else f"{target_completeness}%"
+        )
         summary_lines = [
             f"Validation Re-run Complete",
             f"Total rows: {len(extracted_data)}",
             f"Accepted rows: {accepted_rows}",
-            f"Rejected rows: {len(extracted_data) - accepted_rows}",
+            f"Validation-rejected rows: {len(failed_rows)}",
+            f"Exact duplicates detected: {integrity_result.summary['exact_duplicates_detected']}",
+            f"Exact duplicates preserved for review: {integrity_result.summary['exact_duplicates_preserved_for_review']}",
+            f"Exact duplicates removed by explicit policy: {integrity_result.summary['exact_duplicates_removed']}",
+            f"Incomplete target sets quarantined: {integrity_result.summary['incomplete_target_rows_quarantined']}",
+            f"Same-input groups retained for review: {integrity_result.summary['repeated_input_groups_for_review']}",
+            f"Target completeness: {target_completeness_text}",
             f"Pass rate: {report.summary.get('overall_pass_rate', 0):.1%}"
         ]
         with open(os.path.join(validation_dir, "validation_summary.txt"), "w", encoding="utf-8") as f:
@@ -6641,6 +6836,11 @@ def get_validation_scores(run_id):
             "table_score": scores.get("table_score", 0),
             "total_cells": scores.get("total_cells", 0),
             "scored_cells": scores.get("scored_cells", 0),
+            "coverage_score": scores.get("coverage_score", 0),
+            "non_null_cells": scores.get("non_null_cells", 0),
+            "intentional_blank_cells": scores.get("intentional_blank_cells", 0),
+            "missing_cells": scores.get("missing_cells", 0),
+            "score_interpretation": scores.get("score_interpretation", ""),
             "row_scores": scores.get("row_scores", {}),
             "column_scores": scores.get("column_scores", {})
         }
@@ -7128,6 +7328,7 @@ def export_run_zip(run_id):
         zf.writestr("database/crawl_jobs.json", json.dumps(crawl_jobs, indent=2, default=str))
         
         # 5. Create Excel workbook with run metadata and related objects
+        from run_artifacts import excel_safe_value
         wb = openpyxl.Workbook()
         
         # Sheet 1: Run Overview
@@ -7135,7 +7336,7 @@ def export_run_zip(run_id):
         ws_run.title = "Run Overview"
         ws_run.append(["Property", "Value"])
         for key, value in run_data.items():
-            ws_run.append([str(key), str(value) if value is not None else ""])
+            ws_run.append([excel_safe_value(key), excel_safe_value(value)])
         
         # Sheet 2: Sources
         ws_sources = wb.create_sheet("Sources")
@@ -7143,7 +7344,7 @@ def export_run_zip(run_id):
             headers = list(sources[0].keys())
             ws_sources.append(headers)
             for src in sources:
-                ws_sources.append([str(src.get(h, '')) for h in headers])
+                ws_sources.append([excel_safe_value(src.get(h, '')) for h in headers])
         else:
             ws_sources.append(["No sources found"])
         
@@ -7153,7 +7354,7 @@ def export_run_zip(run_id):
             headers = list(meta_sources[0].keys())
             ws_meta.append(headers)
             for ms in meta_sources:
-                ws_meta.append([str(ms.get(h, '')) for h in headers])
+                ws_meta.append([excel_safe_value(ms.get(h, '')) for h in headers])
         else:
             ws_meta.append(["No meta sources found"])
         
@@ -7163,7 +7364,7 @@ def export_run_zip(run_id):
             headers = list(logs[0].keys())
             ws_logs.append(headers)
             for log in logs:
-                ws_logs.append([str(log.get(h, '')) for h in headers])
+                ws_logs.append([excel_safe_value(log.get(h, '')) for h in headers])
         else:
             ws_logs.append(["No logs found"])
         
@@ -7173,7 +7374,7 @@ def export_run_zip(run_id):
             headers = list(exports[0].keys())
             ws_exports.append(headers)
             for exp in exports:
-                ws_exports.append([str(exp.get(h, '')) for h in headers])
+                ws_exports.append([excel_safe_value(exp.get(h, '')) for h in headers])
         else:
             ws_exports.append(["No exports found"])
         
@@ -7183,7 +7384,7 @@ def export_run_zip(run_id):
             headers = list(files[0].keys())
             ws_files.append(headers)
             for f in files:
-                ws_files.append([str(f.get(h, '')) for h in headers])
+                ws_files.append([excel_safe_value(f.get(h, '')) for h in headers])
         else:
             ws_files.append(["No files found"])
         
@@ -7193,7 +7394,7 @@ def export_run_zip(run_id):
             headers = list(crawl_jobs[0].keys())
             ws_crawl.append(headers)
             for cj in crawl_jobs:
-                ws_crawl.append([str(cj.get(h, '')) for h in headers])
+                ws_crawl.append([excel_safe_value(cj.get(h, '')) for h in headers])
         else:
             ws_crawl.append(["No crawl jobs found"])
         
@@ -7213,7 +7414,7 @@ def export_run_zip(run_id):
                     ws_extracted.append(headers)
                     for row in extracted_data:
                         if isinstance(row, dict):
-                            ws_extracted.append([str(row.get(h, '')) for h in headers])
+                            ws_extracted.append([excel_safe_value(row.get(h, '')) for h in headers])
                 else:
                     ws_extracted.append(["No extracted data rows found"])
             except Exception as e:
@@ -7266,7 +7467,7 @@ def export_run_zip(run_id):
                     for idx, row in enumerate(validated_data):
                         if isinstance(row, dict):
                             row_score = row_scores.get(idx, "")
-                            data_row = [idx + 1, row_score] + [str(row.get(h, '')) for h in headers]
+                            data_row = [idx + 1, row_score] + [excel_safe_value(row.get(h, '')) for h in headers]
                             ws_validated.append(data_row)
                 else:
                     ws_validated.append(["No validated data rows found"])
@@ -7328,7 +7529,7 @@ def export_run_zip(run_id):
                     status = "PASS" if raw_passed else ("FAIL" if severity == "error" else "WARN")
                     affected_count = len(result.get("affected_rows", []))
                     
-                    ws_val_rules.append([
+                    ws_val_rules.append([excel_safe_value(value) for value in [
                         rule_id,
                         config_rule.get("name", ""),
                         severity.upper(),
@@ -7337,7 +7538,7 @@ def export_run_zip(run_id):
                         config_rule.get("description", ""),
                         ", ".join(config_rule.get("columns", [])),
                         _humanize_constraint(config_rule.get("python_expression", ""))
-                    ])
+                    ]])
                 
                 # Sheet 12: Validation by Column
                 ws_val_cols = wb.create_sheet("Validation By Column")
@@ -7392,7 +7593,7 @@ def export_run_zip(run_id):
                                 elif str(val).lower() == "false":
                                     row_values.append("FAIL")
                                 else:
-                                    row_values.append(val)
+                                    row_values.append(excel_safe_value(val))
                             ws_row_flags.append(row_values)
             except Exception as e:
                 ws_val_err = wb.create_sheet("Validation Error")
@@ -7475,8 +7676,10 @@ def export_run_zip(run_id):
     zip_buffer.seek(0)
     
     # Save ZIP to exports folder
+    from run_artifacts import export_status_suffix
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    filename = f"{run_name}_{timestamp}_complete.zip"
+    status_suffix = export_status_suffix(run_data.get("status"))
+    filename = f"{run_name}_{timestamp}_{status_suffix}.zip"
     filepath = os.path.join(EXPORTS_FOLDER, filename)
     
     with open(filepath, 'wb') as f:
@@ -7794,24 +7997,63 @@ def list_llm_models():
     so the dropdown is clear and focused on the latest, strongest models.
     Users configure the corresponding API keys in the Config tab.
     """
-    models = [
-        # OpenAI – GPT‑5 family
-        {"value": "gpt-5.3-codex", "label": "GPT-5.3 Codex", "provider": "openai"},
-        {"value": "gpt-5.2", "label": "GPT-5.2", "provider": "openai"},
-        {"value": "gpt-5", "label": "GPT-5", "provider": "openai"},
-        # Google Gemini – Gemini 3 family
-        {"value": "gemini-3-pro-preview", "label": "Gemini 3 Pro", "provider": "gemini"},
-        {"value": "gemini-3-flash-preview", "label": "Gemini 3 Flash Preview", "provider": "gemini"},
-        # Anthropic Claude – 4.x family
-        {"value": "claude-opus-4-6", "label": "Claude Opus 4.6", "provider": "anthropic"},
-        {"value": "claude-sonnet-4-5", "label": "Claude Sonnet 4.5", "provider": "anthropic"},
-        {"value": "claude-haiku-4-5", "label": "Claude Haiku 4.5", "provider": "anthropic"},
-        # DeepSeek – V3.2 / R1-style
-        {"value": "deepseek-chat", "label": "DeepSeek V3.2 (Chat)", "provider": "deepseek"},
-        {"value": "deepseek-reasoner", "label": "DeepSeek V3.2 Reasoner", "provider": "deepseek"},
-        {"value": "deepseek-coder", "label": "DeepSeek Coder", "provider": "deepseek"},
-    ]
-    return jsonify(models)
+    return jsonify(CURATED_MODELS)
+
+
+@app.route("/config/llm-models/refresh", methods=["POST"])
+@require_auth
+def refresh_llm_models():
+    """Refresh access-specific provider catalogs while retaining safe fallbacks."""
+    user_id = g.current_user["id"]
+    providers = ("openai", "gemini", "anthropic", "deepseek")
+    key_names = {
+        "openai": "OPENAI_API_KEY",
+        "gemini": "GEMINI_API_KEY",
+        "anthropic": "ANTHROPIC_API_KEY",
+        "deepseek": "DEEPSEEK_API_KEY",
+    }
+    curated_by_provider = {
+        provider: [dict(model, source="curated") for model in CURATED_MODELS if model["provider"] == provider]
+        for provider in providers
+    }
+    curated_labels = {(model["provider"], model["value"]): model["label"] for model in CURATED_MODELS}
+
+    catalog = []
+    live_providers = []
+    fallback_providers = []
+    warnings = []
+
+    for provider in providers:
+        api_key = get_api_key_from_config(key_names[provider], user_id)
+        if not api_key:
+            catalog.extend(curated_by_provider[provider])
+            fallback_providers.append(provider)
+            continue
+
+        try:
+            model_ids = discover_models_for_provider(provider, api_key)
+            if not model_ids:
+                raise ValueError("provider returned no compatible text-generation models")
+            for model_id in model_ids:
+                catalog.append({
+                    "value": encode_model_value(provider, model_id),
+                    "label": curated_labels.get((provider, model_id), model_id),
+                    "provider": provider,
+                    "source": "live",
+                })
+            live_providers.append(provider)
+        except Exception as exc:
+            catalog.extend(curated_by_provider[provider])
+            fallback_providers.append(provider)
+            warnings.append({"provider": provider, "message": str(exc)[:500]})
+
+    return jsonify({
+        "models": catalog,
+        "refreshedAt": datetime.now(timezone.utc).isoformat(),
+        "liveProviders": live_providers,
+        "fallbackProviders": fallback_providers,
+        "warnings": warnings,
+    })
 
 
 @app.route("/config", methods=["GET"])
@@ -8318,6 +8560,27 @@ def run_sources_list(run_id):
                         d["extractedRows"] = metadata.get("extracted_rows")
                         d["rowCountMismatch"] = metadata.get("row_count_mismatch", False)
                         d["expectedRowCount"] = metadata.get("expected_row_count")
+                        d["plannedRowCount"] = metadata.get("planned_row_count")
+                        d["rowCountRevisedByManifest"] = metadata.get(
+                            "row_count_revised_by_manifest", False
+                        )
+                        d["cardinalityMode"] = metadata.get("cardinality_mode")
+                        d["manifestStatus"] = metadata.get("manifest_status")
+                        d["manifestCount"] = metadata.get("manifest_count")
+                        d["manifestGroundedCount"] = metadata.get("manifest_grounded_count")
+                        d["manifestCoverageComplete"] = metadata.get(
+                            "manifest_coverage_complete"
+                        )
+                        d["manifestSourceChars"] = metadata.get("manifest_source_chars")
+                        d["manifestCharsAnalyzed"] = metadata.get("manifest_chars_analyzed")
+                        d["manifestResponseTruncated"] = metadata.get(
+                            "manifest_response_truncated"
+                        )
+                        d["cardinalityReconciliation"] = metadata.get(
+                            "cardinality_reconciliation", []
+                        )
+                        d["evidenceRouting"] = metadata.get("evidence_routing")
+                        d["rowIntegrity"] = metadata.get("row_integrity")
                     except Exception:
                         pass
         
@@ -10956,16 +11219,21 @@ def submit_feedback():
 @app.route("/health", methods=["GET"])
 def health():
     """Health check endpoint."""
-    return jsonify({"status": "ok", "timestamp": datetime.now(timezone.utc).isoformat()})
+    return jsonify({
+        "status": "ok",
+        "application": "CreteXtract",
+        "version": RELEASE_VERSION,
+        "semver": __version__,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    })
 
 # ============================================================================
 # Main
 # ============================================================================
 
 if __name__ == "__main__":
-    log_message("Server starting...", "INFO")
+    log_message(f"Server starting: CreteXtract {RELEASE_VERSION}", "INFO")
     port = int(os.environ.get("PORT", "5007"))
     # Disable reloader to prevent server restart when files are uploaded to uploads/ folder
     # This caused CONNECTION_RESET errors for browser file uploads
-    app.run(host="0.0.0.0", port=port, debug=True, threaded=True, use_reloader=False)
-
+    app.run(host="0.0.0.0", port=port, debug=False, threaded=True, use_reloader=False)

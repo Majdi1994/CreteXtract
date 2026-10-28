@@ -10,6 +10,8 @@ interface StatusCardProps {
     value: number
     isPositive: boolean
   }
+  description?: string
+  trendLabel?: string
   variant?: "default" | "success" | "warning" | "destructive" | "info"
   className?: string
 }
@@ -35,6 +37,8 @@ export function StatusCard({
   value, 
   icon: Icon, 
   trend, 
+  description,
+  trendLabel,
   variant = "default",
   className 
 }: StatusCardProps) {
@@ -50,6 +54,9 @@ export function StatusCard({
         <div className="text-2xl font-bold text-card-foreground">
           {value.toLocaleString()}
         </div>
+        {description && (
+          <p className="mt-1 text-xs text-muted-foreground">{description}</p>
+        )}
         {trend && (
           <div className="flex items-center gap-1.5 mt-1 flex-wrap">
             <span
@@ -63,7 +70,7 @@ export function StatusCard({
               ) : (
                 <TrendingDown className="h-3.5 w-3.5 shrink-0" />
               )}
-              {trend.isPositive ? "+" : ""}{trend.value}% vs last period
+              {trend.isPositive ? "+" : ""}{trend.value}%{trendLabel ? ` ${trendLabel}` : ""} vs last period
             </span>
           </div>
         )}

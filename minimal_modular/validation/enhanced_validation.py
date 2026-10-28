@@ -89,9 +89,56 @@ class EnhancedValidationReport:
     
     # Cell scoring
     table_score: float = 0.0
+    literal_match_score: float = 0.0
+    provenance_completeness_score: float = 0.0
+    effective_coverage: float = 0.0
+    intentional_blank_cells: int = 0
+    accuracy_scored_cells: int = 0
+    ai_narrative_enabled: bool = False
+    objective_assessment_enabled: bool = False
+    validation_advisory_timeout_seconds: int = 60
     
     def to_dict(self) -> Dict[str, Any]:
-        return asdict(self)
+        result = asdict(self)
+        result["row_count_metric_name"] = "internal_row_count_agreement"
+        result["row_count_reference_source"] = "model_generated_pre_extraction_count"
+        result["benchmark_ground_truth_used"] = False
+        result["grounding_metric_name"] = "evidence_support_not_literal_presence"
+        result["literal_match_is_not_hallucination_test"] = True
+        result["table_score_interpretation"] = (
+            "populated-cell quality under available checks; not external accuracy"
+        )
+        result["objective_assessment_is_advisory"] = True
+        return result
+
+
+def _load_schema_context(output_dir: str) -> Dict[str, Any]:
+    """Load deterministic field roles/descriptions emitted by schema mapping."""
+    path = os.path.join(output_dir, "schema_mapping.json")
+    if not os.path.isfile(path):
+        return {"field_definitions": {}, "input_fields": [], "target_fields": []}
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return {"field_definitions": {}, "input_fields": [], "target_fields": []}
+    field_definitions = {
+        item.get("name"): item.get("description", "")
+        for item in data.get("fieldDefs", [])
+        if item.get("name")
+    }
+    return {
+        "field_definitions": field_definitions,
+        "input_fields": data.get("inputFields", []),
+        "target_fields": data.get("targetFields", []),
+    }
+
+
+def _env_enabled(name: str, default: bool = False) -> bool:
+    value = os.environ.get(name)
+    if value is None:
+        return default
+    return value.strip().casefold() in {"1", "true", "yes", "on"}
 
 
 def run_enhanced_validation(
@@ -145,6 +192,7 @@ def run_enhanced_validation(
     
     if schema_fields is None:
         schema_fields = [c for c in df.columns if not c.startswith("_")]
+    schema_context = _load_schema_context(output_dir)
     
     validation_dir = os.path.join(output_dir, "validation")
     os.makedirs(validation_dir, exist_ok=True)
@@ -179,12 +227,13 @@ def run_enhanced_validation(
         pdf_paths.extend(glob.glob(os.path.join(sources_dir, "*.pdf")))
     
     if verbose:
-        print(f"\n[1/5] SOURCE GROUNDING")
+        print(f"\n[1/7] SOURCE GROUNDING")
     
     if pdf_paths:
         grounding_report = run_source_grounding(
             extracted_data=extracted_data,
             pdf_paths=pdf_paths,
+            field_definitions=schema_context["field_definitions"],
             verbose=verbose
         )
         save_source_grounding_report(
@@ -203,7 +252,7 @@ def run_enhanced_validation(
         )
     
     if verbose:
-        print(f"\n[2/5] ROW COUNT VALIDATION")
+        print(f"\n[2/7] ROW COUNT VALIDATION")
     
     row_count_report = validate_row_counts(
         output_dir=output_dir,
@@ -216,7 +265,7 @@ def run_enhanced_validation(
     )
     
     if verbose:
-        print(f"\n[3/5] COLUMN METRICS")
+        print(f"\n[3/7] COLUMN METRICS")
     
     column_metrics_report = calculate_column_metrics(
         df=df,
@@ -229,7 +278,7 @@ def run_enhanced_validation(
     )
     
     if verbose:
-        print(f"\n[4/5] ERROR CLASSIFICATION")
+        print(f"\n[4/7] ERROR CLASSIFICATION")
     
     error_report = classify_errors(
         validation_report=validation_report,
@@ -243,56 +292,8 @@ def run_enhanced_validation(
     )
     
     if verbose:
-        print(f"\n[5/5] AI VALIDATION REPORT")
-    
-    low_coverage_cols = [
-        c for c, m in column_metrics_report.columns.items() 
-        if m.coverage < 0.5
-    ]
-    high_outlier_cols = [
-        c for c, m in column_metrics_report.columns.items() 
-        if m.outlier_rate > 0.1
-    ]
-    
-    ai_report = generate_ai_report(
-        total_rows=total_rows,
-        total_columns=total_columns,
-        accepted_rows=accepted_rows,
-        rejected_rows=rejected_rows,
-        grounding_score=grounding_report.grounding_score,
-        row_count_accuracy=row_count_report.row_count_accuracy,
-        avg_coverage=column_metrics_report.avg_coverage,
-        avg_outlier_rate=column_metrics_report.avg_outlier_rate,
-        error_counts=error_report.error_counts,
-        validation_pass_rate=rule_pass_rate,
-        low_coverage_columns=low_coverage_cols,
-        high_outlier_columns=high_outlier_cols,
-        sources_with_mismatch=error_report.sources_with_row_mismatch,
-        verbose=verbose
-    )
-    save_ai_report(
-        ai_report,
-        os.path.join(validation_dir, "ai_report.json")
-    )
-    
-    if verbose:
-        print(f"\n[6/7] OBJECTIVE DATA ASSESSMENT")
-    
-    objective_report = generate_objective_assessment(
-        extracted_data=extracted_data,
-        output_dir=output_dir,
-        run_id=run_id,
-        schema_columns=schema_fields,
-        verbose=verbose
-    )
-    save_objective_assessment(
-        objective_report,
-        os.path.join(validation_dir, "objective_assessment.json")
-    )
-    
-    if verbose:
-        print(f"\n[7/7] CELL SCORING")
-    
+        print(f"\n[5/7] CELL SCORING")
+
     scoring_report = compute_cell_scores(
         extracted_data=extracted_data,
         grounding_report=grounding_report,
@@ -304,6 +305,70 @@ def run_enhanced_validation(
     save_scoring_report(
         scoring_report,
         os.path.join(validation_dir, "cell_scores.json")
+    )
+
+    if verbose:
+        print(f"\n[6/7] AI VALIDATION REPORT")
+    
+    low_coverage_cols = [
+        c for c, m in column_metrics_report.columns.items() 
+        if m.coverage < 0.5
+    ]
+    high_outlier_cols = [
+        c for c, m in column_metrics_report.columns.items() 
+        if m.outlier_rate > 0.1
+    ]
+    ai_narrative_enabled = _env_enabled("ENABLE_AI_VALIDATION_NARRATIVE", False)
+    objective_assessment_enabled = _env_enabled("ENABLE_OBJECTIVE_ASSESSMENT", False)
+    try:
+        advisory_timeout = max(
+            1, int(os.environ.get("VALIDATION_ADVISORY_TIMEOUT_SECONDS", "60"))
+        )
+    except ValueError:
+        advisory_timeout = 60
+    
+    ai_report = generate_ai_report(
+        total_rows=total_rows,
+        total_columns=total_columns,
+        accepted_rows=accepted_rows,
+        rejected_rows=rejected_rows,
+        grounding_score=grounding_report.grounding_score,
+        row_count_accuracy=row_count_report.row_count_accuracy,
+        avg_coverage=scoring_report.coverage_score,
+        avg_outlier_rate=column_metrics_report.avg_outlier_rate,
+        error_counts=error_report.error_counts,
+        validation_pass_rate=rule_pass_rate,
+        low_coverage_columns=low_coverage_cols,
+        high_outlier_columns=high_outlier_cols,
+        sources_with_mismatch=error_report.sources_with_row_mismatch,
+        literal_match_score=grounding_report.literal_match_score,
+        provenance_completeness_score=grounding_report.provenance_completeness_score,
+        grounding_status_counts=grounding_report.status_counts,
+        intentional_block_metadata_columns=["Ref", "Reference", "citation"],
+        verbose=verbose,
+        enable_llm=ai_narrative_enabled,
+        timeout_seconds=advisory_timeout,
+    )
+    save_ai_report(
+        ai_report,
+        os.path.join(validation_dir, "ai_report.json")
+    )
+    
+    if verbose:
+        print(f"\n[7/7] OBJECTIVE DATA ASSESSMENT")
+    
+    objective_report = generate_objective_assessment(
+        extracted_data=extracted_data,
+        output_dir=output_dir,
+        run_id=run_id,
+        schema_columns=schema_fields,
+        verbose=verbose,
+        enable_llm=objective_assessment_enabled,
+        timeout_seconds=advisory_timeout,
+    )
+    save_objective_assessment(
+        objective_report,
+        os.path.join(validation_dir, "objective_assessment.json")
     )
     
     enhanced_report = EnhancedValidationReport(
@@ -326,7 +391,15 @@ def run_enhanced_validation(
         ai_summary=ai_report.summary,
         objective_grade=objective_report.data_quality_grade,
         objective_narrative=objective_report.detailed_narrative,
-        table_score=scoring_report.table_score
+        table_score=scoring_report.table_score,
+        literal_match_score=grounding_report.literal_match_score,
+        provenance_completeness_score=grounding_report.provenance_completeness_score,
+        effective_coverage=scoring_report.coverage_score,
+        intentional_blank_cells=scoring_report.intentional_blank_cells,
+        accuracy_scored_cells=scoring_report.scored_cells,
+        ai_narrative_enabled=ai_narrative_enabled,
+        objective_assessment_enabled=objective_assessment_enabled,
+        validation_advisory_timeout_seconds=advisory_timeout,
     )
     
     enhanced_report_path = os.path.join(validation_dir, "enhanced_report.json")
@@ -337,11 +410,19 @@ def run_enhanced_validation(
         print("\n" + "=" * 80)
         print("ENHANCED VALIDATION COMPLETE")
         print("=" * 80)
-        print(f"  AI Quality Score: {ai_report.overall_quality_score}/100")
+        score_label = (
+            "AI-assisted Quality Score"
+            if ai_narrative_enabled
+            else "Deterministic Quality Score"
+        )
+        print(f"  {score_label}: {ai_report.overall_quality_score}/100")
         print(f"  Objective Grade: {objective_report.data_quality_grade}")
         print(f"  Table Score: {scoring_report.table_score:.1f}/100")
-        print(f"  Grounding Score: {grounding_report.grounding_score:.1%}")
-        print(f"  Row Count Accuracy: {row_count_report.row_count_accuracy:.1%}")
+        print(f"  Evidence Support: {grounding_report.grounding_score:.1%}")
+        print(f"  Literal Match Rate: {grounding_report.literal_match_score:.1%}")
+        print(f"  Provenance Completeness: {grounding_report.provenance_completeness_score:.1%}")
+        print(f"  Effective Coverage: {scoring_report.coverage_score:.1%}")
+        print(f"  Internal Row Count Agreement: {row_count_report.row_count_accuracy:.1%}")
         print(f"  Rule Pass Rate: {rule_pass_rate:.1%}")
         print(f"  Total Errors: {error_report.total_errors}")
         print(f"\n  Reports saved to: {validation_dir}/")
@@ -381,4 +462,5 @@ def load_enhanced_report(input_path: str) -> Optional[EnhancedValidationReport]:
     with open(input_path, 'r', encoding='utf-8') as f:
         data = json.load(f)
     
-    return EnhancedValidationReport(**data)
+    allowed = set(EnhancedValidationReport.__dataclass_fields__)
+    return EnhancedValidationReport(**{key: value for key, value in data.items() if key in allowed})

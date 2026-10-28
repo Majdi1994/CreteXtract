@@ -2,7 +2,7 @@ import { toast } from "sonner";
 
 // Centralized HTTP helper
 export const API_BASE_URL: string =
-  (import.meta as any)?.env?.VITE_API_BASE_URL || "http://localhost:5007";
+  import.meta.env.VITE_API_BASE_URL || "http://localhost:5007";
 
 const TOKEN_KEY = "cretextract_token";
 const USER_KEY = "cretextract_user";

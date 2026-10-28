@@ -13,7 +13,7 @@ Key distinction:
 import os
 import pandas as pd
 from typing import List, Dict, Optional, Any, Tuple, Callable
-from llm_client import is_truncated, get_provider_for_model
+from llm_client import is_truncated, get_provider_for_model, LLMAPIError
 
 
 class ExtractionResult:
@@ -123,6 +123,11 @@ def extract_with_retries(
                 except Exception as fallback_e:
                     print(f"      → Fallback model failed: {fallback_e}, using truncated primary response")
                     
+        except LLMAPIError:
+            # Authentication, model access, retired-model, and provider HTTP
+            # failures are run-level failures. Never convert them into an
+            # empty-but-successful extraction.
+            raise
         except Exception as e:
             # Check for Rate Limit errors (429) and abort if found
             error_msg = str(e).lower()

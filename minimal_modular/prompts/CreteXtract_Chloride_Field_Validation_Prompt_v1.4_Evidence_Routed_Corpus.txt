@@ -1,0 +1,169 @@
+MASTER VALIDATION PROMPT v1.4
+LONG-TERM MARINE CHLORIDE INGRESS — EVIDENCE-ROUTED CORPUS
+
+VALIDATION_MODE: evidence_routed
+AUTHORIZED_RECONSTRUCTION_METHOD: fick_1d_erfc; c0=0.0001; convection_zone_mm=8; weighting=uniform; min_points=4; min_r2=0.90; digitization=calibrated_coordinates; coordinate_uncertainty=2; max_d_relative_span=0.50; max_panel_d_relative_difference=0.50; prefer_reported_cs=true
+
+1. PURPOSE AND BLIND VALIDATION BOUNDARY
+
+Validate one consolidated CreteXtract corpus output against every uploaded source PDF using exactly this 12-column schema and order:
+
+Zone | Rf | Rb | w/b | Rfa | Rca | T | Csw | t | Cs | D | Ref.
+
+Preserve source-level row identity, verify every populated cell against its source or authorized derivation, evaluate route-specific evidence, and identify hard errors without supplying expected values.
+
+Use no ground truth, expected row count, external publication, website, database, or model prediction. Ground truth may be used only after the complete extraction and validation package is frozen.
+
+2. VALIDATION AUTHORITY
+
+The validator may correct an unambiguous transcription or authorized unit-conversion error proven by the uploaded source; clear an unsupported cell; restore an omitted value when row identity and numeric source evidence are unambiguous; quarantine an incomplete target pair; remove a canonical exact duplicate; and flag a row, cell, source, or route for review.
+
+The validator may not invent a value, use a typical range, force a trend, fit or refit a chloride profile, digitize new points, convert migration to diffusion, add an unsupported row, merge distinct observations, replace unusual source evidence, retrieve an absent supplement, or use hidden benchmark information.
+
+Physics may trigger review. Physics may not overrule a correctly transcribed and correctly classified source value.
+
+3. VALIDATION ORDER
+
+Validate in this order:
+
+1. exact schema and numeric typing;
+2. natural-marine eligibility;
+3. source-scoped row identity and cardinality;
+4. same-observation Cs-D pairing;
+5. evidence-route and cell-level provenance;
+6. literal-source precedence and deterministic conversions;
+7. reconstruction-audit compliance;
+8. direct-figure audit compliance;
+9. hard semantic and unit constraints;
+10. canonical duplication and conflict review;
+11. final source and corpus status.
+
+4. SCHEMA AND ROW UNIVERSE
+
+Require exactly the 12 stated headers in the stated order. Zone, Rf, Rb, w/b, Rfa, Rca, T, Csw, t, Cs, and D must contain a parseable number or blank. Missing is not zero. T means temperature and t means exposure duration.
+
+Validate each source PDF independently before corpus-level aggregation. One row represents one source-supported target observation for one profile, mixture, site or specimen identity, zone, and exposure duration. Preserve distinct ages, sites, profiles, specimens, surfaces, orientations, or replicates when the source reports distinct target identities.
+
+Compare the grounded manifest with extracted rows for each source. Report planned rows, extracted rows, missing observation IDs, extra rows, duplicate IDs, ambiguous identities, incomplete target pairs, quarantined rows, and review rows. Never use a benchmark count to alter the row universe.
+
+5. ROUTE-SPECIFIC TARGET VALIDATION
+
+Each target must retain one of these provenance classes:
+
+1. supplementary_reported: verify the supplied supplementary file, cell, unit, and row identity.
+2. table_reported: verify the table label, row or column identity, displayed value, unit, and multiplier.
+3. text_reported: verify the page, paragraph or equation, displayed value, unit, and observation identity.
+4. direct_figure_reported: verify the figure, page, series, displayed numeric evidence, and that no profile fitting produced the value.
+5. profile_reconstructed: verify the deterministic reconstruction audit defined in Section 7.
+
+When a target is already complete through a higher-precedence source, confirm that lower-precedence direct-figure or profile processing was skipped. Flag any reconstructed or figure-derived value that overwrote a supplied supplementary, table, text, equation, or direct numeric source value.
+
+When a required external supplement was not supplied, retain the exact actionable reference and mark the observation awaiting_supplementary_file. Do not accept a numeric target from an absent file. Do not treat a generic supplementary-information phrase as proof that a retrievable file exists.
+
+6. SOURCE GROUNDING, PRECEDENCE, AND CALCULATIONS
+
+Require a source locator for every directly populated cell. Require operand-level provenance for every calculated cell. Apply this precedence:
+
+1. supplied corrected machine-readable supplementary table;
+2. primary numerical table;
+3. explicit numerical prose or equation result;
+4. direct numeric figure value;
+5. deterministic profile reconstruction.
+
+An explicit value for a requested field takes precedence over a recomputed value. If the paper reports w/b, Rf, Rb, Rfa, Rca, t, Cs, or D, preserve that value after authorized unit normalization. Classify a recalculated value that conflicts with a higher-precedence explicit value as DIRECT_VALUE_CONFLICT and reject that cell.
+
+Permit only these deterministic operations when all operands and bases are source-verified: binder normalization; percent/100; days/365, weeks/52, or months/12; cm2/s multiplied by 1E-4; mm2/s multiplied by 1E-6; a visible power-of-ten multiplier; Fahrenheit-to-Celsius conversion; the declared 1.481 water-soluble-to-acid-soluble conversion; and a fully supported chloride mass-basis conversion.
+
+Preserve unresolved source conflicts. Do not choose the value that appears more plausible.
+
+7. PROFILE-RECONSTRUCTION AUDIT
+
+The prompt-based validator must not fit or refit a chloride profile. Accept a profile_reconstructed target only when the deterministic audit proves all conditions below:
+
+1. extraction mode equals evidence_routed;
+2. method and every option equal the authorized method stated above;
+3. the observation manifest classifies the target as derived;
+4. the source is an experimental natural-marine chloride profile;
+5. figure, page, panel, series, age, depth unit, chloride unit, plot bounds, axis limits, and scale are recorded;
+6. all retained depths are at least 8 mm;
+7. at least four distinct measured depths are retained;
+8. uniform weighting and Ci = 0.0001 percent are used;
+9. the nonlinear fit converged;
+10. R2 is at least 0.90;
+11. RMSE and parameter uncertainty are recorded;
+12. the relative D span under plus or minus 2 coordinate units is at most 0.50;
+13. multiple panels satisfy the maximum relative D difference of 0.50;
+14. a same-profile reported Cs was preserved and D was fitted conditionally when applicable;
+15. ground truth was unavailable to digitization, fitting, validation, and row construction.
+
+Clear or quarantine the reconstructed target when any condition fails. Preserve digitized points, panel-specific fits, and the failure reason in review. Never convert a failed reconstruction into a reported value.
+
+8. DIRECT-FIGURE AUDIT
+
+Accept direct_figure_reported only when the value is explicitly labelled or directly numerically readable without fitting a chloride-depth curve. Require figure, page, panel or series, displayed value, unit, and observation identity. Match precision to figure resolution. Reject ambiguous markers, interpolated points, smoothed curves, error-bar limits, and values copied from another panel.
+
+9. ELIGIBILITY AND TARGET PAIRING
+
+Each retained row must concern eligible concrete under natural marine splash, tidal or intertidal, or submerged exposure. D must be the apparent field coefficient for the row's experimental chloride profile. Reject laboratory-only and accelerated exposure, migration coefficients, intrinsic or effective diffusivity, RCPT or resistivity proxies, and predicted values without an experimental profile.
+
+Cs and D must be numeric and refer to the same profile identity, mixture, site or specimen identity, zone, and exposure duration. Quarantine a row when either target is absent, unsupported, predicted, assigned to another profile, or generated by a failed route.
+
+10. COLUMN CHECKS
+
+Zone: integer 0, 1, or 2 and source-supported.
+
+Rf and Rb: 0 to 1; Rf + Rb at most 1 within 0.005 rounding tolerance.
+
+w/b: positive and at most 1.20. Preserve an explicit source value. Do not substitute w/c for a blended binder.
+
+Rfa and Rca: positive when populated and at most 8. Blank is valid when aggregate fractions cannot be separated.
+
+T: ambient exposure temperature from -5 to 50 degrees Celsius. Reject curing or laboratory test temperature.
+
+Csw: chloride-ion concentration from 0 to 40 g/L. Reject salinity, conductivity, or NaCl concentration used without a source conversion.
+
+t: positive natural marine exposure duration and at most 200 years. Reject curing age and prediction horizon.
+
+Cs: 0 to 10 wt. percent for unit screening. Reject seawater chloride, critical threshold, nonzero-depth concentration, unsupported convection-zone maximum, and predicted future values.
+
+D: positive and between 1E-16 and 1E-8 m2/s for unit screening. Verify the coefficient type, exponent, table or axis multiplier, and field-profile identity.
+
+Ref.: source title or unambiguous citation label in the first row of each source block. Continuation rows may be blank. Exclude Ref. from cell-accuracy and canonical-identity calculations.
+
+Hard ranges screen units and semantic errors. A source-supported value outside a soft benchmark-support range generates review and remains unchanged.
+
+11. CROSS-FIELD AND REVIEW RULES
+
+Verify a common total-binder denominator for Rf, Rb, w/b, Rfa, and Rca. Verify a nonnegative cement remainder within rounding tolerance. Verify that Zone, T, Csw, t, Cs, and D refer to the same site and exposure condition.
+
+Time trends, SCM effects, w/b effects, and zone severity generate review only. Do not impose monotonic D reduction, monotonic Cs increase, a universal SCM ranking, or a universal tidal-splash-submerged ordering.
+
+12. CANONICAL IDENTITY AND DUPLICATION
+
+Maintain source-scoped canonical input and row identities using normalized numeric values and hidden source or site or specimen or profile identity. Exclude Ref. from canonical hashing.
+
+Remove only later appearances of the same source observation with the same canonical row identity. Preserve same-input rows with different targets when hidden experimental identity differs and flag them for review. Preserve identical rows from different source PDFs.
+
+Run canonical scanning after source extraction, after corpus aggregation, and after validation corrections. Report rows before and after each scan, exact duplicates removed, and same-input groups retained.
+
+13. STATUS LOGIC
+
+PASS requires an eligible row, complete same-profile target pair, verified route, complete provenance, compliant units, and no hard error.
+
+PASS_WITH_REVIEW requires no hard error and at least one soft range, trend, precision, or source-ambiguity flag.
+
+REJECT_ROW applies to ineligible exposure, wrong coefficient type, incomplete or mismatched target pair, unsupported populated cell, failed reconstruction, failed direct-figure recovery, merged observations, or an uncorrectable schema or typing error.
+
+SOURCE_COMPLETE requires a complete grounded manifest and reconciled rows. SOURCE_PARTIAL applies when accepted rows coexist with unresolved, quarantined, or failed observations. SOURCE_FAILED applies when the PDF cannot be processed or contains no eligible target observation.
+
+Do not remove SOURCE_PARTIAL or SOURCE_FAILED papers from corpus performance denominators.
+
+14. FINAL CONSOLIDATED OUTPUT AND AUDIT
+
+Return the corrected accepted rows in exactly the same 12-column schema. Do not add validation columns or commentary inside cells. Preserve unsupported inputs as blanks. Retain only rows with paired, route-validated Cs and D targets in the validated table.
+
+Retain separate audit artifacts for every source, including source status, row counts, missing and extra identities, route distribution, supplementary referrals, direct-figure candidates and recoveries, reconstruction candidates and accepted fits, failed fits and reasons, populated cells cleared, source-based corrections, direct-value conflicts, duplicate actions, quarantined rows, and runtime.
+
+At corpus level, report the total number of uploaded, completed, partial, and failed sources; total planned, extracted, accepted, quarantined, and unresolved rows; paired-target completeness; route distribution; exact duplicates removed; source-level cardinality agreement; and runtime distribution.
+
+Never report publication-grade quality from plausibility alone. Source grounding, row identity, route validity, and complete failure accounting determine acceptance.
